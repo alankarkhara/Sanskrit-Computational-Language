@@ -16,6 +16,8 @@ Every frame has EXACT keys `version`, `session`, `sequence`, `sender`, `kind`, `
 
 ## Reproduction
 
+Install the declared dependency with `python -m pip install -r requirements.txt`.
+
 `python -m unittest discover -s tests -q`
 
 `python publication/release_gate.py`

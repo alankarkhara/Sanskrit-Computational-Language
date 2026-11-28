@@ -1,6 +1,6 @@
 # Reproduction and CLI usage
 
-Requires Python 3.11+ (tested on the runtime stated in the release report). No network needed for bundled checks. Extract ZIP, open release root, run:
+Requires Python 3.11+ (tested on the runtime stated in the release report). Install the declared dependency with `python -m pip install -r requirements.txt`, then extract ZIP, open release root, and run:
 
 ```sh
 python -m unittest discover -s tests -q

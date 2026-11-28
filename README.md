@@ -14,9 +14,10 @@ SCL is an experimental Sanskrit-inspired computational language and bounded agen
 
 ## Reproduce the available checks
 
-Use Python 3.11+ from the repository root:
+Use Python 3.11+ from the repository root. Install the project dependency first:
 
 ```bash
+python -m pip install -r requirements.txt
 python -m unittest discover -s tests -q
 python -W error::ResourceWarning -m unittest discover -s tests -q
 python publication/release_gate.py
