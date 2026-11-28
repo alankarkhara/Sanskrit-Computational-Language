@@ -1,0 +1,5 @@
+(kārya_pramāṇa
+  (vastu (id doc42) (prakāra UTF8Document) (sha256 40ff342ae291391ba49c1c01eaa7db3b1516261870fb90a746ffbc275178f335))
+  (ādeśa (id task42) (kartṛ AgentA) (pratigrahītṛ AgentB)
+    (kriyā gaṇaya_śabdān) (lakṣya doc42) (pariṇāma Int64)
+    (prabhāva śuddha) (anumati antarika)))

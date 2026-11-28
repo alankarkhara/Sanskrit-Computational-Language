@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "nominal",
+    "surface": "rāmaḥ",
+    "lemma": "rāma",
+    "case": "prathamā",
+    "number": "ekavacana"
+  },
+  {
+    "kind": "verbal",
+    "root": "bhū",
+    "person": 3,
+    "number": "pl",
+    "surface": "bhavanti"
+  }
+]

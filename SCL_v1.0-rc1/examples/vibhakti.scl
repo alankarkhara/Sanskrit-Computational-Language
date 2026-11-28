@@ -1,0 +1,7 @@
+# Closed-form Sanskrit morphological analysis (rāma singular)
+darśaya(vibhakti("rāmeṇa"));
+darśaya(mūlarūpa("rāmāya"));
+kāryam karaṇaparīkṣā(sādhana: pāṭha @karaṇa) -> pāṭha {
+    pratyāvartaya sādhana;
+}
+darśaya(karaṇaparīkṣā(karaṇa=padam("rāmeṇa")));

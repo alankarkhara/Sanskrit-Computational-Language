@@ -1,0 +1,15 @@
+; Native SCL v0.8.7: human request to AI agent, with explicit scope
+(kārya_saṃvāda
+  (bhāgī User manuṣya)
+  (bhāgī AgentA abhikartṛ)
+  (ādeśa
+    (kartṛ User)
+    (pratigrahītṛ AgentA)
+    (viṣaya report1)
+    (kriyā saṃkṣip)
+    (lakṣya document42)
+    (pariṇāma five_bullets)
+    (maryādā source_only)
+    (anumati kevalam_prastāva))
+  (pratigraha (kartṛ AgentA) (pratigrahītṛ User) (viṣaya report1))
+)

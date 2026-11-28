@@ -1,0 +1,14 @@
+; Complete conversation authored entirely in native SCL.
+(saṃvāda
+  (abhikartṛ AgentA)
+  (abhikartṛ AgentB)
+  (prastāva
+    (kartṛ AgentA) (pratigrahītṛ AgentB) (viṣaya claim1)
+    (pratijñā (samāna (yoga 3 5) 8)))
+  (pratipraśna (kartṛ AgentB) (pratigrahītṛ AgentA) (viṣaya claim1))
+  (svīkāra (kartṛ AgentB) (pratigrahītṛ AgentA) (viṣaya claim1))
+  (prastāva
+    (kartṛ AgentB) (pratigrahītṛ AgentA) (viṣaya claim2)
+    (pratijñā (samāna (guṇana 4 6) 25)))
+  (asvīkāra (kartṛ AgentA) (pratigrahītṛ AgentB) (viṣaya claim2))
+)

@@ -1,0 +1,18 @@
+# Generated Python files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+# Local state / secrets
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db-journal
+.DS_Store

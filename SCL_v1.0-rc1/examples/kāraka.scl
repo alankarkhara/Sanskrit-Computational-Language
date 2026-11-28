@@ -1,0 +1,6 @@
+# Demonstrates explicit role annotations and order-independent named arguments.
+# Annotations are stored by the parser but have no special semantics in v0.1.
+kāryam saṅkalana(kartā: pāṭha @kartā, karma: saṅkhyā @karma) -> saṅkhyā {
+    pratyāvartaya karma + 10
+}
+darśaya(saṅkalana(karma=5, kartā="gaṇaka"))

@@ -1,0 +1,6 @@
+(krama
+  (kārya yogaphala ((kartṛ Int) (karma Int)) Int (yoga kartṛ karma))
+  (mūlya ādhāra Int 7)
+  (darśaya (āhvāna yogaphala (karma 5) (kartṛ ādhāra)))
+  (darśaya (yadi (laghu 2 3) (pāṭha "valid") (pāṭha "invalid")))
+)

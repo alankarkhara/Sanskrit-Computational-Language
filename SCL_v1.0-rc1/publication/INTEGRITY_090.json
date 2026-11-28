@@ -1,0 +1,16 @@
+{
+  "version": "0.9.0",
+  "inherited_paths": 272,
+  "byte_identical": 272,
+  "changed": [],
+  "new_paths": [
+    "RELEASE_090.md",
+    "examples/guided_document.txt",
+    "guided090/__init__.py",
+    "guided090/interface.py",
+    "guided090_cli.py",
+    "publication/PANINI_RELEVANCE_090.md",
+    "publication/PANINI_RULE_AUDIT_090.json",
+    "tests/test_guided090.py"
+  ]
+}

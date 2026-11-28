@@ -1,0 +1,1 @@
+Lean 4 typed total F0 model. A proof-assistant executable is not installed in this environment, so **not independently machine checked**. Model uses Nat, not all Python integer/exception/float semantics. It supplies a mechanization candidate, not an audit of the Python compiler. Run `lean formal/F0.lean` with a suitable Lean 4 installation.

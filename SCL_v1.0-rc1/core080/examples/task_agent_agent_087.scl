@@ -1,0 +1,17 @@
+; Native SCL v0.8.7: agent-to-agent clarification and explicit approval
+(kārya_saṃvāda
+  (bhāgī AgentA abhikartṛ)
+  (bhāgī AgentB abhikartṛ)
+  (ādeśa
+    (kartṛ AgentA) (pratigrahītṛ AgentB) (viṣaya inspect7)
+    (kriyā parīkṣaya) (lakṣya program17)
+    (pariṇāma verification_report)
+    (maryādā na)
+    (anumati bāhya_anumati))
+  (spaṣṭīkaraṇa (kartṛ AgentB) (pratigrahītṛ AgentA)
+    (viṣaya inspect7) (kṣetra maryādā))
+  (uttara (kartṛ AgentA) (pratigrahītṛ AgentB)
+    (viṣaya inspect7) (kṣetra maryādā) (mūlya do_not_modify_source))
+  (anumodana (kartṛ AgentA) (pratigrahītṛ AgentB) (viṣaya inspect7))
+  (pratigraha (kartṛ AgentB) (pratigrahītṛ AgentA) (viṣaya inspect7))
+)
