@@ -46,8 +46,11 @@ class Kernel:
         if by!=self.owner or self.state in ('executing','completed','failed','cancelled','rejected'):
             raise KernelError('cancel prohibited')
         self.session.state='cancelled';self.session._record('cancelled',by=by)
+    def approval_intact(self):
+        approvals=[e for e in self.session.events if e.get('kind')=='approved']
+        return bool(approvals and approvals[-1].get('contract_hash')==sha(self.session.contract))
     def begin(self,by,grant):
-        if self.state!='approved' or self.session.requirements():raise KernelError('execution requires approved complete contract')
+        if self.state!='approved' or self.session.requirements() or not self.approval_intact():raise KernelError('execution requires approved complete contract')
         c=self.session.contract
         if by!=c['executor']:raise KernelError('wrong executor')
         # Grant is an application-supplied authorization verdict, not authentication.
@@ -56,7 +59,7 @@ class Kernel:
             raise KernelError('missing external authorization verdict')
         self.session.state='executing';self.session._record('execution_started',by=by,contract_hash=sha(c))
     def finish(self,by,result,evidence):
-        if self.state!='executing' or by!=self.session.contract['executor']:raise KernelError('not executing')
+        if self.state!='executing' or by!=self.session.contract['executor'] or not self.approval_intact():raise KernelError('not executing')
         if type(evidence)!=dict or evidence.get('contract_hash')!=sha(self.session.contract) or evidence.get('verified') is not True:
             raise KernelError('missing verified execution evidence')
         if type(result)!=dict or result.get('status') not in ('success','failure'):
@@ -91,7 +94,7 @@ def execute_signed_document(k,source,document,envelope,executor_key,authority_pu
     """
     from core080.grounded089 import compile_source,execute_request,verify_result
     from core080.grounded088 import digest
-    if k.state!='approved' or k.session.requirements():raise KernelError('task not approved')
+    if k.state!='approved' or k.session.requirements() or not k.approval_intact():raise KernelError('task not approved')
     contract=compile_source(source)
     task=contract['task'];c=k.session.contract
     if (task['id']!=k.task_id or task['kartṛ']!=c['requester'] or
