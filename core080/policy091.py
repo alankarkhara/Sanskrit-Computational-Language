@@ -8,6 +8,23 @@ from core080.agents084 import sha
 
 class PolicyError(SclError): pass
 
+def _refresh(tasks, tid):
+    """Recompute effective constraints from local declarations and parent state.
+    Never alter an accepted/conflicting task; invalidate stale external approvals.
+    """
+    t=tasks[tid]
+    inherited=set() if t['parent'] is None else tasks[t['parent']]['constraints']
+    effective=t['local'] | (inherited-t['exceptions'])
+    if t['effect']=='bāhya' and 'no_external' in effective:
+        raise PolicyError('inherited external-action prohibition')
+    if effective!=t['constraints']:
+        if t['status']!='proposed':raise PolicyError('cannot amend committed task')
+        t['constraints']=effective
+        if t['effect']=='bāhya':t['approved']=False
+    for child,c in tasks.items():
+        if c['parent']==tid:_refresh(tasks,child)
+
+
 # Canonical saṃjñā vocabulary: a closed glossary, not unrestricted natural language.
 OPERATIONS={'gaṇaya_śabdān':('UTF8Document','Int64','śuddha'),
             'yoga':('Int64','Int64','śuddha'),
@@ -50,7 +67,7 @@ def compile_policy(source):
             inp,out,effect=OPERATIONS[op]
             if d['lakṣya'] not in objects or objects[d['lakṣya']]!=inp or d['prakāra']!=inp or d['pariṇāma']!=out or d['prabhāva']!=effect:raise PolicyError('ontology / type / effect mismatch')
             if (b,op,effect) not in grants:raise PolicyError('executor lacks authority')
-            tasks[tid]={'owner':a,'worker':b,'action':op,'effect':effect,'parent':None,'constraints':set(), 'exceptions':set(), 'status':'proposed','approved':effect=='śuddha'}
+            tasks[tid]={'owner':a,'worker':b,'action':op,'effect':effect,'parent':None,'constraints':set(), 'local':set(), 'exceptions':set(), 'status':'proposed','approved':effect=='śuddha'}
             events.append({'event':'propose','id':tid});continue
         if k=='anuvṛtti':
             d=fields(node,('mūla','śiṣya'))
@@ -58,31 +75,33 @@ def compile_policy(source):
             if parent not in tasks or child not in tasks or child==parent or tasks[child]['parent'] is not None:raise PolicyError('invalid inheritance')
             p,c=tasks[parent],tasks[child]
             if c['owner']!=p['worker']: raise PolicyError('only assignee may delegate')
+            if c['status']!='proposed':raise PolicyError('cannot attach committed task')
             if p['status'] not in ('accepted','proposed'):raise PolicyError('cannot delegate closed task')
             cur=parent
             while cur is not None:
                 if cur==child:raise PolicyError('inheritance cycle')
                 cur=tasks[cur]['parent']
-            c['parent']=parent;c['constraints'].update(p['constraints'])
-            # inherited no_external dominates explicit external authority
-            if c['effect']=='bāhya' and 'no_external' in c['constraints']:raise PolicyError('inherited external-action prohibition')
+            c['parent']=parent
+            if c['effect']=='bāhya':c['approved']=False
+            _refresh(tasks,child)
             events.append({'event':'inherit','parent':parent,'child':child});continue
         if k=='maryādā':
             d=fields(node,('viṣaya','niyama'))
             if d['viṣaya'] not in tasks or d['niyama'] not in CONSTRAINTS:raise PolicyError('unknown constraint')
             t=tasks[d['viṣaya']]
             if t['status']!='proposed':raise PolicyError('cannot amend committed task')
-            t['constraints'].add(d['niyama'])
-            if t['effect']=='bāhya' and d['niyama']=='no_external':raise PolicyError('external action prohibited')
+            t['local'].add(d['niyama'])
+            _refresh(tasks,d['viṣaya'])
             events.append({'event':'constraint','id':d['viṣaya'],'rule':d['niyama']});continue
         if k=='apavāda':
             d=fields(node,('viṣaya','niyama','kartṛ'))
             tid,r,author=d['viṣaya'],d['niyama'],d['kartṛ']
             if tid not in tasks or r not in CONSTRAINTS:raise PolicyError('invalid exception')
             t=tasks[tid];ancestor=t['parent']
-            if ancestor is None or r not in t['constraints'] or author!=tasks[ancestor]['owner']:raise PolicyError('exception requires parent owner and inherited constraint')
+            if t['status']!='proposed':raise PolicyError('cannot amend committed task')
+            if ancestor is None or r not in tasks[ancestor]['constraints'] or r in t['exceptions'] or author!=tasks[ancestor]['owner']:raise PolicyError('exception requires parent owner and inherited constraint')
             if r=='no_external':raise PolicyError('non-delegable external restriction')
-            t['constraints'].remove(r);t['exceptions'].add(r)
+            t['exceptions'].add(r);_refresh(tasks,tid)
             events.append({'event':'exception','id':tid,'rule':r,'authorized_by':author});continue
         if k=='vipratiṣedha':
             d=fields(node,('prathama','dvitīya'))
@@ -90,6 +109,7 @@ def compile_policy(source):
             if a not in tasks or b not in tasks or a==b:raise PolicyError('invalid competition')
             ta,tb=tasks[a],tasks[b]
             if ta['worker']!=tb['worker'] or ta['action']!=tb['action']:raise PolicyError('not competing tasks')
+            if ta['status']!='proposed' or tb['status']!='proposed':raise PolicyError('cannot reopen committed task through conflict')
             # No arbitrary priority based on order: mark both conflicting.
             ta['status']=tb['status']='conflict';events.append({'event':'conflict','tasks':sorted((a,b))});continue
         if k=='anumodana':
@@ -108,7 +128,7 @@ def compile_policy(source):
         raise PolicyError('unknown policy form '+str(k))
     if len(participants)<2:raise PolicyError('two participants required')
     states={tid:{'owner':t['owner'],'worker':t['worker'],'action':t['action'],'parent':t['parent'],'status':t['status'],'constraints':sorted(t['constraints']),'exceptions':sorted(t['exceptions']),'effect':t['effect']} for tid,t in sorted(tasks.items())}
-    certificate={'schema':'scl-paninian-task-policy-091','participants':sorted(participants),'tasks':states,'events':events}
+    certificate={'schema':'scl-paninian-task-policy-101','participants':sorted(participants),'tasks':states,'events':events}
     certificate['digest']=sha(certificate)
     return certificate
 

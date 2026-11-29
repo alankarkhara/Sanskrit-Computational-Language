@@ -83,9 +83,10 @@ class Session:
         return {'task':self.task_id,'contract':dict(self.contract),'contract_hash':sha(self.contract),'state':self.state}
     def approve(self,by):
         if self.state!='pending_approval' or by!=self.owner:raise ClarificationError('explicit owner approval required')
+        if self.requirements() or not self.events or self.events[-1].get('kind')!='proposed' or self.events[-1].get('digest')!=sha(self.contract):raise ClarificationError('proposal changed or incomplete')
         self.state='approved';self._record('approved',by=by,contract_hash=sha(self.contract));return self.certificate()
     def reject(self,by,reason):
-        if by not in self.participants or self.state=='approved':raise ClarificationError('invalid rejection')
+        if by not in self.participants or self.state not in ('draft','clarifying','pending_approval'):raise ClarificationError('invalid rejection')
         self.state='rejected';self._record('rejected',by=by,reason=reason)
     def certificate(self):
         return {'schema':'scl-clarification-092','task_id':self.task_id,'state':self.state,'contract':self.contract.copy(),'events':list(self.events),'digest':sha({'contract':self.contract,'events':self.events,'state':self.state})}

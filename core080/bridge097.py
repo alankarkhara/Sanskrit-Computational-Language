@@ -14,7 +14,7 @@ from .unified094 import Kernel,KernelError
 class BridgeError(ValueError):pass
 
 def translate(kernel, objects):
-    if not isinstance(kernel,Kernel) or kernel.state!='approved' or kernel.session.requirements():
+    if not isinstance(kernel,Kernel) or kernel.state!='approved' or kernel.session.requirements() or not kernel.approval_intact():
         raise BridgeError('task requires explicit completed approval')
     c=kernel.session.contract
     if (c.get('operation'),c.get('object_type'),c.get('result_type'),c.get('effect'),c.get('permission'))!=('gaṇaya_śabdān','UTF8Document','Int64','śuddha','internal'):
