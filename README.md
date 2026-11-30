@@ -1,5 +1,7 @@
 # Sanskrit Computational Language (SCL)
 
+[Project overview and release downloads](https://alankarkhara.github.io/Sanskrit-Computational-Language/)
+
 **Status:** v1.0.0-rc.2, E003-validated research release candidate; **not** certified stable.  
 **License:** Apache License 2.0 (Apache-2.0). See [LICENSE](LICENSE) and [docs/LICENSING.md](docs/LICENSING.md). Third-party provenance and patent/ownership clearance should be checked before public distribution.
 
