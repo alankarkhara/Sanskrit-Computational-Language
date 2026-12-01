@@ -42,3 +42,8 @@ See [CITATION.cff](CITATION.cff) and [docs/CITATION_GUIDE.md](docs/CITATION_GUID
 ## Notice
 
 Do not deploy for untrusted production execution, financial transfers, medical decisions or critical infrastructure. No implied warranty or security certification.
+
+
+## Zenodo software archive
+
+[All versions](https://doi.org/10.5281/zenodo.24708990) · [RC1](https://doi.org/10.5281/zenodo.24708992) · [RC2](https://doi.org/10.5281/zenodo.24709063). Cite the version-specific DOI when reporting results from a particular release.
