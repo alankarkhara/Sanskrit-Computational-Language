@@ -13,4 +13,14 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: python -m pip install -r requirements-rc2.txt
       - run: python -W error::ResourceWarning -m unittest discover -s tests -q
-      - run: python publication/release_gate_rc2.py
+      - name: Check inherited compatibility on the current revision
+        run: python publication/release_gate.py
+      - name: Check out the published RC2 revision
+        uses: actions/checkout@v4
+        with:
+          # v1.0.0-rc.2 publication commit
+          ref: 16d393722b7438d9fdf09b528f659508b334bae9
+          path: rc2-publication
+      - name: Verify the published RC2 manifest
+        working-directory: rc2-publication
+        run: python publication/release_gate_rc2.py
