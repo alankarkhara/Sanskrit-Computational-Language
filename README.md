@@ -1,5 +1,7 @@
 # Sanskrit Computational Language (SCL)
 
+<img src="docs/scl-logo.jpg" alt="SCL project logo" width="104" height="104">
+
 **Current research release** · [SCL v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3)  
 
 ## A shared language for AI agents
