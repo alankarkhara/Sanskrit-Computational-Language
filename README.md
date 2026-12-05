@@ -1,6 +1,26 @@
 # Sanskrit Computational Language (SCL)
 
-**Status:** v1.0.0-rc.2, E003-validated research release candidate; **not** certified stable.  
+**Current research release** · [SCL v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3)  
+
+Sanskrit Computational Language (SCL) draws on Pāṇinian grammar to help people and AI agents exchange precise instructions. Researchers use it to study how agents resolve ambiguity, check who may act on which object, and verify that a sequence of actions follows the approved plan.
+
+## What RC3 adds
+
+Consider “Give the letter to Rama, then read it.” Two registered letters can have identical text and different permissions. In the supported English fragment, SCL asks which letter the user means when the reference is ambiguous. After approval, the selected ID follows the letter across both steps. A failed delivery blocks the read. A successful delivery still stands if reading is denied. A researcher can replay the signed record to check the outcome.
+
+RC3 includes 15 operational rules written in SCL, declarative verbs and multi-step workflows over typed objects. Execution and replay matched a separately written specification in all 384 resolved give-and-read scenarios. All 12 unresolved-reference cases prompted for clarification. The release also passed 660 regression tests and 64 bilingual four-action cases. These results cover the documented language fragments and simulated workflows.
+
+To reproduce the checks, extract the research ZIP from the release page. In the directory containing `verify_rc3.py`, run the following commands with a fresh output directory.
+
+```sh
+python -m pip install -r requirements-rc2.txt
+python verify_rc3.py --output ../rc3-verification
+```
+
+[RC3 guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.3/RC3_START_HERE.md) · [Research package and release notes](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3)
+
+## Project background
+
 **License:** Apache License 2.0 (Apache-2.0). See [LICENSE](LICENSE) and [docs/LICENSING.md](docs/LICENSING.md). Third-party provenance and patent/ownership clearance should be checked before public distribution.
 
 SCL is an experimental Sanskrit-inspired computational language and bounded agent-communication research programme. Its implemented subsystems include a native grammatical layer, constrained execution and certificates, clarification workflows and an experimental canonical JSON frame protocol. These are research mechanisms, **not** general AI-agent authorization or comprehensive Pāṇinian grammar.
