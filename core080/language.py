@@ -7,6 +7,7 @@ and terminate structurally (no recursion or loops in this core).
 import hashlib
 import json
 import re
+from pathlib import Path
 
 class SclError(ValueError): pass
 
@@ -103,6 +104,15 @@ def expression(exp, env, functions):
 
 def compile_program(source):
     tree=parse(source); require(form(tree,'krama'),'expected (krama ...)')
+    imports = [d for d in tree[1:] if isinstance(d,tuple) and d and d[0]=="upayoga"]
+    if imports:
+        require(imports==[("upayoga","rc3_rules")] and tree[1]==imports[0],
+                "expected one leading (upayoga rc3_rules)")
+        library_path = Path(__file__).resolve().parents[1] / "language" / "rc3_rules.scl"
+        library = parse(library_path.read_text(encoding="utf-8"))
+        require(form(library,"krama"),"invalid standard library")
+        functions = [decl for decl in library[1:] if form(decl,"kārya")]
+        tree = ("krama", *functions, *tree[2:])
     globals_={}; funcs={}; defs=[]; prints=[]; defined_values=set()
     # Signatures are collected ahead of bodies; recursion is forbidden via call graph.
     for decl in tree[1:]:

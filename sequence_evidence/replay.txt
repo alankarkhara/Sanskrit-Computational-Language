@@ -1,0 +1,2 @@
+letterA.json completed {'reader': 'Rama', 'document': 'letterA', 'status': 'completed', 'text': 'Identical letter.'}
+letterB.json completed {'reader': 'Rama', 'document': 'letterB', 'status': 'denied'}
