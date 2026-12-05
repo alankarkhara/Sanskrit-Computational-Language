@@ -2,7 +2,7 @@
 
 <img src="docs/scl-logo.jpg" alt="SCL project logo" width="104" height="104">
 
-**Current research release** · [SCL v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3)  
+**Current research release** · [SCL v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3) · [RC3 Zenodo archive](https://doi.org/10.5281/zenodo.24857216)  
 
 ## A shared language for AI agents
 
@@ -74,4 +74,4 @@ Do not deploy for untrusted production execution, financial transfers, medical d
 
 ## Zenodo software archive
 
-[All versions](https://doi.org/10.5281/zenodo.24708990) · [RC1](https://doi.org/10.5281/zenodo.24708992) · [RC2](https://doi.org/10.5281/zenodo.24709063). Cite the version-specific DOI when reporting results from a particular release.
+[RC3](https://doi.org/10.5281/zenodo.24857216) · [All versions](https://doi.org/10.5281/zenodo.24708990) · [RC1](https://doi.org/10.5281/zenodo.24708992) · [RC2](https://doi.org/10.5281/zenodo.24709063). Cite the version-specific DOI when reporting results from a particular release.
