@@ -2,7 +2,13 @@
 
 **Current research release** · [SCL v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3)  
 
-Sanskrit Computational Language (SCL) draws on Pāṇinian grammar to help people and AI agents exchange precise instructions. Researchers use it to study how agents resolve ambiguity, check who may act on which object, and verify that a sequence of actions follows the approved plan.
+## A shared language for AI agents
+
+Sanskrit Computational Language (SCL) is an experimental language designed for agents to use directly when they delegate work, ask questions and report results. Its long-term goal is for an agent to receive a task from a person or another agent, express its understanding in a form both sides can check, and return evidence of what happened. SCL draws on Pāṇinian grammar to make the roles in each action explicit by identifying who acts, what they act on and who receives the result.
+
+Imagine one agent asking another to deliver a letter. The receiving agent finds two letters with the same text. It can ask the sender to identify the intended letter before either agent commits to a plan. The reply supplies the object ID. Permission to deliver it and permission to read it are separate decisions. After execution, the requesting agent should be able to check the signed record and report exactly which steps succeeded.
+
+RC3 gives implementers a bounded environment in which to try that exchange. The engine can validate a resolved plan, check permissions for its steps and replay a simulated execution. The agent protocol describes the messages participants can exchange, and the RC3 guide shows how to run the workflow and inspect its record. [Agent protocol](docs/PROTOCOL_V1_RC.md) · [RC3 implementation guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.3/RC3_START_HERE.md)
 
 ## What RC3 adds
 
