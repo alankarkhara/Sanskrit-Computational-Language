@@ -1,0 +1,30 @@
+; RC3 standard library. SCL-authored rules over bound roles and host observations.
+(krama
+ (kārya unique_reference ((count Int)) Bool (sama count 1))
+ (kārya same_referent ((karma String) (receipt_object String)) Bool (sama karma receipt_object))
+ ; Receipt binding for a completed give: recipient and object must match the reviewed roles.
+ (kārya delivery_binding ((karma String) (sampradāna String) (receipt_object String) (receipt_recipient String)) Bool
+   (yadi (āhvāna same_referent (karma karma) (receipt_object receipt_object))
+     (sama sampradāna receipt_recipient) asatya))
+ (kārya needs_role ((required Bool) (supplied Bool)) Bool (yadi required (sama supplied asatya) asatya))
+ (kārya clarification_conflict ((explicit Bool) (answer Bool)) Bool (yadi explicit answer asatya))
+ (kārya approved ((authority Bool) (actors Bool)) Bool (yadi authority actors asatya))
+ (kārya authorization ((holding Bool) (grant Bool)) String
+   (yadi holding (yadi grant (pāṭha allow) (pāṭha "missing grant")) (pāṭha "missing holding")))
+ (kārya supported_effect ((effect String)) Bool
+   (yadi (sama effect (pāṭha observe)) satya
+     (yadi (sama effect (pāṭha share)) satya (sama effect (pāṭha transfer)))))
+ (kārya holder_after ((effect String) (held_before Bool) (is_recipient Bool)) Bool
+   (yadi (sama effect (pāṭha transfer)) is_recipient
+     (yadi (sama effect (pāṭha share)) (yadi held_before satya is_recipient) held_before)))
+ (kārya may_continue ((status String)) Bool (sama status (pāṭha completed)))
+ (kārya read_status ((delivered Bool) (permitted Bool)) String
+   (yadi delivered (yadi permitted (pāṭha completed) (pāṭha denied)) (pāṭha blocked)))
+ (kārya publish_output ((status String)) Bool (āhvāna may_continue (status status)))
+ (kārya replay_matches ((expected String) (actual String)) Bool (sama expected actual))
+ (kārya is_on ((value Bool)) Bool value)
+ (kārya held_by ((member Bool)) Bool member)
+ (kārya delivery_status ((permitted Bool)) String (yadi permitted (pāṭha completed) (pāṭha failed)))
+ ; Runnable role-labelled example. The holder is the original giver after a transfer.
+ (darśaya (āhvāna holder_after (effect (pāṭha transfer)) (held_before satya) (is_recipient asatya)))
+ (darśaya (āhvāna read_status (delivered satya) (permitted asatya))))

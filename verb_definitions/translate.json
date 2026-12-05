@@ -1,0 +1,13 @@
+{
+  "name": "translate",
+  "forms": ["translate", "translates"],
+  "arguments": [
+    {"name":"language", "marker":"into", "type":"enum", "values":["English","Sanskrit"], "question":"Which target language?"},
+    {"name":"output", "marker":"as", "type":"new_document", "question":"Which ID should the new document use?"}
+  ],
+  "body": [
+    {"op":"read_text"},
+    {"op":"lookup_translation","language":"language"},
+    {"op":"create_document","output":"output"}
+  ]
+}

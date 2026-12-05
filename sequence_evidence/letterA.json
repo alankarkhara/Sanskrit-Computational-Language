@@ -1,0 +1,680 @@
+{
+  "pending": {
+    "schema": "scl.sequence/1",
+    "source": "sītā rāmāya patraṃ dadāti । rāmaḥ tat patraṃ paṭhati ।",
+    "give": {
+      "source": "sītā rāmāya patraṃ dadāti",
+      "grammar": {
+        "payload": {
+          "schema": "scl.sentence/1",
+          "input": "sītā rāmāya patram dadāti",
+          "finite_verb": {
+            "surface": "dadāti",
+            "dhātu": "dā",
+            "predicate": "dadāti",
+            "puruṣa": "prathama",
+            "vacana": "ekavacana",
+            "lakāra": "laṭ",
+            "pada": "parasmaipada",
+            "source_sutras": [
+              "3.4.78",
+              "1.4.108"
+            ],
+            "form_status": "attested_surface_table; not complete Pāṇinian derivation"
+          },
+          "analyses": [
+            {
+              "dependencies": [
+                {
+                  "head": 3,
+                  "dependent": 0,
+                  "role": "kartā"
+                },
+                {
+                  "head": 3,
+                  "dependent": 1,
+                  "role": "sampradāna"
+                },
+                {
+                  "head": 3,
+                  "dependent": 2,
+                  "role": "karma"
+                }
+              ],
+              "nominals": [
+                {
+                  "position": 0,
+                  "surface": "sītā",
+                  "lemma": "sītā",
+                  "liṅga": "strīliṅga",
+                  "vibhakti": "prathamā",
+                  "vacana": "ekavacana",
+                  "role": "kartā",
+                  "morphology_trace": [
+                    "NOM-Ā_F-01"
+                  ],
+                  "role_definition_sutra": "1.4.54",
+                  "licensing": "SCL-local-active-present-policy"
+                },
+                {
+                  "position": 1,
+                  "surface": "rāmāya",
+                  "lemma": "rāma",
+                  "liṅga": "puṃliṅga",
+                  "vibhakti": "caturthī",
+                  "vacana": "ekavacana",
+                  "role": "sampradāna",
+                  "morphology_trace": [
+                    "NOM-A_M-04"
+                  ],
+                  "role_definition_sutra": "1.4.32",
+                  "licensing": "SCL-local-active-present-policy"
+                },
+                {
+                  "position": 2,
+                  "surface": "patram",
+                  "lemma": "patra",
+                  "liṅga": "napuṃsakaliṅga",
+                  "vibhakti": "dvitīyā",
+                  "vacana": "ekavacana",
+                  "role": "karma",
+                  "morphology_trace": [
+                    "NOM-A_N-02"
+                  ],
+                  "role_definition_sutra": "1.4.49",
+                  "licensing": "SCL-local-active-present-policy"
+                }
+              ]
+            }
+          ],
+          "status": "single",
+          "limitations": [
+            "overt agent required",
+            "strict active voice",
+            "whitespace tokens",
+            "finite lexicon",
+            "no sandhi parsing"
+          ]
+        },
+        "sha256": "9fecd778e8b7499ea8edc5aca4167e1a72cbfbe04f70cb1f0aa1bf284310fe2e"
+      },
+      "roles": {
+        "kartā": {
+          "position": 0,
+          "surface": "sītā",
+          "lemma": "sītā",
+          "liṅga": "strīliṅga",
+          "vibhakti": "prathamā",
+          "vacana": "ekavacana",
+          "role": "kartā",
+          "morphology_trace": [
+            "NOM-Ā_F-01"
+          ],
+          "role_definition_sutra": "1.4.54",
+          "licensing": "SCL-local-active-present-policy"
+        },
+        "sampradāna": {
+          "position": 1,
+          "surface": "rāmāya",
+          "lemma": "rāma",
+          "liṅga": "puṃliṅga",
+          "vibhakti": "caturthī",
+          "vacana": "ekavacana",
+          "role": "sampradāna",
+          "morphology_trace": [
+            "NOM-A_M-04"
+          ],
+          "role_definition_sutra": "1.4.32",
+          "licensing": "SCL-local-active-present-policy"
+        },
+        "karma": {
+          "position": 2,
+          "surface": "patram",
+          "lemma": "patra",
+          "liṅga": "napuṃsakaliṅga",
+          "vibhakti": "dvitīyā",
+          "vacana": "ekavacana",
+          "role": "karma",
+          "morphology_trace": [
+            "NOM-A_N-02"
+          ],
+          "role_definition_sutra": "1.4.49",
+          "licensing": "SCL-local-active-present-policy"
+        }
+      },
+      "recipient": "Rama",
+      "candidates": [
+        "letterA",
+        "letterB"
+      ],
+      "choice": null,
+      "task_id": "delivery",
+      "state": "clarifying",
+      "question": "Which letter?",
+      "events": [
+        {
+          "sequence": 1,
+          "kind": "clarification_request",
+          "by": "Courier",
+          "to": "Sita",
+          "issues": [
+            {
+              "field": "object_id",
+              "reason": "missing"
+            }
+          ],
+          "previous": "GENESIS",
+          "hash": "7209661ab5f68e0d2213cec5afbf815b6a892c64dbf568667d4c18fc3430dd86"
+        }
+      ]
+    },
+    "read": {
+      "grammar": {
+        "payload": {
+          "schema": "scl.sentence/1",
+          "input": "rāmaḥ patram paṭhati",
+          "finite_verb": {
+            "surface": "paṭhati",
+            "dhātu": "paṭh",
+            "predicate": "paṭhati",
+            "puruṣa": "prathama",
+            "vacana": "ekavacana",
+            "lakāra": "laṭ",
+            "pada": "parasmaipada",
+            "source_sutras": [
+              "3.4.78",
+              "1.4.108"
+            ],
+            "form_status": "attested_surface_table; not complete Pāṇinian derivation"
+          },
+          "analyses": [
+            {
+              "dependencies": [
+                {
+                  "head": 2,
+                  "dependent": 0,
+                  "role": "kartā"
+                },
+                {
+                  "head": 2,
+                  "dependent": 1,
+                  "role": "karma"
+                }
+              ],
+              "nominals": [
+                {
+                  "position": 0,
+                  "surface": "rāmaḥ",
+                  "lemma": "rāma",
+                  "liṅga": "puṃliṅga",
+                  "vibhakti": "prathamā",
+                  "vacana": "ekavacana",
+                  "role": "kartā",
+                  "morphology_trace": [
+                    "NOM-A_M-01"
+                  ],
+                  "role_definition_sutra": "1.4.54",
+                  "licensing": "SCL-local-active-present-policy"
+                },
+                {
+                  "position": 1,
+                  "surface": "patram",
+                  "lemma": "patra",
+                  "liṅga": "napuṃsakaliṅga",
+                  "vibhakti": "dvitīyā",
+                  "vacana": "ekavacana",
+                  "role": "karma",
+                  "morphology_trace": [
+                    "NOM-A_N-02"
+                  ],
+                  "role_definition_sutra": "1.4.49",
+                  "licensing": "SCL-local-active-present-policy"
+                }
+              ]
+            }
+          ],
+          "status": "single",
+          "limitations": [
+            "overt agent required",
+            "strict active voice",
+            "whitespace tokens",
+            "finite lexicon",
+            "no sandhi parsing"
+          ]
+        },
+        "sha256": "2cfdf5af6aa08a783858bcc318116596aac8f8c7bbf810df14f07f0ecf304b17"
+      },
+      "reader": "Rama",
+      "object_id": null,
+      "object_type": "UTF8Document",
+      "depends_on": "give.receipt.document"
+    }
+  },
+  "plan": {
+    "schema": "scl.sequence/1",
+    "source": "sītā rāmāya patraṃ dadāti । rāmaḥ tat patraṃ paṭhati ।",
+    "give": {
+      "source": "sītā rāmāya patraṃ dadāti",
+      "grammar": {
+        "payload": {
+          "schema": "scl.sentence/1",
+          "input": "sītā rāmāya patram dadāti",
+          "finite_verb": {
+            "surface": "dadāti",
+            "dhātu": "dā",
+            "predicate": "dadāti",
+            "puruṣa": "prathama",
+            "vacana": "ekavacana",
+            "lakāra": "laṭ",
+            "pada": "parasmaipada",
+            "source_sutras": [
+              "3.4.78",
+              "1.4.108"
+            ],
+            "form_status": "attested_surface_table; not complete Pāṇinian derivation"
+          },
+          "analyses": [
+            {
+              "dependencies": [
+                {
+                  "head": 3,
+                  "dependent": 0,
+                  "role": "kartā"
+                },
+                {
+                  "head": 3,
+                  "dependent": 1,
+                  "role": "sampradāna"
+                },
+                {
+                  "head": 3,
+                  "dependent": 2,
+                  "role": "karma"
+                }
+              ],
+              "nominals": [
+                {
+                  "position": 0,
+                  "surface": "sītā",
+                  "lemma": "sītā",
+                  "liṅga": "strīliṅga",
+                  "vibhakti": "prathamā",
+                  "vacana": "ekavacana",
+                  "role": "kartā",
+                  "morphology_trace": [
+                    "NOM-Ā_F-01"
+                  ],
+                  "role_definition_sutra": "1.4.54",
+                  "licensing": "SCL-local-active-present-policy"
+                },
+                {
+                  "position": 1,
+                  "surface": "rāmāya",
+                  "lemma": "rāma",
+                  "liṅga": "puṃliṅga",
+                  "vibhakti": "caturthī",
+                  "vacana": "ekavacana",
+                  "role": "sampradāna",
+                  "morphology_trace": [
+                    "NOM-A_M-04"
+                  ],
+                  "role_definition_sutra": "1.4.32",
+                  "licensing": "SCL-local-active-present-policy"
+                },
+                {
+                  "position": 2,
+                  "surface": "patram",
+                  "lemma": "patra",
+                  "liṅga": "napuṃsakaliṅga",
+                  "vibhakti": "dvitīyā",
+                  "vacana": "ekavacana",
+                  "role": "karma",
+                  "morphology_trace": [
+                    "NOM-A_N-02"
+                  ],
+                  "role_definition_sutra": "1.4.49",
+                  "licensing": "SCL-local-active-present-policy"
+                }
+              ]
+            }
+          ],
+          "status": "single",
+          "limitations": [
+            "overt agent required",
+            "strict active voice",
+            "whitespace tokens",
+            "finite lexicon",
+            "no sandhi parsing"
+          ]
+        },
+        "sha256": "9fecd778e8b7499ea8edc5aca4167e1a72cbfbe04f70cb1f0aa1bf284310fe2e"
+      },
+      "roles": {
+        "kartā": {
+          "position": 0,
+          "surface": "sītā",
+          "lemma": "sītā",
+          "liṅga": "strīliṅga",
+          "vibhakti": "prathamā",
+          "vacana": "ekavacana",
+          "role": "kartā",
+          "morphology_trace": [
+            "NOM-Ā_F-01"
+          ],
+          "role_definition_sutra": "1.4.54",
+          "licensing": "SCL-local-active-present-policy"
+        },
+        "sampradāna": {
+          "position": 1,
+          "surface": "rāmāya",
+          "lemma": "rāma",
+          "liṅga": "puṃliṅga",
+          "vibhakti": "caturthī",
+          "vacana": "ekavacana",
+          "role": "sampradāna",
+          "morphology_trace": [
+            "NOM-A_M-04"
+          ],
+          "role_definition_sutra": "1.4.32",
+          "licensing": "SCL-local-active-present-policy"
+        },
+        "karma": {
+          "position": 2,
+          "surface": "patram",
+          "lemma": "patra",
+          "liṅga": "napuṃsakaliṅga",
+          "vibhakti": "dvitīyā",
+          "vacana": "ekavacana",
+          "role": "karma",
+          "morphology_trace": [
+            "NOM-A_N-02"
+          ],
+          "role_definition_sutra": "1.4.49",
+          "licensing": "SCL-local-active-present-policy"
+        }
+      },
+      "recipient": "Rama",
+      "candidates": [
+        "letterA",
+        "letterB"
+      ],
+      "choice": "letterA",
+      "task_id": "delivery",
+      "state": "proposed",
+      "proposal": {
+        "task": "delivery",
+        "contract": {
+          "requester": "Sita",
+          "executor": "Courier",
+          "operation": "prakāśaya",
+          "object_type": "UTF8Document",
+          "result_type": "DeliveryReceipt",
+          "effect": "bāhya",
+          "constraints": [],
+          "permission": "external_requires_approval",
+          "object_id": "letterA"
+        },
+        "contract_hash": "f698951aad0ca3deee3cc4187a1f43ffa6996b064821adff7a351c57076cd82f",
+        "state": "pending_approval"
+      },
+      "document_digest": "708a66abf396a353d86da0c3ffd628c69e6c294875a064941989c89b02702565"
+    },
+    "read": {
+      "grammar": {
+        "payload": {
+          "schema": "scl.sentence/1",
+          "input": "rāmaḥ patram paṭhati",
+          "finite_verb": {
+            "surface": "paṭhati",
+            "dhātu": "paṭh",
+            "predicate": "paṭhati",
+            "puruṣa": "prathama",
+            "vacana": "ekavacana",
+            "lakāra": "laṭ",
+            "pada": "parasmaipada",
+            "source_sutras": [
+              "3.4.78",
+              "1.4.108"
+            ],
+            "form_status": "attested_surface_table; not complete Pāṇinian derivation"
+          },
+          "analyses": [
+            {
+              "dependencies": [
+                {
+                  "head": 2,
+                  "dependent": 0,
+                  "role": "kartā"
+                },
+                {
+                  "head": 2,
+                  "dependent": 1,
+                  "role": "karma"
+                }
+              ],
+              "nominals": [
+                {
+                  "position": 0,
+                  "surface": "rāmaḥ",
+                  "lemma": "rāma",
+                  "liṅga": "puṃliṅga",
+                  "vibhakti": "prathamā",
+                  "vacana": "ekavacana",
+                  "role": "kartā",
+                  "morphology_trace": [
+                    "NOM-A_M-01"
+                  ],
+                  "role_definition_sutra": "1.4.54",
+                  "licensing": "SCL-local-active-present-policy"
+                },
+                {
+                  "position": 1,
+                  "surface": "patram",
+                  "lemma": "patra",
+                  "liṅga": "napuṃsakaliṅga",
+                  "vibhakti": "dvitīyā",
+                  "vacana": "ekavacana",
+                  "role": "karma",
+                  "morphology_trace": [
+                    "NOM-A_N-02"
+                  ],
+                  "role_definition_sutra": "1.4.49",
+                  "licensing": "SCL-local-active-present-policy"
+                }
+              ]
+            }
+          ],
+          "status": "single",
+          "limitations": [
+            "overt agent required",
+            "strict active voice",
+            "whitespace tokens",
+            "finite lexicon",
+            "no sandhi parsing"
+          ]
+        },
+        "sha256": "2cfdf5af6aa08a783858bcc318116596aac8f8c7bbf810df14f07f0ecf304b17"
+      },
+      "reader": "Rama",
+      "object_id": "letterA",
+      "object_type": "UTF8Document",
+      "depends_on": "give.receipt.document"
+    }
+  },
+  "documents": {
+    "letterA": "Identical letter.",
+    "letterB": "Identical letter."
+  },
+  "policy": {
+    "deliver": [
+      [
+        "Sita",
+        "Rama",
+        "letterA"
+      ],
+      [
+        "Sita",
+        "Rama",
+        "letterB"
+      ]
+    ],
+    "read": [
+      [
+        "Rama",
+        "letterA"
+      ]
+    ]
+  },
+  "signatures": {
+    "owner": "v2GtWDw2LsZMeCwuqV8VBj27srJvMgWBz5qjXktBZ5TYUch/0/npX0/zUXwWZTWJ0/bOKHS2Rb9rbz87M+ccAg==",
+    "grant": "piHtn5toNd+49AEi9IZi861fhdPBo2YXbmKkDIxKH05YEz6Oip24+bkyAvzsTskRDoi2ETnBfvV80M3BXkqeBw==",
+    "sequence": "rZ29cRxXDryMxi7G16GIbZAvyTmZvgR0Gp+Y/cBsvHIK0mNQftWxmbyd9bMUmAzxu6E8e76roao8Uh3gK1WfBQ==",
+    "policy": "LDX+7Q/HmRWUsbn1MSDisTDTOpCljNm/v0KYCRqDcte7w4Qxg0lZSfwEgEuc+YrHvAQaIBLpvOH/DN1y6tVNBA=="
+  },
+  "owner_keys": {
+    "Sita": "jS35+Tkw/LhIK+0H5Gw7bq/Evm3AchphRyslCJnyi14="
+  },
+  "authority": "zMl9WGv1o7DclaUGsDIWIGVQKIp2O+8Uwd7AcgSn2/o=",
+  "result": {
+    "give": {
+      "status": "completed",
+      "evidence": {
+        "receipt": {
+          "task": "delivery",
+          "giver": "Sita",
+          "recipient": "Rama",
+          "document": "letterA",
+          "content_digest": "708a66abf396a353d86da0c3ffd628c69e6c294875a064941989c89b02702565",
+          "review_digest": "f8ee0577be9081a77b7e6931fa75decaa223b6b138e0d7aa5fa4207b7dc11217"
+        },
+        "certificate": {
+          "schema": "scl-unified-contract-094",
+          "task": {
+            "schema": "scl-unified-contract-094",
+            "id": "delivery",
+            "owner": "Sita",
+            "participants": {
+              "Courier": "abhikartṛ",
+              "Rama": "manuṣya",
+              "Sita": "manuṣya"
+            },
+            "objects": {
+              "letterA": "UTF8Document",
+              "letterB": "UTF8Document"
+            },
+            "contract": {
+              "requester": "Sita",
+              "executor": "Courier",
+              "operation": "prakāśaya",
+              "object_type": "UTF8Document",
+              "result_type": "DeliveryReceipt",
+              "effect": "bāhya",
+              "constraints": [],
+              "permission": "external_requires_approval",
+              "object_id": "letterA"
+            },
+            "requirements": []
+          },
+          "state": "completed",
+          "events": [
+            {
+              "sequence": 1,
+              "kind": "clarification_request",
+              "by": "Courier",
+              "to": "Sita",
+              "issues": [
+                {
+                  "field": "object_id",
+                  "reason": "missing"
+                }
+              ],
+              "previous": "GENESIS",
+              "hash": "7209661ab5f68e0d2213cec5afbf815b6a892c64dbf568667d4c18fc3430dd86"
+            },
+            {
+              "sequence": 2,
+              "kind": "answer",
+              "by": "Sita",
+              "fields": [
+                "object_id"
+              ],
+              "values": {
+                "object_id": "letterA"
+              },
+              "previous": "7209661ab5f68e0d2213cec5afbf815b6a892c64dbf568667d4c18fc3430dd86",
+              "hash": "c0cf5fb4c52d197cf693984ae2c1ad59b87ecc86bfaf71fb4faea64e64d0433d"
+            },
+            {
+              "sequence": 3,
+              "kind": "proposed",
+              "by": "Sita",
+              "digest": "f698951aad0ca3deee3cc4187a1f43ffa6996b064821adff7a351c57076cd82f",
+              "previous": "c0cf5fb4c52d197cf693984ae2c1ad59b87ecc86bfaf71fb4faea64e64d0433d",
+              "hash": "db86ddc7a39ef02950027a1e937e6678f957e7676222e2ec8254022c15478d2d"
+            },
+            {
+              "sequence": 4,
+              "kind": "approved",
+              "by": "Sita",
+              "contract_hash": "f698951aad0ca3deee3cc4187a1f43ffa6996b064821adff7a351c57076cd82f",
+              "previous": "db86ddc7a39ef02950027a1e937e6678f957e7676222e2ec8254022c15478d2d",
+              "hash": "c9dd9dfdfd581762f98a439f2638a908de02850ed5a30f113bee7a7ac6f29d3a"
+            },
+            {
+              "sequence": 5,
+              "kind": "execution_started",
+              "by": "Courier",
+              "contract_hash": "f698951aad0ca3deee3cc4187a1f43ffa6996b064821adff7a351c57076cd82f",
+              "previous": "c9dd9dfdfd581762f98a439f2638a908de02850ed5a30f113bee7a7ac6f29d3a",
+              "hash": "d99d4d4f5eac754e3cc7d6f1b18a627d3158399b18f92f66d701f87a2624c211"
+            },
+            {
+              "sequence": 6,
+              "kind": "execution_finished",
+              "by": "Courier",
+              "result_digest": "f12ec8b012066793ea56533a3df2625de88d2b46b23835e1fc4676bbb7b21a85",
+              "evidence_digest": "3f14a6877cc916184ab89fdbebcd6f2a2c8aef5d666fc44a82a30de985495bb9",
+              "status": "success",
+              "previous": "d99d4d4f5eac754e3cc7d6f1b18a627d3158399b18f92f66d701f87a2624c211",
+              "hash": "b5f34ae285cfe153ad78e4044b536f710fbc91cb7791fa98a960ec5209d4ff43"
+            }
+          ],
+          "executions": [
+            {
+              "result": {
+                "status": "success",
+                "receipt": {
+                  "task": "delivery",
+                  "giver": "Sita",
+                  "recipient": "Rama",
+                  "document": "letterA",
+                  "content_digest": "708a66abf396a353d86da0c3ffd628c69e6c294875a064941989c89b02702565",
+                  "review_digest": "f8ee0577be9081a77b7e6931fa75decaa223b6b138e0d7aa5fa4207b7dc11217"
+                }
+              },
+              "evidence": {
+                "verified": true,
+                "contract_hash": "f698951aad0ca3deee3cc4187a1f43ffa6996b064821adff7a351c57076cd82f",
+                "receipt_digest": "537394c851ef451ade70042dd0f7730121304254cb13ffa677a321dd7d1ad6e9"
+              }
+            }
+          ],
+          "digest": "f259c2828e016a635739ccdc51f823eb4e188ca27056dbf4c245cf7aa6c5e68f"
+        }
+      }
+    },
+    "read": {
+      "reader": "Rama",
+      "document": "letterA",
+      "status": "completed",
+      "text": "Identical letter."
+    },
+    "mailbox": {
+      "delivery": {
+        "recipient": "Rama",
+        "text": "Identical letter.",
+        "document": "letterA"
+      }
+    }
+  }
+}

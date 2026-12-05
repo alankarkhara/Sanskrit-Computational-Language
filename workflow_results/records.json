@@ -1,0 +1,226 @@
+{
+  "last_read_denied": {
+    "context": {
+      "task_id": "workflow-research",
+      "request": {
+        "language": "sa",
+        "source": "sītā rāmāya patraṃ dadāti । rāmaḥ tat patraṃ paṭhati । rāmaḥ sītāyai tat patraṃ dadāti । sītā tat patraṃ paṭhati ।"
+      },
+      "answers": {
+        "1": "letterB"
+      },
+      "people": [
+        "Sita",
+        "Rama"
+      ],
+      "documents": {
+        "letterA": "Identical letter.",
+        "letterB": "Identical letter."
+      },
+      "initial_holders": [
+        [
+          "Sita",
+          "letterB"
+        ]
+      ],
+      "grants": [
+        [
+          "give",
+          "Sita",
+          "letterB",
+          "Rama"
+        ],
+        [
+          "read",
+          "Rama",
+          "letterB",
+          null
+        ],
+        [
+          "give",
+          "Rama",
+          "letterB",
+          "Sita"
+        ]
+      ]
+    },
+    "proofs": {
+      "policy": "6DjiAkFVlRYvjZpqhTSrA7ehNDC1jAcaUR5MoLAAaN/J84f/WokqFn9FIZo22vp5jhlU3IDC5NZrwNSvCYNJBA==",
+      "actors": {
+        "Rama": "AWAURr5dTTGUK6eJtcqk7PgQfh9iI8GLwGmpT2zkT5LORmEumQie0a0k40D3xL/fhmOtdzzJ5xJn6kgMW49lDg==",
+        "Sita": "iHlaUG91OK+y+ghFIvYdRhUis6sa6pLvcMtFcBstertZxYFMin21hKXplUPz/ubbtBHxbdHHqS8X5My8Lnv+Bg=="
+      }
+    },
+    "events": [
+      {
+        "actor": "Sita",
+        "verb": "give",
+        "object": "letterB",
+        "recipient": "Rama",
+        "step": 1,
+        "status": "completed",
+        "result": {
+          "recipient": "Rama"
+        }
+      },
+      {
+        "actor": "Rama",
+        "verb": "read",
+        "object": "letterB",
+        "step": 2,
+        "status": "completed",
+        "result": {
+          "text": "Identical letter."
+        }
+      },
+      {
+        "actor": "Rama",
+        "verb": "give",
+        "object": "letterB",
+        "recipient": "Sita",
+        "step": 3,
+        "status": "completed",
+        "result": {
+          "recipient": "Sita"
+        }
+      },
+      {
+        "actor": "Sita",
+        "verb": "read",
+        "object": "letterB",
+        "step": 4,
+        "status": "denied",
+        "reason": "missing permission"
+      }
+    ],
+    "final": {
+      "holds": [
+        [
+          "Rama",
+          "letterB"
+        ],
+        [
+          "Sita",
+          "letterB"
+        ]
+      ],
+      "archived": []
+    }
+  },
+  "allowed": {
+    "context": {
+      "task_id": "workflow-research",
+      "request": {
+        "language": "sa",
+        "source": "sītā rāmāya patraṃ dadāti । rāmaḥ tat patraṃ paṭhati । rāmaḥ sītāyai tat patraṃ dadāti । sītā tat patraṃ paṭhati ।"
+      },
+      "answers": {
+        "1": "letterB"
+      },
+      "people": [
+        "Sita",
+        "Rama"
+      ],
+      "documents": {
+        "letterA": "Identical letter.",
+        "letterB": "Identical letter."
+      },
+      "initial_holders": [
+        [
+          "Sita",
+          "letterB"
+        ]
+      ],
+      "grants": [
+        [
+          "give",
+          "Sita",
+          "letterB",
+          "Rama"
+        ],
+        [
+          "read",
+          "Rama",
+          "letterB",
+          null
+        ],
+        [
+          "give",
+          "Rama",
+          "letterB",
+          "Sita"
+        ],
+        [
+          "read",
+          "Sita",
+          "letterB",
+          null
+        ]
+      ]
+    },
+    "proofs": {
+      "policy": "U5oKYzL9XiXqGiPO90h3ew493gHbylcvJhpKTm7pusOTD8HtgLybX7B3eSlv/uXlSKa03z7Pe9x7xetHd8fpCA==",
+      "actors": {
+        "Rama": "S86CmenWhY5W91NhlJNH7yBqTP/PHnNOfanyEE0Xc9JqvQV/MzxKdkQKanlXrhpUMwIcmMN94ZK6CSKiADLSBw==",
+        "Sita": "iB83aCSZ0DWiUuHOZWB5xj5VbjcS/5OcYXL6X/tJeaOPeBu5JPzOwbYE0rUsgWY0XsQRpeebAyLpxAIfnvLLAw=="
+      }
+    },
+    "events": [
+      {
+        "actor": "Sita",
+        "verb": "give",
+        "object": "letterB",
+        "recipient": "Rama",
+        "step": 1,
+        "status": "completed",
+        "result": {
+          "recipient": "Rama"
+        }
+      },
+      {
+        "actor": "Rama",
+        "verb": "read",
+        "object": "letterB",
+        "step": 2,
+        "status": "completed",
+        "result": {
+          "text": "Identical letter."
+        }
+      },
+      {
+        "actor": "Rama",
+        "verb": "give",
+        "object": "letterB",
+        "recipient": "Sita",
+        "step": 3,
+        "status": "completed",
+        "result": {
+          "recipient": "Sita"
+        }
+      },
+      {
+        "actor": "Sita",
+        "verb": "read",
+        "object": "letterB",
+        "step": 4,
+        "status": "completed",
+        "result": {
+          "text": "Identical letter."
+        }
+      }
+    ],
+    "final": {
+      "holds": [
+        [
+          "Rama",
+          "letterB"
+        ],
+        [
+          "Sita",
+          "letterB"
+        ]
+      ],
+      "archived": []
+    }
+  }
+}
