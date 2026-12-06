@@ -1,0 +1,16 @@
+# arithmetic, functions, conditional and mutation
+kāryam varga(x: saṅkhyā) -> saṅkhyā {
+    pratyāvartaya x * x
+}
+mūlyam phalam: saṅkhyā = varga(5)
+darśaya(phalam)
+yadi phalam > 20 {
+    darśaya("Bṛhat saṅkhyā")
+} anyathā {
+    darśaya("Laghu saṅkhyā")
+}
+parivartya a: saṅkhyā = 0
+yāvat a < 3 {
+    darśaya(a)
+    a = a + 1
+}

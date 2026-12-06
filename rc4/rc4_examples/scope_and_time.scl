@@ -1,0 +1,12 @@
+; Controlled SCL, not free-form Sanskrit prose.
+(pariccheda letter_demo
+ (vyāpti deadline
+   (lakṣya (vikalpa (sūcī send) (sūcī send readback)))
+   (avadhi (sīmā (deśakāla "2026-12-07T09:00:00" "America/Vancouver") (deśakāla "2026-12-07T10:00:00" "America/Vancouver"))))
+ (pada send
+   (kartā Sita) (kriyā give) (karma (prakāra Document one)) (sampradāna Rama)
+   (kāla (deśakāla "2026-12-07T09:30:00" "America/Vancouver")))
+ (pada readback
+   (kartā Rama) (kriyā read) (karma (tad send))
+   (kāla (kālāntara 2700 (padasamaya send))) (apekṣā send)
+   (śarta (satyaśarta supervisor_confirmed satya))))

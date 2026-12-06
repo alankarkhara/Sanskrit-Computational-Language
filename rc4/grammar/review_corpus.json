@@ -1,0 +1,252 @@
+{
+  "schema": "scl.grammar.review-corpus/1",
+  "limitations": "Illustrative closed lexicon; NOT independent scholarly validation",
+  "cases": [
+    {
+      "id": "C01",
+      "predicate": "paṭhati",
+      "tokens": [
+        "rāmaḥ",
+        "phalam"
+      ],
+      "expected": [
+        {
+          "karaka": "kartā",
+          "vibhakti": "prathamā"
+        },
+        {
+          "karaka": "karma",
+          "vibhakti": "dvitīyā"
+        },
+        {
+          "karaka": "kartā",
+          "vibhakti": "prathamā"
+        }
+      ],
+      "note": "Neuter phalam is nominative/accusative singular; retain both local readings pending sentence-level selection and semantic review.",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C02",
+      "predicate": "dadāti",
+      "tokens": [
+        "rāmābhyām"
+      ],
+      "expected": [
+        {
+          "karaka": "sampradāna",
+          "vibhakti": "caturthī"
+        }
+      ],
+      "note": "Dual syncretism narrowed by predicate; not a whole-sentence proof",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C03",
+      "predicate": "karoti",
+      "tokens": [
+        "rāmābhyām"
+      ],
+      "expected": [
+        {
+          "karaka": "karaṇa",
+          "vibhakti": "tṛtīyā"
+        }
+      ],
+      "note": "Contextual instrumental reading",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C04",
+      "predicate": "gacchati",
+      "tokens": [
+        "rāmābhyām"
+      ],
+      "expected": [
+        {
+          "karaka": "apādāna",
+          "vibhakti": "pañcamī"
+        }
+      ],
+      "note": "Contextual ablative reading",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C05",
+      "predicate": "gacchati",
+      "tokens": [
+        "rāmam"
+      ],
+      "expected": [
+        {
+          "karaka": "karma",
+          "vibhakti": "dvitīyā"
+        }
+      ],
+      "note": "Local explicitly scoped exception; independent linguistic review pending",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C06",
+      "predicate": "paṭhati",
+      "tokens": [
+        "rāmasya"
+      ],
+      "expected": [],
+      "note": "Unsupported genitive construction: do not hallucinate a kāraka",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C07",
+      "predicate": "paṭhati",
+      "tokens": [
+        "foobar"
+      ],
+      "expected": [],
+      "note": "Out-of-vocabulary token preserves incompleteness",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C08",
+      "predicate": "gacchati",
+      "tokens": [
+        "rāmābhyām"
+      ],
+      "expected": [
+        {
+          "karaka": "apādāna",
+          "vibhakti": "pañcamī"
+        }
+      ],
+      "note": "Ablative dual candidate under a restricted go-frame; adjudication requires context and expert review.",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C09",
+      "predicate": "paṭhati",
+      "tokens": [
+        "rāmau",
+        "phalam"
+      ],
+      "expected": [
+        {
+          "karaka": "karma",
+          "vibhakti": "dvitīyā"
+        },
+        {
+          "karaka": "kartā",
+          "vibhakti": "prathamā"
+        },
+        {
+          "karaka": "karma",
+          "vibhakti": "dvitīyā"
+        },
+        {
+          "karaka": "kartā",
+          "vibhakti": "prathamā"
+        }
+      ],
+      "note": "Ambiguous subject/object attachment; evaluate all licensed analyses, not first noun.",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C10",
+      "predicate": "paṭhati",
+      "tokens": [
+        "rāmaḥ"
+      ],
+      "expected": [
+        {
+          "karaka": "kartā",
+          "vibhakti": "prathamā"
+        }
+      ],
+      "note": "Sentence-level agreement mismatch example is tested separately; this case tests restricted nominative licensing only.",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "C11",
+      "predicate": "dadāti",
+      "tokens": [
+        "devāya",
+        "phalam",
+        "rāmaḥ"
+      ],
+      "expected": [
+        {
+          "karaka": "sampradāna",
+          "vibhakti": "caturthī"
+        },
+        {
+          "karaka": "karma",
+          "vibhakti": "dvitīyā"
+        },
+        {
+          "karaka": "kartā",
+          "vibhakti": "prathamā"
+        },
+        {
+          "karaka": "kartā",
+          "vibhakti": "prathamā"
+        }
+      ],
+      "note": "Three-argument frame with variable order; formal linguistic verification pending.",
+      "review": {
+        "status": "PENDING_EXTERNAL_SANSKRIT_EXPERT",
+        "reviewer": null,
+        "date": null,
+        "notes": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "version": "0.8.9",
+  "checker": "bounded executable enumeration, NOT Lean/Coq",
+  "docs_enumerated": 6,
+  "assertions_executed": 48,
+  "assertion_counts": {
+    "valid_deterministic": 6,
+    "valid_result": 6,
+    "tampered_document_rejected": 6,
+    "tampered_request_rejected": 6,
+    "wrong_executor_rejected": 6,
+    "expired_grant_rejected": 6,
+    "replay_rejected": 6,
+    "invalid_contract_rejected": 6
+  },
+  "failures": [],
+  "task_ux_findings": {
+    "requests_examined": [
+      {
+        "utterance": "Count the words in document42",
+        "missing": [
+          "object_digest",
+          "requester_identity",
+          "executor_identity",
+          "authorization",
+          "tokenization_policy"
+        ]
+      },
+      {
+        "utterance": "Summarize this file",
+        "missing": [
+          "object_identity",
+          "summary_criteria",
+          "output_format",
+          "scope",
+          "authorization"
+        ]
+      },
+      {
+        "utterance": "Send the report to the client",
+        "missing": [
+          "report_identity",
+          "client_identity",
+          "destination",
+          "approval",
+          "effect"
+        ]
+      },
+      {
+        "utterance": "Review the code",
+        "missing": [
+          "code_version",
+          "review_criteria",
+          "deliverable",
+          "authorization"
+        ]
+      },
+      {
+        "utterance": "Add 19 and 23",
+        "missing": [
+          "requester_identity",
+          "executor_identity",
+          "authority"
+        ]
+      }
+    ],
+    "free_text_compilation_supported": false,
+    "clarification_workflow_integrated_with_signed_execution": false,
+    "nonprogrammer_can_use_natural_language_directly": false,
+    "interpretation": "SCL contracts can reject missing fields; the act of converting ordinary requests into SCL is not solved."
+  },
+  "machine_checked_general_theorem": false,
+  "success": true
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "scl.panini.registry/1",
+  "editorial_policy": "Only identified subcases are executable. Reference metadata does not imply full sutra coverage.",
+  "rules": [
+    {
+      "id": "1.3.10",
+      "iast": "yathāsaṃkhyam anudeśaḥ samānām",
+      "kind": "interpretive",
+      "implementation": "dependency_only",
+      "source": "https://www.learnsanskrit.org/vyakarana/sandhi/substitution-rules/",
+      "dependencies": [],
+      "scope": "Ordered substitution correspondences"
+    },
+    {
+      "id": "6.1.72",
+      "iast": "saṃhitāyām",
+      "kind": "adhikāra",
+      "implementation": "context_only",
+      "source": "https://www.learnsanskrit.org/vyakarana/sounds/ac-sandhi/",
+      "dependencies": [],
+      "scope": "Continuous phonetic context"
+    },
+    {
+      "id": "6.1.77",
+      "iast": "iko yaṇ aci",
+      "kind": "vidhi",
+      "implementation": "bounded_executable",
+      "source": "https://www.sanskritlibrary.org/grammatical/data/A.6.1.77.html",
+      "dependencies": [
+        "1.3.10",
+        "6.1.72"
+      ],
+      "scope": "i ī u ū ṛ ṝ ḷ before unlike vowel, bounded external sandhi"
+    },
+    {
+      "id": "6.1.101",
+      "iast": "akaḥ savarṇe dīrghaḥ",
+      "kind": "vidhi",
+      "implementation": "bounded_executable",
+      "source": "https://www.bodharesearch.in/library/sections/ashtadhyayi/6.1.101",
+      "dependencies": [
+        "6.1.72"
+      ],
+      "scope": "homogeneous vowel pairs, bounded external sandhi"
+    }
+  ]
+}

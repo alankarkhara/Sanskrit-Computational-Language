@@ -1,0 +1,18 @@
+{
+  "reference": "2026-12-07T18:00:00Z",
+  "valid_until": "2026-12-07T19:00:00Z",
+  "people": ["Rama", "Sita"],
+  "types": {"Document": {"state": {"text": "text"}, "operations": {"send": {"effect": "share", "evidence":[]}}}},
+  "objects": {"doc01": {"type":"Document","state":{"text":"Synthetic dispatch fixture"},"holders":["Rama"]}},
+  "grants": [["Rama","send","doc01","Sita"]],
+  "events": {},
+  "facts": {},
+  "clause_context": {
+    "people": {"rāma":["Rama"],"sītā":["Sita"]},
+    "objects": {"patra":["doc01"]},
+    "places": {},
+    "predicates": {"preṣayati":"send"},
+    "positions": {},
+    "instrument_grants": []
+  }
+}

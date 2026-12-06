@@ -1,0 +1,842 @@
+{
+  "owners": {
+    "Sita": "dje1Gjo9N9VRNVPIPjm9ogGcF/wksTt9SOkSPt3l+iI=",
+    "Rama": "gleH6QGACqijnNxmVsiNAdWYX8/FNN7N5wJVN2FJ+EQ="
+  },
+  "authority": "L/Zypfk1t7XlKHi8kaML+0V7XeI9pNQb7/TdG96yCFg=",
+  "examples": {
+    "1110": {
+      "context": {
+        "schema": "scl.typed-objects/1",
+        "task": "typed-demo",
+        "types": {
+          "Document": {
+            "state": {
+              "text": "text"
+            },
+            "operations": {
+              "give": {
+                "effect": "share",
+                "evidence": []
+              },
+              "read": {
+                "effect": "observe",
+                "evidence": [
+                  "text"
+                ]
+              }
+            }
+          },
+          "Sensor": {
+            "state": {
+              "value": "number",
+              "unit": "text",
+              "captured_at": "timestamp",
+              "source": "text"
+            },
+            "operations": {
+              "give": {
+                "effect": "transfer",
+                "evidence": []
+              },
+              "read": {
+                "effect": "observe",
+                "evidence": [
+                  "value",
+                  "unit",
+                  "captured_at",
+                  "source"
+                ]
+              }
+            }
+          }
+        },
+        "objects": {
+          "letterB": {
+            "type": "Document",
+            "state": {
+              "text": "Field note."
+            },
+            "holders": [
+              "Sita"
+            ]
+          },
+          "sensor17": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Sita"
+            ]
+          },
+          "sensor18": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Sita"
+            ]
+          }
+        },
+        "people": [
+          "Sita",
+          "Rama"
+        ],
+        "steps": [
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "letterB",
+            "recipient": "Rama"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "letterB"
+          },
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "sensor17",
+            "recipient": "Rama"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "sensor17"
+          }
+        ],
+        "grants": [
+          [
+            "Sita",
+            "give",
+            "letterB",
+            "Rama"
+          ],
+          [
+            "Rama",
+            "read",
+            "letterB",
+            null
+          ],
+          [
+            "Sita",
+            "give",
+            "sensor17",
+            "Rama"
+          ],
+          [
+            "Rama",
+            "read",
+            "sensor18",
+            null
+          ]
+        ],
+        "answers": {}
+      },
+      "record": {
+        "context": {
+          "schema": "scl.typed-objects/1",
+          "task": "typed-demo",
+          "types": {
+            "Document": {
+              "state": {
+                "text": "text"
+              },
+              "operations": {
+                "give": {
+                  "effect": "share",
+                  "evidence": []
+                },
+                "read": {
+                  "effect": "observe",
+                  "evidence": [
+                    "text"
+                  ]
+                }
+              }
+            },
+            "Sensor": {
+              "state": {
+                "value": "number",
+                "unit": "text",
+                "captured_at": "timestamp",
+                "source": "text"
+              },
+              "operations": {
+                "give": {
+                  "effect": "transfer",
+                  "evidence": []
+                },
+                "read": {
+                  "effect": "observe",
+                  "evidence": [
+                    "value",
+                    "unit",
+                    "captured_at",
+                    "source"
+                  ]
+                }
+              }
+            }
+          },
+          "objects": {
+            "letterB": {
+              "type": "Document",
+              "state": {
+                "text": "Field note."
+              },
+              "holders": [
+                "Sita"
+              ]
+            },
+            "sensor17": {
+              "type": "Sensor",
+              "state": {
+                "value": 21.5,
+                "unit": "°C",
+                "captured_at": "2026-12-05T10:00:00Z",
+                "source": "simulator-1"
+              },
+              "holders": [
+                "Sita"
+              ]
+            },
+            "sensor18": {
+              "type": "Sensor",
+              "state": {
+                "value": 21.5,
+                "unit": "°C",
+                "captured_at": "2026-12-05T10:00:00Z",
+                "source": "simulator-1"
+              },
+              "holders": [
+                "Sita"
+              ]
+            }
+          },
+          "people": [
+            "Sita",
+            "Rama"
+          ],
+          "steps": [
+            {
+              "actor": "Sita",
+              "verb": "give",
+              "object": "letterB",
+              "recipient": "Rama"
+            },
+            {
+              "actor": "Rama",
+              "verb": "read",
+              "object": "letterB"
+            },
+            {
+              "actor": "Sita",
+              "verb": "give",
+              "object": "sensor17",
+              "recipient": "Rama"
+            },
+            {
+              "actor": "Rama",
+              "verb": "read",
+              "object": "sensor17"
+            }
+          ],
+          "grants": [
+            [
+              "Sita",
+              "give",
+              "letterB",
+              "Rama"
+            ],
+            [
+              "Rama",
+              "read",
+              "letterB",
+              null
+            ],
+            [
+              "Sita",
+              "give",
+              "sensor17",
+              "Rama"
+            ],
+            [
+              "Rama",
+              "read",
+              "sensor18",
+              null
+            ]
+          ],
+          "answers": {}
+        },
+        "proofs": {
+          "policy": "7mwysa882kgMK84tErg5j+lBDblcVCDemDolEwiscLFXzkEUrOUT0646iuplCl1gJFbP89mR52pTeY664nrvAQ==",
+          "actors": {
+            "Sita": "TQr2yHAClK79jZiIACdSdCE51u438Int1QwvkDf1MpIDP/8Ive5bOmmOoXSgnUkuRAtRxbsVdhBFKy+pzBZVDQ==",
+            "Rama": "joSjq+7iteMJwX5Ewt5KnYAKNT/2OMFxjA1u8SGZNXmSsm8DK+fnwIOZHY8qPLTy9tWRUiGOLQZ+OtYuq9qxCA=="
+          }
+        },
+        "events": [
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "letterB",
+            "type": "Document",
+            "recipient": "Rama",
+            "status": "completed",
+            "effect": "share",
+            "holders_before": [
+              "Sita"
+            ],
+            "holders_after": [
+              "Rama",
+              "Sita"
+            ],
+            "evidence": {},
+            "state_digest": "79a7bfbdc62ac0f389d2a4daf675a9428e4db1c5022c8f42cfadd7be21697888"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "letterB",
+            "type": "Document",
+            "recipient": null,
+            "status": "completed",
+            "effect": "observe",
+            "holders_before": [
+              "Rama",
+              "Sita"
+            ],
+            "holders_after": [
+              "Rama",
+              "Sita"
+            ],
+            "evidence": {
+              "text": "Field note."
+            },
+            "state_digest": "79a7bfbdc62ac0f389d2a4daf675a9428e4db1c5022c8f42cfadd7be21697888"
+          },
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "sensor17",
+            "type": "Sensor",
+            "recipient": "Rama",
+            "status": "completed",
+            "effect": "transfer",
+            "holders_before": [
+              "Sita"
+            ],
+            "holders_after": [
+              "Rama"
+            ],
+            "evidence": {},
+            "state_digest": "a9b0bee39880cc2b8ccedf738ab876e6aa67929177f99d47703d8334b1ac9267"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "sensor17",
+            "type": "Sensor",
+            "recipient": null,
+            "status": "denied",
+            "reason": "missing grant"
+          }
+        ],
+        "final": {
+          "letterB": {
+            "type": "Document",
+            "state": {
+              "text": "Field note."
+            },
+            "holders": [
+              "Rama",
+              "Sita"
+            ]
+          },
+          "sensor17": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Rama"
+            ]
+          },
+          "sensor18": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Sita"
+            ]
+          }
+        }
+      }
+    },
+    "1111": {
+      "context": {
+        "schema": "scl.typed-objects/1",
+        "task": "typed-demo",
+        "types": {
+          "Document": {
+            "state": {
+              "text": "text"
+            },
+            "operations": {
+              "give": {
+                "effect": "share",
+                "evidence": []
+              },
+              "read": {
+                "effect": "observe",
+                "evidence": [
+                  "text"
+                ]
+              }
+            }
+          },
+          "Sensor": {
+            "state": {
+              "value": "number",
+              "unit": "text",
+              "captured_at": "timestamp",
+              "source": "text"
+            },
+            "operations": {
+              "give": {
+                "effect": "transfer",
+                "evidence": []
+              },
+              "read": {
+                "effect": "observe",
+                "evidence": [
+                  "value",
+                  "unit",
+                  "captured_at",
+                  "source"
+                ]
+              }
+            }
+          }
+        },
+        "objects": {
+          "letterB": {
+            "type": "Document",
+            "state": {
+              "text": "Field note."
+            },
+            "holders": [
+              "Sita"
+            ]
+          },
+          "sensor17": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Sita"
+            ]
+          },
+          "sensor18": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Sita"
+            ]
+          }
+        },
+        "people": [
+          "Sita",
+          "Rama"
+        ],
+        "steps": [
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "letterB",
+            "recipient": "Rama"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "letterB"
+          },
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "sensor17",
+            "recipient": "Rama"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "sensor17"
+          }
+        ],
+        "grants": [
+          [
+            "Sita",
+            "give",
+            "letterB",
+            "Rama"
+          ],
+          [
+            "Rama",
+            "read",
+            "letterB",
+            null
+          ],
+          [
+            "Sita",
+            "give",
+            "sensor17",
+            "Rama"
+          ],
+          [
+            "Rama",
+            "read",
+            "sensor17",
+            null
+          ],
+          [
+            "Rama",
+            "read",
+            "sensor18",
+            null
+          ]
+        ],
+        "answers": {}
+      },
+      "record": {
+        "context": {
+          "schema": "scl.typed-objects/1",
+          "task": "typed-demo",
+          "types": {
+            "Document": {
+              "state": {
+                "text": "text"
+              },
+              "operations": {
+                "give": {
+                  "effect": "share",
+                  "evidence": []
+                },
+                "read": {
+                  "effect": "observe",
+                  "evidence": [
+                    "text"
+                  ]
+                }
+              }
+            },
+            "Sensor": {
+              "state": {
+                "value": "number",
+                "unit": "text",
+                "captured_at": "timestamp",
+                "source": "text"
+              },
+              "operations": {
+                "give": {
+                  "effect": "transfer",
+                  "evidence": []
+                },
+                "read": {
+                  "effect": "observe",
+                  "evidence": [
+                    "value",
+                    "unit",
+                    "captured_at",
+                    "source"
+                  ]
+                }
+              }
+            }
+          },
+          "objects": {
+            "letterB": {
+              "type": "Document",
+              "state": {
+                "text": "Field note."
+              },
+              "holders": [
+                "Sita"
+              ]
+            },
+            "sensor17": {
+              "type": "Sensor",
+              "state": {
+                "value": 21.5,
+                "unit": "°C",
+                "captured_at": "2026-12-05T10:00:00Z",
+                "source": "simulator-1"
+              },
+              "holders": [
+                "Sita"
+              ]
+            },
+            "sensor18": {
+              "type": "Sensor",
+              "state": {
+                "value": 21.5,
+                "unit": "°C",
+                "captured_at": "2026-12-05T10:00:00Z",
+                "source": "simulator-1"
+              },
+              "holders": [
+                "Sita"
+              ]
+            }
+          },
+          "people": [
+            "Sita",
+            "Rama"
+          ],
+          "steps": [
+            {
+              "actor": "Sita",
+              "verb": "give",
+              "object": "letterB",
+              "recipient": "Rama"
+            },
+            {
+              "actor": "Rama",
+              "verb": "read",
+              "object": "letterB"
+            },
+            {
+              "actor": "Sita",
+              "verb": "give",
+              "object": "sensor17",
+              "recipient": "Rama"
+            },
+            {
+              "actor": "Rama",
+              "verb": "read",
+              "object": "sensor17"
+            }
+          ],
+          "grants": [
+            [
+              "Sita",
+              "give",
+              "letterB",
+              "Rama"
+            ],
+            [
+              "Rama",
+              "read",
+              "letterB",
+              null
+            ],
+            [
+              "Sita",
+              "give",
+              "sensor17",
+              "Rama"
+            ],
+            [
+              "Rama",
+              "read",
+              "sensor17",
+              null
+            ],
+            [
+              "Rama",
+              "read",
+              "sensor18",
+              null
+            ]
+          ],
+          "answers": {}
+        },
+        "proofs": {
+          "policy": "6tV8EFv4sNmRe3u9Pzjq0qNo6dbeKpy6qHuJCidxzL3yCj1pHDl1HazkC1+MObBrpTlPlTF8XrZmhIF44P+DCw==",
+          "actors": {
+            "Sita": "Jj/licY75bVl/NiEr35/Alb1ELjVQ8X4jI9XJ3gTbxCs0jWO+pPsP7kIP8ExteDZ7n6qTanvqrZKcMD+4Vs8BA==",
+            "Rama": "PTNWESK/ggEaTwjPTX01BraFXh4dVVMy42hvK+OO3U9V4DAE0SVuGnuNOCdDTKwKFvYmWwca8X8p9oaJBTTbCA=="
+          }
+        },
+        "events": [
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "letterB",
+            "type": "Document",
+            "recipient": "Rama",
+            "status": "completed",
+            "effect": "share",
+            "holders_before": [
+              "Sita"
+            ],
+            "holders_after": [
+              "Rama",
+              "Sita"
+            ],
+            "evidence": {},
+            "state_digest": "79a7bfbdc62ac0f389d2a4daf675a9428e4db1c5022c8f42cfadd7be21697888"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "letterB",
+            "type": "Document",
+            "recipient": null,
+            "status": "completed",
+            "effect": "observe",
+            "holders_before": [
+              "Rama",
+              "Sita"
+            ],
+            "holders_after": [
+              "Rama",
+              "Sita"
+            ],
+            "evidence": {
+              "text": "Field note."
+            },
+            "state_digest": "79a7bfbdc62ac0f389d2a4daf675a9428e4db1c5022c8f42cfadd7be21697888"
+          },
+          {
+            "actor": "Sita",
+            "verb": "give",
+            "object": "sensor17",
+            "type": "Sensor",
+            "recipient": "Rama",
+            "status": "completed",
+            "effect": "transfer",
+            "holders_before": [
+              "Sita"
+            ],
+            "holders_after": [
+              "Rama"
+            ],
+            "evidence": {},
+            "state_digest": "a9b0bee39880cc2b8ccedf738ab876e6aa67929177f99d47703d8334b1ac9267"
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "sensor17",
+            "type": "Sensor",
+            "recipient": null,
+            "status": "completed",
+            "effect": "observe",
+            "holders_before": [
+              "Rama"
+            ],
+            "holders_after": [
+              "Rama"
+            ],
+            "evidence": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "state_digest": "a9b0bee39880cc2b8ccedf738ab876e6aa67929177f99d47703d8334b1ac9267"
+          }
+        ],
+        "final": {
+          "letterB": {
+            "type": "Document",
+            "state": {
+              "text": "Field note."
+            },
+            "holders": [
+              "Rama",
+              "Sita"
+            ]
+          },
+          "sensor17": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Rama"
+            ]
+          },
+          "sensor18": {
+            "type": "Sensor",
+            "state": {
+              "value": 21.5,
+              "unit": "°C",
+              "captured_at": "2026-12-05T10:00:00Z",
+              "source": "simulator-1"
+            },
+            "holders": [
+              "Sita"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "checks": {
+    "permissions 0000": true,
+    "permissions 0001": true,
+    "permissions 0010": true,
+    "permissions 0011": true,
+    "permissions 0100": true,
+    "permissions 0101": true,
+    "permissions 0110": true,
+    "permissions 0111": true,
+    "permissions 1000": true,
+    "permissions 1001": true,
+    "permissions 1010": true,
+    "permissions 1011": true,
+    "permissions 1100": true,
+    "permissions 1101": true,
+    "permissions 1110": true,
+    "permissions 1111": true,
+    "typed read evidence": true,
+    "ambiguous type selector": true,
+    "missing recipient": true,
+    "resolved workflow": true,
+    "explicit object protected": true,
+    "explicit recipient protected": true,
+    "custody required after handover": true,
+    "third type and new verb from data": true,
+    "reject malformed value": true,
+    "reject malformed captured_at": true,
+    "reject malformed unit": true,
+    "reject changed catalog": true,
+    "reject changed sample": true,
+    "reject changed context": true,
+    "reject changed record": true,
+    "reject changed actor approval": true,
+    "reject changed authority approval": true
+  },
+  "counterexamples": []
+}

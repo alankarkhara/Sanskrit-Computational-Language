@@ -1,0 +1,7 @@
+# deterministic algebraic rewriting before evaluation
+niyama śūnya_yoga prādhānya 20: x + 0 => x;
+niyama śūnya_guṇana prādhānya 20: x * 0 => 0;
+niyama eka_guṇana prādhānya 10: x * 1 => x;
+mūlyam a: saṅkhyā = 7;
+darśaya((a + 0) * 1);
+darśaya((a * 0) + 0);

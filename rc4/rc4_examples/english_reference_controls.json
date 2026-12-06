@@ -1,0 +1,19 @@
+[
+{"id":"open","text":"Maya told Priya she could sign.","state":"clarification_required","choices":["Maya","Priya"]},
+{"id":"explicit","text":"Maya told Priya she could sign. Only Priya could sign.","state":"role_evidence","actor":"Priya","basis":"explicit_exclusive_cue"},
+{"id":"negative","text":"Maya told Priya she could sign. Priya could not sign.","state":"clarification_required","choices":["Maya","Priya"]},
+{"id":"different-predicate","text":"Maya told Priya she could sign. Only Priya could read.","state":"clarification_required","choices":["Maya","Priya"]},
+{"id":"conflict","text":"Maya told Priya she could sign. Only Maya could sign. Only Priya could sign.","state":"clarification_required","choices":["Maya","Priya"]},
+{"id":"new-paragraph","text":"Maya told Priya she could sign.\n\nOnly Priya could sign.","state":"clarification_required","choices":["Maya","Priya"]},
+{"id":"quoted","text":"“Maya told Priya she could sign.”","state":"role_evidence","reported_options":true},
+{"id":"single-prior","text":"Elena read the report. She sent it.","state":"role_evidence","actor":"Elena","patient":"the report","basis":"unique_local_candidate"},
+{"id":"missing-context","text":"She sent it.","state":"context_missing"},
+{"id":"unmatched","text":"Colorless notions drift without hinges.","state":"unsupported"},
+{"id":"voice-active","text":"David read the letter.","state":"role_evidence","actor":"David","patient":"the letter"},
+{"id":"voice-passive","text":"The letter was read by David.","state":"role_evidence","actor":"David","patient":"The letter"},
+{"id":"agentless","text":"The letter was read.","state":"role_evidence","agent_unknown":true},
+{"id":"ordered","text":"After David read the letter, Maya signed the form.","state":"role_evidence","ordered":true},
+{"id":"past-succession","text":"Ms. Chen succeeded Dr. Rahman.","state":"role_evidence","actor":"Ms. Chen","patient":"Dr. Rahman"},
+{"id":"embedded-bystander","text":"Maya told Priya she could sign. Only Elena could sign.","state":"clarification_required","choices":["Maya","Priya"]},
+{"id":"no-dual-assertion","text":"David did not read the letter.","state":"unsupported"}
+]

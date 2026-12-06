@@ -1,0 +1,17 @@
+[
+ {"id":"time-fronted","text":"Early the following morning, the ferry was to leave.","kind":"clarification","part":"morning","qualifier":"early"},
+ {"id":"time-event","text":"After the inspection ended, the team planned to depart the next afternoon.","kind":"reading","part":"afternoon","anchor":"the inspection ended"},
+ {"id":"time-discourse","text":"The concert ended on Monday. We planned to depart late the following evening.","kind":"reading","part":"evening","qualifier":"late","anchor":"The concert ended on Monday"},
+ {"id":"time-unclear","text":"The nurse waited. We plan to leave the next morning.","kind":"clarification","part":"morning"},
+ {"id":"time-quote","text":"The ceremony ended on Friday. “We leave the next morning.”","kind":"clarification","part":"morning"},
+ {"id":"time-negative","text":"Tomorrow morning tea is available at the desk.","kind":"refusal"},
+ {"id":"time-meta","text":"The phrase “the next morning” appears twice.","kind":"refusal"},
+ {"id":"grant-abstract","text":"A member retains the highest level of access across all sources: a direct grant or a group grant.","kind":"reading","grant":"policy"},
+ {"id":"grant-edit","text":"Changing the direct permission to Can view does not prevent them from editing if a group still grants them Can edit.","kind":"reading","grant":"example","channel":"a group"},
+ {"id":"grant-link","text":"Changing the direct permission to view doesn't stop them from editing if a shared link still gives them edit.","kind":"reading","grant":"example","channel":"a shared link"},
+ {"id":"grant-no-condition","text":"Changing the direct permission to view stops them from editing if a group still grants them edit.","kind":"refusal"},
+ {"id":"grant-aliases","text":"A member retains the highest permission across a link.","kind":"refusal"},
+ {"id":"grant-quoted","text":"“A member retains the highest permission across all sources: direct access or a group.”","kind":"reading","grant":"policy","quoted":true},
+ {"id":"grant-negated","text":"People do not retain the highest permission across all sources.","kind":"refusal"},
+ {"id":"grant-unknown-level","text":"Changing the direct permission to comment doesn't stop them from editing if a group still gives them suggest.","kind":"refusal"}
+]

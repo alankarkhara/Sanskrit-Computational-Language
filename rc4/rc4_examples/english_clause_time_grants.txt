@@ -1,0 +1,3 @@
+When the meeting ended, they planned to leave early the next morning.
+A person retains the highest permission across all sources: direct access or a group.
+Changing the direct permission to Can view does not prevent them from editing if a group still grants them Can edit.

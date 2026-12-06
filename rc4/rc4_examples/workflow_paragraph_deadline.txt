@@ -1,0 +1,2 @@
+Have Sita share noteB with Rama at 2026-12-07T17:30:00Z before 2026-12-07T18:00:00Z.
+Then have Rama read it at 2026-12-07T18:15:00Z after step 1 succeeds.

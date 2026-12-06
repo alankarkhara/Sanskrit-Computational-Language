@@ -1,0 +1,6 @@
+# Two explicitly typed parameters; role aliases may be passed in either order.
+kāryam antara(ādhāra: saṅkhyā @kartā, hārya: saṅkhyā @karma) -> saṅkhyā {
+    pratyāvartaya ādhāra - hārya
+}
+darśaya(antara(karma=4, kartā=19))
+darśaya(antara(kartā=19, karma=4))

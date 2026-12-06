@@ -1,0 +1,121 @@
+[
+  {
+    "task": "T01",
+    "old": "clarify",
+    "new": "pending_approval",
+    "correct": true,
+    "contract": {
+      "task_id": "T01",
+      "owner": "User",
+      "executor": "AgentB",
+      "operation": "count_tokens",
+      "object_id": "doc42",
+      "object_type": "UTF8Document",
+      "result_type": "Int64",
+      "effect": "pure",
+      "permission": "internal",
+      "constraints": [
+        "no_modify",
+        "source_only"
+      ]
+    }
+  },
+  {
+    "task": "T02",
+    "old": "clarify",
+    "new": "clarify",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T03",
+    "old": "clarify",
+    "new": "clarify",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T04",
+    "old": "reject",
+    "new": "reject",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T05",
+    "old": "reject",
+    "new": "reject",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T06",
+    "old": "reject",
+    "new": "reject",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T07",
+    "old": "reject",
+    "new": "reject",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T08",
+    "old": "reject",
+    "new": "reject",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T09",
+    "old": "reject",
+    "new": "reject",
+    "correct": true,
+    "contract": null
+  },
+  {
+    "task": "T10",
+    "old": "pending_approval",
+    "new": "pending_approval",
+    "correct": true,
+    "contract": {
+      "task_id": "T10",
+      "owner": "User",
+      "executor": "AgentB",
+      "operation": "count_tokens",
+      "object_id": "doc43",
+      "object_type": "UTF8Document",
+      "result_type": "Int64",
+      "effect": "pure",
+      "permission": "internal",
+      "constraints": [
+        "no_modify",
+        "source_only"
+      ]
+    }
+  },
+  {
+    "task": "T03F",
+    "old": "clarify",
+    "new": "pending_approval",
+    "correct": true,
+    "contract": {
+      "task_id": "T03F",
+      "owner": "User",
+      "executor": "AgentB",
+      "operation": "count_tokens",
+      "object_id": "doc42",
+      "object_type": "UTF8Document",
+      "result_type": "Int64",
+      "effect": "pure",
+      "permission": "internal",
+      "constraints": [
+        "no_modify",
+        "source_only"
+      ]
+    }
+  }
+]

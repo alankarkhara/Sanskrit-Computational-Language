@@ -1,0 +1,3 @@
+# SCL: hello world
+mūlyam nāma: pāṭha = "Viśvam"
+darśaya("Namaste", nāma)

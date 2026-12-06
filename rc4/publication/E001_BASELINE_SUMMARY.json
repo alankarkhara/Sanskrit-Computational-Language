@@ -1,0 +1,20 @@
+{
+  "experiment": "SCL RC1 Two-LLM Feasibility Pilot",
+  "model_A": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_B": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "model_A_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "model_B_revision": "31b70e2e869a7173562077fd711b654946d38674",
+  "scl_commit": "e608d23173f94bf52984085f00d13f61594d1053",
+  "transport_messages": 24,
+  "transport_validation_passed": true,
+  "semantic_reference_match": false,
+  "verified_execution": false,
+  "contract_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "validation_tests": 10,
+  "validation_tests_passed": 10,
+  "real_llm_pilot_tasks": 10,
+  "real_llm_decisions_correct": 2,
+  "real_llm_decision_accuracy": 0.2,
+  "source_archive_sha256": "796ab35665ceffcbc909de51c779856b4698147086a47a25b6badc7507d6fde1",
+  "provenance": "User-run Colab evidence; not independently rerun."
+}

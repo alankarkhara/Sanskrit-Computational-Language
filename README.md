@@ -2,76 +2,43 @@
 
 <img src="docs/scl-logo.jpg" alt="SCL project logo" width="104" height="104">
 
-**Current research release** · [SCL v1.0.0-rc.3](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3) · [RC3 Zenodo archive](https://doi.org/10.5281/zenodo.24857216)  
+SCL is a research language for making instructions between people and AI agents explicit enough to review. It draws on Pāṇinian grammar to represent who acts, what they act on, and who receives the result. Its workflow layer adds constraints that grammar alone does not establish: timing, permission, approval and evidence of an outcome.
 
-## A shared language for AI agents
+## RC4: paragraph-level workflow review
 
-Sanskrit Computational Language (SCL) is an experimental language designed for agents to use directly when they delegate work, ask questions and report results. Its long-term goal is for an agent to receive a task from a person or another agent, express its understanding in a form both sides can check, and return evidence of what happened. SCL draws on Pāṇinian grammar to make the roles in each action explicit by identifying who acts, what they act on and who receives the result.
+A request like “Share the draft with Rama before 18:00, then have him read it at 18:15 after the share” leaves several distinct decisions. Which draft, if two records have the same text? Does 18:00 apply to both steps? Does “after” mean scheduled order or verified success? RC4 keeps those readings separate, asks one focused question at a time, and flags impossible timing without silently changing the plan. Confirming an interpretation creates a reviewable plan, not approval or permission to execute it.
 
-Imagine one agent asking another to deliver a letter. The receiving agent finds two letters with the same text. It can ask the sender to identify the intended letter before either agent commits to a plan. The reply supplies the object ID. Permission to deliver it and permission to read it are separate decisions. After execution, the requesting agent should be able to check the signed record and report exactly which steps succeeded.
+| Layer | What RC4 adds |
+|---|---|
+| Controlled paragraphs | Exact object IDs, explicit role and deadline scope, local exceptions, success dependencies and questions bound to the current readings. |
+| Grammar and vocabulary | Bounded Sanskrit inflection, voice, sandhi, compounds and role analysis, with provenance and explicit ambiguity; workflow terms cannot grant authority. |
+| Native computation | Exact bounded mathematics and computation with explicit imports and replayable results. |
+| Simulation and evidence | Separate review, signature and custody checks; deterministic replay in a local synthetic environment. |
 
-RC3 gives implementers a bounded environment in which to try that exchange. The engine can validate a resolved plan, check permissions for its steps and replay a simulated execution. The agent protocol describes the messages participants can exchange, and the RC3 guide shows how to run the workflow and inspect its record. [Agent protocol](docs/PROTOCOL_V1_RC.md) · [RC3 implementation guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.3/RC3_START_HERE.md)
+## Get started
 
-## What RC3 adds
-
-Consider “Give the letter to Rama, then read it.” Two registered letters can have identical text and different permissions. In the supported English fragment, SCL asks which letter the user means when the reference is ambiguous. After approval, the selected ID follows the letter across both steps. A failed delivery blocks the read. A successful delivery still stands if reading is denied. A researcher can replay the signed record to check the outcome.
-
-RC3 includes 15 operational rules written in SCL, declarative verbs and multi-step workflows over typed objects. Execution and replay matched a separately written specification in all 384 resolved give-and-read scenarios. All 12 unresolved-reference cases prompted for clarification. The release also passed 660 regression tests and 64 bilingual four-action cases. These results cover the documented language fragments and simulated workflows.
-
-To reproduce the checks, extract the research ZIP from the release page. In the directory containing `verify_rc3.py`, run the following commands with a fresh output directory.
+The RC4 source and its verification instructions are in [`rc4/`](rc4/). Use Python 3.12 or 3.13, and run from that directory:
 
 ```sh
-python -m pip install -r requirements-rc2.txt
-python verify_rc3.py --output ../rc3-verification
+python -m pip install -r requirements-rc4.txt
+python -B -m core080.workflow_clarification_rc4 rc4_examples/workflow_clarification.txt --operations rc4_examples/english_operations.json
+python -B verify_rc4.py --output ../rc4-verification
 ```
 
-[RC3 guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.3/RC3_START_HERE.md) · [Research package and release notes](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3)
+Choose a directory that does not already exist for verification output. For the exact reviewed package, use the named research ZIP from the GitHub release rather than GitHub’s automatic repository archive.
 
-## Project background
+[Start here](rc4/RC4_START_HERE.md) · [Stepwise clarification](rc4/RC4_STEPWISE_WORKFLOW_CLARIFICATION.md) · [Code map](rc4/docs/RC4_CODE_MAP.md) · [Rule and vocabulary catalog](rc4/docs/RC4_RULE_AND_VOCABULARY_CATALOG.md) · [Release assessment](rc4/docs/RC4_RELEASE_ASSESSMENT.md)
 
-**License:** Apache License 2.0 (Apache-2.0). See [LICENSE](LICENSE) and [docs/LICENSING.md](docs/LICENSING.md). Third-party provenance and patent/ownership clearance should be checked before public distribution.
+## What the checks establish
 
-SCL is an experimental Sanskrit-inspired computational language and bounded agent-communication research programme. Its implemented subsystems include a native grammatical layer, constrained execution and certificates, clarification workflows and an experimental canonical JSON frame protocol. These are research mechanisms, **not** general AI-agent authorization or comprehensive Pāṇinian grammar.
+The final RC4 ZIP passed 1,366 regression tests on each of Python 3.12 and 3.13, the 17-case controlled language contract, and nine stepwise clarification demonstrations. A separately frozen, developer-authored check passed 12 workflow cases and two safe-rejection controls. The catalog distinguishes sūtra references from implementations and SCL-specific rules. These results do not establish unrestricted prose understanding, complete Sanskrit grammar, or eligibility for production authorization, external actions or live scheduling.
 
-## RC2 — bounded semantic integration
+## Releases and citation
 
-RC2 preserves the original request, restricts two model interpretations to a finite menu, recognizes a declared controlled-English fragment, and compiles supported tasks into native SCL dialogue. Model agreement is advisory in semantic102; a uniquely licensed controlled request or owner-selected licensed alternative may reach approval despite model disagreement. The source gate, explicit owner review, signed authority and independently checked execution evidence remain required. Late inherited constraints now propagate, and accepted policy tasks and approved execution contracts cannot be silently revised through the supported lifecycle.
+- [RC4 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4)
+- [RC3 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3) · [RC3 DOI](https://doi.org/10.5281/zenodo.24857216)
+- [RC2 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.2) · [RC2 DOI](https://doi.org/10.5281/zenodo.24709063)
+- [RC1 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.1) · [RC1 DOI](https://doi.org/10.5281/zenodo.24708992)
+- [Zenodo all-versions DOI](https://doi.org/10.5281/zenodo.24708990) · [Project website](https://alankarkhara.github.io/Sanskrit-Computational-Language/) · [Project wiki](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki)
 
-See [RC2 release notes](RELEASE_RC2.md), [E003 evidence](publication/E003_RELEASE_EVIDENCE.md) and [experiment instructions](experiments/README.md). This package does not claim unrestricted natural-language understanding or a complete Pāṇinian semantic frontend. The RC1 wire version is intentionally unchanged for compatibility. Historical policy certificates use schema 091; corrected policy certificates use schema 101.
-
-## What works and what has not been demonstrated
-
-- The engineering-audit package reported 556 passing unit tests, a passing inherited-integrity release gate, and 4,000 fixed-seed malformed wire inputs without uncaught failures. See `V1_RELEASE_READINESS.md` for scope and reproduction.
-- The uploaded RC1 Colab E001 evidence records two actual models, 24 validated frames, 2/10 task-decision classifications and no verified execution. E002 recorded 9/10 initial gate decisions and no verified executions. E003 recorded 20/20 initial gate decisions, zero false proposals, 42 validated frames and six of six authorized verified executions, with 626 passing regression tests. These are bounded development-pilot results, not independent benchmark performance.
-- No complete formal proof, independent linguistic certification, external penetration test, durable authenticated distributed permissions system, or production safety guarantee is claimed.
-- Experimental wire frames do not confer authorization; model output is untrusted.
-
-## Reproduce the available checks
-
-Use Python 3.11+ from the repository root:
-
-```bash
-python -m pip install -r requirements-rc2.txt
-python -m unittest discover -s tests -q
-python -W error::ResourceWarning -m unittest discover -s tests -q
-python publication/release_gate_rc2.py
-```
-
-The optional local-model adapter is documented in `V1_RELEASE_READINESS.md`; it requires users to start and configure two model-serving endpoints and **does not execute tasks**.
-
-## Repository guidance
-
-Read [docs/PROTOCOL_V1_RC.md](docs/PROTOCOL_V1_RC.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md), [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md) before integrating SCL. The historical README is archived at [docs/archive/README_pre_v1_release.md](docs/archive/README_pre_v1_release.md); the release documentation takes precedence for current claims.
-
-## Academic attribution
-
-See [CITATION.cff](CITATION.cff) and [docs/CITATION_GUIDE.md](docs/CITATION_GUIDE.md). Citation metadata is not evidence of licensing permission or independently peer-reviewed acceptance.
-
-## Notice
-
-Do not deploy for untrusted production execution, financial transfers, medical decisions or critical infrastructure. No implied warranty or security certification.
-
-
-## Zenodo software archive
-
-[RC3](https://doi.org/10.5281/zenodo.24857216) · [All versions](https://doi.org/10.5281/zenodo.24708990) · [RC1](https://doi.org/10.5281/zenodo.24708992) · [RC2](https://doi.org/10.5281/zenodo.24709063). Cite the version-specific DOI when reporting results from a particular release.
+Cite the version you actually evaluated. The original RC1–RC3 release tags are preserved. [License: Apache-2.0](LICENSE) · [Third-party notices](rc4/THIRD_PARTY_NOTICES.md) · [Security guidance](SECURITY.md)

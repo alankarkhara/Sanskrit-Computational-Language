@@ -1,0 +1,100 @@
+; SCL extensions for a finite paragraph workflow; not Aṣṭādhyāyī sūtras.
+(krama
+ (kārya unique_binding ((count Int)) Bool (sama count 1))
+ (kārya fits_window ((at Int) (start Int) (end Int)) Bool
+   (yadi (laghu at start) asatya (laghu at end)))
+ (kārya precedes ((before Int) (after Int)) Bool (sama (laghu after before) asatya))
+ (kārya can_override ((explicit Bool) (inherited Bool)) Bool
+   (yadi explicit inherited asatya))
+ (kārya guard_status ((known Bool) (value Bool)) String
+   (yadi known (yadi value (pāṭha pass) (pāṭha skip)) (pāṭha unresolved)))
+ (kārya required_status ((needs Bool) (complete Bool)) Bool
+   (yadi needs complete satya))
+ (kārya allowed_action ((grant Bool) (holding Bool) (approved Bool)) Bool
+   (yadi grant (yadi holding approved asatya) asatya))
+ (kārya domains_overlap ((same_object Bool) (either_writes Bool)) Bool
+   (yadi same_object either_writes asatya))
+ (kārya same_scope ((left String) (right String)) Bool (sama left right))
+ (kārya allowed_snapshot ((target Bool) (fresh Bool)) Bool (yadi target fresh asatya))
+ (kārya quantity_matches ((op String) (relation Int) (delta_relation Int)) Bool
+   (yadi (sama op (pāṭha eq)) (sama relation 0)
+   (yadi (sama op (pāṭha ne)) (sama (sama relation 0) asatya)
+   (yadi (sama op (pāṭha lt)) (laghu relation 0)
+   (yadi (sama op (pāṭha le)) (sama (laghu 0 relation) asatya)
+   (yadi (sama op (pāṭha gt)) (laghu 0 relation)
+   (yadi (sama op (pāṭha ge)) (sama (laghu relation 0) asatya)
+   (yadi (sama op (pāṭha approx)) (sama (laghu 0 delta_relation) asatya) asatya))))))))
+ (kārya inverse_transfer ((original Bool) (reversal Bool) (same_object Bool) (reversed_roles Bool)) Bool
+   (yadi original (yadi reversal (yadi same_object reversed_roles asatya) asatya) asatya))
+ (kārya retry_slot_separated ((last Int) (next_at Int)) Bool (laghu last next_at))
+ (kārya include_completed_member ((terminal Bool) (success Bool)) Bool
+   (yadi terminal success asatya))
+ (kārya footprints_conflict ((read_write Bool) (write_write Bool)) Bool
+   (yadi read_write satya write_write))
+ (kārya guard_committed_outcome ((terminal Bool) (all_done Bool) (expected Bool)) Bool
+   (yadi terminal (sama all_done expected) asatya))
+ ; SCL discourse policy. These are not historical Sanskrit rules.
+ (kārya may_lower_discourse ((quoted Bool) (information_question Bool) (unresolved Bool)) Bool
+   (yadi quoted asatya (yadi information_question asatya (sama unresolved asatya))))
+ (kārya exclusive_focus_allows ((axis String) (same_effect Bool) (same_actor Bool) (same_object Bool)) Bool
+   (yadi same_effect
+      (yadi (sama axis (pāṭha actor)) (yadi same_object same_actor satya)
+         (yadi (sama axis (pāṭha object)) (yadi same_actor same_object satya) asatya))
+      satya))
+ ; Local SCL prosody evidence policy. Inferred stress is not a restriction.
+ (kārya prosody_contrast_supported ((aligned Bool) (enough_cues Bool) (distinct Bool)) Bool
+   (yadi aligned (yadi enough_cues distinct asatya) asatya))
+ (kārya prosody_implies_exclusive ((inferred Bool) (explicit Bool)) Bool explicit)
+ ; Linguistic hypotheses and quotations cannot confer workflow authority.
+ (kārya clause_analysis_confers_authority ((quoted Bool)) Bool asatya)
+ ; Bounded explicit case-frame interpretation of Pāṇini 1.4.105/108.
+ (kārya controlled_paninian_person ((second_addressee Bool) (surface_person String)) Bool
+   (yadi second_addressee (sama surface_person (pāṭha madhyama)) (sama surface_person (pāṭha prathama))))
+ ; Speech identity is an SCL discourse rule, not a Sanskrit case ending.
+ (kārya first_person_reference
+   ((quoted Bool) (scope_explicit Bool) (speaker_count Int) (singular Bool)) String
+   (yadi scope_explicit
+     (yadi (sama speaker_count 1)
+       (yadi singular (pāṭha speaker_candidate) (pāṭha speaker_with_unknown_group))
+       (pāṭha unresolved))
+     (yadi quoted (pāṭha unresolved_quote) (pāṭha unresolved_narrator))))
+ ; Only complete role tuples may match across different surface voices.
+ (kārya same_voice_role_tuple
+   ((actor_known Bool) (same_actor Bool) (same_verb Bool) (same_patient Bool)) Bool
+   (yadi actor_known (yadi same_actor (yadi same_verb same_patient asatya) asatya) asatya))
+ ; English review only: a question needs a localized, concrete choice.
+ (kārya reference_review_status
+   ((quoted Bool) (recognized Bool) (candidates Int) (resolving_cues Int)) String
+   (yadi recognized
+     (yadi (sama resolving_cues 1) (pāṭha resolved)
+       (yadi (laghu 1 candidates)
+         (yadi quoted (pāṭha reported_ambiguity) (pāṭha clarification_required))
+         (yadi (sama candidates 1)
+           (yadi (laghu 1 resolving_cues) (pāṭha context_missing) (pāṭha resolved))
+           (pāṭha context_missing))))
+     (pāṭha unsupported)))
+ ; Discourse mentions are candidates only inside one evidenced local scope.
+ (kārya anchored_reference_candidate
+   ((evidenced Bool) (same_scope Bool) (matching Int) (conflict Bool)) Bool
+   (yadi evidenced
+     (yadi same_scope (yadi conflict asatya (sama matching 1)) asatya)
+     asatya))
+ ; Keep a mentioned proposition in its discourse world, never an observed fact.
+ (kārya prose_event_world
+   ((reported Bool) (conditional Bool) (counterfactual Bool)) String
+   (yadi counterfactual (pāṭha hypothetical)
+     (yadi reported
+       (yadi conditional (pāṭha reported_conditional) (pāṭha reported))
+       (yadi conditional (pāṭha conditional) (pāṭha asserted_in_text)))))
+ ; A question mark is not a request to the caller when an argued answer is evidenced.
+ (kārya argument_question_usage ((answer_evidenced Bool) (supporting_run Bool) (quoted Bool)) String
+   (yadi quoted (pāṭha unresolved)
+     (yadi answer_evidenced (yadi supporting_run (pāṭha argumentative) (pāṭha unresolved))
+       (pāṭha unresolved))))
+ ; Textual explanation never promotes mention, analogy, or purpose into established cause.
+ (kārya explanatory_claim_kind ((purpose Bool) (hedged Bool) (figurative Bool) (causal_cue Bool)) String
+   (yadi purpose (pāṭha objective)
+     (yadi figurative (pāṭha analogy_or_association)
+       (yadi hedged (pāṭha qualified_explanation)
+         (yadi causal_cue (pāṭha asserted_causal_relation) (pāṭha separate_claim))))))
+ (darśaya (āhvāna fits_window (at 4) (start 1) (end 4))))

@@ -1,0 +1,20 @@
+[
+{"id":"initials","text":"C. F. Moreno arrived. They signed.","segments":2},
+{"id":"aside","text":"Nadia (what a surprise!) saw the letter. She laughed.","segments":2},
+{"id":"parenthetical-comma","text":"If the bell (the one near the gate, not the buzzer) rings, move the box.","condition":["the bell (the one near the gate, not the buzzer) rings"]},
+{"id":"serial-or","text":"If the road floods, a tree falls, or the signal fails, close the crossing.","condition":["the road floods","a tree falls","the signal fails"],"join":"any","main":"close the crossing"},
+{"id":"serial-and","text":"If the lock closes, and the indicator turns green, close the gate.","condition":["the lock closes","the indicator turns green"],"join":"all","main":"close the gate"},
+{"id":"unresolved-comma","text":"When I returned I noticed, quite unexpectedly, that the gate was open.","ambiguous":true},
+{"id":"speech","text":"Mira said to Alan: “Do not move the crate.”","speaker":"Mira","addressee":"Alan","force":"prohibition","quoted":true},
+{"id":"vocative","text":"“My dear Nadia, do not read it.”","addressee":"Nadia","force":"prohibition","quoted":true},
+{"id":"conflicting-addressee","text":"Mira said to Alan: “My dear Nadia, do not read it.”","addressee_conflict":true},
+{"id":"quoted-label","text":"Mira labeled the shelf “West.”","no_attribution":true},
+{"id":"belief","text":"Nadia believes that the gate is open.","stance":"belief","holder":"Nadia","claim":"the gate is open"},
+{"id":"hope","text":"I sincerely hope that the crate arrives.","stance":"hope","holder":"I","claim":"the crate arrives"},
+{"id":"nested-report","text":"Mira said that Nadia believes that the gate is open.","stance":"reported_speech","holder":"Mira","claim":"Nadia believes that the gate is open"},
+{"id":"duty","text":"The council shall publish the rules.","force":"obligation"},
+{"id":"power","text":"The council shall have power to publish the rules.","force":"power_conferred","no_duty":true},
+{"id":"power-negated","text":"The council shall not have power to publish the rules.","force":"power_denied","no_duty":true},
+{"id":"power-question","text":"Shall the council have power to publish the rules?","force":"information_question"},
+{"id":"obligation-to-hold","text":"The council shall have power restored to the building.","force":"obligation"}
+]

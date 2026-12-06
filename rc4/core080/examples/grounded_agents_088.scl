@@ -1,0 +1,16 @@
+(kārya_niścaya
+  (bhāgī AgentA abhikartṛ)
+  (bhāgī AgentB abhikartṛ)
+  (vastu (id quantity1) (prakāra Int64) (mūlya 19))
+  (vastu (id quantity2) (prakāra Int64) (mūlya 23))
+  (adhikāra (kartṛ AgentB) (kriyā yoga) (prabhāva śuddha))
+  (ādeśa
+    (id task42)
+    (kartṛ AgentA)
+    (pratigrahītṛ AgentB)
+    (kriyā yoga)
+    (vāma quantity1)
+    (dakṣiṇa quantity2)
+    (pariṇāma Int64)
+    (prabhāva śuddha)
+    (anumati antarika)))

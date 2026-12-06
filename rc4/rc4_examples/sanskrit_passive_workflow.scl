@@ -1,0 +1,6 @@
+; Present passive used only inside an explicit workflow template.
+; The clause names the book but omits the reader.
+(pariccheda passive_read_demo
+ (pada read_passive
+   (vākyam "pustakaṃ paṭhyate")
+   (kāla "2026-12-07T18:10:00Z")))

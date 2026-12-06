@@ -1,0 +1,5 @@
+[
+  {"construction":"qualification","left":["rakta","rakta","quality"],"right":["utpala","utpala","plant"],"paradigm":"a_n","referent":"lotus"},
+  {"construction":"genitive","left":["brāhmaṇa","brāhmaṇa","person"],"right":["kambala","kambala","artifact"],"paradigm":"a_m","referent":"blanket"},
+  {"construction":"bearer_of","left":["ūḍha","ūḍha","bearing_participle"],"right":["ratha","ratha","artifact"],"paradigm":"a_m","referent":"bearer"}
+]

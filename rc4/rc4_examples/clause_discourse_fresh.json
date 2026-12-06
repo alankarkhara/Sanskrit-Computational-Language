@@ -1,0 +1,12 @@
+[
+ {"id":"scalar","text":"The garden's success is not a little due to regular watering.","cue":"scalar_litotes","value":"regular watering"},
+ {"id":"scalar-literal","text":"I did not add a little water.","absent":"scalar_litotes"},
+ {"id":"scalar-antecedent","text":"If it is not a little due to shade, ask another gardener.","absent":"scalar_litotes"},
+ {"id":"reference","text":"See also the history of astronomy by E. B. Chen.","cue":"bibliographic_cross_reference","value":"the history of astronomy by E. B. Chen"},
+ {"id":"reference-negative","text":"See also whether the light is flashing.","absent":"bibliographic_cross_reference"},
+ {"id":"qualified","text":"Why the light went out, I do not know, but suppose the battery ran down.","cue":"explicit_supposition","value":"the battery ran down"},
+ {"id":"qualified-negated","text":"Why the light went out, I do not know, but do not suppose the battery ran down.","absent":"explicit_supposition"},
+ {"id":"self-answer","text":"Should we take this to mean that the pipe is sealed? I think not.","cue":"self_answer_candidate","value":"I think not"},
+ {"id":"no-answer","text":"Should we take this to mean that the pipe is sealed? I will ask Lee.","absent":"self_answer_candidate"},
+ {"id":"quoted-answer","text":"“Should we take this to mean the pipe is sealed?” I think not.","absent":"self_answer_candidate"}
+]

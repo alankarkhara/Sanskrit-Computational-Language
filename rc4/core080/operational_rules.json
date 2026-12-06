@@ -1,0 +1,142 @@
+{
+  "schema": "scl.operational-rules/1",
+  "origin": "SCL engineering semantics",
+  "rules": [
+    {
+      "id": "SCL-REF-SELECT",
+      "title": "Typed reference selection",
+      "rule": "A type selector containing multiple registered IDs requires an explicit choice before execution.",
+      "implementation": "core080.typed_objects.review",
+      "test": "validate_objects.py",
+      "assertion": "ambiguous type selector",
+      "scl_function": "unique_reference"
+    },
+    {
+      "id": "SCL-REF-IDENTITY",
+      "title": "Document identity",
+      "rule": "Bind the dependent read and any delivery receipt to the selected document ID.",
+      "implementation": "core080.sequence104.run",
+      "test": "validation_rc3/reproduce.py",
+      "assertion": "P2_object_identity",
+      "scl_function": "delivery_binding"
+    },
+    {
+      "id": "SCL-ROLE-COMPLETE",
+      "title": "Missing participants",
+      "rule": "Prompt for a required missing recipient in a typed handover.",
+      "implementation": "core080.typed_objects.review",
+      "test": "validate_objects.py",
+      "assertion": "missing recipient",
+      "scl_function": "needs_role"
+    },
+    {
+      "id": "SCL-ARG-PRESERVE",
+      "title": "Explicit input",
+      "rule": "A clarification can supply a missing declarative argument. A change to an explicit argument requires a revised request.",
+      "implementation": "core080.operational_rules.clarification_value",
+      "test": "tests/test_rc3_final.py",
+      "assertion": "test_explicit_arguments_are_immutable",
+      "scl_function": "clarification_conflict"
+    },
+    {
+      "id": "SCL-AUTH-SIGN",
+      "title": "Approval",
+      "rule": "Typed execution requires the authority and all acting principals to approve the same context.",
+      "implementation": "core080.typed_objects.execute",
+      "test": "validate_objects.py",
+      "assertion": "actor approval",
+      "scl_function": "approved"
+    },
+    {
+      "id": "SCL-AUTH-OBJECT",
+      "title": "Permission and holding",
+      "rule": "Typed operations require possession and an exact actor, verb, object and recipient grant.",
+      "implementation": "core080.operational_rules.denial_reason",
+      "test": "validate_objects.py",
+      "assertion": "custody required after handover",
+      "scl_function": "authorization"
+    },
+    {
+      "id": "SCL-TYPE-DISPATCH",
+      "title": "Verb meaning",
+      "rule": "The registered object type selects the operation, custody effect and evidence fields.",
+      "implementation": "core080.typed_objects.validate_catalog",
+      "test": "validate_objects.py",
+      "assertion": "typed read evidence",
+      "scl_function": "supported_effect"
+    },
+    {
+      "id": "SCL-STATE-CUSTODY",
+      "title": "Custody",
+      "rule": "Observe preserves holders, share adds the recipient, and transfer assigns exclusive custody to the recipient.",
+      "implementation": "core080.operational_rules.apply_custody",
+      "test": "validate_objects.py",
+      "assertion": "permissions ",
+      "scl_function": "holder_after"
+    },
+    {
+      "id": "SCL-SEQ-BLOCK",
+      "title": "Ordered dependency",
+      "rule": "In a linear workflow the first unsuccessful action blocks following actions and preserves the successful prefix.",
+      "implementation": "core080.typed_objects.execute",
+      "test": "validate_objects.py",
+      "assertion": "permissions ",
+      "scl_function": "may_continue"
+    },
+    {
+      "id": "SCL-SEQ-READ",
+      "title": "Dependent read",
+      "rule": "In the native sequence failed delivery blocks reading. Read denial preserves an already completed delivery.",
+      "implementation": "core080.sequence104.run",
+      "test": "validation_rc3/reproduce.py",
+      "assertion": "P4_denial_preserves_delivery",
+      "scl_function": "read_status"
+    },
+    {
+      "id": "SCL-COMP-ATOMIC",
+      "title": "Composed action",
+      "rule": "A declared document verb publishes a new document only after every primitive succeeds.",
+      "implementation": "core080.workflow.execute",
+      "test": "validate_verbs.py",
+      "assertion": "permission matrix ",
+      "scl_function": "publish_output"
+    },
+    {
+      "id": "SCL-VERIFY-REPLAY",
+      "title": "Replay",
+      "rule": "Rebuild the typed execution from the expected context and public keys and compare its canonical record.",
+      "implementation": "core080.typed_objects.replay",
+      "test": "validate_objects.py",
+      "assertion": "reject changed ",
+      "scl_function": "replay_matches"
+    },
+    {
+      "id": "SCL-PRED-STATE",
+      "title": "State predicate",
+      "rule": "is_on reads a declared Boolean on field from a verified snapshot. Observation, sharing and transfer preserve its value.",
+      "implementation": "core080.predicates.evaluate",
+      "test": "tests/test_rc3_final.py",
+      "assertion": "test_transfer_and_frame",
+      "scl_function": "is_on"
+    },
+    {
+      "id": "SCL-PRED-HOLD",
+      "title": "Holding predicate",
+      "rule": "held_by uses initial holdings and completed changes through the requested step. A denied or blocked step leaves the relation intact.",
+      "implementation": "core080.predicates.evaluate",
+      "test": "tests/test_rc3_final.py",
+      "assertion": "test_denied_step_preserves_truth",
+      "scl_function": "held_by"
+    },
+    {
+      "id": "SCL-PREVIEW",
+      "title": "Conditional preview",
+      "rule": "For the bounded give/read plan compute expected statuses under supplied policy and valid approvals before execution.",
+      "implementation": "core080.rc3.preview_request",
+      "test": "tests/test_policy_preview.py",
+      "assertion": "test_cross_actor_and_cross_document",
+      "scl_function": "delivery_status"
+    }
+  ],
+  "source": "language/rc3_rules.scl"
+}

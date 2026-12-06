@@ -1,0 +1,1 @@
+If the reader encounters a stop, skip or restart command, pending work is not resumed. This is discouraged. From version 2.4 the checker emits a ReviewWarning for it.

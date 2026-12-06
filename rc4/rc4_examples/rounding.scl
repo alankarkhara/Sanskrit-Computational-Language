@@ -1,0 +1,9 @@
+(gaṇanā explicit_precision
+ (upayoga gaṇita)
+ (sthāna tie (daśāṃśa "0.265"))
+ (darśaya even (samāntanikaṭīkaraṇa tie 2))
+ (darśaya away (dūrāntanikaṭīkaraṇa tie 2))
+ (darśaya truncation (śūnyābhimukhacheda (daśāṃśa "-0.279") 2))
+ (parīkṣā tie_even (round_half_even tie 2) (bhinnam 13 50))
+ (parīkṣā tie_away (round_half_away tie 2) (bhinnam 27 100))
+ (parīkṣā toward_zero (truncate (daśāṃśa "-0.279") 2) (bhinnam -27 100)))
