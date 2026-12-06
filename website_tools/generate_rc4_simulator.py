@@ -82,6 +82,9 @@ def make_track(track, source, examples):
                 facts.append(f"{step['id']}: {step['actor']} {action} {step['object']}{dest} at {when(step['at'])}{end}.")
             native = {"review_state": review["state"], "dialogue": trace(final), "accepted_answers": picked,
                       "steps": [{k:s[k] for k in ("id", "actor", "object", "recipient", "effect", "at", "end", "after", "needs")} for s in review["steps"]]}
+            workflow = checked["workflow"]
+            chosen = workflow["paragraph"]["provenance"]["selected"]
+            native["native_scl_program"] = workflow["translation"]["candidates"][chosen]["native"]
             if is_deadline:
                 statuses = examples["scheduled_order_and_verified_success_diverge"][of["id"]]
                 assert statuses == (["denied","blocked"] if key == "success" else ["denied","completed"])

@@ -177,6 +177,7 @@ globalThis.SCL_RC4_DATA = {
                 "needs": []
               }
             ],
+            "native_scl_program": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)",
             "separate_synthetic_failed_share_example": [
               "denied",
               "completed"
@@ -239,6 +240,7 @@ globalThis.SCL_RC4_DATA = {
                 ]
               }
             ],
+            "native_scl_program": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (apekṣā step1) (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)",
             "separate_synthetic_failed_share_example": [
               "denied",
               "blocked"
@@ -449,7 +451,8 @@ globalThis.SCL_RC4_DATA = {
                 ],
                 "needs": []
               }
-            ]
+            ],
+            "native_scl_program": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā read) (kriyāphala observe) (karma (samūha noteA noteB)) (kāla \"2026-12-07T17:25:00Z\"))\n (pada step2 (kartā Sita) (kriyā read) (kriyāphala observe) (karma noteA) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)"
           }
         },
         "share_only.noteB": {
@@ -515,7 +518,8 @@ globalThis.SCL_RC4_DATA = {
                 ],
                 "needs": []
               }
-            ]
+            ],
+            "native_scl_program": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā read) (kriyāphala observe) (karma (samūha noteA noteB)) (kāla \"2026-12-07T17:25:00Z\"))\n (pada step2 (kartā Sita) (kriyā read) (kriyāphala observe) (karma noteB) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)"
           }
         },
         "all_steps": {

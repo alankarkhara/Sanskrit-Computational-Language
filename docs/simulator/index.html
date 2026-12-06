@@ -25,13 +25,14 @@
     <div class="wrap">
       <p class="eyebrow"><span class="gold-dot" aria-hidden="true"></span> SCL RC4 · guided simulator</p>
       <h1>One paragraph. More than one meaning.</h1>
-      <p class="lede">Try two short workflows. Resolve when a deadline applies, then decide whether success is required or which document is meant. See why a plan can be ready for review, or contradictory, before any action takes place.</p>
+      <p class="lede">Try two short workflows. Decide which steps the deadline covers, then whether a preceding step must succeed or which document is meant. See why a plan can be ready for review, or contradictory, before any action takes place.</p>
+      <p class="hero-links"><a href="#play">Try an example</a><a href="#guide">Read the step-by-step guide</a></p>
       <div class="safety-tags" aria-label="Simulator boundaries">
         <span>Two fixed examples</span><span>Recorded RC4 results</span><span>No live actions</span>
       </div>
     </div>
   </div>
-  <div class="wrap stage">
+  <div class="wrap stage" id="play">
     <div class="trackbar" id="trackbar" hidden>
       <label for="track">Choose an example</label>
       <select id="track" aria-describedby="track-explainer"></select>
@@ -62,6 +63,11 @@
           <p id="summary" class="summary">The fixed, packaged RC4 outputs will be loaded locally. No request is sent to a model.</p>
           <div id="choices" class="choices"></div>
           <ul id="facts" class="facts" hidden></ul>
+          <details id="program" hidden>
+            <summary>Inspect the generated native SCL</summary>
+            <p class="caption">This is the exact code emitted for the selected English reading. These are Sanskrit-derived keywords in a formal language, not a translation into ordinary Sanskrit prose.</p>
+            <pre tabindex="0" aria-label="Generated native SCL program"><code id="program-code"></code></pre>
+          </details>
           <details id="evidence" hidden>
             <summary>Inspect the RC4 output</summary>
             <p class="caption">Recorded machine-readable output for this branch. It is not a receipt for an action.</p>
@@ -72,6 +78,27 @@
         <noscript><p>This guide requires JavaScript for interactive choices. The explanation below and the release notes remain available.</p></noscript>
       </section>
     </div>
+    <section class="why" id="guide" aria-labelledby="guide-title">
+      <p class="kicker">Try the simulator</p>
+      <h2 id="guide-title">Step-by-step guide</h2>
+      <ol class="guide-steps">
+        <li><strong>Choose an example.</strong> In <a href="#play">the simulator</a>, select <strong>Deadline and success</strong> to compare two kinds of dependency, or <strong>Which document?</strong> to distinguish two notes with identical text.</li>
+        <li><strong>Read the input and answer the first question.</strong> The source paragraph stays visible. In both examples the second step is fixed at 18:15 UTC, after the exclusive 18:00 cutoff. Apply the deadline to both steps to see why the request is inconsistent, or to step 1 only to continue.</li>
+        <li><strong>Answer the next question if one appears.</strong> In <strong>Deadline and success</strong>, choose scheduled order or verified success. In <strong>Which document?</strong>, choose <code>noteA</code> or <code>noteB</code> as the second read’s object. The browser displays the resulting facts and your answer trail.</li>
+        <li><strong>Inspect the evidence.</strong> Open <strong>Inspect the RC4 output</strong> below the facts. At a question, look for the question and the remaining readings; at a conflict, look for the recorded conflict; at review, compare the resolved steps and accepted answers. This JSON is recorded engine output, not a live action receipt.</li>
+        <li><strong>Compare alternatives.</strong> Use <strong>Back</strong> to undo the last answer and try its alternative. Use <strong>Reset</strong> to restart the current example. Changing the example also clears your answer trail. You cannot approve or execute a plan here.</li>
+      </ol>
+      <h3>Six runs worth trying</h3>
+      <p>Start each row at the first question. The last four runs let you compare plans that are equally coherent but have different consequences.</p>
+      <div class="runs">
+        <article><p class="kicker">01 · Deadline and success</p><h4>Apply the deadline to both steps</h4><p><strong>Conflict.</strong> Sharing at 17:30 satisfies the cutoff; reading at 18:15 does not. The simulator stops without asking how the read depends on the share and does not move either action.</p></article>
+        <article><p class="kicker">02 · Which document?</p><h4>Apply the deadline to both steps</h4><p><strong>Conflict.</strong> It does not matter whether “it” refers to <code>noteA</code> or <code>noteB</code>. Either second read would occur after the cutoff, so no object choice is needed.</p></article>
+        <article><p class="kicker">03 · Deadline and success</p><h4>Step 1 only → scheduled order</h4><p><strong>Ready for review.</strong> The 18:15 read is after the scheduled share, but a failed share does not by itself block an independently authorized read. In the separate fictional test, Rama already holds an authorized copy: the share is denied and the read completes.</p></article>
+        <article><p class="kicker">04 · Deadline and success</p><h4>Step 1 only → require success</h4><p><strong>Ready for review.</strong> The suggested times stay the same, but the read requires verified success. In the separate fictional test with the same authorized copy, a denied share blocks the read.</p></article>
+        <article><p class="kicker">05 · Which document?</p><h4>Step 1 only → use <code>noteA</code></h4><p><strong>Ready for review.</strong> Sita’s first step still reads both notes at 17:25 UTC; the second step is specifically a read of <code>noteA</code> at 18:15 UTC.</p></article>
+        <article><p class="kicker">06 · Which document?</p><h4>Step 1 only → use <code>noteB</code></h4><p><strong>Ready for review.</strong> The first step is unchanged; the second read now targets <code>noteB</code> at 18:15 UTC. The distinction remains even though the notes have identical words.</p></article>
+      </div>
+    </section>
     <section class="why" aria-labelledby="why-title">
       <p class="kicker">What this example demonstrates</p>
       <h2 id="why-title">Why the distinction matters</h2>
@@ -84,6 +111,9 @@
       <div class="method">
         <h3>How the simulator works</h3>
         <p>This is a guided replay of two fixed paragraphs and their trusted registries, not a live deployment of the parser. The tagged RC4 engine generated the packaged examples. In your browser, each answer selects the next recorded state; no free-text parser, model, login, permission grant, or execution service is called.</p>
+        <h3>Does ordinary English get translated to Sanskrit first?</h3>
+        <p>No. In the tagged engine, the bounded English frontend compiles supported input directly into structured readings of the workflow. For example, it can represent what action is requested, who acts, which object is meant, and which deadline or dependency applies. The engine can express supported workflows in Sanskrit-inspired native SCL forms; that is a formal representation, not a natural Sanskrit translation of the paragraph. Selected Sanskrit constructions are handled by a separate frontend.</p>
+        <p>RC4 can rule out some readings using the stated constraints and trusted registry. If more than one material reading survives, it preserves the alternatives and asks a targeted question rather than silently selecting one. The clarification resolves meaning for review, not authority. This says nothing about whether arbitrary English prose will receive one correct parse, or any parse at all.</p>
         <p class="caption">Version <code id="version">v1.0.0-rc.4</code> · Commit <code id="commit">8850fe17c86736ea3f61d2dd7bb830a15ae87021</code></p>
         <div class="resource-links">
           <a id="source" href="https://github.com/alankarkhara/Sanskrit-Computational-Language/tree/v1.0.0-rc.4/rc4">Tagged RC4 demo source</a>

@@ -35,7 +35,7 @@ The final RC4 ZIP passed 1,366 regression tests on each of Python 3.12 and 3.13,
 
 ## Try the RC4 simulator
 
-[Open the guided simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/). It replays the pinned RC4 engine’s answers for two controlled examples so visitors can see the difference between deadline scope, a real success requirement, and document identity. It does not run the full parser in the browser, grant authority, or execute anything. Reproduce the fixture with `python -B website_tools/generate_rc4_simulator.py --check`.
+[Open the guided simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/). The [step-by-step guide](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/#guide) includes six runs and expected outcomes. On review branches, the page shows the exact native SCL program emitted for the selected English reading. It replays the pinned RC4 engine’s answers for two controlled examples so visitors can see the difference between deadline scope, a real success requirement, and document identity. It does not run the full parser in the browser, grant authority, or execute anything. Reproduce the fixture with `python -B website_tools/generate_rc4_simulator.py --check`.
 
 ## Releases and citation
 

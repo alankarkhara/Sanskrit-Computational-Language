@@ -50,6 +50,7 @@
     byId("choices").replaceChildren();
     byId("facts").hidden = true;
     byId("evidence").hidden = true;
+    byId("program").hidden = true;
     byId("path").hidden = true;
     controls.back.disabled = true;
     controls.reset.disabled = true;
@@ -102,6 +103,10 @@
     byId("evidence").open = false;
     byId("evidence").hidden = state.native == null;
     byId("native").textContent = state.native == null ? "" : JSON.stringify(state.native, null, 2);
+    const program = state.kind === "review" ? state.native?.native_scl_program : "";
+    byId("program").open = false;
+    byId("program").hidden = typeof program !== "string" || !program;
+    byId("program-code").textContent = typeof program === "string" ? program : "";
     fillList(byId("path-list"), history.map(item => item.label));
     byId("path").hidden = !history.length;
     controls.back.disabled = !history.length;

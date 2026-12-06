@@ -45,6 +45,9 @@ const wait = (page, text) => page.getByText(text, {exact:true}).first().waitFor(
       const pick = (v) => page.locator("#choices [data-value=" + JSON.stringify(v) + "]").click();
       const kind = async (k) => assert.equal(await states.getAttribute("data-kind"), k);
       await kind("clarify");
+      await page.getByRole("heading", {name:/Step-by-step guide/i}).waitFor();
+      assert.ok(await page.locator("#guide").count());
+      assert.equal(await page.locator("#program").isVisible(),false);
       const track = async (id) => {
         const b = page.locator("[data-track=" + JSON.stringify(id) + "]");
         if (await b.count()) return b.click();
@@ -75,6 +78,12 @@ const wait = (page, text) => page.getByText(text, {exact:true}).first().waitFor(
           await kind("review");
           const data = await native();
           assert.equal(data.review_state, "ready");
+          assert.match(data.native_scl_program, /^\(pariccheda english_workflow/);
+          assert.equal(await page.locator("#program").isVisible(),true);
+          await page.locator("#program summary").click();
+          assert.match(await page.locator("#program-code").innerText(), /kartā/);
+          if (value === "success") assert.match(data.native_scl_program, /\(apekṣā step1\)/);
+          if (value === "scheduled") assert.doesNotMatch(data.native_scl_program, /\(apekṣā step1\)/);
           const step = data.steps.at(-1);
           assert.equal(step.at,1796667300);
           assert.equal(step.end,null);
