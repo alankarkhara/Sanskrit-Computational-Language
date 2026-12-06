@@ -35,7 +35,7 @@ The final RC4 ZIP passed 1,366 regression tests on each of Python 3.12 and 3.13,
 
 ## Releases and citation
 
-- [RC4 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4)
+- [RC4 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4) · [RC4 DOI](https://doi.org/10.5281/zenodo.24884508) · [RC4 wiki guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC4-guide-for-paragraph-workflow-review)
 - [RC3 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3) · [RC3 DOI](https://doi.org/10.5281/zenodo.24857216)
 - [RC2 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.2) · [RC2 DOI](https://doi.org/10.5281/zenodo.24709063)
 - [RC1 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.1) · [RC1 DOI](https://doi.org/10.5281/zenodo.24708992)
