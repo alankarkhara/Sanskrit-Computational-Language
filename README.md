@@ -37,6 +37,12 @@ The final RC4 ZIP passed 1,366 regression tests on each of Python 3.12 and 3.13,
 
 [Open the guided simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/). The [step-by-step guide](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/#guide) includes six runs and expected outcomes. On review branches, the page shows the exact native SCL program emitted for the selected English reading. It replays the pinned RC4 engine’s answers for two controlled examples so visitors can see the difference between deadline scope, a real success requirement, and document identity. It does not run the full parser in the browser, grant authority, or execute anything. Reproduce the fixture with `python -B website_tools/generate_rc4_simulator.py --check`.
 
+## Author and maintainer
+
+**Alankar Sukhdev Singh Khara (Alan Khara)** created and maintains the Sanskrit Computational Language project. He is an Associate Researcher at the [Natural Philosophy Research Centre (NPRC)](https://nprc-crpn.ca/) in Vancouver, Canada. His work spans formal methods, AI reasoning, and the Structural Descent Framework. In SCL, he develops Pāṇinian-inspired ways to represent agent instructions and check how they are interpreted.
+
+[GitHub profile](https://github.com/alankarkhara) · [ORCID](https://orcid.org/0009-0000-1757-6450) · [Contact the project](https://alankarkhara.github.io/Sanskrit-Computational-Language/contact/)
+
 ## Releases and citation
 
 - [RC4 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4) · [RC4 DOI](https://doi.org/10.5281/zenodo.24884508) · [RC4 wiki guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC4-guide-for-paragraph-workflow-review)
