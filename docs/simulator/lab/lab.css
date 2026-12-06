@@ -1,0 +1,27 @@
+.lab-input label{display:block;margin-bottom:.4rem;font-weight:710}
+.lab-input textarea{display:block;width:100%;min-width:0;min-height:11rem;resize:vertical;padding:.78rem;border-radius:.55rem;border:1px solid #6d7e93;background:#fff;color:var(--ink);font:inherit;line-height:1.55}
+.source-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.15rem .65rem;color:var(--muted);font-size:.82rem;margin-top:.25rem}
+.lab-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.9rem 0}
+.lab-buttons a{display:inline-flex;min-height:44px;align-items:center;font-weight:680;padding:.25rem .2rem}
+.action-primary,.action-secondary,.example-load{font:inherit;font-weight:730;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--blue);border-radius:.55rem;padding:.45rem .75rem;cursor:pointer}
+.action-primary{color:white;background:var(--blue)}.action-primary:not(:disabled):hover{background:var(--navy)}
+.action-secondary,.example-load{color:var(--blue);background:#edf1f7}.action-secondary:not(:disabled):hover,.example-load:not(:disabled):hover{background:#dce8f5}
+button:disabled{opacity:.55;cursor:default}
+.review .panel-top{margin-bottom:.45rem}
+.privacy{border-left:3px solid var(--blue);padding-left:.65rem}
+[data-kind=idle] .status{color:#374f62;background:#ecf0f3}
+[data-kind=busy] .status{color:#5c400a;background:#f9ecc8}
+[data-kind=withheld] .status{color:#723416;background:#f8ede0}
+.lab-steps{margin-top:1rem}
+.lab-steps ol{padding-left:1.35rem}
+.lab-steps li{padding:.42rem .3rem;overflow-wrap:anywhere}
+.lab-steps li+li{border-top:1px solid var(--line)}
+.lab-steps details{margin-top:.35rem}
+.lab-steps code,.example-source{overflow-wrap:anywhere}
+#candidates h3{font-size:.95rem;margin-top:1rem}
+#candidates pre{margin:.25rem 0 .8rem}
+#example-list article{display:flex;flex-direction:column;align-items:flex-start}
+#example-list .example-load{margin-top:auto}
+.example-source{line-height:1.43;font-size:.86rem;white-space:pre-wrap;color:var(--muted)}
+.example-source code{font:inherit}
+.lab-context summary{font-size:.93rem}

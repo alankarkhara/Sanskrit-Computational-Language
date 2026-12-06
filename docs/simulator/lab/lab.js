@@ -1,0 +1,309 @@
+"use strict";
+
+(() => {
+  const get = (id) => document.getElementById(id);
+  const node = (tag, text) => {
+    const item = document.createElement(tag);
+    if (text !== undefined) item.textContent = text;
+    return item;
+  };
+  const input = get("source");
+  const resultPanel = get("result");
+  const heading = get("result-title");
+  const examples = globalThis.SCL_LAB_EXAMPLES || [];
+  const maxLength = 4096;
+  let worker = null;
+  let serial = 0;
+  let pending = null;
+  let watchdog = null;
+  let answers = [];
+  let labels = [];
+  let current = null;
+
+  function status(kind, label, title, message) {
+    resultPanel.dataset.kind = kind;
+    if (kind === "idle" || kind === "error" || kind === "busy") delete resultPanel.dataset.status;
+    resultPanel.setAttribute("aria-busy", String(kind === "busy"));
+    get("status").textContent = label;
+    heading.textContent = title;
+    get("summary").textContent = message;
+  }
+
+  function setControls() {
+    const busy = pending !== null;
+    get("char-count").textContent = input.value.length.toLocaleString("en") + " / 4,096 characters";
+    get("analyze").disabled = busy || !input.value.trim() || input.value.length > maxLength;
+    get("reset").disabled = !busy && !answers.length && current === null;
+    get("back").disabled = busy || !answers.length;
+    get("confirm").hidden = busy || !current || current.status !== "confirm_interpretation" ||
+      typeof current.dialogue_digest !== "string" || !current.dialogue_digest;
+  }
+
+  function clearPanels() {
+    get("choices").replaceChildren();
+    for (const id of ["steps", "candidates"]) get(id).replaceChildren();
+    for (const id of ["candidate-details", "evidence", "history", "steps"]) get(id).hidden = true;
+    get("candidate-details").open = false;
+    get("evidence").open = false;
+    get("machine").textContent = "";
+    get("history-list").replaceChildren();
+  }
+
+  function forgetRequest() {
+    pending = null;
+    if (watchdog !== null) clearTimeout(watchdog);
+    watchdog = null;
+  }
+
+  function reset() {
+    forgetRequest();
+    answers = [];
+    labels = [];
+    current = null;
+    clearPanels();
+    status("idle", "No check yet", "Ready to check", "Choose Check instruction to analyze this exact wording.");
+    setControls();
+  }
+
+  function fail(error, focus = false) {
+    forgetRequest();
+    clearPanels();
+    current = null;
+    status("error", "Check failed", "The lab could not finish this check",
+      "No result was assumed. Try checking again, or use the guided simulator.");
+    if (error) {
+      get("evidence").hidden = false;
+      get("machine").textContent = typeof error === "string" ? error : JSON.stringify(error, null, 2);
+    }
+    setControls();
+    if (focus) heading.focus();
+  }
+
+  function ensureWorker() {
+    if (worker) return worker;
+    const activeWorker = new Worker("worker.js?v=1");
+    worker = activeWorker;
+    activeWorker.addEventListener("message", ({ data }) => {
+      if (worker !== activeWorker || !pending || !data || data.id !== pending.id) return;
+      const { focus } = pending;
+      forgetRequest();
+      if (data.error || !data.result || typeof data.result !== "object") {
+        fail(data.error, focus);
+        return;
+      }
+      current = data.result;
+      render(current);
+      if (focus) heading.focus();
+    });
+    activeWorker.addEventListener("error", () => {
+      if (worker !== activeWorker) return;
+      const focus = pending?.focus;
+      const waiting = pending !== null;
+      activeWorker.terminate();
+      worker = null;
+      if (waiting) fail("The browser engine did not load or encountered an error.", focus);
+    });
+    return activeWorker;
+  }
+
+  function send(confirmDigest, focus = true) {
+    if (!input.value.trim() || input.value.length > maxLength || pending) return;
+    const id = ++serial;
+    const source = input.value;
+    const request = { id, source, answers: answers.slice() };
+    if (confirmDigest) request.confirmDigest = confirmDigest;
+    current = null;
+    clearPanels();
+    const busyTitle = confirmDigest ? "Reviewing the selected interpretation" : "Checking the instruction";
+    status("busy", "Checking", busyTitle, "The first check may take longer while the browser loads the engine.");
+    pending = { id, focus };
+    setControls();
+    try {
+      const activeWorker = ensureWorker();
+      activeWorker.postMessage(request);
+      watchdog = setTimeout(() => {
+        if (pending?.id !== id || worker !== activeWorker) return;
+        activeWorker.terminate();
+        worker = null;
+        fail("The browser engine did not respond within two minutes.", focus);
+      }, 120000);
+    } catch {
+      fail("Web Workers are unavailable in this browser, or engine initialization failed.", focus);
+    }
+  }
+
+  function presentHistory() {
+    const list = get("history-list");
+    list.replaceChildren(...labels.map(text => node("li", text)));
+    get("history").hidden = !labels.length;
+  }
+
+  function showCandidates(value) {
+    const rows = Array.isArray(value.candidates) ? value.candidates :
+      value.candidates && typeof value.candidates === "object"
+        ? Object.entries(value.candidates).map(([label, candidate]) => ({ label, native: candidate?.native ?? candidate }))
+        : [];
+    if (typeof value.selectedNative === "string" && value.selectedNative.trim() &&
+        !rows.some(row => row?.native === value.selectedNative)) rows.push({ label: "Selected interpretation", native: value.selectedNative });
+    const safe = rows.filter(candidate => typeof candidate?.native === "string" && candidate.native.trim());
+    if (!safe.length) return;
+    get("candidate-details").hidden = false;
+    for (const [i, candidate] of safe.entries()) {
+      const label = typeof candidate.label === "string" ? candidate.label : "Reading " + (i + 1);
+      const pre = node("pre");
+      pre.tabIndex = 0;
+      pre.setAttribute("aria-label", label);
+      pre.append(node("code", candidate.native));
+      get("candidates").append(node("h3", label), pre);
+    }
+  }
+
+  function reviewSteps(review) {
+    const steps = get("steps");
+    if (!Array.isArray(review.steps) || !review.steps.length) return;
+    steps.hidden = false;
+    steps.append(node("h3", "Resolved steps"));
+    const list = node("ol");
+    for (const step of review.steps) {
+      if (!step || typeof step !== "object") {
+        list.append(node("li", String(step)));
+        continue;
+      }
+      const textKeys = { actor: "Actor", operation: "Operation", verb: "Operation", object: "Object", recipient: "Recipient",
+        at: "Scheduled (UTC)", start: "Earliest time (UTC)", end: "Cutoff (UTC)", after: "Scheduled after", needs: "Requires success of",
+        guard: "Snapshot guard" };
+      const fields = [];
+      for (const [name, display] of Object.entries(textKeys)) {
+        const value = step[name];
+        if (value === null || value === undefined || value === "" || (Array.isArray(value) && !value.length)) continue;
+        const isTimestamp = (name === "start" || name === "at" || name === "end") && Number.isSafeInteger(value);
+        const instant = isTimestamp ? new Date(value * 1000) : null;
+        const out = instant && Number.isFinite(instant.getTime()) ? instant.toISOString().replace(".000Z", "Z") :
+          typeof value === "string" ? value :
+          Array.isArray(value) && value.every(v => typeof v === "string") ? value.join(", ") : JSON.stringify(value);
+        fields.push(display + ": " + out);
+      }
+      const row = node("li");
+      const label = step.id || step.step_id || "Step";
+      row.append(node("strong", String(label)), node("div", fields.join(" · ") || "See machine output for step fields."));
+      list.append(row);
+    }
+    steps.append(list);
+  }
+
+  function showClarification(question) {
+    if (!question || typeof question.id !== "string" || !Array.isArray(question.options)) return false;
+    const options = question.options.filter(option => typeof option?.id === "string" && typeof option.description === "string");
+    if (!options.length) return false;
+    const choices = get("choices");
+    for (const option of options) {
+      const button = node("button", option.description);
+      button.type = "button";
+      button.dataset.value = option.id;
+      button.addEventListener("click", () => {
+        if (pending || current?.question !== question || !choices.contains(button)) return;
+        answers.push({ question_id: question.id, option_id: option.id });
+        labels.push(option.description);
+        send();
+      });
+      choices.append(button);
+    }
+    return true;
+  }
+
+  function render(value) {
+    clearPanels();
+    resultPanel.dataset.status = String(value.status || "unknown");
+    let label;
+    const question = value.question;
+    const prompt = typeof question === "string" ? question :
+      typeof question?.question === "string" ? question.question : null;
+    const n = value.remaining_meanings;
+    const remaining = Number.isSafeInteger(n) && n > 0 ? n + (n === 1 ? " reading remains. " : " readings remain. ") : "";
+    if (value.review && typeof value.review === "object") {
+      const ready = value.review.state === "ready";
+      status(ready ? "review" : "withheld", ready ? "Ready for review" : "Review needs attention",
+        ready ? "Ready for review, not approved" : "The snapshot review is not ready",
+        ready ? "The selected interpretation is shown against the fictional snapshot. Nothing was approved or executed." :
+          (typeof value.review.reason === "string" ? "Review reason: " + value.review.reason + ". " : "") +
+          "The interpretation did not produce a ready plan against the fictional snapshot. See the machine output for details. Nothing was approved or executed.");
+      reviewSteps(value.review);
+    } else if (value.status === "revise_time_conflict" || value.status === "conflict") {
+      status("conflict", "Conflict", "The deadlines and times conflict",
+        (prompt ? prompt + " " : "") + "No timestamp or deadline was changed. Edit the wording or go back and choose a different scope.");
+      if (Array.isArray(value.conflicts) && value.conflicts.length) {
+        const steps = get("steps");
+        steps.hidden = false;
+        steps.append(node("h3", "Recorded conflict"));
+        const list = node("ul");
+        for (const c of value.conflicts) {
+          const line = c && typeof c === "object" && c.at && c.cutoff
+            ? (c.step ? c.step + ": " : "") + "Scheduled at " + c.at + "; must occur before " + c.cutoff + "."
+            : typeof c === "string" ? c : JSON.stringify(c);
+          list.append(node("li", line));
+        }
+        steps.append(list);
+      }
+    } else if (value.status === "confirm_interpretation") {
+      status("review", "Interpretation found", "Check the interpretation before review",
+        remaining + "Inspect the generated SCL reading if you like, then choose Review this interpretation. This is not approval.");
+    } else if ((value.status === "clarification_required" || value.status === "clarify") && showClarification(question)) {
+      status("clarify", "Clarification needed", prompt || "Which reading did you intend?",
+        remaining + "Your choice will narrow the workflow without approving it.");
+    } else {
+      label = value.status === "clarify_source" ? "Revise the wording" : "Not represented";
+      status("withheld", label, value.status === "clarify_source" ? "RC4 needs a clearer instruction" : "RC4 withheld the workflow",
+        (prompt ? prompt + " " : "") + "No partial plan was assumed or executed. Try specific actors, known object IDs, and explicit times.");
+    }
+
+    presentHistory();
+    showCandidates(value);
+    get("evidence").hidden = false;
+    get("machine").textContent = JSON.stringify(value, null, 2);
+    setControls();
+  }
+
+  get("analyze").addEventListener("click", () => {
+    answers = [];
+    labels = [];
+    send();
+  });
+  get("back").addEventListener("click", () => {
+    if (!answers.length) return;
+    answers.pop();
+    labels.pop();
+    send();
+  });
+  get("reset").addEventListener("click", () => {
+    reset();
+    input.focus();
+  });
+  get("confirm").addEventListener("click", () => {
+    if (current?.status === "confirm_interpretation" && current.dialogue_digest) send(current.dialogue_digest);
+  });
+  input.addEventListener("input", reset);
+
+  for (const example of examples) {
+    const article = node("article");
+    const group = node("p", example.group);
+    group.className = "kicker";
+    const source = node("p");
+    source.className = "example-source";
+    source.append(node("code", example.source));
+    const button = node("button", "Load example");
+    button.type = "button";
+    button.className = "example-load";
+    button.dataset.example = example.id;
+    button.setAttribute("aria-label", "Load example: " + example.title);
+    button.addEventListener("click", () => {
+      input.value = example.source;
+      reset();
+      input.focus();
+    });
+    article.append(group, node("h3", example.title), node("p", example.description), source, button);
+    get("example-list").append(article);
+  }
+
+  if (examples[0]) input.value = examples[0].source;
+  setControls();
+})();

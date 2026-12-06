@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Type a bounded English workflow and check it with the Sanskrit Computational Language RC4 engine in your browser.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>SCL RC4 Instruction Lab</title>
+  <link rel="icon" type="image/jpeg" href="../../scl-logo.jpg">
+  <link rel="stylesheet" href="../simulator.css">
+  <link rel="stylesheet" href="lab.css">
+  <script src="examples.js" defer></script>
+  <script src="lab.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#lab">Skip to instruction lab</a>
+<header class="wrap top">
+  <a class="site-brand" href="../../"><img src="../../scl-logo.jpg" alt="" width="44" height="44"><span>Sanskrit Computational Language</span></a>
+  <nav aria-label="Project links">
+    <a href="../">Guided simulator</a>
+    <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4">Release notes</a>
+    <a href="https://doi.org/10.5281/zenodo.24884508">Zenodo archive</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="gold-dot" aria-hidden="true"></span> SCL RC4 · instruction lab</p>
+      <h1>Type it. See how RC4 reads it.</h1>
+      <p class="lede">Edit an example or write your own workflow. RC4 checks the English you type, shows the readings it can represent, and asks when your answer would change the plan.</p>
+      <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 12 examples</a></div>
+      <div class="safety-tags" aria-label="Lab boundaries"><span>Engine runs in this browser</span><span>Controlled English</span><span>Review only</span></div>
+    </div>
+  </div>
+  <div class="wrap stage" id="lab">
+    <div class="workspace">
+      <section class="panel lab-input" aria-labelledby="input-title">
+        <p class="kicker">Input · bounded English</p>
+        <h2 id="input-title">Write a workflow</h2>
+        <label class="caption" for="source">Instruction or short paragraph</label>
+        <textarea id="source" maxlength="4096" rows="8" spellcheck="false" aria-describedby="input-hint" placeholder="Have Sita read noteA at 2026-12-07T17:25:00Z."></textarea>
+        <div class="source-meta"><span id="char-count">0 / 4,096 characters</span><span>Up to 8 clauses</span></div>
+        <p id="input-hint" class="caption">Try <code>read</code>, <code>share</code>, <code>transfer</code>, or <code>send</code>, with named actors, exact object IDs and explicit timestamps. Do not paste private information.</p>
+        <div class="lab-buttons">
+          <button id="analyze" class="action-primary" type="button" disabled>Check instruction</button>
+          <button id="reset" class="action-secondary" type="button" disabled>Reset answers</button>
+          <a href="#examples">Load an example</a>
+        </div>
+        <p class="caption privacy">The page downloads the static engine files; the instruction stays in your browser and is not submitted to a service. The web lab never executes a workflow.</p>
+        <details class="lab-context">
+          <summary>See the fixed fictional setup</summary>
+          <p>Review uses the bundled research snapshot, not your device, accounts or data. Use <code>Sita</code> or <code>Rama</code>, and <code>noteA</code> or <code>noteB</code>. The examples use 7 December 2026 UTC. Writing a claim in the instruction does not change the trusted snapshot. The lab has no user-supplied catalog, documents, grants, or approval controls.</p>
+        </details>
+      </section>
+      <section class="panel review" aria-labelledby="result-title">
+        <div class="panel-top"><p class="kicker">Output · current reading</p><button type="button" id="back" class="action-secondary" disabled>Back one answer</button></div>
+        <div id="result" data-kind="idle" aria-busy="false">
+          <p id="status" class="status" role="status">No check yet</p>
+          <h2 id="result-title" tabindex="-1">Your result will appear here</h2>
+          <p id="summary" class="summary">Type or load an instruction, then choose Check instruction.</p>
+          <div id="choices" class="choices"></div>
+          <button id="confirm" class="action-primary" type="button" hidden>Review this interpretation</button>
+          <div id="steps" class="lab-steps" hidden></div>
+          <div id="history" class="path" hidden><strong>Your clarification answers</strong><ol id="history-list"></ol></div>
+          <details id="candidate-details" hidden>
+            <summary>Inspect generated SCL readings</summary>
+            <p class="caption">The Sanskrit-inspired keywords describe a formal workflow, not a natural Sanskrit translation. Multiple readings are proposals, not instructions the system has chosen to execute.</p>
+            <div id="candidates"></div>
+          </details>
+          <details id="evidence" hidden>
+            <summary>Inspect machine output</summary>
+            <p class="caption">Diagnostic JSON for this request. Neither the result nor its digest is an approval or an execution record.</p>
+            <pre tabindex="0" aria-label="Machine output"><code id="machine"></code></pre>
+          </details>
+        </div>
+        <noscript><p>Enable JavaScript to use the in-browser engine. The fixed guided simulator and documentation remain available as references.</p></noscript>
+      </section>
+    </div>
+    <section class="why" id="examples" aria-labelledby="examples-title">
+      <p class="kicker">Example library · real engine, fresh outputs</p>
+      <h2 id="examples-title">Start with an example</h2>
+      <p>Select a card to load its text. Nothing runs until you choose <strong>Check instruction</strong>. Keep the text or change one detail to see what changes.</p>
+      <div id="example-list" class="runs"></div>
+    </section>
+    <section class="why" aria-labelledby="lab-method-title">
+      <p class="kicker">How to interpret what you see</p>
+      <h2 id="lab-method-title">Meaning, review, and permission are separate</h2>
+      <div class="lessons">
+        <article><span aria-hidden="true">01</span><h3>Check the wording</h3><p>RC4’s bounded English frontend attempts to represent the whole instruction as one or more structured workflows. Unsupported wording is not silently dropped from a partial plan.</p></article>
+        <article><span aria-hidden="true">02</span><h3>Resolve meaningful choices</h3><p>Choose among the readings RC4 presents, or edit the paragraph if a needed fact is missing. Editing invalidates earlier answers. A deadline conflict does not cause the system to move an action.</p></article>
+        <article><span aria-hidden="true">03</span><h3>Review, don’t execute</h3><p>Even one remaining reading must be explicitly sent to review. Review compares it with fixed fictional facts. It cannot approve a plan, give permission or carry out an action.</p></article>
+      </div>
+      <p class="caption">Want a fixed, guided walkthrough first? <a href="../#guide">Open the two-scenario simulator guide</a>.</p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">Sanskrit Computational Language · Natural Philosophy Research Centre <a href="../../">Back to project home</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+"use strict";
+const assert = require("node:assert/strict");
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright-core");
+const origin = process.env.LAB_TEST_ORIGIN || "http://127.0.0.1:8766";
+const lab = origin + (process.env.LAB_TEST_PREFIX || "") + "/simulator/lab/";
+const checks = {
+  "one-read":"confirm_interpretation","deadline":"clarification_required",
+  "object":"clarification_required","order-success":"clarification_required",
+  "scheduled-offset":"confirm_interpretation","guard":"clarification_required",
+  "new-paragraph":"confirm_interpretation","send":"clarification_required",
+  "city-clock":"confirm_interpretation","undefined-object":"confirm_interpretation",
+  "no-clock":"clarify_source","unsupported":"unsupported",
+};
+(async () => {
+  const browser=await chromium.launch({executablePath:process.env.CHROMIUM||"/usr/bin/chromium", args:["--no-sandbox"]});
+  try {
+    for(const width of [390,1366]) {
+      const p=await browser.newPage({viewport:{width,height:900}});
+      const issues=[];
+      p.on("pageerror",e=>issues.push(e.message));
+      p.on("console",m=>{if(m.type()==="error"&&!m.text().includes("favicon")) issues.push(m.text())});
+      await p.route("**/*",r=>{
+        const q=r.request();
+        if(!q.url().startsWith(origin+"/")||q.method()!=="GET"){issues.push("Unexpected network request");return r.abort();}
+        return r.continue();
+      });
+      await p.goto(lab);
+      const machine=p.locator("#machine");
+      const result=async()=>JSON.parse(await machine.textContent());
+      const rendered=async()=>p.waitForFunction(()=>{
+        const raw=document.querySelector("#machine")?.textContent;
+        return raw?.length>0 && document.querySelector("#result").dataset.kind!=="busy";
+      },{}, {timeout:55000});
+      const checkText=async()=>{await p.locator("#analyze").click();await rendered();return result();};
+      const select=async(id)=>p.locator("#example-list [data-example="+JSON.stringify(id)+"]").click();
+      const pick=async(v)=>{await p.locator("#choices [data-value="+JSON.stringify(v)+"]").click();await rendered();return result();};
+      const review=async()=>{await p.locator("#confirm").click();await rendered();return result();};
+      for (const [id,status] of Object.entries(checks)) {
+        await select(id);
+        assert.equal((await checkText()).status,status,id);
+      }
+      await select("deadline");
+      await checkText();
+      assert.equal((await pick("option2")).status,"revise_time_conflict");
+      await p.locator("#back").click();
+      await rendered();
+      await pick("option1");
+      const chosen=await pick("option2");
+      assert.match(chosen.selectedNative,/\(apekṣā step1\)/);
+      const reviewed=await review();
+      assert.equal(reviewed.review.state,"ready");
+      assert.deepEqual(reviewed.review.steps.at(-1).needs,["step1"]);
+      assert.equal(reviewed.details.authority_inferred,false);
+      assert.deepEqual(reviewed.details.executable_candidates,[]);
+      await p.locator("#source").fill("Have Rama review noteB whenever it feels ready.");
+      assert.equal(await machine.textContent(),"");
+      assert.equal((await checkText()).status,"unsupported");
+      await p.locator("#source").fill("Have Sita read noteA at 2026-12-07T17:26:00Z.");
+      const fresh=await checkText();
+      assert.match(fresh.selectedNative,/17:26:00Z/);
+      const ready=await review();
+      assert.equal(ready.review.state,"ready");
+      assert.equal(ready.review.steps[0].object,"noteA");
+      await select("undefined-object");
+      await checkText();
+      assert.equal((await review()).review.state,"not_ready");
+      await p.locator("#reset").click();
+      assert.equal(await p.locator("#confirm").isVisible(),false);
+      assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+      assert.deepEqual(issues,[]);
+      await p.close();
+      console.log(`PASS ${width}px: 12 fresh examples, editable text, conflict/confirmation, unknown ID, reset, no external requests`);
+    }
+  } finally {await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
