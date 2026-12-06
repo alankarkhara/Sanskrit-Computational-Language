@@ -41,6 +41,11 @@ globalThis.SCL_LAB_EXAMPLES = [
     source: "Have Sita send noteB to Rama at 2026-12-07T17:30:00Z."
   },
   {
+    id: "date-only", group: "Deadlines and timing", title: "A date without a time",
+    description: "Keep the calendar date and choose a time and zone, or leave the action unscheduled.",
+    source: "Have Sita read noteA on 2026-12-07."
+  },
+  {
     id: "city-clock", group: "Deadlines and timing", title: "A named local time",
     description: "Compare the Vancouver clock in the source with the UTC time in the reviewed result.",
     source: "At 11:05 a.m. Vancouver time on Dec 7, 2026, please get Sita to share noteB with Rama."

@@ -82,7 +82,7 @@
 
   function ensureWorker() {
     if (worker) return worker;
-    const activeWorker = new Worker("worker.js?v=2");
+    const activeWorker = new Worker("worker.js?v=3");
     worker = activeWorker;
     activeWorker.addEventListener("message", ({ data }) => {
       if (worker !== activeWorker || !pending || !data || data.id !== pending.id) return;
@@ -212,6 +212,73 @@
     return true;
   }
 
+  function showDateClarification(value) {
+    const timing = value.dateClarification;
+    const span = timing.source_span;
+    const day = timing.date;
+    if (timing.kind === "invalid_date") {
+      status("withheld", "Invalid date", "Check the calendar date",
+        day + " is not a valid calendar date. Correct it and check again. No plan was generated.");
+      return;
+    }
+    status("clarify", "Clarification needed", "What time on " + day + "?",
+      "SCL kept the date. Enter an exact time and time zone, or tell us that any time that day is acceptable. No time was assumed.");
+    const choices = get("choices");
+    const box = node("div");
+    box.className = "date-clarification";
+    const clock = node("input");
+    clock.type = "time";
+    clock.required = true;
+    clock.step = "1";
+    const zone = node("input");
+    zone.type = "text";
+    zone.placeholder = "UTC, -08:00 or America/Vancouver";
+    zone.autocomplete = "off";
+    zone.autocapitalize = "off";
+    zone.spellcheck = false;
+    zone.maxLength = 64;
+    zone.required = true;
+    const clockLabel = node("label","Local time");
+    const zoneLabel = node("label","Time zone or UTC offset");
+    clockLabel.append(clock);
+    zoneLabel.append(zone);
+    const exact = node("button","Use this time and recheck");
+    const anytime = node("button","Any time that day");
+    exact.type = anytime.type = "button";
+    const notice = node("p");
+    notice.setAttribute("role", "status");
+    notice.className = "caption date-notice";
+    const source = input.value;
+    exact.addEventListener("click", () => {
+      if (pending || current !== value || input.value !== source || source.slice(span.start,span.end) !== span.text) return;
+      if (!clock.reportValidity() || !zone.reportValidity()) return;
+      const name = zone.value.trim();
+      const offset = /^[+-](?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(name) && name !== "-00:00";
+      const named = /^[A-Za-z][A-Za-z0-9_+-]*(?:\/[A-Za-z0-9_+-]+)+$/.test(name);
+      if (!offset && !named && name.toUpperCase() !== "UTC") {
+        notice.textContent = "Use UTC, a known time zone like America/Vancouver, or a specific offset like -08:00.";
+        return;
+      }
+      const suffix = offset ? name : named ? " in " + name : "Z";
+      const exactTime = clock.value.length === 5 ? clock.value + ":00" : clock.value;
+      const replacement = "at " + day + "T" + exactTime + suffix;
+      const revised = source.slice(0,span.start) + replacement + source.slice(span.end);
+      if (revised.length > maxLength) {
+        notice.textContent = "The revised instruction is too long. Shorten it before checking.";
+        return;
+      }
+      input.value = revised;
+      reset();
+      send();
+    });
+    anytime.addEventListener("click", () => {
+      if (pending || current !== value) return;
+      notice.textContent = "No exact time selected for " + day + ". This lab cannot review an action scheduled for an entire day. The original instruction is unchanged, and no plan was generated.";
+    });
+    box.append(clockLabel,zoneLabel,exact,anytime,notice);
+    choices.append(box);
+  }
+
   function render(value) {
     clearPanels();
     resultPanel.dataset.status = String(value.status || "unknown");
@@ -248,6 +315,8 @@
     } else if (value.status === "confirm_interpretation") {
       status("review", "Interpretation found", "Check the interpretation before review",
         remaining + "Inspect the generated SCL reading if you like, then choose Review this interpretation. This is not approval.");
+    } else if (value.status === "clarify_date" && value.dateClarification) {
+      showDateClarification(value);
     } else if ((value.status === "clarification_required" || value.status === "clarify") && showClarification(question)) {
       status("clarify", "Clarification needed", prompt || "Which reading did you intend?",
         remaining + "Your choice will narrow the workflow without approving it.");

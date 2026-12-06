@@ -10,7 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT=Path(__file__).resolve().parents[1]
 PIN="8850fe17c86736ea3f61d2dd7bb830a15ae87021"
 PREFIXES=("rc4/core080","rc4/grammar","rc4/language","rc4/morphology","rc4/scl.py","rc4/rc4_examples/snapshot.json","rc4/LICENSE")
-OUTPUT=ROOT/"docs/simulator/lab/engine-v2.zip"
+OUTPUT=ROOT/"docs/simulator/lab/engine-v3.zip"
 
 def git(*args):
     return check_output(["git",*args],cwd=ROOT)

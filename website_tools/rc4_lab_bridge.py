@@ -1,8 +1,11 @@
 """Review-only adapter. All public input is data, never Python or SCL source code."""
+from datetime import date
 import json
+import re
 from pathlib import Path
 
-from core080.english_prose_rc4 import translate
+from core080.english_prose_rc4 import _RX, _normalize, normalize_surface, sources, translate
+from core080.english_surface_rc4 import SurfaceIssue
 from core080.workflow_clarification_rc4 import (
     _questions, confirm, dialogue, group_paragraphs,
 )
@@ -43,6 +46,45 @@ def parser_trace(report, reply, answers):
         out["diagnostic"] = {k:report[k] for k in ("code","source_span","message") if k in report}
     return out
 
+_DATE_ONLY = re.compile(r"\b(?:at|on)[ \t]+(?P<day>[0-9]{4}-[0-9]{2}-[0-9]{2})(?=$|[ \t.?!;,])", re.I | re.ASCII)
+
+
+def date_clarification(source, report):
+    """Recognize an incomplete schedule, never synthesize a candidate time.
+
+    Check the failing clause against the tagged syntax with a shape-only
+    placeholder. This string is never passed to the translator or reviewer.
+    """
+    if report.get("code") not in ("unsupported_clause", "time", "share_trigger_time"):
+        return None
+    where = report.get("source_span")
+    if not where:
+        return None
+    end = next((end for start, end, covered in sources(source)
+                if (start, covered) == (where["start"], where["end"])), None)
+    if end is None:
+        return None
+    fragment = source[where["start"]:end]
+    terminator = source[end:where["end"]]
+    for match in _DATE_ONLY.finditer(fragment):
+        day = match["day"]
+        shape = fragment[:match.start()] + "at " + day + "T00:00:00Z" + fragment[match.end():]
+        try:
+            units, _, _ = normalize_surface(_normalize(shape, 0), terminator)
+        except SurfaceIssue:
+            continue
+        if not _RX.fullmatch("".join(unit[0] for unit in units)):
+            continue
+        start, end = where["start"] + match.start(), where["start"] + match.end()
+        span = {"start": start, "end": end, "text": source[start:end]}
+        try:
+            date.fromisoformat(day)
+        except ValueError:
+            return {"kind": "invalid_date", "date": day, "source_span": span}
+        return {"kind": "date_without_clock", "date": day, "source_span": span}
+    return None
+
+
 def analyze(payload_json):
     req = json.loads(payload_json)
     source, answers, fingerprint = req["source"], req.get("answers", []), req.get("confirmDigest")
@@ -58,6 +100,9 @@ def analyze(payload_json):
     output["trace"] = parser_trace(report, result, answers)
     if report.get("code"):
         output["details"]["source_diagnostic"] = report["code"]
+    if not answers and fingerprint is None and (timing := date_clarification(source, report)):
+        output["status"] = "clarify_date"
+        output["dateClarification"] = timing
     if not answers and output["status"] == "clarification_required":
         output["candidates"] = [{"label": k, "native": v["native"]} for k,v in report["candidates"].items()]
     if result["status"] == "confirm_interpretation":

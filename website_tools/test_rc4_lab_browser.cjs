@@ -9,7 +9,7 @@ const checks = {
   "scheduled-offset":"confirm_interpretation","guard":"clarification_required",
   "new-paragraph":"confirm_interpretation","send":"clarification_required",
   "city-clock":"confirm_interpretation","undefined-object":"confirm_interpretation",
-  "no-clock":"clarify_source","unsupported":"unsupported",
+  "date-only":"clarify_date","no-clock":"clarify_source","unsupported":"unsupported",
 };
 (async () => {
   const browser=await chromium.launch({executablePath:process.env.CHROMIUM||"/usr/bin/chromium", args:["--no-sandbox"]});
@@ -91,6 +91,45 @@ const checks = {
       const ready=await review();
       assert.equal(ready.review.state,"ready");
       assert.equal(ready.review.steps[0].object,"noteA");
+      const dateOnly = "Have Sita read noteA on 2026-12-07 before 2026-12-08T00:00:00Z.";
+      await p.locator("#source").fill(dateOnly);
+      const missingClock=await checkText();
+      assert.equal(missingClock.status,"clarify_date");
+      assert.equal(missingClock.dateClarification.date,"2026-12-07");
+      assert.equal(missingClock.selectedNative,undefined);
+      assert.deepEqual(missingClock.trace.remaining,[]);
+      assert.deepEqual(missingClock.details.executable_candidates,[]);
+      assert.equal(await p.locator("#confirm").isVisible(),false);
+      await showTrace();
+      assert.match(await p.locator("#trace-witnesses").innerText(),/on 2026-12-07/);
+      assert.equal(await p.locator("#trace-primary").isVisible(),false);
+      await showLab();
+      await p.getByRole("button",{name:"Any time that day"}).click();
+      assert.match(await p.locator(".date-notice").innerText(),/no plan was generated/);
+      assert.equal(await p.locator("#source").inputValue(),dateOnly);
+      await p.getByLabel("Local time",{exact:true}).fill("09:30");
+      await p.getByLabel("Time zone or UTC offset").fill("America/Vancouver");
+      await p.getByRole("button",{name:"Use this time and recheck"}).click();
+      await rendered();
+      assert.equal((await result()).status,"confirm_interpretation");
+      assert.equal(await p.locator("#source").inputValue(), "Have Sita read noteA at 2026-12-07T09:30:00 in America/Vancouver before 2026-12-08T00:00:00Z.");
+      const local=await review();
+      assert.equal(local.review.state,"ready");
+      assert.equal(new Date(local.review.steps[0].at*1000).toISOString(),"2026-12-07T16:30:00.000Z"); // Pinned tzdata 2026.6: Vancouver UTC-07.
+      await p.locator("#source").fill("Have Sita read noteA at 2026-02-30.");
+      const invalid=await checkText();
+      assert.equal(invalid.dateClarification.kind,"invalid_date");
+      assert.equal(await p.getByLabel("Local time",{exact:true}).count(),0);
+      await p.locator("#source").fill("Have Sita read noteA at 2026-12-07. Then have Rama read noteB on 2026-12-08.");
+      assert.equal((await checkText()).dateClarification.date,"2026-12-07");
+      await p.getByLabel("Local time",{exact:true}).fill("08:00");
+      await p.getByLabel("Time zone or UTC offset").fill("UTC");
+      await p.getByRole("button",{name:"Use this time and recheck"}).click();
+      await rendered();
+      assert.equal((await result()).dateClarification.date,"2026-12-08");
+      assert.match(await p.locator("#source").inputValue(),/08:00:00Z.*on 2026-12-08/);
+      await p.locator("#source").fill("Have Sita read noteA at 2026-12-07T17:30:00Z before 2026-12-08.");
+      assert.equal((await checkText()).dateClarification,undefined);
       await select("undefined-object");
       await checkText();
       assert.equal((await review()).review.state,"not_ready");
@@ -99,7 +138,7 @@ const checks = {
       assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
       assert.deepEqual(issues,[]);
       await p.close();
-      console.log(`PASS ${width}px: 12 fresh examples, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, reset, no external requests`);
+      console.log(`PASS ${width}px: 13 fresh examples, date-only clarification, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, reset, no external requests`);
     }
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -8,10 +8,10 @@
   <title>SCL RC4 Instruction Lab</title>
   <link rel="icon" type="image/jpeg" href="../../scl-logo.jpg">
   <link rel="stylesheet" href="../simulator.css">
-  <link rel="stylesheet" href="lab.css?v=trace2">
-  <script src="examples.js" defer></script>
-  <script src="trace.js?v=2" defer></script>
-  <script src="lab.js?v=2" defer></script>
+  <link rel="stylesheet" href="lab.css?v=date1">
+  <script src="examples.js?v=date1" defer></script>
+  <script src="trace.js?v=date1" defer></script>
+  <script src="lab.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#lab">Skip to instruction lab</a>
@@ -29,7 +29,7 @@
       <p class="eyebrow"><span class="gold-dot" aria-hidden="true"></span> SCL RC4 · instruction lab</p>
       <h1>Type it. See how RC4 reads it.</h1>
       <p class="lede">Edit an example or write your own workflow. RC4 checks the English you type, shows the readings it can represent, and asks when your answer would change the plan.</p>
-      <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 12 examples</a></div>
+      <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 13 examples</a></div>
       <div class="safety-tags" aria-label="Lab boundaries"><span>Engine runs in this browser</span><span>Controlled English</span><span>Review only</span></div>
     </div>
   </div>
@@ -46,7 +46,7 @@
         <label class="caption" for="source">Instruction or short paragraph</label>
         <textarea id="source" maxlength="4096" rows="8" spellcheck="false" aria-describedby="input-hint" placeholder="Have Sita read noteA at 2026-12-07T17:25:00Z."></textarea>
         <div class="source-meta"><span id="char-count">0 / 4,096 characters</span><span>Up to 8 clauses</span></div>
-        <p id="input-hint" class="caption">Try <code>read</code>, <code>share</code>, <code>transfer</code>, or <code>send</code>, with named actors, exact object IDs and explicit timestamps. Do not paste private information.</p>
+        <p id="input-hint" class="caption">Try <code>read</code>, <code>share</code>, <code>transfer</code>, or <code>send</code>, with named actors, exact object IDs and explicit timestamps. Give just a date to try the time clarification. Do not paste private information.</p>
         <div class="lab-buttons">
           <button id="analyze" class="action-primary" type="button" disabled>Check instruction</button>
           <button id="reset" class="action-secondary" type="button" disabled>Reset answers</button>
@@ -124,7 +124,7 @@
       <h2 id="lab-method-title">Meaning, review, and permission are separate</h2>
       <div class="lessons">
         <article><span aria-hidden="true">01</span><h3>Check the wording</h3><p>RC4’s bounded English frontend attempts to represent the whole instruction as one or more structured workflows. Unsupported wording is not silently dropped from a partial plan.</p></article>
-        <article><span aria-hidden="true">02</span><h3>Resolve meaningful choices</h3><p>Choose among the readings RC4 presents, or edit the paragraph if a needed fact is missing. Editing invalidates earlier answers. A deadline conflict does not cause the system to move an action.</p></article>
+        <article><span aria-hidden="true">02</span><h3>Resolve meaningful choices</h3><p>Choose among the readings RC4 presents, or supply a missing fact. For a date without a time, the lab asks for a clock time and zone. It does not pick an hour for an all-day request. Editing invalidates earlier answers. A deadline conflict does not cause the system to move an action.</p></article>
         <article><span aria-hidden="true">03</span><h3>Review, don’t execute</h3><p>Even one remaining reading must be explicitly sent to review. Review compares it with fixed fictional facts. It cannot approve a plan, give permission or carry out an action.</p></article>
       </div>
       <p class="caption">Want a fixed, guided walkthrough first? <a href="../#guide">Open the two-scenario simulator guide</a>.</p>

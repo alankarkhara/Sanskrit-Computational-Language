@@ -44,3 +44,10 @@ button:disabled{opacity:.55;cursor:default}
  .trace-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
  .trace-tabs{display:none}
 }
+
+.date-clarification { display: flex; flex-wrap: wrap; gap: .65rem; align-items: end; }
+.date-clarification label { display: grid; gap: .25rem; max-width: 100%; }
+.date-clarification input { padding: .45rem .5rem; font: inherit; max-width: 100%; border: 1px solid currentColor; border-radius: .35rem; }
+.date-clarification input[type="text"] { width: 16rem; }
+.date-notice { flex-basis: 100%; margin: 0; }
+.date-notice:empty { display: none; }

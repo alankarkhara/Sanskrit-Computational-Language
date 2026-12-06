@@ -92,6 +92,10 @@
       const list=n("ol");list.className="trace-witness-list";
       for (const item of (r.witnesses||[])) {const li=spanRow(item);if(li)list.append(li);}
       witnesses.append(list.children.length ? list : n("p","No source-span witnesses were emitted for this reading."));
+    } else if (payload.dateClarification?.source_span) {
+      const list=n("ol");list.className="trace-witness-list";
+      const li=spanRow({source_span:payload.dateClarification.source_span});if(li)list.append(li);
+      witnesses.append(n("p","The lab found this date in the clause RC4 could not schedule. No native SCL was emitted."),list);
     } else if (diagnostic?.source_span) {
       const list=n("ol");list.className="trace-witness-list";const li=spanRow(diagnostic);if(li)list.append(li);
       witnesses.append(n("p","RC4 stopped at this source fragment. It did not match it to a workflow."),list);
