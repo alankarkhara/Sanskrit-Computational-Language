@@ -56,7 +56,8 @@
     watchdog = null;
   }
 
-  function reset() {
+  function reset(preserveComparison = false) {
+    globalThis.SCLPilot?.reset(preserveComparison);
     forgetRequest();
     answers = [];
     labels = [];
@@ -114,6 +115,7 @@
     const request = { id, source, answers: answers.slice() };
     if (confirmDigest) request.confirmDigest = confirmDigest;
     current = null;
+    globalThis.SCLPilot?.pause();
     clearPanels();
     const busyTitle = confirmDigest ? "Reviewing the selected interpretation" : "Checking the instruction";
     status("busy", "Checking", busyTitle, "The first check may take longer while the browser loads the engine.");
@@ -268,7 +270,8 @@
         return;
       }
       input.value = revised;
-      reset();
+      reset(true);
+      globalThis.SCLPilot?.begin();
       send();
     });
     anytime.addEventListener("click", () => {
@@ -333,10 +336,12 @@
     globalThis.SCLTraceView?.render(value, {
       heading: heading.textContent, message: get("summary").textContent
     });
+    globalThis.SCLPilot?.render(value);
     setControls();
   }
 
   get("analyze").addEventListener("click", () => {
+    globalThis.SCLPilot?.begin();
     answers = [];
     labels = [];
     send();
@@ -354,7 +359,7 @@
   get("confirm").addEventListener("click", () => {
     if (current?.status === "confirm_interpretation" && current.dialogue_digest) send(current.dialogue_digest);
   });
-  input.addEventListener("input", reset);
+  input.addEventListener("input", () => reset(true));
 
   for (const example of examples) {
     const article = node("article");

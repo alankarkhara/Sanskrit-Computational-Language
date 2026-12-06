@@ -8,10 +8,11 @@
   <title>SCL RC4 Instruction Lab</title>
   <link rel="icon" type="image/jpeg" href="../../scl-logo.jpg">
   <link rel="stylesheet" href="../simulator.css">
-  <link rel="stylesheet" href="lab.css?v=date1">
+  <link rel="stylesheet" href="lab.css?v=pilot1">
   <script src="examples.js?v=date1" defer></script>
   <script src="trace.js?v=date1" defer></script>
-  <script src="lab.js?v=3" defer></script>
+  <script src="pilot.js?v=1" defer></script>
+  <script src="lab.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#lab">Skip to instruction lab</a>
@@ -29,6 +30,7 @@
       <p class="eyebrow"><span class="gold-dot" aria-hidden="true"></span> SCL RC4 · instruction lab</p>
       <h1>Type it. See how RC4 reads it.</h1>
       <p class="lede">Edit an example or write your own workflow. RC4 checks the English you type, shows the readings it can represent, and asks when your answer would change the plan.</p>
+      <p class="caption">Help test SCL: predict the result, change one phrase, and share an optional report if something surprises you.</p>
       <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 13 examples</a></div>
       <div class="safety-tags" aria-label="Lab boundaries"><span>Engine runs in this browser</span><span>Controlled English</span><span>Review only</span></div>
     </div>
@@ -47,6 +49,17 @@
         <textarea id="source" maxlength="4096" rows="8" spellcheck="false" aria-describedby="input-hint" placeholder="Have Sita read noteA at 2026-12-07T17:25:00Z."></textarea>
         <div class="source-meta"><span id="char-count">0 / 4,096 characters</span><span>Up to 8 clauses</span></div>
         <p id="input-hint" class="caption">Try <code>read</code>, <code>share</code>, <code>transfer</code>, or <code>send</code>, with named actors, exact object IDs and explicit timestamps. Give just a date to try the time clarification. Do not paste private information.</p>
+        <div class="pilot-prediction">
+          <label for="pilot-prediction">What should SCL do? <span class="caption">(optional)</span></label>
+          <select id="pilot-prediction">
+            <option value="">Skip prediction</option>
+            <option value="ask">Ask for clarification</option>
+            <option value="conflict">Flag a conflict</option>
+            <option value="review">Offer an interpretation for review</option>
+            <option value="withhold">Withhold the workflow</option>
+          </select>
+          <p class="caption" id="pilot-edit-status" role="status" hidden>Change one phrase, then check again to compare the outcomes.</p>
+        </div>
         <div class="lab-buttons">
           <button id="analyze" class="action-primary" type="button" disabled>Check instruction</button>
           <button id="reset" class="action-secondary" type="button" disabled>Reset answers</button>
@@ -79,6 +92,38 @@
             <pre tabindex="0" aria-label="Machine output"><code id="machine"></code></pre>
           </details>
         </div>
+        <section id="pilot-result" class="pilot-result" aria-labelledby="pilot-title" hidden>
+          <p class="kicker">Help improve SCL · optional pilot</p>
+          <h3 id="pilot-title">Did SCL read it the way you intended?</h3>
+          <p id="pilot-outcome" class="caption"></p>
+          <p id="pilot-comparison" class="caption" hidden></p>
+          <button id="pilot-compare" class="action-secondary" type="button">Edit and compare</button>
+          <label for="pilot-feedback">How did it do?</label>
+          <select id="pilot-feedback">
+            <option value="">Choose feedback</option>
+            <option value="correct">Yes, it matched</option>
+            <option value="wrong_reading">Wrong reading</option>
+            <option value="wrong_question">Wrong or missing question</option>
+            <option value="unsupported">Could not express my instruction</option>
+          </select>
+          <div id="pilot-report" hidden>
+            <label for="pilot-comment">What should it have done? <span class="caption">(optional)</span></label>
+            <textarea id="pilot-comment" maxlength="1000" rows="2" placeholder="For example: It should have asked which deadline applied."></textarea>
+            <details>
+              <summary>Add a fictional or anonymized example (optional)</summary>
+              <label for="pilot-excerpt">Paste only text you are comfortable making public</label>
+              <textarea id="pilot-excerpt" maxlength="1500" rows="2" placeholder="Leave private details out."></textarea>
+            </details>
+            <label for="pilot-preview">Preview your report</label>
+            <textarea id="pilot-preview" rows="6" readonly></textarea>
+            <p class="caption">Your instruction is not included automatically. Nothing is sent or stored by the lab. To share, copy this report and paste it into the public GitHub discussion. Review it for private information first.</p>
+            <div class="pilot-actions">
+              <button id="pilot-copy" type="button" class="action-secondary">Copy report</button>
+              <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/discussions/4" target="_blank" rel="noopener noreferrer">Open public GitHub discussion</a>
+            </div>
+            <p id="pilot-copy-status" class="caption" role="status"></p>
+          </div>
+        </section>
         <noscript><p>Enable JavaScript to use the in-browser engine. The fixed guided simulator and documentation remain available as references.</p></noscript>
       </section>
     </div>

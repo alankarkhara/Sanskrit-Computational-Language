@@ -51,3 +51,16 @@ button:disabled{opacity:.55;cursor:default}
 .date-clarification input[type="text"] { width: 16rem; }
 .date-notice { flex-basis: 100%; margin: 0; }
 .date-notice:empty { display: none; }
+
+.pilot-prediction { margin-block: .75rem; }
+.pilot-prediction label, .pilot-result label { display: block; margin-block: .65rem .3rem; font-weight: 600; }
+.pilot-prediction select, .pilot-result select, .pilot-result textarea {
+  box-sizing: border-box; width: 100%; max-width: 100%; padding: .55rem;
+  font: inherit; color: inherit; background: var(--paper, #fff);
+  border: 1px solid currentColor; border-radius: .4rem;
+}
+.pilot-result { margin-top: 1.2rem; padding-top: .8rem; border-top: 1px solid currentColor; }
+.pilot-result h3 { margin-block: .4rem; }
+.pilot-result textarea { resize: vertical; min-height: 3rem; }
+.pilot-result details { margin-block: .55rem; }
+.pilot-actions { display: flex; gap: .55rem 1rem; align-items: center; flex-wrap: wrap; }

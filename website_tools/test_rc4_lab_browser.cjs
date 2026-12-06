@@ -133,12 +133,54 @@ const checks = {
       await select("undefined-object");
       await checkText();
       assert.equal((await review()).review.state,"not_ready");
+      // Capture only opt-in report data. The typed object ID must not leak.
+      await p.locator("#source").fill("Have Sita read privateMarker at 2026-12-07.");
+      await p.getByLabel("What should SCL do?").selectOption("ask");
+      await checkText();
+      assert.match(await p.locator("#pilot-outcome").innerText(),/Your prediction matched/);
+      assert.equal(await p.locator("#pilot-report").isVisible(),false);
+      await p.getByLabel("How did it do?").selectOption("wrong_question");
+      await p.locator("#pilot-comment").fill("It should ask whether any time works.");
+      let feedbackText=await p.locator("#pilot-preview").inputValue();
+      assert.match(feedbackText,/feedback pilot 1/);
+      assert.match(feedbackText,/Wrong or missing question/);
+      assert.match(feedbackText,/It should ask whether any time works/);
+      assert.doesNotMatch(feedbackText,/privateMarker|2026-12-07|Have Sita/);
+      await p.getByText("Add a fictional or anonymized example (optional)",{exact:true}).click();
+      await p.locator("#pilot-excerpt").fill("Have Sita read noteA on a fictional date.");
+      feedbackText=await p.locator("#pilot-preview").inputValue();
+      assert.match(feedbackText,/fictional date/);
+      assert.doesNotMatch(feedbackText,/privateMarker/);
+      assert.equal(await p.getByRole("link",{name:"Open public GitHub discussion"}).getAttribute("href"),
+        "https://github.com/alankarkhara/Sanskrit-Computational-Language/discussions/4");
+      if(width===1366) {
+        await p.context().grantPermissions(["clipboard-read","clipboard-write"]);
+        await p.getByRole("button",{name:"Copy report",exact:true}).click();
+        await p.getByText("Report copied. Nothing posted.",{exact:true}).waitFor();
+        assert.equal(await p.evaluate(()=>navigator.clipboard.readText()),feedbackText);
+      }
+      await p.getByRole("button",{name:"Edit and compare",exact:true}).click();
+      assert.equal(await p.locator("#pilot-report").isVisible(),false);
+      assert.equal(await p.locator("#pilot-excerpt").inputValue(),"");
+      assert.equal(await p.locator("#pilot-edit-status").isVisible(),true);
+      await p.locator("#source").fill("Have Sita read privateMarker at 2026-12-07T17:30:00Z.");
+      await p.getByLabel("What should SCL do?").selectOption("review");
+      await checkText();
+      assert.match(await p.locator("#pilot-comparison").innerText(),
+        /Before edit: Ask for clarification.*After edit: Offer an interpretation for review/);
+      await p.getByLabel("How did it do?").selectOption("correct");
+      assert.doesNotMatch(await p.locator("#pilot-preview").inputValue(),/privateMarker|fictional date/);
+      assert.match(await p.locator("#pilot-preview").inputValue(),/Before the edit:/);
+      assert.equal(await p.evaluate(()=>localStorage.length+sessionStorage.length),0);
+      await select("date-only");
+      await checkText();
+      assert.equal(await p.locator("#pilot-comparison").isVisible(),false);
       await p.locator("#reset").click();
       assert.equal(await p.locator("#confirm").isVisible(),false);
       assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
       assert.deepEqual(issues,[]);
       await p.close();
-      console.log(`PASS ${width}px: 13 fresh examples, date-only clarification, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, reset, no external requests`);
+      console.log(`PASS ${width}px: 13 fresh examples, date-only clarification, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, opt-in prediction/comparison/report, no external requests`);
     }
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
