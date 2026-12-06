@@ -6,7 +6,7 @@ async function boot() {
   importScripts(new URL("pyodide.js", base).href);
   const py = await loadPyodide({indexURL: base.href});
   await py.loadPackage("cryptography");
-  const response = await fetch(new URL("engine-v1.zip", self.location.href), {credentials:"omit"});
+  const response = await fetch(new URL("engine-v2.zip", self.location.href), {credentials:"omit"});
   if (!response.ok) throw Error("Could not load the pinned RC4 engine.");
   py.unpackArchive(new Uint8Array(await response.arrayBuffer()), "zip", {extractDir:"/rc4web"});
   py.runPython("import sys\nsys.path.insert(0, '/rc4web')\nfrom scl_lab_bridge import analyze as _analyze");

@@ -41,10 +41,35 @@ const checks = {
       }
       await select("deadline");
       await checkText();
+      const trace = p.locator("#parser-trace");
+      const showTrace = async()=>{
+        if(width<928) await p.locator("#trace-tab").click();
+        assert.equal(await trace.isVisible(),true);
+      };
+      const showLab = async()=>{
+        if(width<928) await p.locator("#lab-tab").click();
+        assert.equal(await p.locator("#source").isVisible(),true);
+      };
+      await showTrace();
+      assert.equal(await p.locator("#trace-reading option").count(),4);
+      assert.match(await p.locator("#trace-witnesses").innerText(),/SCL-EN-EXPLICIT-ACTOR/);
+      assert.match(await p.locator("#trace-witnesses").innerText(),/refers back to “noteB”/);
+      assert.match(await p.locator("#trace-primary-code").innerText(),/pariccheda/);
+      if(width<928) assert.equal(await p.locator("#source").isVisible(),false);
+      await showLab();
+      assert.equal(await p.locator("#choices button").count(),2);
       assert.equal((await pick("option2")).status,"revise_time_conflict");
       await p.locator("#back").click();
       await rendered();
-      await pick("option1");
+      const narrowed=await pick("option1");
+      assert.equal(narrowed.trace.remaining.length,2);
+      await showTrace();
+      assert.equal(await p.locator("#trace-reading option").count(),2);
+      assert.ok(await p.locator("#trace-difference").isVisible());
+      const differences = [await p.locator("#trace-primary-code .trace-changed").allTextContents(),
+        await p.locator("#trace-compare-code .trace-changed").allTextContents()].flat();
+      assert.ok(differences.some(x=>x.includes("(apekṣā step1)")));
+      await showLab();
       const chosen=await pick("option2");
       assert.match(chosen.selectedNative,/\(apekṣā step1\)/);
       const reviewed=await review();
@@ -54,7 +79,12 @@ const checks = {
       assert.deepEqual(reviewed.details.executable_candidates,[]);
       await p.locator("#source").fill("Have Rama review noteB whenever it feels ready.");
       assert.equal(await machine.textContent(),"");
-      assert.equal((await checkText()).status,"unsupported");
+      const unsupported=await checkText();
+      assert.equal(unsupported.status,"unsupported");
+      await showTrace();
+      assert.match(await p.locator("#trace-witnesses").innerText(),/whenever it feels ready/);
+      assert.equal(await p.locator("#trace-primary").isVisible(),false);
+      await showLab();
       await p.locator("#source").fill("Have Sita read noteA at 2026-12-07T17:26:00Z.");
       const fresh=await checkText();
       assert.match(fresh.selectedNative,/17:26:00Z/);
@@ -69,7 +99,7 @@ const checks = {
       assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
       assert.deepEqual(issues,[]);
       await p.close();
-      console.log(`PASS ${width}px: 12 fresh examples, editable text, conflict/confirmation, unknown ID, reset, no external requests`);
+      console.log(`PASS ${width}px: 12 fresh examples, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, reset, no external requests`);
     }
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

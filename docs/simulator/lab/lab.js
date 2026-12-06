@@ -47,6 +47,7 @@
     get("evidence").open = false;
     get("machine").textContent = "";
     get("history-list").replaceChildren();
+    globalThis.SCLTraceView?.reset();
   }
 
   function forgetRequest() {
@@ -81,7 +82,7 @@
 
   function ensureWorker() {
     if (worker) return worker;
-    const activeWorker = new Worker("worker.js?v=1");
+    const activeWorker = new Worker("worker.js?v=2");
     worker = activeWorker;
     activeWorker.addEventListener("message", ({ data }) => {
       if (worker !== activeWorker || !pending || !data || data.id !== pending.id) return;
@@ -260,6 +261,9 @@
     showCandidates(value);
     get("evidence").hidden = false;
     get("machine").textContent = JSON.stringify(value, null, 2);
+    globalThis.SCLTraceView?.render(value, {
+      heading: heading.textContent, message: get("summary").textContent
+    });
     setControls();
   }
 

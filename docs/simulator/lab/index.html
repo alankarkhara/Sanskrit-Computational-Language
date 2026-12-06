@@ -8,9 +8,10 @@
   <title>SCL RC4 Instruction Lab</title>
   <link rel="icon" type="image/jpeg" href="../../scl-logo.jpg">
   <link rel="stylesheet" href="../simulator.css">
-  <link rel="stylesheet" href="lab.css">
+  <link rel="stylesheet" href="lab.css?v=trace2">
   <script src="examples.js" defer></script>
-  <script src="lab.js" defer></script>
+  <script src="trace.js?v=2" defer></script>
+  <script src="lab.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip" href="#lab">Skip to instruction lab</a>
@@ -33,7 +34,12 @@
     </div>
   </div>
   <div class="wrap stage" id="lab">
-    <div class="workspace">
+    <div class="trace-tabs" aria-label="Lab views" hidden>
+      <button type="button" id="lab-tab" aria-controls="lab-workbench" aria-pressed="true">Instruction &amp; result</button>
+      <button type="button" id="trace-tab" aria-controls="parser-trace" aria-pressed="false">How RC4 read this</button>
+    </div>
+    <div class="trace-layout" data-view="lab">
+    <div class="workspace" id="lab-workbench">
       <section class="panel lab-input" aria-labelledby="input-title">
         <p class="kicker">Input · bounded English</p>
         <h2 id="input-title">Write a workflow</h2>
@@ -75,6 +81,37 @@
         </div>
         <noscript><p>Enable JavaScript to use the in-browser engine. The fixed guided simulator and documentation remain available as references.</p></noscript>
       </section>
+    </div>
+    <aside class="panel trace-panel" id="parser-trace" aria-labelledby="trace-title" tabindex="-1">
+      <p class="kicker">Parser view · recorded engine evidence</p>
+      <h2 id="trace-title">How RC4 read this</h2>
+      <p id="trace-summary" class="caption" role="status" aria-live="polite">Check an instruction to see the words matched, generated SCL, and the resulting decision.</p>
+      <div id="trace-live" hidden>
+        <div id="trace-reader" hidden>
+          <label for="trace-reading">Inspect a reading</label>
+          <select id="trace-reading"></select>
+        </div>
+        <section aria-labelledby="trace-matches-title"><h3 id="trace-matches-title">1. Words RC4 matched</h3>
+          <div id="trace-witnesses"></div>
+          <p class="caption" id="trace-spans-note">Ranges are source offsets, with the end excluded. A sūtra shown here is a role-definition reference, not a claim that a classical Sanskrit rule parsed the English.</p>
+        </section>
+        <section aria-labelledby="trace-code-title"><h3 id="trace-code-title">2. Generated native SCL</h3>
+          <p id="trace-code-note" class="caption"></p>
+          <pre id="trace-primary" tabindex="0" aria-label="Selected native SCL reading"><code id="trace-primary-code"></code></pre>
+          <div id="trace-compare-wrap" hidden>
+            <label for="trace-compare">Compare with another remaining reading</label>
+            <select id="trace-compare"></select>
+          </div>
+          <div id="trace-difference" hidden>
+            <p id="trace-diff-caption" class="caption">Highlighted lines differ between the two engine outputs. Line comparison is a display aid, not a proof of meaning.</p>
+            <pre tabindex="0" aria-label="Comparison native SCL reading"><code id="trace-compare-code"></code></pre>
+          </div>
+        </section>
+        <section aria-labelledby="trace-decision-title"><h3 id="trace-decision-title">3. What RC4 decided</h3>
+          <div id="trace-decision"></div>
+        </section>
+      </div>
+    </aside>
     </div>
     <section class="why" id="examples" aria-labelledby="examples-title">
       <p class="kicker">Example library · real engine, fresh outputs</p>
