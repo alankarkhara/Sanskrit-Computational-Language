@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try the Sanskrit Computational Language RC4 guided replay. See how deadline scope and document identity change a workflow before anyone can approve or execute it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Try SCL RC4 | Guided workflow simulator</title>
+  <link rel="icon" type="image/jpeg" href="../scl-logo.jpg">
+  <link rel="stylesheet" href="simulator.css">
+  <script src="fixtures.js" defer></script>
+  <script src="simulator.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to simulator</a>
+<header class="wrap top">
+  <a class="site-brand" href="../"><img src="../scl-logo.jpg" alt="" width="44" height="44"><span>Sanskrit Computational Language</span></a>
+  <nav aria-label="Project links">
+    <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4">Release notes</a>
+    <a id="archive" href="https://doi.org/10.5281/zenodo.24884508">Zenodo archive</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="gold-dot" aria-hidden="true"></span> SCL RC4 · guided simulator</p>
+      <h1>One paragraph. More than one meaning.</h1>
+      <p class="lede">Try two short workflows. Resolve when a deadline applies, then decide whether success is required or which document is meant. See why a plan can be ready for review, or contradictory, before any action takes place.</p>
+      <div class="safety-tags" aria-label="Simulator boundaries">
+        <span>Two fixed examples</span><span>Recorded RC4 results</span><span>No live actions</span>
+      </div>
+    </div>
+  </div>
+  <div class="wrap stage">
+    <div class="trackbar" id="trackbar" hidden>
+      <label for="track">Choose an example</label>
+      <select id="track" aria-describedby="track-explainer"></select>
+      <p id="track-explainer" class="caption">The two tagged RC4 fixtures test different second questions. Switching examples starts a fresh replay.</p>
+    </div>
+    <div class="workspace">
+      <section class="panel request" aria-labelledby="scenario-title">
+        <p class="kicker">Input · fixed scenario</p>
+        <h2 id="scenario-title">The request</h2>
+        <blockquote id="scenario">The simulator loads the exact source paragraph from its RC4 fixture.</blockquote>
+        <div id="registry-panel" hidden>
+        <h3>Trusted registry</h3>
+        <dl class="registry">
+          <div><dt><code>noteA</code></dt><dd>Draft held by Sita</dd></div>
+          <div><dt><code>noteB</code></dt><dd>Draft held by Sita</dd></div>
+        </dl>
+        <p class="caption">Both drafts contain identical text. Their registry IDs are distinct, so the word “it” does not select one. Selecting an ID is not approval.</p>
+        </div>
+      </section>
+      <section class="panel review" aria-labelledby="result-title" id="simulator">
+        <div class="panel-top">
+          <p class="kicker">Output · RC4 decision</p>
+          <div class="controls"><button type="button" id="back" disabled>Back</button><button type="button" id="reset" disabled>Reset</button></div>
+        </div>
+        <div id="result" data-kind="clarify">
+          <p id="stage" class="status">Loading fixture</p>
+          <h2 id="result-title" tabindex="-1">Follow the next question</h2>
+          <p id="summary" class="summary">The fixed, packaged RC4 outputs will be loaded locally. No request is sent to a model.</p>
+          <div id="choices" class="choices"></div>
+          <ul id="facts" class="facts" hidden></ul>
+          <details id="evidence" hidden>
+            <summary>Inspect the RC4 output</summary>
+            <p class="caption">Recorded machine-readable output for this branch. It is not a receipt for an action.</p>
+            <pre tabindex="0" aria-label="Recorded RC4 output"><code id="native"></code></pre>
+          </details>
+          <div id="path" class="path" hidden><strong>Your choices</strong><ol id="path-list"></ol></div>
+        </div>
+        <noscript><p>This guide requires JavaScript for interactive choices. The explanation below and the release notes remain available.</p></noscript>
+      </section>
+    </div>
+    <section class="why" aria-labelledby="why-title">
+      <p class="kicker">What this example demonstrates</p>
+      <h2 id="why-title">Why the distinction matters</h2>
+      <div class="lessons">
+        <article><span aria-hidden="true">01</span><h3>Scope changes the answer</h3><p>Sharing at 17:30 is before 18:00 UTC. Reading 45 minutes later is at 18:15. If the deadline governs both steps, those instructions cannot all hold. A review tool should report the conflict rather than quietly change the schedule.</p></article>
+        <article><span aria-hidden="true">02</span><h3>Identical words, different objects</h3><p>In the identity example, “it” could refer to either registered note. Identical contents do not make the two notes the same object. Asking which ID is intended preserves which object any later permission or audit record refers to.</p></article>
+        <article><span aria-hidden="true">03</span><h3>“After” does not prove success</h3><p>The scheduled order sets the read time. The additional condition that sharing must succeed is a separate guard. This example records the guard; it never asserts that sharing did succeed.</p></article>
+        <article><span aria-hidden="true">04</span><h3>Review is not approval</h3><p>A coherent plan is something people can inspect. An authorized action would require separate permission and approval checks; an actual result would require execution evidence. This demo stops at review or conflict.</p></article>
+      </div>
+      <div class="method">
+        <h3>How the simulator works</h3>
+        <p>This is a guided replay of two fixed paragraphs and their trusted registries, not a live deployment of the parser. The tagged RC4 engine generated the packaged examples. In your browser, each answer selects the next recorded state; no free-text parser, model, login, permission grant, or execution service is called.</p>
+        <p class="caption">Version <code id="version">v1.0.0-rc.4</code> · Commit <code id="commit">8850fe17c86736ea3f61d2dd7bb830a15ae87021</code></p>
+        <div class="resource-links">
+          <a id="source" href="https://github.com/alankarkhara/Sanskrit-Computational-Language/tree/v1.0.0-rc.4/rc4">Tagged RC4 demo source</a>
+          <a href="../#reproduce-rc4">Reproduce the release</a>
+          <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC4-guide-for-paragraph-workflow-review">Read the workflow guide</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">Sanskrit Computational Language · Natural Philosophy Research Centre <a href="../">Back to project home</a></div></footer>
+</body>
+</html>

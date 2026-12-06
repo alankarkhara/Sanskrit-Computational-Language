@@ -33,6 +33,10 @@ Choose a directory that does not already exist for verification output. For the 
 
 The final RC4 ZIP passed 1,366 regression tests on each of Python 3.12 and 3.13, the 17-case controlled language contract, and nine stepwise clarification demonstrations. A separately frozen, developer-authored check passed 12 workflow cases and two safe-rejection controls. The catalog distinguishes sūtra references from implementations and SCL-specific rules. These results do not establish unrestricted prose understanding, complete Sanskrit grammar, or eligibility for production authorization, external actions or live scheduling.
 
+## Try the RC4 simulator
+
+[Open the guided simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/). It replays the pinned RC4 engine’s answers for two controlled examples so visitors can see the difference between deadline scope, a real success requirement, and document identity. It does not run the full parser in the browser, grant authority, or execute anything. Reproduce the fixture with `python -B website_tools/generate_rc4_simulator.py --check`.
+
 ## Releases and citation
 
 - [RC4 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4) · [RC4 DOI](https://doi.org/10.5281/zenodo.24884508) · [RC4 wiki guide](https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC4-guide-for-paragraph-workflow-review)
