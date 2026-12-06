@@ -1,5 +1,5 @@
 """Review-only adapter. All public input is data, never Python or SCL source code."""
-from datetime import date
+from datetime import date, time
 from hashlib import sha256
 import json
 import re
@@ -50,6 +50,19 @@ def parser_trace(report, reply, answers):
 _DATE_ONLY = re.compile(r"\b(?:at|on)[ \t]+(?P<day>[0-9]{4}-[0-9]{2}-[0-9]{2})(?=$|[ \t.?!;,])", re.I | re.ASCII)
 
 
+# Lab-only recovery: keep the matching source span until the user supplies or
+# accepts an explicit replacement. The tagged workflow engine is unmodified.
+_SLOT = re.compile(r"\b(?:at[ \t]+(?P<clock>[0-9]{2}:[0-9]{2}(?::[0-9]{2})?)"
+                   r"|(?P<now>(?:right[ \t]+)?now)|(?P<relative>today|tomorrow))"
+                   r"(?=$|[ \t.;?])", re.I | re.ASCII)
+_MONTHS = {name.lower()[:3]: i for i, name in enumerate(
+    "January February March April May June July August September October November December".split(), 1)}
+_NAMED_DATE = re.compile(
+    r"\bon[ \t]+(?P<month>January|February|March|April|May|June|July|August|September|October|November|December"
+    r"|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[ \t]+(?P<day>[0-9]{1,2}),[ \t]+(?P<year>[0-9]{4})"
+    r"(?=$|[ \t.;?])", re.I | re.ASCII)
+
+
 def _match_timed(shape, terminator):
     """Check the tagged English grammar's shape without translating a time."""
     try:
@@ -84,10 +97,34 @@ def timing_clarification(source, report):
         except ValueError:
             return {"kind": "invalid_date", "date": day, "source_span": span}
         return {"kind": "date_without_clock", "date": day, "source_span": span}
+    # Test the shape, not a pretend time, and only recover a span that fits
+    # the scheduling slot. Extra words (e.g. "now or tomorrow") still fail.
+    marker = "at 2000-01-01T00:00:00Z"
+    for pattern in (_SLOT, _NAMED_DATE):
+        for token in pattern.finditer(fragment):
+            if not (m := _match_timed(fragment[:token.start()] + marker + fragment[token.end():], terminator)) or m["when"] != marker:
+                continue
+            start, stop = where["start"] + token.start(), where["start"] + token.end()
+            span = {"start": start, "end": stop, "text": source[start:stop]}
+            if pattern is _NAMED_DATE:
+                try:
+                    day = date(int(token["year"]), _MONTHS[token["month"].lower()[:3]], int(token["day"]))
+                except ValueError:
+                    return {"kind": "invalid_date", "date": token[0].strip()[3:], "source_span": span}
+                return {"kind": "date_without_clock", "date": day.isoformat(), "source_span": span}
+            if token["clock"]:
+                try:
+                    time.fromisoformat(token["clock"])
+                except ValueError:
+                    return {"kind": "invalid_clock", "clock": token["clock"], "source_span": span}
+                return {"kind": "clock_without_date", "clock": token["clock"], "source_span": span}
+            if token["relative"]:
+                return {"kind": "relative_without_clock", "relative": token["relative"].lower(), "source_span": span}
+            snapshot = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
+            return {"kind": "explicit_now", "snapshot_reference": snapshot["reference"], "source_span": span}
     # Fill only the grammar's time slot for recognition. The shape marker is
     # never sent to translate, dialogue, review, or returned as a schedule.
     trimmed = fragment.rstrip()
-    marker = "at 2000-01-01T00:00:00Z"
     tails = re.finditer(r"[ \t]+(?=before |after (?:step |the share\b))", trimmed, re.I)
     for pos in [m.start() for m in tails] + [len(trimmed)]:
         shape = trimmed[:pos] + " " + marker + trimmed[pos:]
@@ -115,10 +152,50 @@ def timing_clarification(source, report):
 
 
 _READ_STATUS = re.compile(
-    r"[ \t]*(?:has|did)[ \t]+(?P<actor>[A-Za-z_][A-Za-z0-9_]{0,63})"
-    r"[ \t]+(?P<verb>read)[ \t]+(?P<object>[A-Za-z_][A-Za-z0-9_]{0,63})"
-    r"[ \t]*[?.]?[ \t]*", re.I | re.ASCII,
+    r"[ \t\r\n\u00a0]*(?:has|did)[ \t\u00a0]+(?P<actor>[A-Za-z_][A-Za-z0-9_]{0,63})"
+    r"[ \t\u00a0]+(?:(?:already|not)[ \t\u00a0]+)?(?P<verb>read)[ \t\u00a0]+(?P<object>[A-Za-z_][A-Za-z0-9_]{0,63})"
+    r"(?:[ \t\u00a0]+(?:already|yet))?[ \t\u00a0]*[?.\uff1f]?[ \t\r\n\u00a0]*", re.I | re.ASCII,
 )
+_DRAFT_WRAPPER = re.compile(
+    r"(?:(?:could|would)[ \t]+you[ \t]+(?:please[ \t]+)?have[ \t]+"
+    r"(?P<polite>[A-Za-z_][A-Za-z0-9_]{0,63})[ \t]+(?P<request>(?:read|share|transfer|send)[ \t]+[^?!.;\r\n]+)\?"
+    r"|(?P<direct>[A-Za-z_][A-Za-z0-9_]{0,63}),[ \t]+(?P<directive>(?:read|share|transfer|send)[ \t]+[^?!.;\r\n]+)\.?"
+    r"|(?P<exclaim>(?:please[ \t]+)?have[ \t]+[A-Za-z_][A-Za-z0-9_]{0,63}[ \t]+"
+    r"(?:read|share|transfer|send)[ \t]+[^?!.;\r\n]+)!)", re.I | re.ASCII)
+
+
+def wording_suggestion(source, report):
+    """Offer a rewrite, not an automatically authorized interpretation."""
+    if report.get("code") not in ("unsupported_clause", "unsupported_character"):
+        return None
+    line = source.strip()
+    if m := _DRAFT_WRAPPER.fullmatch(line):
+        if m["exclaim"]:
+            revised = m["exclaim"] + "."
+        else:
+            revised = "Have " + (m["polite"] or m["direct"]) + " " + (m["request"] or m["directive"]) + "."
+        # Only offer a replacement the tagged engine can parse, or for which
+        # the lab can ask a targeted time question. Never drop extra clauses.
+        check = translate(revised, operations=OPERATIONS)
+        if check["candidates"] or timing_clarification(revised, check):
+            return revised
+    # ISO minute precision is an explicit, reversible rewrite to HH:MM:00.
+    # No missing zone is ever filled in.
+    m = re.search(r"\bat[ \t]+([0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2})(Z|[+-][0-9]{2}:[0-9]{2})(?=$|[ \t.;?])", line)
+    if m and len(list(sources(line))) == 1:
+        revised = line[:m.end(1)] + ":00" + line[m.end(1):]
+        if translate(revised, operations=OPERATIONS)["candidates"]:
+            return revised
+    return None
+
+
+_OTHER_QUESTION = re.compile(
+    r"(can|will)[ \t]+[A-Za-z_][A-Za-z0-9_]{0,63}[ \t]+"
+    r"read[ \t]+[A-Za-z_][A-Za-z0-9_]{0,63}[ \t]*[?\uff1f]?", re.I | re.ASCII)
+_QUESTION_BOUNDARY = {
+    "can": "This asks about ability or permission. The lab cannot tell which from the wording, and it does not infer permission from a name or a request.",
+    "will": "This asks about a future action. The fictional snapshot does not predict whether a read will happen.",
+}
 
 
 def read_status(source):
@@ -172,6 +249,12 @@ def analyze(payload_json):
     if not answers and fingerprint is None and (timing := timing_clarification(source, report)):
         output["status"] = "clarify_schedule" if timing["kind"] == "no_schedule" else "clarify_date"
         output["dateClarification"] = timing
+    if not answers and fingerprint is None and output["status"] in ("unsupported", "clarify_source"):
+        if question := _OTHER_QUESTION.fullmatch(source.strip()):
+            output["questionBoundary"] = _QUESTION_BOUNDARY[question[1].lower()]
+        if revised := wording_suggestion(source, report):
+            output["status"] = "clarify_wording"
+            output["wordingSuggestion"] = revised
     if not answers and output["status"] == "clarification_required":
         output["candidates"] = [{"label": k, "native": v["native"]} for k,v in report["candidates"].items()]
     if result["status"] == "confirm_interpretation":

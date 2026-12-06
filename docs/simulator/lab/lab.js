@@ -83,7 +83,7 @@
 
   function ensureWorker() {
     if (worker) return worker;
-    const activeWorker = new Worker("worker.js?v=5");
+    const activeWorker = new Worker("worker.js?v=6");
     worker = activeWorker;
     activeWorker.addEventListener("message", ({ data }) => {
       if (worker !== activeWorker || !pending || !data || data.id !== pending.id) return;
@@ -218,18 +218,49 @@
     const timing = value.dateClarification;
     const span = timing.source_span;
     const noSchedule = timing.kind === "no_schedule";
+    const clockOnly = timing.kind === "clock_without_date";
+    const relative = timing.kind === "relative_without_clock";
+    const explicitNow = timing.kind === "explicit_now";
+    const needsDate = noSchedule || clockOnly || relative;
     const day = timing.date;
+    if (timing.kind === "invalid_clock") {
+      status("withheld", "Invalid clock time", "Check the clock time",
+        timing.clock + " is not a valid time. Correct it and check again. No plan was generated.");
+      return;
+    }
     if (timing.kind === "invalid_date") {
       status("withheld", "Invalid date", "Check the calendar date",
         day + " is not a valid calendar date. Correct it and check again. No plan was generated.");
       return;
     }
+    if (explicitNow) {
+      const source = input.value;
+      const utc = new Date(timing.snapshot_reference).toISOString().replace(".000Z","Z");
+      status("clarify","Clarification needed","Use the simulator’s fixed clock?",
+        "You said “" + span.text + ".” The lab can use its fictional time (" + utc + "), not your device clock. Nothing was scheduled.");
+      const button = node("button","Use fictional now and recheck");
+      button.type = "button";
+      button.addEventListener("click", () => {
+        if (pending || current !== value || source !== input.value) return;
+        const revised = source.slice(0,span.start) + "at " + timing.snapshot_reference + source.slice(span.end);
+        if (revised.length > maxLength) return;
+        input.value = revised;
+        reset(true);
+        globalThis.SCLPilot?.begin();
+        send();
+      });
+      get("choices").append(button);
+      return;
+    }
     const frame = timing.frame;
-    status("clarify", "Clarification needed", noSchedule ? "When should this happen?" : "What time on " + day + "?",
+    status("clarify", "Clarification needed", noSchedule ? "When should this happen?" : clockOnly ? "What date and time zone for " + timing.clock + "?" :
+        relative ? "What exact date, time and zone?" : "What time on " + day + "?",
       noSchedule
         ? "Recognized: " + frame.actor + " · " + frame.verb.toLowerCase() + " · " + frame.object +
           (frame.recipient ? " · recipient: " + frame.recipient : "") +
           ". Choose the lab’s fictional now, enter a date and time, or leave it unscheduled. Nothing was assumed."
+        : clockOnly ? "The lab kept the clock time. Enter the date and zone it belongs to. No date or zone was assumed."
+        : relative ? "Enter the calendar date you mean by “" + timing.relative + ",” plus a time and zone. The lab does not use your device date."
         : "SCL kept the date. Enter an exact time and time zone, or tell us that any time that day is acceptable. No time was assumed.");
     const choices = get("choices");
     const box = node("div");
@@ -243,6 +274,7 @@
     clock.type = "time";
     clock.required = true;
     clock.step = "1";
+    if (clockOnly) clock.value = timing.clock;
     const zone = node("input");
     zone.type = "text";
     zone.placeholder = "UTC, -08:00 or America/Vancouver";
@@ -256,7 +288,7 @@
     clockLabel.append(clock);
     zoneLabel.append(zone);
     const exact = node("button","Use this time and recheck");
-    const anytime = node("button",noSchedule ? "Leave unscheduled" : "Any time that day");
+    const anytime = node("button",needsDate ? "Leave unscheduled" : "Any time that day");
     const now = node("button","Use fictional now and recheck");
     exact.type = anytime.type = now.type = "button";
     const notice = node("p");
@@ -281,7 +313,7 @@
     }
     exact.addEventListener("click", () => {
       if (!stillCurrent()) return;
-      if ((noSchedule && !dateInput.reportValidity()) || !clock.reportValidity() || !zone.reportValidity()) return;
+      if ((needsDate && !dateInput.reportValidity()) || !clock.reportValidity() || !zone.reportValidity()) return;
       const name = zone.value.trim();
       const offset = /^[+-](?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(name) && name !== "-00:00";
       const named = /^[A-Za-z][A-Za-z0-9_+-]*(?:\/[A-Za-z0-9_+-]+)+$/.test(name);
@@ -291,7 +323,7 @@
       }
       const suffix = offset ? name : named ? " in " + name : "Z";
       const exactTime = clock.value.length === 5 ? clock.value + ":00" : clock.value;
-      const selectedDate = noSchedule ? dateInput.value : day;
+      const selectedDate = needsDate ? dateInput.value : day;
       if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(selectedDate)) {
         notice.textContent = "Enter a date with a four-digit year.";
         return;
@@ -300,7 +332,7 @@
     });
     anytime.addEventListener("click", () => {
       if (!stillCurrent()) return;
-      notice.textContent = noSchedule
+      notice.textContent = needsDate
         ? "This action is left unscheduled. The original instruction is unchanged, and no timed plan was generated."
         : "No exact time selected for " + day + ". This lab cannot review an action scheduled for an entire day. The original instruction is unchanged, and no plan was generated.";
     });
@@ -318,6 +350,7 @@
       box.append(dateLabel);
       box.append(clockLabel,zoneLabel,exact,anytime,now,hint,notice);
     } else {
+      if (needsDate) box.append(dateLabel);
       box.append(clockLabel,zoneLabel,exact,anytime,notice);
     }
     choices.append(box);
@@ -331,8 +364,10 @@
     let message;
     if (missing) {
       const fields = unknown.map(k => k === "actor" ? "actor “" + actor + "”" : "document “" + object + "”");
-      message = "The fictional snapshot does not recognize " + fields.join(" or ") +
-        ". Check the registered IDs. No read was requested or scheduled.";
+      message = unknown.includes("object") && /^(it|them|this|that)$/i.test(object)
+        ? "Which document do you mean by “" + object + "”? Give its exact registered ID. No read was requested or scheduled."
+        : "The fictional snapshot does not recognize " + fields.join(" or ") +
+          ". Check the registered IDs. No read was requested or scheduled.";
     } else {
       message = (needsSpelling ? "If you mean the registered IDs " + registered.actor + " and " + registered.object + ": " : "") +
         "The fictional snapshot has no verified record that " + registered.actor + " read " + registered.object +
@@ -359,6 +394,24 @@
     }
   }
 
+  function showWordingSuggestion(value) {
+    const source = input.value;
+    status("clarify","Clarification needed","Check this wording?",
+      "The lab can offer the wording below. It will not use the rewrite unless you choose to check it.");
+    const proposed = node("pre",value.wordingSuggestion);
+    proposed.tabIndex = 0;
+    const button = node("button","Use suggested wording and recheck");
+    button.type = "button";
+    button.addEventListener("click", () => {
+      if (pending || current !== value || input.value !== source || value.wordingSuggestion.length > maxLength) return;
+      input.value = value.wordingSuggestion;
+      reset(true);
+      globalThis.SCLPilot?.begin();
+      send();
+    });
+    get("choices").append(proposed,button);
+  }
+
   function render(value) {
     clearPanels();
     resultPanel.dataset.status = String(value.status || "unknown");
@@ -376,6 +429,11 @@
           (typeof value.review.reason === "string" ? "Review reason: " + value.review.reason + ". " : "") +
           "The interpretation did not produce a ready plan against the fictional snapshot. See the machine output for details. Nothing was approved or executed.");
       reviewSteps(value.review);
+    } else if (typeof value.questionBoundary === "string") {
+      status("withheld","Question, not a command","The lab cannot answer that question",
+        value.questionBoundary + " No read was requested or scheduled.");
+    } else if (value.status === "clarify_wording" && typeof value.wordingSuggestion === "string") {
+      showWordingSuggestion(value);
     } else if (value.status === "status_query" && value.readStatus) {
       showReadStatus(value);
     } else if (value.status === "revise_time_conflict" || value.status === "conflict") {

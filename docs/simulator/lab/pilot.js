@@ -29,7 +29,7 @@
     unsupported: "Could not express my instruction"
   };
   const statuses = new Map([
-    ["status_query","answer"], ["clarify_date", "ask"], ["clarify_schedule", "ask"], ["clarification_required", "ask"], ["clarify", "ask"],
+    ["status_query","answer"], ["clarify_wording","ask"], ["clarify_date", "ask"], ["clarify_schedule", "ask"], ["clarification_required", "ask"], ["clarify", "ask"],
     ["clarify_source", "ask"], ["revise_time_conflict", "conflict"], ["conflict", "conflict"],
     ["confirm_interpretation", "review"], ["unsupported", "withhold"]
   ]);
@@ -79,7 +79,7 @@
 
   function describe(value) {
     const status = statuses.has(value.status) ? value.status : "other";
-    const category = value.dateClarification?.kind === "invalid_date" ? "withhold" :
+    const category = ["invalid_date","invalid_clock"].includes(value.dateClarification?.kind) ? "withhold" :
       value.review?.state === "not_ready" ? "withhold" : statuses.get(status) || "withhold";
     const diagnostic = value.details?.source_diagnostic;
     return {
@@ -134,7 +134,7 @@
     }
     const lines = [
       "SCL simulator feedback",
-      "Version: RC4 Instruction Lab, feedback pilot 3",
+      "Version: RC4 Instruction Lab, feedback pilot 4",
       "Example: " + (current.caseId || "Custom or edited instruction"),
       "First result: " + summary(first),
       "Current result: " + summary(current)

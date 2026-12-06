@@ -64,3 +64,5 @@ button:disabled{opacity:.55;cursor:default}
 .pilot-result textarea { resize: vertical; min-height: 3rem; }
 .pilot-result details { margin-block: .55rem; }
 .pilot-actions { display: flex; gap: .55rem 1rem; align-items: center; flex-wrap: wrap; }
+
+#choices pre { max-width: 100%; overflow-wrap: anywhere; white-space: pre-wrap; }

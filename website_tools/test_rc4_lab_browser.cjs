@@ -1,5 +1,6 @@
 "use strict";
 const assert = require("node:assert/strict");
+const wordingCases = require("./rc4_lab_wording_cases.json");
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright-core");
 const origin = process.env.LAB_TEST_ORIGIN || "http://127.0.0.1:8766";
 const lab = origin + (process.env.LAB_TEST_PREFIX || "") + "/simulator/lab/";
@@ -198,6 +199,34 @@ const checks = {
       await p.locator("#source").fill("Has Sita read noteB? Then have Sita read noteA at 2026-12-07T17:30:00Z.");
       assert.notEqual((await checkText()).status,"status_query");
       assert.equal((await result()).selectedNative,undefined);
+      // Blind one-word variants plus deliberately unsupported controls.
+      for (const [label, source, status, timingKind] of wordingCases) {
+        await p.locator("#source").fill(source);
+        const outcome=await checkText();
+        assert.equal(outcome.status,status,label);
+        if(timingKind) assert.equal(outcome.dateClarification.kind,timingKind,label);
+        if(status!=="confirm_interpretation") assert.equal(outcome.selectedNative,undefined,label);
+        assert.deepEqual(outcome.details.executable_candidates,[],label);
+        if(status==="status_query") assert.equal(outcome.readStatus.evidence,"no_verified_read_receipt",label);
+      }
+      await p.locator("#source").fill("Could you have Sita read noteB?");
+      assert.match((await checkText()).wordingSuggestion,/^Have Sita read noteB\.$/);
+      await p.getByRole("button",{name:"Use suggested wording and recheck"}).click();
+      await rendered(); assert.equal((await result()).status,"clarify_schedule");
+      await p.locator("#source").fill("Have Sita read noteB at 17:30.");
+      await checkText();
+      assert.equal(await p.getByLabel("Local time",{exact:true}).inputValue(),"17:30");
+      await p.getByLabel("Calendar date",{exact:true}).fill("2026-12-07");
+      await p.getByLabel("Time zone or UTC offset").fill("UTC");
+      await p.getByRole("button",{name:"Use this time and recheck",exact:true}).click();
+      await rendered(); assert.match((await result()).selectedNative,/17:30:00Z/);
+      await p.locator("#source").fill("Have Sita read noteB right now.");
+      await checkText();
+      await p.getByRole("button",{name:"Use fictional now and recheck",exact:true}).click();
+      await rendered(); assert.match((await result()).selectedNative,/08:00:00-08:00/);
+      await p.locator("#source").fill("Can Sita read noteB?");
+      await checkText();
+      assert.match(await p.locator("#summary").innerText(),/ability or permission/);
       // Capture only opt-in report data. The typed object ID must not leak.
       await p.locator("#source").fill("Have Sita read privateMarker at 2026-12-07.");
       await p.getByLabel("What should SCL do?").selectOption("ask");
@@ -207,7 +236,7 @@ const checks = {
       await p.getByLabel("How did it do?").selectOption("wrong_question");
       await p.locator("#pilot-comment").fill("It should ask whether any time works.");
       let feedbackText=await p.locator("#pilot-preview").inputValue();
-      assert.match(feedbackText,/feedback pilot 3/);
+      assert.match(feedbackText,/feedback pilot 4/);
       assert.match(feedbackText,/Wrong or missing question/);
       assert.match(feedbackText,/It should ask whether any time works/);
       assert.doesNotMatch(feedbackText,/privateMarker|2026-12-07|Have Sita/);
@@ -245,7 +274,7 @@ const checks = {
       assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
       assert.deepEqual(issues,[]);
       await p.close();
-      console.log(`PASS ${width}px: 15 fresh examples, date-only clarification, read-status distinction, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, opt-in prediction/comparison/report, no external requests`);
+      console.log(`PASS ${width}px: 15 fresh examples and ${wordingCases.length} wording variants, date-only clarification, read-status distinction, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, opt-in prediction/comparison/report, no external requests`);
     }
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
