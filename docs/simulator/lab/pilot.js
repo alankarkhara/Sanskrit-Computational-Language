@@ -28,7 +28,7 @@
     unsupported: "Could not express my instruction"
   };
   const statuses = new Map([
-    ["clarify_date", "ask"], ["clarification_required", "ask"], ["clarify", "ask"],
+    ["clarify_date", "ask"], ["clarify_schedule", "ask"], ["clarification_required", "ask"], ["clarify", "ask"],
     ["clarify_source", "ask"], ["revise_time_conflict", "conflict"], ["conflict", "conflict"],
     ["confirm_interpretation", "review"], ["unsupported", "withhold"]
   ]);
@@ -83,7 +83,7 @@
     const diagnostic = value.details?.source_diagnostic;
     return {
       status, category,
-      question: status === "clarify_date" && category === "ask" ? "time" :
+      question: (status === "clarify_date" || status === "clarify_schedule") && category === "ask" ? "time" :
         questionKinds.has(value.question?.kind) ? value.question.kind : null,
       readings: Number.isSafeInteger(value.remaining_meanings) && value.remaining_meanings >= 0
         ? value.remaining_meanings : null,
@@ -133,7 +133,7 @@
     }
     const lines = [
       "SCL simulator feedback",
-      "Version: RC4 Instruction Lab, feedback pilot 1",
+      "Version: RC4 Instruction Lab, feedback pilot 2",
       "Example: " + (current.caseId || "Custom or edited instruction"),
       "First result: " + summary(first),
       "Current result: " + summary(current)

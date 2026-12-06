@@ -4,7 +4,7 @@ import json
 import re
 from pathlib import Path
 
-from core080.english_prose_rc4 import _RX, _normalize, normalize_surface, sources, translate
+from core080.english_prose_rc4 import _RX, _normalize, _symbol, normalize_surface, sources, translate
 from core080.english_surface_rc4 import SurfaceIssue
 from core080.workflow_clarification_rc4 import (
     _questions, confirm, dialogue, group_paragraphs,
@@ -49,12 +49,17 @@ def parser_trace(report, reply, answers):
 _DATE_ONLY = re.compile(r"\b(?:at|on)[ \t]+(?P<day>[0-9]{4}-[0-9]{2}-[0-9]{2})(?=$|[ \t.?!;,])", re.I | re.ASCII)
 
 
-def date_clarification(source, report):
-    """Recognize an incomplete schedule, never synthesize a candidate time.
+def _match_timed(shape, terminator):
+    """Check the tagged English grammar's shape without translating a time."""
+    try:
+        units, _, _ = normalize_surface(_normalize(shape, 0), terminator)
+    except SurfaceIssue:
+        return None
+    return _RX.fullmatch("".join(unit[0] for unit in units))
 
-    Check the failing clause against the tagged syntax with a shape-only
-    placeholder. This string is never passed to the translator or reviewer.
-    """
+
+def timing_clarification(source, report):
+    """Recognize an incomplete schedule without producing a timed candidate."""
     if report.get("code") not in ("unsupported_clause", "time", "share_trigger_time"):
         return None
     where = report.get("source_span")
@@ -69,11 +74,7 @@ def date_clarification(source, report):
     for match in _DATE_ONLY.finditer(fragment):
         day = match["day"]
         shape = fragment[:match.start()] + "at " + day + "T00:00:00Z" + fragment[match.end():]
-        try:
-            units, _, _ = normalize_surface(_normalize(shape, 0), terminator)
-        except SurfaceIssue:
-            continue
-        if not _RX.fullmatch("".join(unit[0] for unit in units)):
+        if not _match_timed(shape, terminator):
             continue
         start, end = where["start"] + match.start(), where["start"] + match.end()
         span = {"start": start, "end": end, "text": source[start:end]}
@@ -82,6 +83,33 @@ def date_clarification(source, report):
         except ValueError:
             return {"kind": "invalid_date", "date": day, "source_span": span}
         return {"kind": "date_without_clock", "date": day, "source_span": span}
+    # Fill only the grammar's time slot for recognition. The shape marker is
+    # never sent to translate, dialogue, review, or returned as a schedule.
+    trimmed = fragment.rstrip()
+    marker = "at 2000-01-01T00:00:00Z"
+    tails = re.finditer(r"[ \t]+(?=before |after (?:step |the share\b))", trimmed, re.I)
+    for pos in [m.start() for m in tails] + [len(trimmed)]:
+        shape = trimmed[:pos] + " " + marker + trimmed[pos:]
+        match = _match_timed(shape, terminator)
+        if not match or match["when"] != marker:
+            continue
+        frame = {key: match[key] for key in ("actor", "verb", "object", "recipient")}
+        actor, verb, obj, recipient = frame.values()
+        prep = (match["preposition"] or "").lower()
+        if not actor or not (_symbol(actor) or actor.lower() == "the same actor"):
+            continue
+        if prep != {"read": "", "share": "with", "send": "to", "transfer": "to"}[verb.lower()]:
+            continue
+        if recipient is not None and not _symbol(recipient):
+            continue
+        snapshot = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
+        names = {name.casefold(): name for name in snapshot["objects"]}
+        suggestion = names.get(obj.casefold())
+        person = next((name for name in snapshot["people"] if name.casefold() == actor.casefold()), None)
+        return {"kind": "no_schedule", "frame": frame, "source_span": where,
+                "insert_at": where["start"] + pos, "snapshot_reference": snapshot["reference"],
+                "object_id_hint": suggestion if suggestion != obj else None,
+                "actor_id_hint": person if person != actor else None}
     return None
 
 
@@ -100,8 +128,8 @@ def analyze(payload_json):
     output["trace"] = parser_trace(report, result, answers)
     if report.get("code"):
         output["details"]["source_diagnostic"] = report["code"]
-    if not answers and fingerprint is None and (timing := date_clarification(source, report)):
-        output["status"] = "clarify_date"
+    if not answers and fingerprint is None and (timing := timing_clarification(source, report)):
+        output["status"] = "clarify_schedule" if timing["kind"] == "no_schedule" else "clarify_date"
         output["dateClarification"] = timing
     if not answers and output["status"] == "clarification_required":
         output["candidates"] = [{"label": k, "native": v["native"]} for k,v in report["candidates"].items()]

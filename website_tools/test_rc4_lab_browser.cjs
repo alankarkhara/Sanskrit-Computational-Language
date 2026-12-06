@@ -9,7 +9,7 @@ const checks = {
   "scheduled-offset":"confirm_interpretation","guard":"clarification_required",
   "new-paragraph":"confirm_interpretation","send":"clarification_required",
   "city-clock":"confirm_interpretation","undefined-object":"confirm_interpretation",
-  "date-only":"clarify_date","no-clock":"clarify_source","unsupported":"unsupported",
+  "no-schedule":"clarify_schedule","date-only":"clarify_date","no-clock":"clarify_source","unsupported":"unsupported",
 };
 (async () => {
   const browser=await chromium.launch({executablePath:process.env.CHROMIUM||"/usr/bin/chromium", args:["--no-sandbox"]});
@@ -133,6 +133,41 @@ const checks = {
       await select("undefined-object");
       await checkText();
       assert.equal((await review()).review.state,"not_ready");
+      await p.locator("#source").fill("Have sita read noteb");
+      const lowercase=await checkText();
+      assert.equal(lowercase.status,"clarify_schedule");
+      assert.equal(lowercase.dateClarification.object_id_hint,"noteB");
+      assert.equal(lowercase.dateClarification.actor_id_hint,"Sita");
+      assert.equal(lowercase.dateClarification.frame.object,"noteb");
+      await select("no-schedule");
+      const unscheduled=await checkText();
+      assert.deepEqual(unscheduled.dateClarification.frame,
+        {actor:"Sita",verb:"read",object:"noteB",recipient:null});
+      assert.equal(unscheduled.selectedNative,undefined);
+      assert.deepEqual(unscheduled.trace.remaining,[]);
+      assert.deepEqual(unscheduled.details.executable_candidates,[]);
+      assert.equal(await p.locator("#confirm").isVisible(),false);
+      await p.getByRole("button",{name:"Leave unscheduled",exact:true}).click();
+      assert.match(await p.getByText(/no timed plan was generated/).innerText(),/left unscheduled/);
+      assert.equal(await p.locator("#source").inputValue(),"Have Sita read noteB.");
+      await p.getByRole("button",{name:"Use fictional now and recheck",exact:true}).click();
+      await rendered();
+      assert.equal((await result()).status,"confirm_interpretation");
+      const clockChoice=await review();
+      assert.equal(clockChoice.review.state,"ready");
+      assert.equal(new Date(clockChoice.review.steps[0].at*1000).toISOString(),"2026-12-07T16:00:00.000Z");
+      await p.locator("#source").fill("Have Sita share noteB with Rama before 2026-12-07T18:00:00Z.");
+      assert.equal((await checkText()).status,"clarify_schedule");
+      await p.getByLabel("Calendar date",{exact:true}).fill("2026-12-07");
+      await p.getByLabel("Local time",{exact:true}).fill("17:15");
+      await p.getByLabel("Time zone or UTC offset").fill("UTC");
+      await p.getByRole("button",{name:"Use this time and recheck",exact:true}).click();
+      await rendered();
+      assert.equal(await p.locator("#source").inputValue(),
+        "Have Sita share noteB with Rama at 2026-12-07T17:15:00Z before 2026-12-07T18:00:00Z.");
+      assert.equal((await result()).status,"confirm_interpretation");
+      await p.locator("#source").fill("Have Sita read noteB at dusk.");
+      assert.equal((await checkText()).dateClarification,undefined);
       // Capture only opt-in report data. The typed object ID must not leak.
       await p.locator("#source").fill("Have Sita read privateMarker at 2026-12-07.");
       await p.getByLabel("What should SCL do?").selectOption("ask");
@@ -142,7 +177,7 @@ const checks = {
       await p.getByLabel("How did it do?").selectOption("wrong_question");
       await p.locator("#pilot-comment").fill("It should ask whether any time works.");
       let feedbackText=await p.locator("#pilot-preview").inputValue();
-      assert.match(feedbackText,/feedback pilot 1/);
+      assert.match(feedbackText,/feedback pilot 2/);
       assert.match(feedbackText,/Wrong or missing question/);
       assert.match(feedbackText,/It should ask whether any time works/);
       assert.doesNotMatch(feedbackText,/privateMarker|2026-12-07|Have Sita/);
@@ -180,7 +215,7 @@ const checks = {
       assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
       assert.deepEqual(issues,[]);
       await p.close();
-      console.log(`PASS ${width}px: 13 fresh examples, date-only clarification, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, opt-in prediction/comparison/report, no external requests`);
+      console.log(`PASS ${width}px: 14 fresh examples, date-only clarification, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, opt-in prediction/comparison/report, no external requests`);
     }
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

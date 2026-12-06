@@ -9,10 +9,10 @@
   <link rel="icon" type="image/jpeg" href="../../scl-logo.jpg">
   <link rel="stylesheet" href="../simulator.css">
   <link rel="stylesheet" href="lab.css?v=pilot1">
-  <script src="examples.js?v=date1" defer></script>
-  <script src="trace.js?v=date1" defer></script>
-  <script src="pilot.js?v=1" defer></script>
-  <script src="lab.js?v=4" defer></script>
+  <script src="examples.js?v=schedule1" defer></script>
+  <script src="trace.js?v=schedule1" defer></script>
+  <script src="pilot.js?v=2" defer></script>
+  <script src="lab.js?v=5" defer></script>
 </head>
 <body>
 <a class="skip" href="#lab">Skip to instruction lab</a>
@@ -31,7 +31,7 @@
       <h1>Type it. See how RC4 reads it.</h1>
       <p class="lede">Edit an example or write your own workflow. RC4 checks the English you type, shows the readings it can represent, and asks when your answer would change the plan.</p>
       <p class="caption">Help test SCL: predict the result, change one phrase, and share an optional report if something surprises you.</p>
-      <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 13 examples</a></div>
+      <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 14 examples</a></div>
       <div class="safety-tags" aria-label="Lab boundaries"><span>Engine runs in this browser</span><span>Controlled English</span><span>Review only</span></div>
     </div>
   </div>
@@ -48,7 +48,7 @@
         <label class="caption" for="source">Instruction or short paragraph</label>
         <textarea id="source" maxlength="4096" rows="8" spellcheck="false" aria-describedby="input-hint" placeholder="Have Sita read noteA at 2026-12-07T17:25:00Z."></textarea>
         <div class="source-meta"><span id="char-count">0 / 4,096 characters</span><span>Up to 8 clauses</span></div>
-        <p id="input-hint" class="caption">Try <code>read</code>, <code>share</code>, <code>transfer</code>, or <code>send</code>, with named actors, exact object IDs and explicit timestamps. Give just a date to try the time clarification. Do not paste private information.</p>
+        <p id="input-hint" class="caption">Try <code>read</code>, <code>share</code>, <code>transfer</code>, or <code>send</code>, with named actors, exact object IDs and explicit timestamps. Leave out the time or the whole schedule to see what the lab asks. Do not paste private information.</p>
         <div class="pilot-prediction">
           <label for="pilot-prediction">What should SCL do? <span class="caption">(optional)</span></label>
           <select id="pilot-prediction">

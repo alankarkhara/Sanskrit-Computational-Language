@@ -83,7 +83,7 @@
 
   function ensureWorker() {
     if (worker) return worker;
-    const activeWorker = new Worker("worker.js?v=3");
+    const activeWorker = new Worker("worker.js?v=4");
     worker = activeWorker;
     activeWorker.addEventListener("message", ({ data }) => {
       if (worker !== activeWorker || !pending || !data || data.id !== pending.id) return;
@@ -217,17 +217,28 @@
   function showDateClarification(value) {
     const timing = value.dateClarification;
     const span = timing.source_span;
+    const noSchedule = timing.kind === "no_schedule";
     const day = timing.date;
     if (timing.kind === "invalid_date") {
       status("withheld", "Invalid date", "Check the calendar date",
         day + " is not a valid calendar date. Correct it and check again. No plan was generated.");
       return;
     }
-    status("clarify", "Clarification needed", "What time on " + day + "?",
-      "SCL kept the date. Enter an exact time and time zone, or tell us that any time that day is acceptable. No time was assumed.");
+    const frame = timing.frame;
+    status("clarify", "Clarification needed", noSchedule ? "When should this happen?" : "What time on " + day + "?",
+      noSchedule
+        ? "Recognized: " + frame.actor + " · " + frame.verb.toLowerCase() + " · " + frame.object +
+          (frame.recipient ? " · recipient: " + frame.recipient : "") +
+          ". Choose the lab’s fictional now, enter a date and time, or leave it unscheduled. Nothing was assumed."
+        : "SCL kept the date. Enter an exact time and time zone, or tell us that any time that day is acceptable. No time was assumed.");
     const choices = get("choices");
     const box = node("div");
     box.className = "date-clarification";
+    const dateInput = node("input");
+    dateInput.type = "date";
+    dateInput.required = true;
+    const dateLabel = node("label","Calendar date");
+    dateLabel.append(dateInput);
     const clock = node("input");
     clock.type = "time";
     clock.required = true;
@@ -245,15 +256,32 @@
     clockLabel.append(clock);
     zoneLabel.append(zone);
     const exact = node("button","Use this time and recheck");
-    const anytime = node("button","Any time that day");
-    exact.type = anytime.type = "button";
+    const anytime = node("button",noSchedule ? "Leave unscheduled" : "Any time that day");
+    const now = node("button","Use fictional now and recheck");
+    exact.type = anytime.type = now.type = "button";
     const notice = node("p");
     notice.setAttribute("role", "status");
     notice.className = "caption date-notice";
     const source = input.value;
+    const stillCurrent = () => !pending && current === value && input.value === source &&
+      source.slice(span.start,span.end) === span.text;
+    function recheck(timestamp) {
+      const offset = noSchedule ? timing.insert_at : span.start;
+      if (!stillCurrent() || !Number.isSafeInteger(offset) || offset < span.start || offset > span.end) return;
+      const revised = source.slice(0,offset) + (noSchedule ? " at " : "at ") + timestamp +
+        source.slice(noSchedule ? offset : span.end);
+      if (revised.length > maxLength) {
+        notice.textContent = "The revised instruction is too long. Shorten it before checking.";
+        return;
+      }
+      input.value = revised;
+      reset(true);
+      globalThis.SCLPilot?.begin();
+      send();
+    }
     exact.addEventListener("click", () => {
-      if (pending || current !== value || input.value !== source || source.slice(span.start,span.end) !== span.text) return;
-      if (!clock.reportValidity() || !zone.reportValidity()) return;
+      if (!stillCurrent()) return;
+      if ((noSchedule && !dateInput.reportValidity()) || !clock.reportValidity() || !zone.reportValidity()) return;
       const name = zone.value.trim();
       const offset = /^[+-](?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(name) && name !== "-00:00";
       const named = /^[A-Za-z][A-Za-z0-9_+-]*(?:\/[A-Za-z0-9_+-]+)+$/.test(name);
@@ -263,22 +291,35 @@
       }
       const suffix = offset ? name : named ? " in " + name : "Z";
       const exactTime = clock.value.length === 5 ? clock.value + ":00" : clock.value;
-      const replacement = "at " + day + "T" + exactTime + suffix;
-      const revised = source.slice(0,span.start) + replacement + source.slice(span.end);
-      if (revised.length > maxLength) {
-        notice.textContent = "The revised instruction is too long. Shorten it before checking.";
+      const selectedDate = noSchedule ? dateInput.value : day;
+      if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(selectedDate)) {
+        notice.textContent = "Enter a date with a four-digit year.";
         return;
       }
-      input.value = revised;
-      reset(true);
-      globalThis.SCLPilot?.begin();
-      send();
+      recheck(selectedDate + "T" + exactTime + suffix);
     });
     anytime.addEventListener("click", () => {
-      if (pending || current !== value) return;
-      notice.textContent = "No exact time selected for " + day + ". This lab cannot review an action scheduled for an entire day. The original instruction is unchanged, and no plan was generated.";
+      if (!stillCurrent()) return;
+      notice.textContent = noSchedule
+        ? "This action is left unscheduled. The original instruction is unchanged, and no timed plan was generated."
+        : "No exact time selected for " + day + ". This lab cannot review an action scheduled for an entire day. The original instruction is unchanged, and no plan was generated.";
     });
-    box.append(clockLabel,zoneLabel,exact,anytime,notice);
+    if (noSchedule) {
+      const utc = new Date(timing.snapshot_reference).toISOString().replace(".000Z","Z");
+      const hint = node("p","Fictional now: " + utc + ". This uses the lab’s fixed clock, not your device time.");
+      hint.className = "caption date-notice";
+      const corrections = [timing.actor_id_hint, timing.object_id_hint].filter(Boolean);
+      if (corrections.length) {
+        const ids = node("p","The lab’s IDs are case-sensitive. Try " + corrections.join(" and ") + " in your instruction.");
+        ids.className = "caption date-notice";
+        box.append(ids);
+      }
+      now.addEventListener("click", () => recheck(timing.snapshot_reference));
+      box.append(dateLabel);
+      box.append(clockLabel,zoneLabel,exact,anytime,now,hint,notice);
+    } else {
+      box.append(clockLabel,zoneLabel,exact,anytime,notice);
+    }
     choices.append(box);
   }
 
@@ -318,7 +359,7 @@
     } else if (value.status === "confirm_interpretation") {
       status("review", "Interpretation found", "Check the interpretation before review",
         remaining + "Inspect the generated SCL reading if you like, then choose Review this interpretation. This is not approval.");
-    } else if (value.status === "clarify_date" && value.dateClarification) {
+    } else if ((value.status === "clarify_date" || value.status === "clarify_schedule") && value.dateClarification) {
       showDateClarification(value);
     } else if ((value.status === "clarification_required" || value.status === "clarify") && showClarification(question)) {
       status("clarify", "Clarification needed", prompt || "Which reading did you intend?",

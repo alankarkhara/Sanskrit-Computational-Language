@@ -41,6 +41,11 @@ globalThis.SCL_LAB_EXAMPLES = [
     source: "Have Sita send noteB to Rama at 2026-12-07T17:30:00Z."
   },
   {
+    id: "no-schedule", group: "Deadlines and timing", title: "An action without a schedule",
+    description: "Keep the actor, action and document. Choose the lab’s fictional now, give an exact schedule, or leave it unscheduled.",
+    source: "Have Sita read noteB."
+  },
+  {
     id: "date-only", group: "Deadlines and timing", title: "A date without a time",
     description: "Keep the calendar date and choose a time and zone, or leave the action unscheduled.",
     source: "Have Sita read noteA on 2026-12-07."
