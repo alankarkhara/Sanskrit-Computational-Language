@@ -92,6 +92,12 @@
       const list=n("ol");list.className="trace-witness-list";
       for (const item of (r.witnesses||[])) {const li=spanRow(item);if(li)list.append(li);}
       witnesses.append(list.children.length ? list : n("p","No source-span witnesses were emitted for this reading."));
+    } else if (payload.trace?.status_query_spans) {
+      const list=n("ol");list.className="trace-witness-list";
+      for(const span of payload.trace.status_query_spans) {
+        const li=spanRow({source_span:span});if(li)list.append(li);
+      }
+      witnesses.append(n("p","The lab recognized a question about a past read, not a workflow command."),list);
     } else if (payload.dateClarification?.source_span) {
       const list=n("ol");list.className="trace-witness-list";
       const li=spanRow({source_span:payload.dateClarification.source_span});if(li)list.append(li);
@@ -120,7 +126,8 @@
     payload=value;
     remaining=Array.isArray(value.trace?.remaining) ? value.trace.remaining.filter(r=>typeof r.native==="string") : [];
     $("trace-live").hidden=false;
-    $("trace-summary").textContent=value.trace ?
+    $("trace-summary").textContent=value.status==="status_query" ?
+      "This is a read-only status check against the fictional snapshot, not an RC4 workflow translation." : value.trace ?
       "Source evidence and code came from the same RC4 check. Changing the wording clears this trace." :
       "The engine did not provide source evidence for this response.";
     $("trace-reader").hidden=remaining.length<2;

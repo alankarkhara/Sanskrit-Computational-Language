@@ -9,10 +9,10 @@
   <link rel="icon" type="image/jpeg" href="../../scl-logo.jpg">
   <link rel="stylesheet" href="../simulator.css">
   <link rel="stylesheet" href="lab.css?v=pilot1">
-  <script src="examples.js?v=schedule1" defer></script>
-  <script src="trace.js?v=schedule1" defer></script>
-  <script src="pilot.js?v=2" defer></script>
-  <script src="lab.js?v=5" defer></script>
+  <script src="examples.js?v=status1" defer></script>
+  <script src="trace.js?v=status1" defer></script>
+  <script src="pilot.js?v=3" defer></script>
+  <script src="lab.js?v=6" defer></script>
 </head>
 <body>
 <a class="skip" href="#lab">Skip to instruction lab</a>
@@ -31,7 +31,7 @@
       <h1>Type it. See how RC4 reads it.</h1>
       <p class="lede">Edit an example or write your own workflow. RC4 checks the English you type, shows the readings it can represent, and asks when your answer would change the plan.</p>
       <p class="caption">Help test SCL: predict the result, change one phrase, and share an optional report if something surprises you.</p>
-      <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 14 examples</a></div>
+      <div class="hero-links"><a href="#lab">Check an instruction</a><a href="#examples">Browse 15 examples</a></div>
       <div class="safety-tags" aria-label="Lab boundaries"><span>Engine runs in this browser</span><span>Controlled English</span><span>Review only</span></div>
     </div>
   </div>
@@ -54,6 +54,7 @@
           <select id="pilot-prediction">
             <option value="">Skip prediction</option>
             <option value="ask">Ask for clarification</option>
+            <option value="answer">Answer a status question</option>
             <option value="conflict">Flag a conflict</option>
             <option value="review">Offer an interpretation for review</option>
             <option value="withhold">Withhold the workflow</option>

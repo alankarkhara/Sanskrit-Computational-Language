@@ -41,6 +41,11 @@ globalThis.SCL_LAB_EXAMPLES = [
     source: "Have Sita send noteB to Rama at 2026-12-07T17:30:00Z."
   },
   {
+    id: "read-status", group: "Questions and commands", title: "Has the read already happened?",
+    description: "Ask about a past read without creating a new action. The fictional snapshot cannot verify that it happened.",
+    source: "Has Sita read noteB?"
+  },
+  {
     id: "no-schedule", group: "Deadlines and timing", title: "An action without a schedule",
     description: "Keep the actor, action and document. Choose the lab’s fictional now, give an exact schedule, or leave it unscheduled.",
     source: "Have Sita read noteB."

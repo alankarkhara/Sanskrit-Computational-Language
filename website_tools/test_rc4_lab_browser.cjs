@@ -9,7 +9,7 @@ const checks = {
   "scheduled-offset":"confirm_interpretation","guard":"clarification_required",
   "new-paragraph":"confirm_interpretation","send":"clarification_required",
   "city-clock":"confirm_interpretation","undefined-object":"confirm_interpretation",
-  "no-schedule":"clarify_schedule","date-only":"clarify_date","no-clock":"clarify_source","unsupported":"unsupported",
+  "read-status":"status_query","no-schedule":"clarify_schedule","date-only":"clarify_date","no-clock":"clarify_source","unsupported":"unsupported",
 };
 (async () => {
   const browser=await chromium.launch({executablePath:process.env.CHROMIUM||"/usr/bin/chromium", args:["--no-sandbox"]});
@@ -168,6 +168,36 @@ const checks = {
       assert.equal((await result()).status,"confirm_interpretation");
       await p.locator("#source").fill("Have Sita read noteB at dusk.");
       assert.equal((await checkText()).dateClarification,undefined);
+      await p.locator("#source").fill("has Sita read noteb");
+      await p.getByLabel("What should SCL do?").selectOption("answer");
+      const past=await checkText();
+      assert.equal(past.status,"status_query");
+      assert.equal(past.readStatus.registered.object,"noteB");
+      assert.equal(past.readStatus.evidence,"no_verified_read_receipt");
+      assert.match(await p.locator("#summary").innerText(),/If you mean.*no verified record/);
+      assert.match(await p.locator("#pilot-outcome").innerText(),/Your prediction matched/);
+      assert.deepEqual(past.details.executable_candidates,[]);
+      assert.equal(past.selectedNative,undefined);
+      assert.equal(await p.locator("#confirm").isVisible(),false);
+      assert.equal(await p.getByLabel("Calendar date",{exact:true}).count(),0);
+      await showTrace();
+      assert.match(await p.locator("#trace-witnesses").innerText(),/past read, not a workflow command/);
+      assert.equal(await p.locator("#trace-primary").isVisible(),false);
+      await showLab();
+      await p.getByRole("button",{name:"Check using the registered IDs"}).click();
+      await rendered();
+      assert.match(await p.locator("#summary").innerText(),/^The fictional snapshot has no verified record.*did not happen/);
+      await p.getByRole("button",{name:"I meant to request a new read"}).click();
+      await rendered();
+      assert.equal((await result()).status,"clarify_schedule");
+      await p.locator("#source").fill("Did Rama read noteZ?");
+      assert.deepEqual((await checkText()).readStatus.unknown,["object"]);
+      assert.match(await p.locator("#summary").innerText(),/does not recognize/);
+      await p.locator("#source").fill("Did Rama read noteB?");
+      assert.match((await checkText()).readStatus.evidence,/no_verified_read_receipt/);
+      await p.locator("#source").fill("Has Sita read noteB? Then have Sita read noteA at 2026-12-07T17:30:00Z.");
+      assert.notEqual((await checkText()).status,"status_query");
+      assert.equal((await result()).selectedNative,undefined);
       // Capture only opt-in report data. The typed object ID must not leak.
       await p.locator("#source").fill("Have Sita read privateMarker at 2026-12-07.");
       await p.getByLabel("What should SCL do?").selectOption("ask");
@@ -177,7 +207,7 @@ const checks = {
       await p.getByLabel("How did it do?").selectOption("wrong_question");
       await p.locator("#pilot-comment").fill("It should ask whether any time works.");
       let feedbackText=await p.locator("#pilot-preview").inputValue();
-      assert.match(feedbackText,/feedback pilot 2/);
+      assert.match(feedbackText,/feedback pilot 3/);
       assert.match(feedbackText,/Wrong or missing question/);
       assert.match(feedbackText,/It should ask whether any time works/);
       assert.doesNotMatch(feedbackText,/privateMarker|2026-12-07|Have Sita/);
@@ -215,7 +245,7 @@ const checks = {
       assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
       assert.deepEqual(issues,[]);
       await p.close();
-      console.log(`PASS ${width}px: 14 fresh examples, date-only clarification, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, opt-in prediction/comparison/report, no external requests`);
+      console.log(`PASS ${width}px: 15 fresh examples, date-only clarification, read-status distinction, editable text, conflict/confirmation, unknown ID, source spans, native line differences, trace tabs, opt-in prediction/comparison/report, no external requests`);
     }
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

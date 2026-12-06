@@ -17,6 +17,7 @@
   const compareButton = get("pilot-compare");
   const categories = {
     ask: "Ask for clarification",
+    answer: "Answer a status question",
     conflict: "Flag a conflict",
     review: "Offer an interpretation for review",
     withhold: "Withhold the workflow"
@@ -28,7 +29,7 @@
     unsupported: "Could not express my instruction"
   };
   const statuses = new Map([
-    ["clarify_date", "ask"], ["clarify_schedule", "ask"], ["clarification_required", "ask"], ["clarify", "ask"],
+    ["status_query","answer"], ["clarify_date", "ask"], ["clarify_schedule", "ask"], ["clarification_required", "ask"], ["clarify", "ask"],
     ["clarify_source", "ask"], ["revise_time_conflict", "conflict"], ["conflict", "conflict"],
     ["confirm_interpretation", "review"], ["unsupported", "withhold"]
   ]);
@@ -133,7 +134,7 @@
     }
     const lines = [
       "SCL simulator feedback",
-      "Version: RC4 Instruction Lab, feedback pilot 2",
+      "Version: RC4 Instruction Lab, feedback pilot 3",
       "Example: " + (current.caseId || "Custom or edited instruction"),
       "First result: " + summary(first),
       "Current result: " + summary(current)

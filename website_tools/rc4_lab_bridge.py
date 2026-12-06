@@ -1,5 +1,6 @@
 """Review-only adapter. All public input is data, never Python or SCL source code."""
 from datetime import date
+from hashlib import sha256
 import json
 import re
 from pathlib import Path
@@ -113,6 +114,42 @@ def timing_clarification(source, report):
     return None
 
 
+_READ_STATUS = re.compile(
+    r"[ \t]*(?:has|did)[ \t]+(?P<actor>[A-Za-z_][A-Za-z0-9_]{0,63})"
+    r"[ \t]+(?P<verb>read)[ \t]+(?P<object>[A-Za-z_][A-Za-z0-9_]{0,63})"
+    r"[ \t]*[?.]?[ \t]*", re.I | re.ASCII,
+)
+
+
+def read_status(source):
+    """Recognize only a standalone status question, never a read command.
+
+    The bundled lab has no verified read receipts. Holding an object, a grant,
+    or a named-event timestamp is not evidence that a particular read happened.
+    """
+    match = _READ_STATUS.fullmatch(source)
+    if not match:
+        return None
+    actor, obj = match["actor"], match["object"]
+    snapshot = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
+    ids = {}
+    for key, typed, known in (("actor", actor, snapshot["people"]), ("object", obj, snapshot["objects"])):
+        choices = [name for name in known if name.casefold() == typed.casefold()]
+        ids[key] = typed if typed in known else choices[0] if len(choices) == 1 else None
+    unknown = [k for k, value in ids.items() if value is None]
+    spans = {key: {"start": match.start(key), "end": match.end(key), "text": match[key]}
+             for key in ("actor", "verb", "object")}
+    return {
+        "status": "status_query", "remaining_meanings": 0,
+        "readStatus": {"actor": actor, "object": obj, "registered": ids, "unknown": unknown,
+                       "evidence": "no_verified_read_receipt"},
+        "details": {"schema": "scl.lab.read-status/1", "authority_inferred": False,
+                    "executable_candidates": []},
+        "trace": {"remaining": [], "source_sha256": sha256(source.encode("utf-8")).hexdigest(),
+                  "status_query_spans": list(spans.values())},
+    }
+
+
 def analyze(payload_json):
     req = json.loads(payload_json)
     source, answers, fingerprint = req["source"], req.get("answers", []), req.get("confirmDigest")
@@ -120,6 +157,10 @@ def analyze(payload_json):
         raise ValueError("Enter between 1 and 4,096 characters of English workflow text.")
     if not isinstance(answers, list) or len(answers) > 32:
         raise ValueError("Too many clarification answers; start a fresh check.")
+    if (status := read_status(source)) is not None:
+        if answers or fingerprint is not None:
+            raise ValueError("A read-status question does not accept workflow answers or confirmations.")
+        return json.dumps(status, ensure_ascii=False)
     result = dialogue(source, operations=OPERATIONS, answers=answers)
     output = {k: result[k] for k in ("status", "remaining_meanings", "question", "dialogue_digest", "conflicts") if k in result}
     # Code and rule provenance are offered, not execution capabilities.

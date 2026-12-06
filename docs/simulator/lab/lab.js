@@ -83,7 +83,7 @@
 
   function ensureWorker() {
     if (worker) return worker;
-    const activeWorker = new Worker("worker.js?v=4");
+    const activeWorker = new Worker("worker.js?v=5");
     worker = activeWorker;
     activeWorker.addEventListener("message", ({ data }) => {
       if (worker !== activeWorker || !pending || !data || data.id !== pending.id) return;
@@ -323,6 +323,42 @@
     choices.append(box);
   }
 
+  function showReadStatus(value) {
+    const inquiry = value.readStatus;
+    const {actor, object, registered, unknown} = inquiry;
+    const missing = unknown.length > 0;
+    const needsSpelling = !missing && (actor !== registered.actor || object !== registered.object);
+    let message;
+    if (missing) {
+      const fields = unknown.map(k => k === "actor" ? "actor “" + actor + "”" : "document “" + object + "”");
+      message = "The fictional snapshot does not recognize " + fields.join(" or ") +
+        ". Check the registered IDs. No read was requested or scheduled.";
+    } else {
+      message = (needsSpelling ? "If you mean the registered IDs " + registered.actor + " and " + registered.object + ": " : "") +
+        "The fictional snapshot has no verified record that " + registered.actor + " read " + registered.object +
+        ". That does not mean the read did not happen. Nothing was scheduled.";
+    }
+    status("status-answer","Status question",missing ? "Unknown registered ID" : "Cannot verify the read",message);
+    function addChoice(label, wording) {
+      const button = node("button",label);
+      button.type = "button";
+      const source = input.value;
+      button.addEventListener("click", () => {
+        if (pending || current !== value || source !== input.value) return;
+        input.value = wording;
+        reset(true);
+        globalThis.SCLPilot?.begin();
+        send();
+      });
+      get("choices").append(button);
+    }
+    if (needsSpelling) {
+      addChoice("Check using the registered IDs", "Has " + registered.actor + " read " + registered.object + "?");
+    } else if (!missing) {
+      addChoice("I meant to request a new read", "Have " + actor + " read " + object + ".");
+    }
+  }
+
   function render(value) {
     clearPanels();
     resultPanel.dataset.status = String(value.status || "unknown");
@@ -340,6 +376,8 @@
           (typeof value.review.reason === "string" ? "Review reason: " + value.review.reason + ". " : "") +
           "The interpretation did not produce a ready plan against the fictional snapshot. See the machine output for details. Nothing was approved or executed.");
       reviewSteps(value.review);
+    } else if (value.status === "status_query" && value.readStatus) {
+      showReadStatus(value);
     } else if (value.status === "revise_time_conflict" || value.status === "conflict") {
       status("conflict", "Conflict", "The deadlines and times conflict",
         (prompt ? prompt + " " : "") + "No timestamp or deadline was changed. Edit the wording or go back and choose a different scope.");
