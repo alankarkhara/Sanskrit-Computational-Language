@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCL RC5 | Architecture, rule inventories and ambiguity-resolution evidence</title>
+<meta name="description" content="Explore Sanskrit Computational Language RC5: the twelve-subsystem architecture, Pāṇinian and SCL rule registers, three-model ambiguity study, reproducible verification and Zenodo DOI.">
+<link rel="canonical" href="https://alankarkhara.github.io/Sanskrit-Computational-Language/rc5.html"><link rel="icon" type="image/jpeg" href="scl-logo.jpg">
+<meta property="og:title" content="Sanskrit Computational Language RC5"><meta property="og:type" content="website"><meta property="og:url" content="https://alankarkhara.github.io/Sanskrit-Computational-Language/rc5.html"><meta property="og:image" content="https://alankarkhara.github.io/Sanskrit-Computational-Language/scl-banner.jpg">
+<style>
+:root{color-scheme:light;--ink:#172d2d;--brand:#086258;--paper:#faf8f1;--line:#cedbd1;--soft:#eaf1e7}*{box-sizing:border-box}html{scroll-padding-top:1.5rem}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:var(--brand);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid #df901f;outline-offset:4px}.wrap{width:min(70rem,calc(100% - 2rem));margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1rem 0}.top a{font-weight:650}.hero{background:#173735;color:#f6f4e9;padding:clamp(2.5rem,7vw,6rem) 0}.hero a{color:#ccebd5}.hero h1{max-width:17ch}.hero p{max-width:65ch}.lead{font-size:1.25rem}.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}.button{display:inline-block;border:1px solid currentColor;border-radius:.35rem;padding:.55rem .9rem;font-weight:700}.hero .primary{background:#d6edbd;color:#153a35;border-color:#d6edbd}nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;padding:.8rem 0;margin:0}main{padding-bottom:3rem}section{padding:2.7rem 0;border-bottom:1px solid var(--line)}h1,h2,h3{line-height:1.16}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(2.5rem,7vw,5.4rem);margin:.4em 0 .28em}h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:0 0 .75rem}h3{font-size:1.2rem;margin-top:.4rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1.25rem 0}.card,details{background:#fffdf7;border:1px solid var(--line);border-radius:.5rem;padding:1.1rem}.card p:last-child{margin-bottom:0}.note{background:var(--soft);border-left:4px solid var(--brand);padding:.8rem 1.1rem;margin:1.2rem 0}.table{overflow:auto}table{border-collapse:collapse;width:100%;background:#fffdf7}caption{text-align:left;font-weight:700;padding:.4rem 0}th,td{padding:.6rem .8rem;border:1px solid var(--line);text-align:left;vertical-align:top}thead{background:var(--soft)}pre{overflow:auto;background:#173735;color:#f6f4e9;border-radius:.45rem;padding:1rem}code{font-size:.92em}summary{cursor:pointer;font-weight:700}details+details{margin-top:.65rem}li+li{margin-top:.25rem}nav li+li{margin-top:0}footer{background:var(--soft);padding:1.5rem 0}.skip{position:absolute;left:1rem;top:-8rem;background:white;padding:.5rem}.skip:focus{top:.4rem}p{max-width:78ch}
+</style><style>.eyebrow{font-size:.92rem;font-weight:700;letter-spacing:.05em}.muted{font-size:.95rem}.checksum{overflow-wrap:anywhere}.card{min-width:0}.section-links{display:flex;flex-wrap:wrap;gap:.55rem 1rem}.hero h1{max-width:19ch}.hero .actions a{min-height:44px}.table:focus-visible{outline:3px solid #df901f;outline-offset:3px}th[scope=row]{font-weight:650}</style><style>
+:root{--ink:#17253b;--brand:#223e62;--line:#ccd3dd;--soft:#edf1f7}.hero{background:#101e33}.hero a{color:#f2d68d}.hero .primary{background:#ecc66c;border-color:#ecc66c;color:#112138}.top .site-brand{display:inline-flex;gap:.65rem;align-items:center}.site-brand img{width:46px;height:46px;border-radius:.45rem}.brand-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,13rem);gap:clamp(1rem,4vw,4rem);align-items:center}.brand-hero .brand-mark{display:block;width:100%;height:auto;border-radius:1rem;border:1px solid #ffde8340}.hero pre,pre{background:#101e33}@media(max-width:40rem){.brand-hero{grid-template-columns:1fr}.brand-hero .brand-mark{display:none}}
+</style><style>.rc4-video-player{display:block;width:100%;max-width:53rem;height:auto;aspect-ratio:16/9;border:0;border-radius:.5rem;background:#17253b}</style><style>
+.release-main{max-width:63rem}.release-main>h2{margin-top:2.9rem;padding-top:1.7rem;border-top:1px solid var(--line)}.release-main>h3{margin-top:1.65rem}.release-main figure{margin:1.25rem 0}.eyebrow{color:#f2d68d}.hero .lead{font-size:clamp(1.05rem,2.3vw,1.35rem)}.release-main .table{border-radius:.55rem;margin:.8rem 0}.release-main table{table-layout:auto}.release-main table td:last-child,.release-main table th:last-child{max-width:54ch}.release-main table td,.release-main table th{overflow-wrap:anywhere}.release-main pre{white-space:pre;max-width:100%}.release-main code{overflow-wrap:anywhere}.release-main pre code{overflow-wrap:normal}.flow{background:linear-gradient(145deg,#eef4f7,#faf8f1);padding:clamp(.7rem,3vw,1.5rem);border:1px solid var(--line);border-radius:.8rem}.flow h2{font-size:clamp(1.5rem,3.5vw,2.3rem);margin:.2rem auto 1rem;text-align:center}.node{background:#f5fbfb;border:1px solid #60988f;border-radius:.55rem;padding:.8rem 1rem;text-align:center;min-width:0;color:#19373c}.node p{margin:0}.node h3{margin:.1rem 0 .35rem}.node strong,.node span{display:block}.node strong{font-size:1.12rem}.common{max-width:42rem;margin:auto}.arrow{text-align:center;font-size:1.4rem;line-height:1.3;color:#386d69;font-weight:900}.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}.routes.runtimes{grid-template-columns:repeat(2,minmax(0,1fr));max-width:42rem;margin:auto}.advisory{border-style:dashed;background:#f8f8fc;border-color:#8b82a6;color:#3e3854}.gate{border:2px solid #a46d23;background:#fff3dc;color:#573a14}.flow figcaption,.chart figcaption{font-size:.9rem;color:#354763;margin-top:.8rem}.chart{background:#fffdf7;border:1px solid var(--line);padding:clamp(.65rem,2.5vw,1.3rem);border-radius:.65rem}.chart-legend{display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-size:.92rem}.chart-legend i{width:.9rem;height:.72rem;display:inline-block;margin-right:.35rem;border-radius:.1rem}.chart-row{display:grid;gap:.24rem;margin:.75rem 0}.chart-row strong{line-height:1.1}.track{height:1.4rem;background:repeating-linear-gradient(to right,#e8edf3,#e8edf3 1px,transparent 1px,transparent 16.6667%);border-right:1px solid #d6dde7}.bar{height:100%;text-align:right;padding-right:.4rem;font-size:.83rem;line-height:1.4rem;font-weight:750;color:white;border-radius:0 .2rem .2rem 0}.baseline,.legend-blue{background:#53647b}.assisted,.legend-teal{background:#09665d}.chart-axis{display:flex;justify-content:space-between;font-size:.78rem}.inventory td{font-weight:750;font-variant-numeric:tabular-nums}.release-main table caption{padding:.25rem 0 .55rem}.release-main>p:first-child{font-size:1.13rem}.release-main .note{margin-bottom:1.6rem}@media(max-width:36rem){.routes,.routes.runtimes{grid-template-columns:1fr}.node{padding:.65rem .7rem}.release-main td,.release-main th{padding:.45rem .55rem}.chart-legend{display:grid}.wrap{width:calc(100% - 1.3rem)}}@media print{.hero{background:white;color:black}.hero a{color:#162942}.top,.section-links,.actions{display:none}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a class="site-brand" href="./"><img src="scl-logo.jpg" alt="" width="46" height="46">Sanskrit Computational Language</a><div class="section-links"><a href="./">Project home</a><a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/wiki/RC5-guide-for-ambiguity-resolution-and-verification">RC5 Wiki</a><a href="simulator/">RC4 simulator</a><a href="contact/">Contact</a></div></div><div class="hero"><div class="wrap brand-hero"><div><p class="eyebrow">CURRENT RESEARCH PRERELEASE · v1.0.0-rc.5</p><h1>From ambiguous instructions to reviewable workflows</h1><p class="lead">RC5 shows how an intermediary language can preserve competing readings, ask a distinguishing question, and keep interpretation separate from authorization.</p><p>Alankar Sukhdev Singh Khara · Natural Philosophy Research Centre</p><div class="actions"><a class="button primary" href="https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.5">GitHub release</a><a class="button" href="https://doi.org/10.5281/zenodo.25031371">Zenodo DOI</a><a class="button" href="#controlled-ambiguity-resolution-experiment">See the results</a></div></div><img class="brand-mark" src="scl-logo.jpg" alt="" width="1254" height="1254"></div></div></header>
+<main class="wrap release-main" id="main"><nav aria-label="On this page"><ul><li><a href="#flow-title">Workflow diagram</a></li><li><a href="#what-changed-since-rc4">What changed</a></li><li><a href="#twelve-architectural-subsystems">12 subsystems</a></li><li><a href="#grammar-rule-registers-and-vocabulary">Rule inventories</a></li><li><a href="#controlled-ambiguity-resolution-experiment">Ambiguity study</a></li><li><a href="#verification-and-how-to-reproduce-it">Verification</a></li><li><a href="#citation-archive-integrity-and-limits">Citation</a></li></ul></nav>
+<p class="note"><strong>Start here:</strong> 12 architectural subsystems; 119 classified Pāṇinian references; 45 native SCL functions; 83 SCL policy entries or groups. These counts measure different things.</p>
+<figure class="flow" aria-labelledby="flow-title">
+<h2 id="flow-title">How an instruction moves through RC5</h2>
+<div class="node common"><strong>Human or AI agent</strong><span>Valid Unicode prose or native SCL</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="node common"><strong>Universal input gateway</strong><span>Checks which rules apply to the source</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="routes">
+<article class="node"><h3>Full SCL</h3><p>Pāṇinian and SCL rules build formal semantic candidates for the supported whole request.</p></article>
+<article class="node"><h3>Hybrid SCL</h3><p>Bounded local candidates stay alongside the original prose. Any ordinary model output remains advisory.</p></article>
+<article class="node advisory"><h3>Ordinary prose</h3><p>Unchanged prose goes to ordinary AI interpretation. Its output is unverified and does not enter the protected execution path.</p></article>
+</div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="node common"><strong>Semantic review and clarification</strong><span>Preserve competing supported meanings; distinguish formal records from ordinary advisory output.</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="node common"><strong>Verified semantic communication</strong><span>A receiving agent checks and reconstructs supported meanings from the protected record.</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="node gate common"><strong>Independent execution authority</strong><span>Only an eligible whole-source instruction with an independent permit can proceed. Otherwise: review, hold or deny.</span></div>
+<div class="arrow" aria-hidden="true">↓</div>
+<div class="routes runtimes"><article class="node"><h3>Mathematical runtime</h3><p>Exact bounded computations with replayable certificates.</p></article><article class="node"><h3>Transactional runtime</h3><p>Local simulated agent operations with typed effects and replayable receipts.</p></article></div>
+<figcaption>Arrows below review describe the protected route only. Neither hybrid nor ordinary fallback grants permission to execute.</figcaption>
+</figure>
+<p>SCL is a Sanskrit-inspired <strong>intermediary language</strong> for human-to-AI and AI-to-AI workflows. Pāṇinian analysis supplies bounded clause-level evidence about grammatical relationships. SCL extends those bindings across sentences and paragraphs to represent which version of an object is meant, how actions depend on each other, where a condition or deadline applies, and what still needs a human answer. A well-formed interpretation is not proof of intent or permission to act.</p>
+<h2 id="what-changed-since-rc4">What changed since RC4</h2>
+<ul>
+<li><strong>Three routes for input.</strong> A supported whole request enters full SCL review. Hybrid review keeps the original prose and adds only applicable local hypotheses. Ordinary fallback passes the original text without SCL annotations when no formal rules apply. Accepting valid Unicode prose does not mean formally interpreting unrestricted English, translating every language to Sanskrit, or verifying the fallback model’s answer.</li>
+<li><strong>Clause-to-paragraph review.</strong> Bounded sound and word-form rules, grammatical roles and agreement help bind participants in a clause. SCL adds cross-sentence references, implicit actors, typed object versions, temporal and conditional scope, quantification, dependencies and source-grounded alternatives. Unsupported and conflicting readings remain distinct from confirmed ones.</li>
+<li><strong>Clarification with explicit alternatives.</strong> Questions identify the choices that change the plan. The planner uses exact minimax for up to 16 candidates, then bounded balanced partitions for up to 256 when discriminating fields exist. Signed answers and freshness checks keep clarification tied to the applicable review. The tested deadline display change does not change the protected candidate set or grant authority.</li>
+<li><strong>Typed computation and local transactions.</strong> The mathematical runtime includes exact integer and rational arithmetic, vector and matrix operations, linear systems, Boolean operations, dependency graphs, branching and replay. Local transactions and their receipts use versioned objects and authority bound to the relevant state; effects are simulated, not external actions.</li>
+<li><strong>Communication and replay.</strong> Canonical transport, signed review records, independent permits and execution certificates make the separate stages auditable. Review or replay uses independently supplied trust inputs. The project does not establish production authentication or security.</li>
+</ul>
+<h3 id="worked-example-one-deadline-two-scopes">Worked example: one deadline, two scopes</h3>
+<p>Suppose Sita is to share a named note at 17:30 UTC, and Rama is to read it 45 minutes later only if the share succeeds. A cutoff of <strong>before 18:00 UTC</strong> could apply to sharing alone or to both steps. RC5’s display question names the two readings. If it applies to sharing alone, 18:15 is not ruled out for the read, but verified share success is still required. If it applies to both, the read conflicts with the deadline. The tool does not reschedule either action or silently turn “before” into “by.” If two notes have identical text, their registered IDs remain distinct. Resolving an ambiguity is a review result, not approval, a signature or execution.</p>
+<h2 id="twelve-architectural-subsystems">Twelve architectural subsystems</h2>
+<div class="table" role="region" aria-label="Scrollable research table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Subsystem</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Universal communication gateway</td>
+<td>Native and prose entry; whole-source, hybrid and ordinary routes</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Pāṇinian grammatical architecture</td>
+<td>Bounded phonology, morphology, kāraka, agreement, compounds and subordinate forms</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>SCL sentence architecture</td>
+<td>Typed roles, identity, predicates, conditions, quantification and temporal scope</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>SCL paragraph architecture</td>
+<td>Discourse inheritance, reference, event graphs and step dependencies</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Semantic constraint system</td>
+<td>Preserves viable readings and distinguishes ambiguity, conflict and unsupported input</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Decision trees and clarification</td>
+<td>Distinguishing questions, signed answers and freshness checks</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Formal mathematical foundations</td>
+<td>Bounded semantics, typed effects, rewriting, critical-pair checks and proof kernel</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Mathematical computation runtime</td>
+<td>Exact arithmetic, collections, linear systems, dependency and replay</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Execution and authority system</td>
+<td>Independent permissions, expiry, revocation, delegation and state binding</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Transactional agent architecture</td>
+<td>Registered object versions, simulated operations, atomic local effects and replay</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Communication and verification</td>
+<td>Canonical transport, signatures, semantic replay and execution certificates</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Experimental and assurance architecture</td>
+<td>Regression and adversarial tests, benchmark runners and paired no-SCL comparison</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_ARCHITECTURE.md">Architecture specification</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_COMPONENT_INDEX.md">All components, sources and tests</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_LANGUAGE_SPECIFICATION.md">Language specification</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_API.md">API and examples</a></p>
+<h2 id="grammar-rule-registers-and-vocabulary">Grammar, rule registers and vocabulary</h2><div class="table" role="region" aria-label="RC5 engineering inventory" tabindex="0"><table class="inventory"><caption>RC5 engineering inventory</caption><thead><tr><th scope="col">Measurement</th><th scope="col">Count</th></tr></thead><tbody><tr><th scope="row">Pāṇinian source references</th><td>119</td></tr><tr><th scope="row">Directly verified bounded sūtra operations</th><td>20</td></tr><tr><th scope="row">Joint bounded operation attributions</th><td>4</td></tr><tr><th scope="row">Bounded grammatical constraint profiles</th><td>8</td></tr><tr><th scope="row">Structured-premise recognizers</th><td>36</td></tr><tr><th scope="row">Native executable SCL functions</th><td>45</td></tr><tr><th scope="row">SCL policy entries and groups</th><td>83</td></tr><tr><th scope="row">Canonical computational operators</th><td>35</td></tr><tr><th scope="row">Major architectural subsystems</th><td>12</td></tr><tr><th scope="row">Successful unit regressions in the E4.46 packaging audit</th><td>1,770 / 1,770</td></tr></tbody></table></div></div><p class="muted">The 1,770 historical packaging regressions are a separate run from the public CI totals below.</p>
+<p><strong>119 Pāṇinian references</strong> are classified as 20 directly verified bounded operations, 4 joint bounded attributions, 8 grammatical constraint profiles, 36 structured-premise recognizers, 6 definition/local-frame witnesses, 34 bounded review witnesses and 11 contextual dependencies or exclusions. References, recognizers and witnesses are not complete implementations of the corresponding sūtras. Scholarly validation is distinct from implementation testing.</p>
+<p><strong>Direct-operation sūtra IDs (20):</strong> 1.3.3, 1.3.9, 3.1.68, 3.2.123, 3.4.78, 6.1.73, 6.1.77, 6.1.78, 6.1.87, 6.1.88, 6.1.97, 6.1.101, 7.1.3, 7.3.77, 7.3.84, 7.3.101, 8.2.39, 8.2.66, 8.3.15, 8.4.40.</p>
+<p><strong>Joint bounded attributions (4):</strong> 1.3.8, 8.4.1, 8.4.2, 8.4.37. A bounded example is <em>dadhi + atra → dadhyatra</em>, where 6.1.77 supplies the vowel-to-glide operation before a vowel.</p>
+<p><strong>SCL catalogue:</strong> 45 executable native functions across two libraries (16 RC3 and 29 RC4) and 83 policy entries or groups (40 historical named policies, 37 architectural groups and 6 assurance groups). This is 128 catalogue rows, not 128 independent executable rules. The mathematical vocabulary has 35 canonical operators, 37 executable aliases and 4 reference-only terms. An alias is not a separate operator.</p>
+<p><a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/PANINIAN_RULE_REGISTER.csv">Complete Pāṇinian register: IDs, scope, source and tests</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/SCL_RULE_REGISTER.csv">Complete SCL register: policies, functions, source and evidence</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_RULE_ACCOUNTING.md">Rule accounting</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RULE_COUNTS.json">Machine-readable counts</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/language/rc3_rules.scl">RC3 native library</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/language/rc4_rules.scl">RC4 native library</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/MATH_VOCABULARY.json">Mathematical vocabulary</a></p>
+<h2 id="controlled-ambiguity-resolution-experiment">Controlled ambiguity-resolution experiment</h2><figure class="chart" aria-labelledby="chart-caption">
+<div class="chart-legend"><span><i class="legend-blue"></i> Without SCL (saved baseline)</span><span><i class="legend-teal"></i> With repaired RC5 display (later run)</span></div>
+<div class="chart-data" aria-hidden="true"><div class="chart-row"><strong>ChatGPT</strong><div class="track"><div class="bar baseline" style="width:80.0000%">24/30</div></div><div class="track"><div class="bar assisted" style="width:100.0000%">30/30</div></div></div><div class="chart-row"><strong>Grok</strong><div class="track"><div class="bar baseline" style="width:66.6667%">20/30</div></div><div class="track"><div class="bar assisted" style="width:96.6667%">29/30</div></div></div><div class="chart-row"><strong>Meta AI</strong><div class="track"><div class="bar baseline" style="width:63.3333%">19/30</div></div><div class="track"><div class="bar assisted" style="width:100.0000%">30/30</div></div></div></div><div class="chart-axis" aria-hidden="true"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span></div>
+<figcaption id="chart-caption">Cases with confirmed ambiguity resolution, out of 30 per model. The separate 12-case deadline study is not included. Exact values and paired outcomes are in the table below.</figcaption>
+</figure>
+<div class="table" role="region" aria-label="Scrollable research table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Model interface</th>
+<th style="text-align: right;">Without SCL</th>
+<th style="text-align: right;">With repaired RC5 display</th>
+<th style="text-align: right;">Paired gains</th>
+<th style="text-align: right;">Paired losses</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ChatGPT (default web)</td>
+<td style="text-align: right;">24/30</td>
+<td style="text-align: right;">30/30</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Grok (Expert)</td>
+<td style="text-align: right;">20/30</td>
+<td style="text-align: right;">29/30</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>Meta AI (Instant)</td>
+<td style="text-align: right;">19/30</td>
+<td style="text-align: right;">30/30</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>Total model–case outcomes</td>
+<td style="text-align: right;">63/90</td>
+<td style="text-align: right;">89/90</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>The outcome was <strong>correctly confirmed meaning after a distinguishing clarification</strong>, not a correct guess, authorization, action completion or token savings. The 30 frozen fictional cases covered deadline scope, conditional scope, the meaning of “send,” and document versions. They were repeated across three model interfaces, not 90 independent cases. Grok's remaining miss turned the strict threshold “before 11:00” into “by 11:00.” The comparison used a saved no-SCL run, a later assisted run, scripted clarifications and one blinded AI-assisted adjudicator. This design does not isolate the wording repair, independently confirm human intent, establish performance on unrestricted prose, or demonstrate actual model-token savings. Only six question wordings changed from the preceding assisted run.</p>
+<p><a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/experiments/ambiguity-resolution-30.md">Full method and graph</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/experiments/ambiguity-resolution-30.png">Graph image</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/experiments/ambiguity-resolution-30.csv">Case-level outcome CSV</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_COMPARATIVE_PROTOCOL.md">Comparative protocol</a></p>
+<h2 id="verification-and-how-to-reproduce-it">Verification and how to reproduce it</h2>
+<div class="table" role="region" aria-label="Scrollable research table" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Evidence</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Public source CI at the reviewed commit and after merging</td>
+<td>410 RC5 tests + 1,362 inherited source tests passed; 4 named fixture-dependent exclusions; 2,013 manifest hashes checked across 2,014 tracked paths</td>
+</tr>
+<tr class="even">
+<td>Earlier packaging audit</td>
+<td>1,770/1,770 unit regression tests; a different run and not added to public CI</td>
+</tr>
+<tr class="odd">
+<td>Separate private historical replay</td>
+<td>68/68 inherited release-verification components; not part of public CI</td>
+</tr>
+</tbody>
+</table></div>
+<p>See the <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/actions/runs/48456928480">reviewed-source CI</a>, <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/actions/runs/48457713210">post-merge CI</a>, <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/verify_rc5_public.py">public verifier source</a> and <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_VALIDATION.md">validation evidence</a>. The public gate was also reproduced from a fresh checkout of the tag. <strong>Use a Git checkout, not the standalone Zenodo ZIP or tarball, for the full verifier.</strong> The tag’s historical README and validation notes may show the older private gate; the public instructions below supersede it for this distribution.</p>
+<pre class="sh"><code>git clone --branch v1.0.0-rc.5 --depth 1 https://github.com/alankarkhara/Sanskrit-Computational-Language.git scl-rc5
+cd scl-rc5
+git rev-parse --short HEAD  # expected 9a10bd0
+# Use Python 3.13.5 in a clean virtual environment.
+python -m pip install -r requirements-rc5.txt
+PYTHONTZPATH=&#39;&#39; python -B tools/rc5_quickstart.py
+PYTHONTZPATH=&#39;&#39; python -B verify_rc5_public.py --output ../rc5-public-verification</code></pre>
+<p>Use a fresh output directory outside the checkout. On PowerShell set <code>$env:PYTHONTZPATH = ''</code> before running the Python commands and omit the POSIX prefix. Fixtures and example keys are not for real authentication. The <a href="https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/">public web simulator</a> is an <strong>RC4 replay demo</strong>; use the tagged RC5 source and quickstart for this release.</p>
+<h2 id="citation-archive-integrity-and-limits">Citation, archive integrity and limits</h2>
+<p>Khara, A. S. S. (2026). <em>Sanskrit Computational Language (SCL)</em> (Version v1.0.0-rc.5) [Computer software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25031371">10.5281/zenodo.25031371</a>.</p>
+<ul>
+<li>Tagged commit: <code>9a10bd0844e95ae1fa00c59686cae86beea49b69</code>.</li>
+<li>Zenodo source ZIP SHA-256: <code>e08847fa7ee3b74992662ae107082c83c03626f688ce5670a19e5606203cfd07</code>.</li>
+<li><a href="https://doi.org/10.5281/zenodo.24708990">All-versions DOI</a> identifies the series. Cite the version DOI above when evaluating RC5. <a href="https://orcid.org/0009-0000-1757-6450">Author ORCID</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/CITATION.cff">Citation file</a>.</li>
+<li>Project-owned source is Apache-2.0; separate third-party terms and provenance limits apply. Documented Sanskrit-UFAL artifacts and private research captures are not included in the RC5 source archive. No exhaustive rights review, production assurance, or universal Sanskrit/English coverage is claimed.</li>
+</ul>
+<p><a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/THIRD_PARTY_NOTICES.md">Third-party notices</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/PUBLIC_SOURCE_EXCLUSIONS.json">Source exclusions</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/PUBLIC_EVIDENCE_EXCLUSIONS.json">Evidence exclusions</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_SECURITY.md">Authority and security boundaries</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_COMMUNICATION.md">Communication and replay</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_CLARIFICATION.md">Clarification</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_MATHEMATICS.md">Mathematical boundaries</a></p>
+
+</main><footer><div class="wrap"><a href="./">SCL project home</a> · Natural Philosophy Research Centre · <a href="contact/">Contact the project</a></div></footer></body></html>
