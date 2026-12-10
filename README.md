@@ -1,6 +1,6 @@
 # Sanskrit Computational Language (SCL) — v1.0.0-rc.5
 
-**Status: E4.46-based research pre-release staging candidate.** This distribution prepares RC5 for release; it is not a stable production system, not an independent scientific certification and not a statement that a GitHub tag has been published. License selected for project-owned source: Apache-2.0; separate third-party terms and unresolved provenance are described in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+**Status: Published E4.46-based research prerelease.** This release is not a stable production system or an independent scientific certification. [RC5 GitHub release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.5) · [RC5 Zenodo DOI](https://doi.org/10.5281/zenodo.25031371). License selected for project-owned source: Apache-2.0; separate third-party terms and unresolved provenance are described in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Purpose
 
@@ -17,14 +17,16 @@ SCL is an experimental Sanskrit-inspired computational language and semantic enh
 
 ## Start here
 
-Python 3.13.5 was used for the pinned local test environment. Use a clean virtual environment and install exact dependencies. Force Python to use the pinned time-zone database instead of the operating system database (`PYTHONTZPATH` empty).
+Use a Git checkout of the exact RC5 tag for the public-source verifier; the standalone ZIP/tarball does not include the Git index. Python 3.13.5 was used for the pinned test environment. Use a clean virtual environment and install exact dependencies. Force Python to use the pinned time-zone database instead of the operating system database (`PYTHONTZPATH` empty).
 
 ```sh
+git clone --branch v1.0.0-rc.5 --depth 1 https://github.com/alankarkhara/Sanskrit-Computational-Language.git scl-rc5
+cd scl-rc5
 python -m venv .venv
 # Activate the environment using your operating system's normal command.
 python -m pip install -r requirements-rc5.txt
 PYTHONTZPATH='' python -B tools/rc5_quickstart.py
-PYTHONTZPATH='' python -B verify_rc5.py --output ../rc5-verification
+PYTHONTZPATH='' python -B verify_rc5_public.py --output ../rc5-public-verification
 ```
 
 On Windows PowerShell set `$env:PYTHONTZPATH = ''` before executing the Python commands. The verification output directory must not already exist and must be outside the source root. The independent GPU laboratory is optional; see the comparative protocol. No API credentials are required for deterministic local verification.
@@ -140,10 +142,11 @@ Citation metadata is versioned in `CITATION.cff`; cite the specific archive/tag 
 
 ## Published releases and citation
 
+- [RC5 GitHub release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.5) · [RC5 DOI](https://doi.org/10.5281/zenodo.25031371)
 - [RC4 GitHub release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.4) · [RC4 DOI](https://doi.org/10.5281/zenodo.24884508)
 - [RC3 GitHub release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.3) · [RC3 DOI](https://doi.org/10.5281/zenodo.24857216)
 - [RC2 GitHub release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.2) · [RC2 DOI](https://doi.org/10.5281/zenodo.24709063)
 - [RC1 GitHub release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.1) · [RC1 DOI](https://doi.org/10.5281/zenodo.24708992)
 - [Zenodo all-deposited-versions DOI](https://doi.org/10.5281/zenodo.24708990) · [Project website](https://alankarkhara.github.io/Sanskrit-Computational-Language/) · [RC4 simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/)
 
-RC5 has no published version DOI. For a staging review, identify the exact commit and archive SHA-256, not an earlier DOI. See the [citation guide](docs/CITATION_GUIDE.md) and [published release citations](docs/rc5/PUBLISHED_RELEASE_CITATIONS.md).
+For RC5, cite the version-specific Zenodo DOI above. The archived sources correspond to Git tag `v1.0.0-rc.5`, commit `9a10bd0844e95ae1fa00c59686cae86beea49b69`. The all-versions DOI refers to the series rather than this exact archive. See the [citation guide](docs/CITATION_GUIDE.md) and [published release citations](docs/rc5/PUBLISHED_RELEASE_CITATIONS.md).
