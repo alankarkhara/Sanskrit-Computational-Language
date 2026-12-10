@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # setup-python provides the pinned 3.13.5 x64 build for this runner
     timeout-minutes: 30
     env:
       PYTHONTZPATH: ''
