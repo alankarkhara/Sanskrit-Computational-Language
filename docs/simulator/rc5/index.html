@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Try the tagged SCL RC5 research engine: inspect alternative readings and distinguish them by answering a clarification question.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>SCL RC5 Instruction Lab</title>
+<link rel="icon" type="image/jpeg" href="../../scl-logo.jpg">
+<link rel="stylesheet" href="../simulator.css">
+<link rel="stylesheet" href="review.css">
+<script src="review.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#lab">Skip to the lab</a>
+<header class="wrap top">
+  <a class="site-brand" href="../../"><img src="../../scl-logo.jpg" alt="" width="44" height="44"> Sanskrit Computational Language</a>
+  <nav aria-label="Project links"><a href="../../rc5.html">RC5 guide</a> · <a href="../lab/">RC4 comparison</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.5">Tagged source</a></nav>
+</header>
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">SCL v1.0.0-rc.5 · Review-only preview</p>
+  <h1>One instruction. More than one meaning.</h1>
+  <p class="lede">See what RC5 can read, what it needs to ask, and what it cannot establish. Change one phrase and watch which readings survive.</p>
+  <p class="caption">Runs in your browser against a fictional registry. No model service, accounts, permissions or real actions.</p>
+</div></div>
+<main id="lab" class="wrap stage">
+  <div class="bench">
+    <section class="panel" aria-labelledby="input-header">
+      <h2 id="input-header">1. Write or edit an instruction</h2>
+      <label for="examples">Load a worked example</label><select id="examples"></select>
+      <p id="example-tip" class="caption"></p>
+      <label for="source">Instruction or paragraph</label>
+      <textarea id="source" maxlength="4096" rows="8" spellcheck="false"></textarea>
+      <p class="caption">4,096 characters maximum in this lab. Use fictional information only.</p>
+      <details>
+        <summary>Fictional context and calendar</summary>
+        <label for="snapshot">Registry</label>
+        <select id="snapshot"><option value="workflow">Workflow (Sita, Rama, book, noteA, noteB)</option><option value="math">Math (Student, Computation task)</option></select>
+        <p class="caption">The two notes are distinct records. noteB has versions 1 and 2. No completion receipts or grants are supplied.</p>
+        <label for="zone">Calendar time zone for date-only workflow requests</label>
+        <select id="zone"><option value="">Not supplied</option><option>UTC</option><option>America/Vancouver</option><option>Asia/Kolkata</option></select>
+      </details>
+      <p><button id="check" type="button" class="action-primary">Check with RC5</button></p>
+      <p class="caption"><a href="../lab/">Open the RC4 Lab</a> to try the supported equivalent. The two labs have separate fictional contexts; a difference is a demonstration, not a benchmark score.</p>
+    </section>
+    <section class="panel" aria-labelledby="output-header">
+      <h2 id="output-header">2. Inspect the readings</h2>
+      <p id="status" role="status">Choose an example, then check it.</p>
+      <div id="result"></div>
+      <details id="machine" hidden><summary>Engine trace and structured output</summary><pre tabindex="0" id="trace"></pre></details>
+    </section>
+  </div>
+  <section class="panel definitions" aria-labelledby="routes">
+    <h2 id="routes">What the three routes mean</h2>
+    <dl>
+      <dt>Full SCL review</dt><dd>RC5 represents the supported instruction as a whole. It can still need clarification, lack trusted evidence, or contain a conflict.</dd>
+      <dt>Hybrid review</dt><dd>RC5 identifies bounded clues in part of the text and preserves the rest. Local hypotheses do not settle what the paragraph as a whole means.</dd>
+      <dt>Plain-prose fallback</dt><dd>The original text is preserved, with no formal reading claimed. This browser lab does not forward it to an AI model.</dd>
+    </dl>
+    <p>The SCL trace is Sanskrit-inspired formal notation, not a general English-to-Sanskrit translation. Selecting an interpretation is not giving permission or executing it.</p>
+  </section>
+</main>
+</body>
+</html>
