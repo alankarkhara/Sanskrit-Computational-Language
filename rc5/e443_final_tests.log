@@ -1,0 +1,23 @@
+test_extended_comparator (rc5.test_e439_e443.Tests.test_extended_comparator) ... ok
+test_frozen_runner (rc5.test_e439_e443.Tests.test_frozen_runner) ... ok
+test_historical_comparison (rc5.test_e439_e443.Tests.test_historical_comparison) ... ok
+test_model_contracts (rc5.test_e439_e443.Tests.test_model_contracts) ... ok
+test_review_legacy_equivalence (rc5.test_e439_e443.Tests.test_review_legacy_equivalence) ... ok
+test_signed_dialogue (rc5.test_e439_e443.Tests.test_signed_dialogue) ... ok
+test_temporal_date (rc5.test_e439_e443.Tests.test_temporal_date) ... ok
+test_unsupported_comparator (rc5.test_e439_e443.Tests.test_unsupported_comparator) ... ok
+test_adapters (rc5.test_e435_e436.Tests.test_adapters) ... ok
+test_calendar (rc5.test_e435_e436.Tests.test_calendar) ... ok
+test_clarify (rc5.test_e435_e436.Tests.test_clarify) ... ok
+test_instant (rc5.test_e435_e436.Tests.test_instant) ... ok
+test_invalid (rc5.test_e435_e436.Tests.test_invalid) ... ok
+test_atomic_rollback (rc5.test_e434_integrated.Tests.test_atomic_rollback) ... ok
+test_checkpoint (rc5.test_e434_integrated.Tests.test_checkpoint) ... ok
+test_mixed_workflow (rc5.test_e434_integrated.Tests.test_mixed_workflow) ... ok
+test_revoke_expiry_clock (rc5.test_e434_integrated.Tests.test_revoke_expiry_clock) ... ok
+test_tamper (rc5.test_e434_integrated.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.505s
+
+OK

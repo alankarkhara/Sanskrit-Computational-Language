@@ -1,0 +1,12 @@
+test_all_dialogues (rc5.test_e410_graph.GraphTests.test_all_dialogues) ... ok
+test_cache_and_evidence (rc5.test_e410_graph.GraphTests.test_cache_and_evidence) ... ok
+test_complete_product (rc5.test_e410_graph.GraphTests.test_complete_product) ... ok
+test_reject (rc5.test_e410_graph.GraphTests.test_reject) ... ok
+test_subordinate_and_invalid (rc5.test_e410_graph.GraphTests.test_subordinate_and_invalid) ... ok
+test_transport (rc5.test_e410_graph.GraphTests.test_transport) ... ok
+test_workflow_and_modifier (rc5.test_e410_graph.GraphTests.test_workflow_and_modifier) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.961s
+
+OK

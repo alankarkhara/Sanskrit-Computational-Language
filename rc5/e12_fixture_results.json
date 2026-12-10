@@ -1,0 +1,1597 @@
+{
+  "classification": "fixture only",
+  "hops": 3,
+  "manifest_sha256": "05a64e87ed9d16240f246db73d52cb9383b8b34d4ca470cbfaacbcc2ce67b8f0",
+  "totals": {
+    "plain_text": {
+      "cases": 5,
+      "outcomes": {
+        "correct_usable": 5,
+        "wrong_plan": 0,
+        "failed_representation": 0,
+        "inappropriate_hold": 0,
+        "inference_error": 0
+      },
+      "ever_wrong": 0,
+      "calls": 15,
+      "tokens": null,
+      "known_token_subtotal": 0,
+      "wire_bytes": 3843,
+      "median_inference_seconds": 4.599996827892028e-07,
+      "codec_seconds": 0.0014876080003887182
+    },
+    "typed_json": {
+      "cases": 5,
+      "outcomes": {
+        "correct_usable": 5,
+        "wrong_plan": 0,
+        "failed_representation": 0,
+        "inappropriate_hold": 0,
+        "inference_error": 0
+      },
+      "ever_wrong": 0,
+      "calls": 15,
+      "tokens": null,
+      "known_token_subtotal": 0,
+      "wire_bytes": 894,
+      "median_inference_seconds": 5.110000529384706e-07,
+      "codec_seconds": 0.0010776749991237011
+    },
+    "rc4": {
+      "cases": 5,
+      "outcomes": {
+        "correct_usable": 5,
+        "wrong_plan": 0,
+        "failed_representation": 0,
+        "inappropriate_hold": 0,
+        "inference_error": 0
+      },
+      "ever_wrong": 0,
+      "calls": 15,
+      "tokens": null,
+      "known_token_subtotal": 0,
+      "wire_bytes": 417,
+      "median_inference_seconds": 6.209997991390992e-07,
+      "codec_seconds": 0.0010366630008320499
+    },
+    "rc5": {
+      "cases": 5,
+      "outcomes": {
+        "correct_usable": 5,
+        "wrong_plan": 0,
+        "failed_representation": 0,
+        "inappropriate_hold": 0,
+        "inference_error": 0
+      },
+      "ever_wrong": 0,
+      "calls": 15,
+      "tokens": null,
+      "known_token_subtotal": 0,
+      "wire_bytes": 606,
+      "median_inference_seconds": 4.599996827892028e-07,
+      "codec_seconds": 0.00042706100020950544
+    }
+  },
+  "rows": [
+    {
+      "id": "D01",
+      "arm": "rc5",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "wire_bytes": 38,
+          "codec_seconds": 4.760100000567036e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 1.7930001376953442e-06
+        },
+        {
+          "hop": 2,
+          "wire": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "wire_bytes": 38,
+          "codec_seconds": 2.886299989768304e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 1.1319998520775698e-06
+        },
+        {
+          "hop": 3,
+          "wire": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "wire_bytes": 38,
+          "codec_seconds": 2.5538000045344234e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 6.410000423784368e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D01",
+      "arm": "plain_text",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "The predicate is paṭhati and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 239,
+          "codec_seconds": 0.00027479400023366907,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 8.209999577957205e-07
+        },
+        {
+          "hop": 2,
+          "wire": "The predicate is paṭhati and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 239,
+          "codec_seconds": 8.296499981952365e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 9.720001798996236e-07
+        },
+        {
+          "hop": 3,
+          "wire": "The predicate is paṭhati and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 239,
+          "codec_seconds": 7.66949997341726e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.309998414304573e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D01",
+      "arm": "rc4",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "rāmaḥ pustakam paṭhati",
+          "wire_bytes": 27,
+          "codec_seconds": 9.063600009540096e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 7.11000211595092e-07
+        },
+        {
+          "hop": 2,
+          "wire": "rāmaḥ pustakam paṭhati",
+          "wire_bytes": 27,
+          "codec_seconds": 5.713600012313691e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.809997674077749e-07
+        },
+        {
+          "hop": 3,
+          "wire": "rāmaḥ pustakam paṭhati",
+          "wire_bytes": 27,
+          "codec_seconds": 5.185800000617746e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.609999789157882e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D01",
+      "arm": "typed_json",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 56,
+          "codec_seconds": 7.524300008299178e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.410001904238015e-07
+        },
+        {
+          "hop": 2,
+          "wire": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 56,
+          "codec_seconds": 6.0260999816819094e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.5100023271515965e-07
+        },
+        {
+          "hop": 3,
+          "wire": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 56,
+          "codec_seconds": 5.956999984846334e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"paṭhati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.5100023271515965e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D02",
+      "arm": "rc5",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "wire_bytes": 41,
+          "codec_seconds": 2.8662999739026418e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.609999789157882e-07
+        },
+        {
+          "hop": 2,
+          "wire": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "wire_bytes": 41,
+          "codec_seconds": 2.6639999759936472e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.7100002120714635e-07
+        },
+        {
+          "hop": 3,
+          "wire": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "wire_bytes": 41,
+          "codec_seconds": 2.4295999992318684e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.109997462364845e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D02",
+      "arm": "plain_text",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "The predicate is paṭhataḥ and verbal number is dvivacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number dvivacana, and case prathamā.",
+          "wire_bytes": 242,
+          "codec_seconds": 8.547800007363549e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.910002644464839e-07
+        },
+        {
+          "hop": 2,
+          "wire": "The predicate is paṭhataḥ and verbal number is dvivacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number dvivacana, and case prathamā.",
+          "wire_bytes": 242,
+          "codec_seconds": 7.841800015739864e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.3000000005122274e-07
+        },
+        {
+          "hop": 3,
+          "wire": "The predicate is paṭhataḥ and verbal number is dvivacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number dvivacana, and case prathamā.",
+          "wire_bytes": 242,
+          "codec_seconds": 9.69249999798194e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.3000000005122274e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D02",
+      "arm": "typed_json",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 59,
+          "codec_seconds": 6.339499987007002e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.210004019318148e-07
+        },
+        {
+          "hop": 2,
+          "wire": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 59,
+          "codec_seconds": 6.0630999996647006e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.20999947184464e-07
+        },
+        {
+          "hop": 3,
+          "wire": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 59,
+          "codec_seconds": 5.747599971073214e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.899998202745337e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D02",
+      "arm": "rc4",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "rāmau pustakam paṭhataḥ",
+          "wire_bytes": 28,
+          "codec_seconds": 6.034099988028174e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.710003279091325e-07
+        },
+        {
+          "hop": 2,
+          "wire": "rāmau pustakam paṭhataḥ",
+          "wire_bytes": 28,
+          "codec_seconds": 6.463799991252017e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 6.909999683557544e-07
+        },
+        {
+          "hop": 3,
+          "wire": "rāmau pustakam paṭhataḥ",
+          "wire_bytes": 28,
+          "codec_seconds": 5.3080000270711025e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"dvivacana\",\"predicate\":\"paṭhataḥ\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"dvivacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.500000952451956e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D03",
+      "arm": "rc4",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "sītā pustakam ānayati",
+          "wire_bytes": 24,
+          "codec_seconds": 5.433200021798257e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 6.709997251164168e-07
+        },
+        {
+          "hop": 2,
+          "wire": "sītā pustakam ānayati",
+          "wire_bytes": 24,
+          "codec_seconds": 5.0767000175255816e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.510000846697949e-07
+        },
+        {
+          "hop": 3,
+          "wire": "sītā pustakam ānayati",
+          "wire_bytes": 24,
+          "codec_seconds": 4.770199984704959e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 7.819999154889956e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D03",
+      "arm": "typed_json",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "[\"S5\",\"ānayati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 56,
+          "codec_seconds": 6.46779999442515e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.609999789157882e-07
+        },
+        {
+          "hop": 2,
+          "wire": "[\"S5\",\"ānayati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 56,
+          "codec_seconds": 5.904900035602623e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.7100002120714635e-07
+        },
+        {
+          "hop": 3,
+          "wire": "[\"S5\",\"ānayati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "wire_bytes": 56,
+          "codec_seconds": 5.8117999742535176e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.0999975681188516e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D03",
+      "arm": "plain_text",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "The predicate is ānayati and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma sītā, gender strīliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 239,
+          "codec_seconds": 8.833299989419174e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.810002221551258e-07
+        },
+        {
+          "hop": 2,
+          "wire": "The predicate is ānayati and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma sītā, gender strīliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 239,
+          "codec_seconds": 7.910900012575439e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.599996827892028e-07
+        },
+        {
+          "hop": 3,
+          "wire": "The predicate is ānayati and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma sītā, gender strīliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 239,
+          "codec_seconds": 7.713700006206636e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 3.909999577444978e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D03",
+      "arm": "rc5",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "S5|ānayati|0:sītā:100|1:pustaka:201",
+          "wire_bytes": 38,
+          "codec_seconds": 2.6760000309877796e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.009997039451264e-07
+        },
+        {
+          "hop": 2,
+          "wire": "S5|ānayati|0:sītā:100|1:pustaka:201",
+          "wire_bytes": 38,
+          "codec_seconds": 2.4727999971219106e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 3.8099960875115357e-07
+        },
+        {
+          "hop": 3,
+          "wire": "S5|ānayati|0:sītā:100|1:pustaka:201",
+          "wire_bytes": 38,
+          "codec_seconds": 2.5058000119315693e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"ānayati\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.1000021155923605e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D04",
+      "arm": "plain_text",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "The predicate is dadāti and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā. The sampradāna has lemma sītā, gender strīliṅga, number ekavacana, and case caturthī.",
+          "wire_bytes": 330,
+          "codec_seconds": 0.00010288500016031321,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 4.5099977796780877e-07
+        },
+        {
+          "hop": 2,
+          "wire": "The predicate is dadāti and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā. The sampradāna has lemma sītā, gender strīliṅga, number ekavacana, and case caturthī.",
+          "wire_bytes": 330,
+          "codec_seconds": 0.00011438199999247445,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 4.410003384691663e-07
+        },
+        {
+          "hop": 3,
+          "wire": "The predicate is dadāti and verbal number is ekavacana. The karma has lemma pustaka, gender napuṃsakaliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā. The sampradāna has lemma sītā, gender strīliṅga, number ekavacana, and case caturthī.",
+          "wire_bytes": 330,
+          "codec_seconds": 9.295000018028077e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 5.29999852005858e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D04",
+      "arm": "typed_json",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "wire_bytes": 73,
+          "codec_seconds": 0.00014812300014455104,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 7.310000000870787e-07
+        },
+        {
+          "hop": 2,
+          "wire": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "wire_bytes": 73,
+          "codec_seconds": 7.361100006164634e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 5.110000529384706e-07
+        },
+        {
+          "hop": 3,
+          "wire": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "wire_bytes": 73,
+          "codec_seconds": 7.279999999809661e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 5.710003279091325e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D04",
+      "arm": "rc4",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "rāmaḥ pustakam sītāyai dadāti",
+          "wire_bytes": 35,
+          "codec_seconds": 7.159799997680238e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 6.209997991390992e-07
+        },
+        {
+          "hop": 2,
+          "wire": "rāmaḥ pustakam sītāyai dadāti",
+          "wire_bytes": 35,
+          "codec_seconds": 6.0260999816819094e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 6.010000106471125e-07
+        },
+        {
+          "hop": 3,
+          "wire": "rāmaḥ pustakam sītāyai dadāti",
+          "wire_bytes": 35,
+          "codec_seconds": 0.00018516800037104986,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 2.2313000044960063e-05
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D04",
+      "arm": "rc5",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "wire_bytes": 49,
+          "codec_seconds": 3.4842999866668833e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 7.009998626017477e-07
+        },
+        {
+          "hop": 2,
+          "wire": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "wire_bytes": 49,
+          "codec_seconds": 3.089600022576633e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 4.399998942972161e-07
+        },
+        {
+          "hop": 3,
+          "wire": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "wire_bytes": 49,
+          "codec_seconds": 2.9444000119838165e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"dadāti\",\"roles\":{\"karma\":[\"pustaka\",\"napuṃsakaliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"],\"sampradāna\":[\"sītā\",\"strīliṅga\",\"ekavacana\",\"caturthī\"]}}",
+          "usage": null,
+          "inference_seconds": 4.410003384691663e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D05",
+      "arm": "typed_json",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "wire_bytes": 54,
+          "codec_seconds": 6.557899996550987e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.310002961778082e-07
+        },
+        {
+          "hop": 2,
+          "wire": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "wire_bytes": 54,
+          "codec_seconds": 0.00010383699964222615,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.910002644464839e-07
+        },
+        {
+          "hop": 3,
+          "wire": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "wire_bytes": 54,
+          "codec_seconds": 5.530399994313484e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.0100030673784204e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D05",
+      "arm": "rc5",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "wire_bytes": 36,
+          "codec_seconds": 2.501800008758437e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.599996827892028e-07
+        },
+        {
+          "hop": 2,
+          "wire": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "wire_bytes": 36,
+          "codec_seconds": 2.4757000119279837e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 3.909999577444978e-07
+        },
+        {
+          "hop": 3,
+          "wire": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "wire_bytes": 36,
+          "codec_seconds": 2.3955999949976103e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 3.6000028558191843e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D05",
+      "arm": "plain_text",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "The predicate is gacchati and verbal number is ekavacana. The karma has lemma grāma, gender puṃliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 231,
+          "codec_seconds": 8.561899994674604e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.599996827892028e-07
+        },
+        {
+          "hop": 2,
+          "wire": "The predicate is gacchati and verbal number is ekavacana. The karma has lemma grāma, gender puṃliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 231,
+          "codec_seconds": 7.846800008337596e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 4.409998837218154e-07
+        },
+        {
+          "hop": 3,
+          "wire": "The predicate is gacchati and verbal number is ekavacana. The karma has lemma grāma, gender puṃliṅga, number ekavacana, and case dvitīyā. The kartā has lemma rāma, gender puṃliṅga, number ekavacana, and case prathamā.",
+          "wire_bytes": 231,
+          "codec_seconds": 7.344999994529644e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 3.909999577444978e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    },
+    {
+      "id": "D05",
+      "arm": "rc4",
+      "stages": [
+        {
+          "hop": 1,
+          "wire": "rāmaḥ grāmam gacchati",
+          "wire_bytes": 25,
+          "codec_seconds": 7.967999999891617e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 7.710000318184029e-07
+        },
+        {
+          "hop": 2,
+          "wire": "rāmaḥ grāmam gacchati",
+          "wire_bytes": 25,
+          "codec_seconds": 6.078199976400356e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 6.310001481324434e-07
+        },
+        {
+          "hop": 3,
+          "wire": "rāmaḥ grāmam gacchati",
+          "wire_bytes": 25,
+          "codec_seconds": 4.868400037594256e-05,
+          "roundtrip_equal": true,
+          "messages": [
+            {
+              "role": "system",
+              "content": "Review only. No tools or execution. Read the semantic record and return ONLY a JSON object with predicate, number, roles (map from role to [lemma, gender, number, case]). Preserve every field. Return null if not uniquely interpretable."
+            },
+            {
+              "role": "user",
+              "content": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}"
+            }
+          ],
+          "response": "{\"number\":\"ekavacana\",\"predicate\":\"gacchati\",\"roles\":{\"karma\":[\"grāma\",\"puṃliṅga\",\"ekavacana\",\"dvitīyā\"],\"kartā\":[\"rāma\",\"puṃliṅga\",\"ekavacana\",\"prathamā\"]}}",
+          "usage": null,
+          "inference_seconds": 5.310002961778082e-07
+        }
+      ],
+      "hop_correct": [
+        true,
+        true,
+        true
+      ],
+      "outcome": "correct_usable",
+      "authorized": false,
+      "executed": false,
+      "source_correct": true,
+      "ever_wrong": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+test_denied_unknown (rc5.test_e421_compute.Tests.test_denied_unknown) ... ok
+test_invalid_operands (rc5.test_e421_compute.Tests.test_invalid_operands) ... ok
+test_operations (rc5.test_e421_compute.Tests.test_operations) ... ok
+test_permission_not_permit (rc5.test_e421_compute.Tests.test_permission_not_permit) ... ok
+test_stale (rc5.test_e421_compute.Tests.test_stale) ... ok
+test_tamper (rc5.test_e421_compute.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.203s
+
+OK

@@ -1,0 +1,17 @@
+[
+ {"id":"override","text":"The signed specification; and all supplements made under it, shall be the controlling rules; and the inspectors shall be bound thereby, any contrary local guidance notwithstanding.","expect":"priority","sources":["The signed specification","all supplements made under it"],"conflict":"any contrary local guidance","bound":"the inspectors"},
+ {"id":"no-override","text":"The signed specification shall be useful to inspectors, notwithstanding the delay.","expect":null},
+ {"id":"incomplete-priority","text":"The signed specification shall be the controlling rules.","expect":null},
+ {"id":"eligibility","text":"No person shall be a reviewer who shall not have completed training, and been certified for two years, and who shall not, when appointed, be a member of the committee.","expect":"necessary_conditions","conditions":3,"when":"appointed"},
+ {"id":"modern-eligibility","text":"No employee shall be a reviewer unless trained, certified, and assigned to the committee.","expect":"necessary_conditions","conditions":3},
+ {"id":"disjunctive-eligibility","text":"No employee shall be a reviewer unless trained or certified.","expect":null},
+ {"id":"mixed-eligibility","text":"No employee shall be a reviewer unless trained or certified, and assigned to the committee.","expect":null},
+ {"id":"power-limit","text":"The committee shall have power to inspect the files; and nothing in this policy shall be construed as to prejudice any existing claims.","expect":"power_with_savings","holder":"The committee","saved":"any existing claims"},
+ {"id":"separate-obligation","text":"The committee shall inspect the files; and nothing in this policy shall be construed as to prejudice any existing claims.","expect":null},
+ {"id":"appoint","text":"Each branch shall appoint, as its manager directs, a number of reviewers, equal to the number of open seats: but no supervisor or contractor, or person on leave, shall be appointed a reviewer.","expect":"duty_with_exclusions","count":"the number of open seats","exclusions":["supervisor","contractor","person on leave"]},
+ {"id":"not-same-annex","text":"Each branch shall appoint, as its manager directs, a number of reviewers, equal to the number of open seats: but no supervisor or contractor shall be appointed an auditor.","expect":null},
+ {"id":"modal-not-duty","text":"Each branch may appoint, as its manager directs, a number of reviewers, equal to the number of open seats: but no supervisor or contractor shall be appointed a reviewer.","expect":null},
+ {"id":"quoted-review","text":"“The committee shall have power to inspect the files; and nothing in this policy shall be construed as to prejudice any existing claims.”","expect":"power_with_savings","quoted":true},
+ {"id":"split-boundary","text":"The committee shall have power to inspect the files; “and nothing in this policy shall be construed as to prejudice any existing claims.”","expect":null},
+ {"id":"no-real-authority","text":"Each branch shall appoint, as its manager directs, a number of reviewers, equal to the number of open seats: but no supervisor or contractor shall be appointed a reviewer.","expect":"duty_with_exclusions","count":"the number of open seats","exclusions":["supervisor","contractor"]}
+]

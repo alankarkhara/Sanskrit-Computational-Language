@@ -1,0 +1,13 @@
+test_acl (rc5.test_e428_operations.Tests.test_acl) ... ok
+test_duplicate_concurrent (rc5.test_e428_operations.Tests.test_duplicate_concurrent) ... ok
+test_lifecycle (rc5.test_e428_operations.Tests.test_lifecycle) ... ok
+test_missing_delivery (rc5.test_e428_operations.Tests.test_missing_delivery) ... ok
+test_payload_bound (rc5.test_e428_operations.Tests.test_payload_bound) ... ok
+test_rollback (rc5.test_e428_operations.Tests.test_rollback) ... ok
+test_stale (rc5.test_e428_operations.Tests.test_stale) ... ok
+test_tamper (rc5.test_e428_operations.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.361s
+
+OK

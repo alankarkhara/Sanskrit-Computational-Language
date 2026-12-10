@@ -1,0 +1,2 @@
+If supervisor_confirmed is true, have Sita share noteB with Rama at 2026-12-07T18:05:00Z.
+Then have Rama read it 5 minutes after the scheduled time of step 1 after step 1 succeeds.

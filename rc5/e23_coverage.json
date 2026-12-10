@@ -1,0 +1,2338 @@
+{
+  "rows": [
+    {
+      "id": "E2-001",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-002",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-003",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-004",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-005",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-006",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-007",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-008",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-009",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-010",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-011",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-012",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-013",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-014",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-015",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-016",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-017",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-018",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-019",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-020",
+      "group": "clause",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "candidates": []
+      },
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-021",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note0A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-022",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note1A",
+          "note1B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-023",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note2B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-024",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note3A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-025",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note4A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-026",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note5A",
+          "note5B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-027",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note6B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-028",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note7A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-029",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note8A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-030",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note9A",
+          "note9B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-031",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note10B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-032",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note11A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-033",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note12A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-034",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note13A",
+          "note13B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-035",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note14B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-036",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note15A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-037",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note16A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-038",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note17A",
+          "note17B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-039",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note18B"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-040",
+      "group": "reference",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note19A"
+        ]
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-041",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-042",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-02",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-043",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-044",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-04",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-045",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-046",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-06",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-047",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-048",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-08",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-049",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-050",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-10",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-051",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-052",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-12",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-053",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-054",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-14",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-055",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-056",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-16",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-057",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-058",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-18",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-059",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "This question is not a supported workflow request."
+      },
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-060",
+      "group": "temporal",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "unsupported",
+        "remaining_meanings": 0,
+        "question": "Rewrite this clause as a supported directive, with explicit action, references and time. No partial translation was emitted."
+      },
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-20",
+        "time": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-061",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "472906c7e33a4f160f27beff3c3057338bb1e37ddb391f648c9830617ae68311"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-062",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "71da039000c2b3964e261e280d7c0daf04301e8b2502a9490892a26349648766"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-063",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "c9c8c2a980e1cc330f42263134d47ac3a1760c6ff1805f81791e81a594e97ee1"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-064",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "5f0e3c281cdd882e2c1318a9e70425bf96c7219f6dc3a81cd2daf92db145310d"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-065",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "a0d3e440417a5ad8e7984d380ba7ba0de7e5736ef2da134309d057f8576e1d3d"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-066",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "c1f193ea8b12a0bfc166a6ca76463a24c3bcc4a68dfc41045810ef63dbc7f4bb"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-067",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "86cd8064ea431b79b7a00a6139cd9f6ff0df09800d4cf6b86f10d7648be9c86a"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-068",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "259dd17ad252fa2df6387b770826ddfa72daafa30d9cff0f2a6537f649dd9984"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-069",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "a30efbf89b28c93dc2b77c86c811aa747b89763d5775ebdaf83f2742e5afecc8"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-070",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "4f8126b4b523fa316eaf18a5d8fad8f1080ce6f999848f23700b0367c6ca46d9"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-071",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "89956358655ded297618aa7d7a2f7560e35ec73c269a48ede52a0d8ba5726b1c"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-072",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "8e0455e50a021900c418b45d17df022667d3defeea19ec28bace320d1f48c28a"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-073",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "f2fbbd70436ba34826b73ed2bac8f88ad1b7d616ab95528a16ef938681209803"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-074",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "3230f263958553a8d904cdfa0a3f551393c5122507a545f0b804fb0a55ce569b"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-075",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "732a2945b2989eca6bc5997abb4c07cc416b27d2876815cfe73349ab4f220316"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-076",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "d789dbcc8f2a28874073e3ee716c1d297fcd63e62f9865d09681078a03149362"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-077",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "632d6ab5fd4dc470a2284ab4d3b19645455cd61de419eaaee8cfcf71a4910183"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-078",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "6f57efa1c34f6586da7581732344bd032bda1acd179f33e9ac1aed8490374644"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-079",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "342ac2d71c7077a77211d3911511dc2af4c69da84e05b2d65ff6515e25d0afa2"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-080",
+      "group": "workflow",
+      "coverage": "original_partial_adapter",
+      "analysis": {
+        "status": "clarification_required",
+        "remaining_meanings": 4,
+        "question": {
+          "kind": "deadline_scope",
+          "field": "deadline_scope.deadline1",
+          "question": "Which steps should the deadline apply to?",
+          "options": [
+            {
+              "id": "option1",
+              "value": [
+                "step1"
+              ],
+              "description": "Apply the deadline to step 1.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            },
+            {
+              "id": "option2",
+              "value": [
+                "step1",
+                "step2"
+              ],
+              "description": "Apply the deadline to step 1, step 2.",
+              "conflicts": [],
+              "remaining_meanings": 2
+            }
+          ],
+          "id": "f79f8ccca12e1659d46baa2846ef680325ac04144df50e8166eec2062906c5b6"
+        }
+      },
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-081",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": true,
+        "status": "condition_met"
+      },
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-082",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": true,
+        "status": "condition_met"
+      },
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-083",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-084",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-085",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-086",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": false,
+        "status": "condition_not_met"
+      },
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-087",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": true,
+        "status": "condition_met"
+      },
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-088",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-089",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-090",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-091",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": false,
+        "status": "condition_not_met"
+      },
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-092",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": true,
+        "status": "condition_met"
+      },
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-093",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-094",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-095",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-096",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": false,
+        "status": "condition_not_met"
+      },
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-097",
+      "group": "quantified",
+      "coverage": "native_rc4_guard_projection",
+      "analysis": {
+        "truth": null,
+        "status": "hold"
+      },
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "exact_projection_match": true
+    },
+    {
+      "id": "E2-098",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-099",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-100",
+      "group": "quantified",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-101",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "clarification_required"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-102",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "denied"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-103",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-104",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-105",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "clarification_required"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-106",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "denied"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-107",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-108",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-109",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "clarification_required"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-110",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "denied"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-111",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-112",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-113",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "clarification_required"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-114",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "denied"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-115",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-116",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-117",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "clarification_required"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-118",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "denied"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-119",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-120",
+      "group": "authority",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-121",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-122",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-123",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-124",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-125",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-126",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-127",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-128",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-129",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-130",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-131",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-132",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-133",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-134",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-135",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-136",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-137",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reuse"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-138",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-139",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "hold"
+      },
+      "exact_projection_match": null
+    },
+    {
+      "id": "E2-140",
+      "group": "handoff",
+      "coverage": "not_integrated",
+      "analysis": null,
+      "expected": {
+        "status": "reask"
+      },
+      "exact_projection_match": null
+    }
+  ],
+  "coverage": {
+    "original_partial_adapter": 60,
+    "not_integrated": 72,
+    "native_rc4_guard_projection": 8
+  }
+}

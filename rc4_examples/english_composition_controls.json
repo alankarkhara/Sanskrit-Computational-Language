@@ -1,0 +1,19 @@
+[
+{"id":"appearance","text":"Lina’s eyes looked red, as if she had been crying. When she reached for the door, Omar went up to her and said, “Wait a moment.”","kind":"appearance_and_speech","actor":"Omar"},
+{"id":"appearance-conflict","text":"Lina’s eyes looked red, as if she had been crying. Rina’s eyes looked red, as if she had been crying. When she reached for the door, Omar went up to her and said, “Wait a moment.”","absent":"appearance_and_speech"},
+{"id":"inverted-speaker","text":"“I am ready,” said Ms. Chen, softly. “In my opinion, the safest route is called ‘the ridge.’”","kind":"attributed_opinion","actor":"Ms. Chen"},
+{"id":"new-speaker","text":"“I am ready,” said Ms. Chen, softly. “In my opinion, the safest route is called ‘the ridge,’” Nadia said.","absent":"attributed_opinion"},
+{"id":"habitat","text":"Instead of the reed, which requires mud, or the yellow lily, the green flag grows thinly in the pure water, rising from the stones.","kind":"property_contrast"},
+{"id":"habitat-negated","text":"The green flag grows thinly in the pure water, and the reed requires mud.","absent":"property_contrast"},
+{"id":"social","text":"We meet every hour. We have a new taste of the stale bread that we are. Certainly less frequency would suffice for important conversations.","kind":"figurative_evaluation"},
+{"id":"imaginary-enumeration","text":"Had the board attempted a complete list of emergency powers, the attempt would have involved every possible regulation; for in each new case, the specific powers, which are the means of attaining the general goal, must vary with that goal, and be properly varied whilst the goal remains the same.","kind":"counterfactual_with_reason"},
+{"id":"job-roles","text":"According to the charter, the director, who is the head of the office, is elected annually. In conjunction with an advisory council, he appoints the clerks. They seem also to be removable by the board.","kind":"governance_role_qualification"},
+{"id":"job-roles-no-hedge","text":"According to the charter, the director, who is the head of the office, is elected annually. In conjunction with an advisory council, he appoints the clerks. They are removable by the board.","absent":"governance_role_qualification"},
+{"id":"comparison","text":"We may compare oxygen to air for this flame. Think how vigorous that action must be! We have the same production of water when we use this gas instead of air.","kind":"experiment_contrast"},
+{"id":"comparison-no-result","text":"We may compare oxygen to air for this flame. Think how vigorous that action must be! Both experiments take place indoors.","absent":"experiment_contrast"},
+{"id":"proposed-method","text":"The samples sometimes contain 0.5 per cent., and sometimes 3 or 4 per cent. Now, this Rivera proposes to inspect in the dry way, in the place of dealing with it by any acid.","kind":"proposed_method_with_alternative_amounts"},
+{"id":"journey","text":"There is scientific evidence that the required material may exist on the moon. The spacecraft is traveling 12 miles (19.31 kilometers) to reach the outpost in April 2030.","kind":"hedged_evidence","other":"planned_travel_quantity"},
+{"id":"journey-bad-dimension","text":"The spacecraft is traveling 12 miles (19 seconds) to reach the outpost in April 2030.","absent":"planned_travel_quantity"},
+{"id":"embedded-evidence","text":"There is strong evidence the moon has a saltwater ocean that may be a good place to look for worlds where life could exist.","kind":"hedged_evidence"},
+{"id":"simple-fact","text":"The moon has an ocean. The probe will map it.","absent":"hedged_evidence"}
+]

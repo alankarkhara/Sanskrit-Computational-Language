@@ -1,0 +1,15 @@
+test_discourse (rc5.test_e420_productive.Tests.test_discourse) ... ok
+test_implicit_new_verb (rc5.test_e420_productive.Tests.test_implicit_new_verb) ... ok
+test_invalid (rc5.test_e420_productive.Tests.test_invalid) ... ok
+test_legacy (rc5.test_e420_productive.Tests.test_legacy) ... ok
+test_math_label (rc5.test_e420_productive.Tests.test_math_label) ... ok
+test_number_and_inventory (rc5.test_e420_productive.Tests.test_number_and_inventory) ... ok
+test_permutations (rc5.test_e420_productive.Tests.test_permutations) ... ok
+test_signed (rc5.test_e420_productive.Tests.test_signed) ... ok
+test_subordinate (rc5.test_e420_productive.Tests.test_subordinate) ... ok
+test_workflow_vocabulary (rc5.test_e420_productive.Tests.test_workflow_vocabulary) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.209s
+
+OK

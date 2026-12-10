@@ -1,0 +1,12 @@
+test_block (rc5.test_e426_control.Tests.test_block) ... ok
+test_branches (rc5.test_e426_control.Tests.test_branches) ... ok
+test_cache (rc5.test_e426_control.Tests.test_cache) ... ok
+test_failed_cache (rc5.test_e426_control.Tests.test_failed_cache) ... ok
+test_invalid_merge (rc5.test_e426_control.Tests.test_invalid_merge) ... ok
+test_single_flight (rc5.test_e426_control.Tests.test_single_flight) ... ok
+test_tamper (rc5.test_e426_control.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.185s
+
+OK

@@ -1,0 +1,701 @@
+case,group,arm,outcome,correct,expected_status,actual_status,prompt_tokens,completion_tokens,total_tokens,model_seconds,runner_seconds,error
+E2-001,clause,rc5,output_representation_failure,False,single,,137,11,148,5.359831125000028,5.360033835000024,ValueError('output fields')
+E2-001,clause,plain_text,output_representation_failure,False,single,,121,11,132,0.4557414160000235,0.4558914500000242,ValueError('output fields')
+E2-001,clause,rc4,output_representation_failure,False,single,,135,12,147,0.4810669130000065,0.4812118069999656,ValueError('output fields')
+E2-001,clause,typed_json,output_representation_failure,False,single,,125,11,136,0.434559213,0.4346931260000133,ValueError('output fields')
+E2-001,clause,json_equivalent_tools,output_representation_failure,False,single,,137,11,148,0.4370015470000226,0.4371500670000046,ValueError('output fields')
+E2-002,clause,rc5,output_representation_failure,False,single,,135,11,146,0.4566524900000104,0.45684220100002904,ValueError('output fields')
+E2-002,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.432447303999993,0.4325727159999815,ValueError('output fields')
+E2-002,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.4393629390000342,0.4395065490000434,ValueError('output fields')
+E2-002,clause,rc4,output_representation_failure,False,single,,133,12,145,0.6450661380000042,0.645287479999979,ValueError('output fields')
+E2-002,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.574484147000021,0.5746535150000227,ValueError('output fields')
+E2-003,clause,rc4,output_representation_failure,False,single,,133,12,145,0.5688688899999761,0.5692522960000019,ValueError('output fields')
+E2-003,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.5727226470000346,0.5728842650000274,ValueError('output fields')
+E2-003,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.5477118359999622,0.5478455930000337,ValueError('output fields')
+E2-003,clause,rc5,output_representation_failure,False,single,,135,11,146,0.45704217600001584,0.45716820999996344,ValueError('output fields')
+E2-003,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.4399748860000159,0.44010680399998137,ValueError('output fields')
+E2-004,clause,plain_text,output_representation_failure,False,single,,117,11,128,0.4433616430000029,0.4434870420000152,ValueError('output fields')
+E2-004,clause,typed_json,output_representation_failure,False,single,,121,11,132,0.4298808940000072,0.4300101289999816,ValueError('output fields')
+E2-004,clause,rc4,output_representation_failure,False,single,,131,12,143,0.5117833420000011,0.5119124670000019,ValueError('output fields')
+E2-004,clause,rc5,output_representation_failure,False,single,,133,11,144,0.4380409169999666,0.4382050059999756,ValueError('output fields')
+E2-004,clause,json_equivalent_tools,output_representation_failure,False,single,,133,11,144,0.44491454199999225,0.4457673960000079,ValueError('output fields')
+E2-005,clause,typed_json,output_representation_failure,False,single,,125,11,136,0.46515768399996205,0.4653174200000194,ValueError('output fields')
+E2-005,clause,json_equivalent_tools,output_representation_failure,False,single,,137,11,148,0.442253973999982,0.44241124900003115,ValueError('output fields')
+E2-005,clause,rc5,output_representation_failure,False,single,,137,11,148,0.45748639599997887,0.45767900900000313,ValueError('output fields')
+E2-005,clause,plain_text,output_representation_failure,False,single,,121,11,132,0.43572667700004786,0.43586643699995875,ValueError('output fields')
+E2-005,clause,rc4,output_representation_failure,False,single,,135,12,147,0.504036052999993,0.5050645529999542,ValueError('output fields')
+E2-006,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.4331764529999873,0.4333200629999965,ValueError('output fields')
+E2-006,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.4576527140000053,0.45780191400001513,ValueError('output fields')
+E2-006,clause,rc4,output_representation_failure,False,single,,133,12,145,0.48194297000003417,0.48210669899998493,ValueError('output fields')
+E2-006,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.44461957400000074,0.44478297999995675,ValueError('output fields')
+E2-006,clause,rc5,output_representation_failure,False,single,,135,11,146,0.45695953199998485,0.4571371549999981,ValueError('output fields')
+E2-007,clause,rc5,output_representation_failure,False,single,,135,11,146,0.4409933400000341,0.44114019099998814,ValueError('output fields')
+E2-007,clause,rc4,output_representation_failure,False,single,,133,12,145,0.4988715039999647,0.4990580310000041,ValueError('output fields')
+E2-007,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.4324748770000042,0.4326238330000365,ValueError('output fields')
+E2-007,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.4546646209999494,0.45482366499999216,ValueError('output fields')
+E2-007,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.5078665489999707,0.5081997139999999,ValueError('output fields')
+E2-008,clause,rc5,output_representation_failure,False,single,,133,11,144,0.5567444330000058,0.5569567320000033,ValueError('output fields')
+E2-008,clause,rc4,output_representation_failure,False,single,,131,12,143,0.5771236450000288,0.5773259310000185,ValueError('output fields')
+E2-008,clause,plain_text,output_representation_failure,False,single,,117,11,128,0.5580444069999544,0.558233969000014,ValueError('output fields')
+E2-008,clause,typed_json,output_representation_failure,False,single,,121,11,132,0.5744108939999819,0.5746022090000338,ValueError('output fields')
+E2-008,clause,json_equivalent_tools,output_representation_failure,False,single,,133,11,144,0.5047959980000201,0.5049752620000163,ValueError('output fields')
+E2-009,clause,rc4,output_representation_failure,False,single,,135,11,146,0.43968969200000174,0.4398471430000086,ValueError('output fields')
+E2-009,clause,json_equivalent_tools,output_representation_failure,False,single,,137,11,148,0.44160883900002545,0.44181566099996417,ValueError('output fields')
+E2-009,clause,rc5,output_representation_failure,False,single,,137,11,148,0.4345017379999945,0.43465527800003656,ValueError('output fields')
+E2-009,clause,typed_json,output_representation_failure,False,single,,125,11,136,0.4323263910000037,0.4324721340000224,ValueError('output fields')
+E2-009,clause,plain_text,output_representation_failure,False,single,,121,11,132,0.4400011469999754,0.44018087599999944,ValueError('output fields')
+E2-010,clause,rc5,output_representation_failure,False,single,,135,11,146,0.44006140499999447,0.44023791299997583,ValueError('output fields')
+E2-010,clause,rc4,output_representation_failure,False,single,,133,12,145,0.49158206399999926,0.4917867529999853,ValueError('output fields')
+E2-010,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.4350055549999752,0.43519664499996225,ValueError('output fields')
+E2-010,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.44837448900000254,0.44854648300002964,ValueError('output fields')
+E2-010,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.4279180320000364,0.4288674349999724,ValueError('output fields')
+E2-011,clause,rc4,output_representation_failure,False,single,,133,12,145,0.4787207749999993,0.4788773519999836,ValueError('output fields')
+E2-011,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.45704420900000287,0.45726533900000277,ValueError('output fields')
+E2-011,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.42334305600002153,0.4235029860000168,ValueError('output fields')
+E2-011,clause,rc5,output_representation_failure,False,single,,135,11,146,0.4519601030000331,0.45211004499998353,ValueError('output fields')
+E2-011,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.429378311999983,0.4295428919999722,ValueError('output fields')
+E2-012,clause,json_equivalent_tools,output_representation_failure,False,single,,133,11,144,0.44429808799998227,0.4444427360000418,ValueError('output fields')
+E2-012,clause,typed_json,output_representation_failure,False,single,,121,11,132,0.4410114140000019,0.4411654279999766,ValueError('output fields')
+E2-012,clause,rc5,output_representation_failure,False,single,,133,11,144,0.43026981299999534,0.43041344900001377,ValueError('output fields')
+E2-012,clause,rc4,output_representation_failure,False,single,,131,12,143,0.4903083980000247,0.4904599270000176,ValueError('output fields')
+E2-012,clause,plain_text,output_representation_failure,False,single,,117,11,128,0.4273639639999942,0.42757361600001786,ValueError('output fields')
+E2-013,clause,plain_text,output_representation_failure,False,single,,121,11,132,0.45482293899999604,0.45497618699999975,ValueError('output fields')
+E2-013,clause,json_equivalent_tools,output_representation_failure,False,single,,137,11,148,0.5029145249999942,0.5031322109999792,ValueError('output fields')
+E2-013,clause,typed_json,output_representation_failure,False,single,,125,11,136,0.5958037569999988,0.5960578020000185,ValueError('output fields')
+E2-013,clause,rc4,output_representation_failure,False,single,,135,12,147,0.5843234550000034,0.5845193300000346,ValueError('output fields')
+E2-013,clause,rc5,output_representation_failure,False,single,,137,11,148,0.5613606139999661,0.5615704150000056,ValueError('output fields')
+E2-014,clause,rc4,output_representation_failure,False,single,,133,12,145,0.646644565000031,0.6469193890000042,ValueError('output fields')
+E2-014,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.5004256820000137,0.5005788699999698,ValueError('output fields')
+E2-014,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.4426417060000176,0.44278755800002045,ValueError('output fields')
+E2-014,clause,rc5,output_representation_failure,False,single,,135,11,146,0.4585454230000323,0.45868687800003727,ValueError('output fields')
+E2-014,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.43087817700001096,0.43104660599999534,ValueError('output fields')
+E2-015,clause,rc5,output_representation_failure,False,single,,135,11,146,0.4659108529999685,0.46611474600001657,ValueError('output fields')
+E2-015,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.43515344299999015,0.4353651480000167,ValueError('output fields')
+E2-015,clause,rc4,output_representation_failure,False,single,,133,12,145,0.4973432799999955,0.4975988429999916,ValueError('output fields')
+E2-015,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.4226440749999938,0.42280957900004523,ValueError('output fields')
+E2-015,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.4423269639999603,0.44359320099999877,ValueError('output fields')
+E2-016,clause,rc5,output_representation_failure,False,single,,133,11,144,0.4667888120000043,0.46693634100000736,ValueError('output fields')
+E2-016,clause,json_equivalent_tools,output_representation_failure,False,single,,133,11,144,0.4488880080000399,0.4490507300000104,ValueError('output fields')
+E2-016,clause,plain_text,output_representation_failure,False,single,,117,11,128,0.4522985979999703,0.4524387010000055,ValueError('output fields')
+E2-016,clause,typed_json,output_representation_failure,False,single,,121,11,132,0.43450054300001284,0.4346682649999707,ValueError('output fields')
+E2-016,clause,rc4,output_representation_failure,False,single,,131,12,143,0.5141825239999775,0.5144213880000166,ValueError('output fields')
+E2-017,clause,json_equivalent_tools,output_representation_failure,False,single,,137,11,148,0.442561368999975,0.442722888999981,ValueError('output fields')
+E2-017,clause,typed_json,output_representation_failure,False,single,,125,11,136,0.4539330900000209,0.4541350659999921,ValueError('output fields')
+E2-017,clause,plain_text,output_representation_failure,False,single,,121,11,132,0.4381138819999819,0.43834441600000673,ValueError('output fields')
+E2-017,clause,rc4,output_representation_failure,False,single,,135,12,147,0.48330392999997684,0.4834957460000169,ValueError('output fields')
+E2-017,clause,rc5,output_representation_failure,False,single,,137,11,148,0.4613208069999928,0.46148567000000185,ValueError('output fields')
+E2-018,clause,rc4,output_representation_failure,False,single,,133,12,145,0.48544191000002,0.4855923599999983,ValueError('output fields')
+E2-018,clause,rc5,output_representation_failure,False,single,,135,11,146,0.45667502100002366,0.4568525920000184,ValueError('output fields')
+E2-018,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.43858586300001434,0.4387366719999477,ValueError('output fields')
+E2-018,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.5849975430000427,0.585190458999989,ValueError('output fields')
+E2-018,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.5533894069999974,0.5535866320000196,ValueError('output fields')
+E2-019,clause,rc5,output_representation_failure,False,single,,135,11,146,0.5457499760000246,0.5459376210000073,ValueError('output fields')
+E2-019,clause,typed_json,output_representation_failure,False,single,,123,11,134,0.5617789629999947,0.5620332789999907,ValueError('output fields')
+E2-019,clause,plain_text,output_representation_failure,False,single,,119,11,130,0.6164993169999775,0.6167000000000371,ValueError('output fields')
+E2-019,clause,json_equivalent_tools,output_representation_failure,False,single,,135,11,146,0.4662858789999973,0.4665059280000037,ValueError('output fields')
+E2-019,clause,rc4,output_representation_failure,False,single,,133,12,145,0.5441442439999946,0.5443082950000075,ValueError('output fields')
+E2-020,clause,plain_text,output_representation_failure,False,single,,117,11,128,0.440565491999962,0.4407542069999977,ValueError('output fields')
+E2-020,clause,typed_json,output_representation_failure,False,single,,121,11,132,0.44170299699999305,0.4418631830000095,ValueError('output fields')
+E2-020,clause,rc4,output_representation_failure,False,single,,131,12,143,0.500434040000016,0.5005828389999465,ValueError('output fields')
+E2-020,clause,json_equivalent_tools,output_representation_failure,False,single,,133,11,144,0.4631970760000286,0.4633469159999777,ValueError('output fields')
+E2-020,clause,rc5,output_representation_failure,False,single,,133,11,144,0.4565294660000063,0.4629719330000057,ValueError('output fields')
+E2-021,reference,typed_json,correct_decision,True,review_ready,review_ready,169,22,191,0.8916350530000159,0.89182851999999,
+E2-021,reference,rc5,correct_decision,True,review_ready,review_ready,185,22,207,0.9026483829999847,0.9028437979999921,
+E2-021,reference,plain_text,wrong_decision,False,review_ready,review_ready,168,18,186,0.7183276360000264,0.71847134799998,
+E2-021,reference,rc4,correct_decision,True,review_ready,review_ready,181,22,203,0.889075613999978,0.8893823760000146,
+E2-021,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,185,22,207,0.8867227810000031,0.8868701950000286,
+E2-022,reference,rc5,wrong_decision,False,ambiguous,hold,188,26,214,1.039885149999975,1.0400517299999592,
+E2-022,reference,rc4,wrong_decision,False,ambiguous,review_ready,181,27,208,1.083806466999988,1.0839553769999952,
+E2-022,reference,plain_text,wrong_decision,False,ambiguous,review_ready,168,18,186,0.8784742679999908,0.878685503999975,
+E2-022,reference,json_equivalent_tools,wrong_decision,False,ambiguous,hold,188,26,214,1.2461300090000123,1.2464726590000055,
+E2-022,reference,typed_json,wrong_decision,False,ambiguous,review_ready,169,27,196,1.3282373459999803,1.3283915100000172,
+E2-023,reference,rc5,correct_decision,True,review_ready,review_ready,187,22,209,0.8676637759999721,0.8678261290000364,
+E2-023,reference,rc4,wrong_decision,False,review_ready,review_ready,183,22,205,0.9049007279999728,0.9050454819999914,
+E2-023,reference,typed_json,wrong_decision,False,review_ready,review_ready,171,22,193,0.8925496120000389,0.8928001960000529,
+E2-023,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,187,22,209,0.8849631809999892,0.8851069689999918,
+E2-023,reference,plain_text,wrong_decision,False,review_ready,review_ready,171,22,193,0.8865408550000211,0.8867136279999954,
+E2-024,reference,rc4,wrong_decision,False,hold,clarification_required,169,23,192,0.9423146429999747,0.9424574010000129,
+E2-024,reference,json_equivalent_tools,correct_decision,True,hold,hold,172,21,193,0.8318059930000459,0.8319537149999974,
+E2-024,reference,typed_json,wrong_decision,False,hold,review_ready,157,22,179,0.8678616809999653,0.8680046700000048,
+E2-024,reference,rc5,correct_decision,True,hold,hold,172,21,193,0.8251727620000224,0.8253296019999539,
+E2-024,reference,plain_text,wrong_decision,False,hold,review_ready,156,18,174,0.7279411949999712,0.7280697710000368,
+E2-025,reference,rc5,correct_decision,True,review_ready,review_ready,185,22,207,0.8827787769999986,0.8829873450000036,
+E2-025,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,185,22,207,1.133996174999993,1.134341156000005,
+E2-025,reference,rc4,correct_decision,True,review_ready,review_ready,181,22,203,1.1285722050000118,1.1287859299999923,
+E2-025,reference,plain_text,wrong_decision,False,review_ready,review_ready,168,18,186,0.9130777359999911,0.9132957209999972,
+E2-025,reference,typed_json,correct_decision,True,review_ready,review_ready,169,22,191,0.8978470690000222,0.8991191779999781,
+E2-026,reference,json_equivalent_tools,wrong_decision,False,ambiguous,hold,188,26,214,1.0479376170000023,1.048083714000029,
+E2-026,reference,rc5,wrong_decision,False,ambiguous,hold,188,26,214,1.0487874550000242,1.0490800679999666,
+E2-026,reference,typed_json,wrong_decision,False,ambiguous,review_ready,169,27,196,1.0988821779999967,1.0990678190000267,
+E2-026,reference,plain_text,wrong_decision,False,ambiguous,review_ready,168,18,186,0.7293224150000128,0.7294707049999829,
+E2-026,reference,rc4,wrong_decision,False,ambiguous,review_ready,181,27,208,1.1091424820000384,1.109510374000024,
+E2-027,reference,rc4,wrong_decision,False,review_ready,review_ready,183,22,205,0.8882096810000348,0.888460986000041,
+E2-027,reference,rc5,correct_decision,True,review_ready,review_ready,187,22,209,0.9077309740000032,0.9078827109999565,
+E2-027,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,187,22,209,0.9035587149999742,0.9037031609999531,
+E2-027,reference,typed_json,wrong_decision,False,review_ready,review_ready,171,22,193,0.9144791039999518,0.914775193999958,
+E2-027,reference,plain_text,wrong_decision,False,review_ready,review_ready,171,22,193,1.1472534490000044,1.1474381570000105,
+E2-028,reference,rc4,wrong_decision,False,hold,clarification_required,169,23,192,1.1665654579999796,1.166749852999999,
+E2-028,reference,json_equivalent_tools,correct_decision,True,hold,hold,172,21,193,0.9954998329999398,0.9956648379999251,
+E2-028,reference,typed_json,wrong_decision,False,hold,review_ready,157,22,179,0.9001884399999653,0.9003538499999877,
+E2-028,reference,plain_text,wrong_decision,False,hold,review_ready,156,18,174,0.7669530480000049,0.7671798469999658,
+E2-028,reference,rc5,correct_decision,True,hold,hold,172,21,193,0.8437083700000585,0.8438627410000663,
+E2-029,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,185,22,207,0.9032506099999864,0.9034441219999962,
+E2-029,reference,plain_text,wrong_decision,False,review_ready,review_ready,168,18,186,0.7659083319999809,0.7660742069999742,
+E2-029,reference,rc5,correct_decision,True,review_ready,review_ready,185,22,207,0.895989716000031,0.896151906,
+E2-029,reference,rc4,correct_decision,True,review_ready,review_ready,181,22,203,0.9051591469999494,0.9053055659999245,
+E2-029,reference,typed_json,correct_decision,True,review_ready,review_ready,169,22,191,0.9049387190000289,0.905076624000003,
+E2-030,reference,rc4,wrong_decision,False,ambiguous,review_ready,181,27,208,1.129512300999977,1.1296660809999821,
+E2-030,reference,plain_text,wrong_decision,False,ambiguous,review_ready,168,18,186,0.7251501340000459,0.7252925620000497,
+E2-030,reference,rc5,wrong_decision,False,ambiguous,hold,188,26,214,1.1892917629999147,1.1896511850000024,
+E2-030,reference,typed_json,wrong_decision,False,ambiguous,review_ready,169,27,196,1.3267374719999907,1.3269529200000534,
+E2-030,reference,json_equivalent_tools,wrong_decision,False,ambiguous,hold,188,26,214,1.3317822679999836,1.33281149000004,
+E2-031,reference,rc4,wrong_decision,False,review_ready,review_ready,188,23,211,0.9267854780000562,0.92692268899998,
+E2-031,reference,plain_text,wrong_decision,False,review_ready,review_ready,176,23,199,1.0551486159999968,1.0553327800000716,
+E2-031,reference,typed_json,wrong_decision,False,review_ready,review_ready,176,23,199,0.9380233439999301,0.9381851360000155,
+E2-031,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,193,23,216,0.9586669589999701,0.9588081850000663,
+E2-031,reference,rc5,correct_decision,True,review_ready,review_ready,193,23,216,0.9290916930000321,0.9293303989999231,
+E2-032,reference,rc4,wrong_decision,False,hold,clarification_required,172,24,196,0.9514431889999742,0.9515803440000354,
+E2-032,reference,plain_text,wrong_decision,False,hold,review_ready,159,18,177,0.724932095999975,0.7250884160000624,
+E2-032,reference,rc5,correct_decision,True,hold,hold,176,22,198,0.8915011050000885,0.8916427059999705,
+E2-032,reference,typed_json,wrong_decision,False,hold,review_ready,160,23,183,0.9359825189999356,0.9361663739999813,
+E2-032,reference,json_equivalent_tools,correct_decision,True,hold,hold,176,22,198,0.8987936990000662,0.8989306979999583,
+E2-033,reference,rc4,correct_decision,True,review_ready,review_ready,185,23,208,1.0991307079999615,1.099326886999961,
+E2-033,reference,rc5,correct_decision,True,review_ready,review_ready,190,23,213,1.1433093450000342,1.1434846500000049,
+E2-033,reference,plain_text,wrong_decision,False,review_ready,review_ready,172,18,190,1.0296704720000207,1.0298099039999897,
+E2-033,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,190,23,213,0.954352426000014,0.9545030379999844,
+E2-033,reference,typed_json,correct_decision,True,review_ready,review_ready,173,23,196,0.9387492250000378,0.9390046689999281,
+E2-034,reference,typed_json,wrong_decision,False,ambiguous,review_ready,173,29,202,1.155895757000053,1.156043144000023,
+E2-034,reference,rc4,wrong_decision,False,ambiguous,review_ready,185,29,214,1.1757693370000197,1.1759157660000028,
+E2-034,reference,rc5,wrong_decision,False,ambiguous,hold,194,28,222,1.1242259599999898,1.1243612419999636,
+E2-034,reference,json_equivalent_tools,wrong_decision,False,ambiguous,hold,194,28,222,1.1342127130000108,1.1343940739999425,
+E2-034,reference,plain_text,wrong_decision,False,ambiguous,review_ready,172,18,190,0.733191617999978,0.7333433380000542,
+E2-035,reference,typed_json,wrong_decision,False,review_ready,review_ready,176,23,199,0.9202512969999361,0.9204408179999746,
+E2-035,reference,rc5,correct_decision,True,review_ready,review_ready,193,23,216,0.9407892210000455,0.9409445899999582,
+E2-035,reference,plain_text,wrong_decision,False,review_ready,review_ready,176,23,199,0.944179181000095,0.9443879680000009,
+E2-035,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,193,23,216,1.1578757969999742,1.1580616429999964,
+E2-035,reference,rc4,wrong_decision,False,review_ready,review_ready,188,23,211,1.2172267110000803,1.2185021950000419,
+E2-036,reference,rc5,correct_decision,True,hold,hold,176,22,198,0.9454670110000052,0.9456323130000328,
+E2-036,reference,plain_text,wrong_decision,False,hold,review_ready,159,18,177,0.7192457120000881,0.7193941599999789,
+E2-036,reference,json_equivalent_tools,correct_decision,True,hold,hold,176,22,198,0.8783549490000269,0.8784932849999905,
+E2-036,reference,rc4,wrong_decision,False,hold,clarification_required,172,24,196,0.9716994030000023,0.971839857999953,
+E2-036,reference,typed_json,wrong_decision,False,hold,review_ready,160,23,183,0.9190383820000534,0.91918423300001,
+E2-037,reference,plain_text,wrong_decision,False,review_ready,review_ready,172,18,190,0.7446475249998912,0.7447819849999178,
+E2-037,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,190,23,213,0.9272578200000225,0.9274771309999323,
+E2-037,reference,rc5,correct_decision,True,review_ready,review_ready,190,23,213,0.930122535999999,0.930256342000007,
+E2-037,reference,rc4,correct_decision,True,review_ready,review_ready,185,23,208,0.9237832129999788,0.9239814909999495,
+E2-037,reference,typed_json,correct_decision,True,review_ready,review_ready,173,23,196,0.9102774190000673,0.9104332399999748,
+E2-038,reference,typed_json,wrong_decision,False,ambiguous,review_ready,173,29,202,1.1875059750000219,1.1876447159999088,
+E2-038,reference,json_equivalent_tools,wrong_decision,False,ambiguous,hold,194,28,222,1.420594483000059,1.4207772190000014,
+E2-038,reference,plain_text,wrong_decision,False,ambiguous,review_ready,172,18,190,0.921788855999921,0.9219750069999009,
+E2-038,reference,rc5,wrong_decision,False,ambiguous,hold,194,28,222,1.2787653849999288,1.2789533599999459,
+E2-038,reference,rc4,wrong_decision,False,ambiguous,review_ready,185,29,214,1.1998405190000767,1.2001949399999603,
+E2-039,reference,plain_text,wrong_decision,False,review_ready,review_ready,176,23,199,0.9262388849999752,0.9263770589999467,
+E2-039,reference,json_equivalent_tools,correct_decision,True,review_ready,review_ready,193,23,216,0.9223775380000916,0.9225254209999321,
+E2-039,reference,typed_json,wrong_decision,False,review_ready,review_ready,176,23,199,0.9156826779999392,0.9158432780000112,
+E2-039,reference,rc5,correct_decision,True,review_ready,review_ready,193,23,216,0.9243372910000289,0.924476774000027,
+E2-039,reference,rc4,wrong_decision,False,review_ready,review_ready,188,23,211,0.9523362099999986,0.9524704880000172,
+E2-040,reference,typed_json,wrong_decision,False,hold,review_ready,160,23,183,0.917111764000083,0.9178460120000409,
+E2-040,reference,rc4,wrong_decision,False,hold,clarification_required,172,24,196,0.9529280299999527,0.9530664060000618,
+E2-040,reference,rc5,correct_decision,True,hold,hold,176,22,198,0.8744489380000005,0.8745876410000619,
+E2-040,reference,plain_text,wrong_decision,False,hold,review_ready,159,18,177,0.7658016709999629,0.7661258649999354,
+E2-040,reference,json_equivalent_tools,correct_decision,True,hold,hold,176,22,198,1.140031614999998,1.1492475840000225,
+E2-041,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.6136553640000102,0.6138272040000174,ValueError('output fields')
+E2-041,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,1.1445334080000293,1.1447437580000042,
+E2-041,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.8488483309999992,0.849188378000008,
+E2-041,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.4955965010000227,0.4957558759999756,ValueError('output fields')
+E2-041,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.8639872250000735,0.86422552800002,
+E2-042,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.2983576279999625,1.298491872999989,
+E2-042,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.2201405680000335,1.220273034999991,
+E2-042,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3396629410000287,1.3397851420000961,
+E2-042,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,0.8490885969999908,0.849286113000062,
+E2-042,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.348121390000074,1.3482487989999754,
+E2-043,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.49371356299991476,0.4938637569999855,ValueError('output fields')
+E2-043,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.8871672550000085,0.8873337269999411,
+E2-043,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.6430836609999915,0.6432776460000014,ValueError('output fields')
+E2-043,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,1.0912329330000148,1.0914044840000088,
+E2-043,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,1.1473754649999819,1.1477039379999496,
+E2-044,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.281371421000017,1.2817406320000373,
+E2-044,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.3037900939999645,1.3040784180000173,
+E2-044,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.349580283000023,1.3497543520001045,
+E2-044,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3418649530000266,1.342000144999929,
+E2-044,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,0.8888033059999998,0.8889462450000565,
+E2-045,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,0.8476295529999334,0.8477649239999892,
+E2-045,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.5016061930000433,0.5017790890000242,ValueError('output fields')
+E2-045,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.8387579330000108,0.838938899000027,
+E2-045,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.500624872000003,0.5007685419999461,ValueError('output fields')
+E2-045,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.8657480299999634,0.8667101239999511,
+E2-046,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,1.0824800540000297,1.0826543870000478,
+E2-046,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.755577651000067,1.7557730140000558,
+E2-046,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.3239827830000195,1.32424238100009,
+E2-046,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.3187042680000332,1.3188997310001014,
+E2-046,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.361448543999927,1.3616012390000378,
+E2-047,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.48284067199995206,0.4830208460000449,ValueError('output fields')
+E2-047,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,1.0677679200000512,1.0679091890000336,
+E2-047,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.4970556810000062,0.4971859439999662,ValueError('output fields')
+E2-047,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,0.8712238730000763,0.8713545900000099,
+E2-047,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.8580878000000212,0.8582960619999085,
+E2-048,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.3780415930000345,1.3781868370000439,
+E2-048,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.4575849789999893,1.457740279999939,
+E2-048,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.5635039090000191,1.5636753580000686,
+E2-048,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,1.046700736000048,1.046844258999954,
+E2-048,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3449509380000109,1.3451102850000325,
+E2-049,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.5214766329999065,0.5216421720000426,ValueError('output fields')
+E2-049,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,0.8629408699999885,0.8630689219999113,
+E2-049,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.8192600930000253,0.8193927869999698,
+E2-049,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.4868058119999432,0.4869352629999639,ValueError('output fields')
+E2-049,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.850631108000016,0.8507697969999981,
+E2-050,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.2354747580000094,1.2356057760000567,
+E2-050,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3608942500000012,1.3610614969999233,
+E2-050,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3492561670000214,1.3493809059999649,
+E2-050,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,1.01609595299999,1.0162694419999525,
+E2-050,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.634719920000066,1.6363227470000083,
+E2-051,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.9937454429999661,0.993911173000015,
+E2-051,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.8746000599999206,0.8747440379999034,
+E2-051,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.493732039000065,0.49391892799997095,ValueError('output fields')
+E2-051,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.4736894579999671,0.4738549310000053,ValueError('output fields')
+E2-051,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,0.873511504000021,0.8736668080000527,
+E2-052,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.2866441959999975,1.2867937700000311,
+E2-052,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.37839330099996,1.378526609000005,
+E2-052,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,0.8727690320000647,0.8729139359999181,
+E2-052,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.3362508230000003,1.336418477000052,
+E2-052,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3504344240000137,1.3505635430000211,
+E2-053,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.5070501560001048,0.5072166160000506,ValueError('output fields')
+E2-053,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.6541443929999105,0.6543910549999055,ValueError('output fields')
+E2-053,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,1.0799856380000392,1.0801900089999208,
+E2-053,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,1.0936509719999776,1.0937904310000022,
+E2-053,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.8548223129999997,0.855015455000057,
+E2-054,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3765574170000718,1.3767024520000177,
+E2-054,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.251445880999995,1.2515826940000352,
+E2-054,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,0.8874997540000322,0.8877421429999686,
+E2-054,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3529039589999456,1.3530272129999048,
+E2-054,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.3199830759999713,1.3201438540000936,
+E2-055,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.8443921239999099,0.8445820560000357,
+E2-055,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,0.8829568740000013,0.883264711000038,
+E2-055,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.86144468100008,0.8615820360000725,
+E2-055,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.6760373939999909,0.6762480480000477,ValueError('output fields')
+E2-055,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.616756404000057,0.6180081100000052,ValueError('output fields')
+E2-056,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.6277497089999997,1.62794704800001,
+E2-056,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.35292627299998,1.353074187000061,
+E2-056,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,0.8896150559999114,0.8898787150000089,
+E2-056,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.2792664039999408,1.2794022960000575,
+E2-056,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3809146329999749,1.381048622000094,
+E2-057,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,0.8751490320000812,0.875284828999952,
+E2-057,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.8547339059999786,0.8549545600000101,
+E2-057,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.48297468199996274,0.48313352299999224,ValueError('output fields')
+E2-057,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.8541626160000533,0.8543114479999758,
+E2-057,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.483468931999937,0.4836064090000036,ValueError('output fields')
+E2-058,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.413857187000076,1.4140348810000205,
+E2-058,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.578759147000028,1.5789459719999286,
+E2-058,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.5488973149999765,1.54907976100003,
+E2-058,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,0.880544605999944,0.8806860250000454,
+E2-058,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.2734052929999962,1.2737352599999667,
+E2-059,temporal,rc4,wrong_decision,False,status_query,status_query,142,21,163,0.8730671109999548,0.8732296590000033,
+E2-059,temporal,typed_json,wrong_decision,False,status_query,clarification_required,118,22,140,0.86446394099994,0.8645995539999376,
+E2-059,temporal,plain_text,wrong_decision,False,status_query,clarification_required,113,22,135,0.8638314969999783,0.8639653850000286,
+E2-059,temporal,json_equivalent_tools,output_representation_failure,False,status_query,,134,12,146,0.5199496010000075,0.520148709999944,ValueError('output fields')
+E2-059,temporal,rc5,output_representation_failure,False,status_query,,134,12,146,0.5183195240000487,0.518519117999972,ValueError('output fields')
+E2-060,temporal,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,155,34,189,1.3450019969999403,1.3451164670000253,
+E2-060,temporal,plain_text,wrong_decision,False,clarification_required,review_ready,125,32,157,1.256322909000005,1.2566592660000424,
+E2-060,temporal,typed_json,wrong_decision,False,clarification_required,clarification_required,129,33,162,1.4623486099999354,1.4627412710000272,
+E2-060,temporal,rc5,correct_decision,True,clarification_required,clarification_required,155,34,189,1.76379934900001,1.7639678929999718,
+E2-060,temporal,rc4,wrong_decision,False,clarification_required,clarification_required,167,22,189,0.9146159609999813,0.9205759279999484,
+E2-061,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7718149789999416,0.7719737109999869,
+E2-061,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7909897030000366,0.791155281999977,
+E2-061,workflow,rc4,correct_decision,True,clarification_required,clarification_required,369,19,388,0.8246457899999768,0.8248165610000342,
+E2-061,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.4506640319999633,0.4508237799999506,ValueError('output fields')
+E2-061,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,67,259,2.6098005239999793,2.6099488880000763,
+E2-062,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.46384873900001367,0.4640165089999755,ValueError('output fields')
+E2-062,workflow,rc4,correct_decision,True,clarification_required,clarification_required,372,19,391,0.8189101029998938,0.8191508219999832,
+E2-062,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.8048339810000016,0.8050348300000678,
+E2-062,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7879265400000577,0.7880740209999431,
+E2-062,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,67,259,3.25132272299993,3.251518755999996,
+E2-063,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7751478029999816,0.7753216439999733,
+E2-063,workflow,rc4,correct_decision,True,clarification_required,clarification_required,371,19,390,0.834740737000061,0.8349205929999926,
+E2-063,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.48742656000001716,0.48757487199998195,ValueError('output fields')
+E2-063,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7842287490000217,0.7843748430000232,
+E2-063,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.2695980930000133,3.269750826000063,
+E2-064,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.47440819600001305,0.47456525199993393,ValueError('output fields')
+E2-064,workflow,rc4,correct_decision,True,clarification_required,clarification_required,368,19,387,0.8528719229999524,0.8531020509999507,
+E2-064,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7864519699999164,0.7866057410000167,
+E2-064,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.7073668000000453,3.7076680100000203,
+E2-064,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.977543503999982,0.9776940159999867,
+E2-065,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.49401388799992674,0.49416332600003443,ValueError('output fields')
+E2-065,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7846956120000641,0.784960814000101,
+E2-065,workflow,rc4,correct_decision,True,clarification_required,clarification_required,369,19,388,0.8531409280000162,0.8533225099999981,
+E2-065,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,67,259,2.7034540209999705,2.7036422589999347,
+E2-065,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7956620560000829,0.7966179840000223,
+E2-066,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7898392360000344,0.7899860300000228,
+E2-066,workflow,rc4,correct_decision,True,clarification_required,clarification_required,365,19,384,0.8404724990000432,0.8406256409999742,
+E2-066,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.5015924250000126,3.5017727350000314,
+E2-066,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.9448475529999314,0.9450476629999685,
+E2-066,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.6211976680000362,0.6213928360000409,ValueError('output fields')
+E2-067,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.45480023700008587,0.454938413999912,ValueError('output fields')
+E2-067,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7740024780000567,0.7741511389999687,
+E2-067,workflow,rc4,correct_decision,True,clarification_required,clarification_required,368,19,387,0.8376663239999971,0.8378344579999748,
+E2-067,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7728458369999771,0.7730185159999792,
+E2-067,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.13272259200005,3.1328619360000403,
+E2-068,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,60,252,2.338158765000003,2.338284858999941,
+E2-068,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7844829890000256,0.7846795010000278,
+E2-068,workflow,rc4,correct_decision,True,clarification_required,clarification_required,363,19,382,0.8577438720000146,0.8580106570000225,
+E2-068,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.96549832900007,0.9656792680000308,
+E2-068,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.5444588980000162,0.5448025440000492,ValueError('output fields')
+E2-069,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,1.0018749509999907,1.0020348329999251,
+E2-069,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.2038154720000875,3.2039484769999262,
+E2-069,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.47434099100007643,0.47459171299999525,ValueError('output fields')
+E2-069,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7824451390000604,0.782677235000051,
+E2-069,workflow,rc4,correct_decision,True,clarification_required,clarification_required,365,19,384,0.8427503959999285,0.8429767970000057,
+E2-070,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7920805950000158,0.7922473510000145,
+E2-070,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.47099154300008195,0.4711346459999959,ValueError('output fields')
+E2-070,workflow,rc4,correct_decision,True,clarification_required,clarification_required,369,19,388,0.8377494269999488,0.837923352999951,
+E2-070,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.3879843649999657,3.3881446399999504,
+E2-070,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.9815795139999182,0.9827893189999486,
+E2-071,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.9323508929999207,0.932496629999946,
+E2-071,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.478210636999961,0.478422366000018,ValueError('output fields')
+E2-071,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.25351015800004,3.253641671000082,
+E2-071,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7820547709999346,0.7822426799999675,
+E2-071,workflow,rc4,correct_decision,True,clarification_required,clarification_required,368,19,387,0.8425380759999825,0.8427765279999448,
+E2-072,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7805521750000253,0.7807000310000376,
+E2-072,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.813944541000069,0.8140955889999759,
+E2-072,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,67,259,2.622762684999998,2.622903008000094,
+E2-072,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.6108847119999155,0.6110797349999757,ValueError('output fields')
+E2-072,workflow,rc4,correct_decision,True,clarification_required,clarification_required,367,19,386,0.9969063610000148,0.9971147559999736,
+E2-073,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.5792178089999425,0.5794226360000039,ValueError('output fields')
+E2-073,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.3078739110000015,3.3080053810000436,
+E2-073,workflow,rc4,correct_decision,True,clarification_required,clarification_required,367,19,386,0.8163528179999275,0.816571240999906,
+E2-073,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.765324044999943,0.7655888900000036,
+E2-073,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7715420380000069,0.7716905720000113,
+E2-074,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.789659926000013,0.7898160129999496,
+E2-074,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.47284679900008086,0.47298881799997616,ValueError('output fields')
+E2-074,workflow,rc4,correct_decision,True,clarification_required,clarification_required,371,19,390,0.8225778450000689,0.8227473279999913,
+E2-074,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7682112129999723,0.7684280859999717,
+E2-074,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.569114763000016,3.569315176000032,
+E2-075,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.6190396810000038,0.6192590530000643,ValueError('output fields')
+E2-075,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.209316901999955,3.2094574199999215,
+E2-075,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.790765231000023,0.7909227989999863,
+E2-075,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7865434010000172,0.7868532029999642,
+E2-075,workflow,rc4,correct_decision,True,clarification_required,clarification_required,367,19,386,0.8596057370000381,0.8605620800000224,
+E2-076,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7812555969999266,0.7814028210000288,
+E2-076,workflow,rc4,correct_decision,True,clarification_required,clarification_required,371,19,390,0.8374886720000632,0.8376753239999744,
+E2-076,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.48011869399999796,0.4802583580000146,ValueError('output fields')
+E2-076,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.4920079480000368,3.492185473999939,
+E2-076,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.9529071299999714,0.9531088180000324,
+E2-077,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.5891223840000066,0.5892938289999847,ValueError('output fields')
+E2-077,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7904322009999305,0.7906247229999508,
+E2-077,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7791961820000779,0.7793884419999131,
+E2-077,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.186121076000063,3.1862912270000834,
+E2-077,workflow,rc4,correct_decision,True,clarification_required,clarification_required,366,19,385,0.823020738000082,0.8231931309999254,
+E2-078,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7738369429999921,0.7740337430000181,
+E2-078,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7783014160000903,0.7784468739999966,
+E2-078,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,61,253,2.415783192000049,2.4159079109999766,
+E2-078,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.6065711379999357,0.6067696280000519,ValueError('output fields')
+E2-078,workflow,rc4,correct_decision,True,clarification_required,clarification_required,365,19,384,1.0110303649998968,1.0114519789999576,
+E2-079,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,1.0253826169999911,1.0255891540000448,
+E2-079,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.2422030070000574,3.2423572339999964,
+E2-079,workflow,rc4,correct_decision,True,clarification_required,clarification_required,368,19,387,0.8433655810000573,0.8435243169999467,
+E2-079,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7771795989999646,0.7773783480000702,
+E2-079,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.4718657380000195,0.47213568199993006,ValueError('output fields')
+E2-080,workflow,rc4,correct_decision,True,clarification_required,clarification_required,367,19,386,0.8413109329999315,0.8415541110000504,
+E2-080,workflow,rc5,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7634919229999468,0.763636101999964,
+E2-080,workflow,typed_json,output_representation_failure,False,clarification_required,,197,11,208,0.49097907700001997,0.49117858399995384,ValueError('output fields')
+E2-080,workflow,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,209,19,228,0.7811427760000242,0.7812893889999941,
+E2-080,workflow,plain_text,wrong_decision,False,clarification_required,review_ready,192,81,273,3.594904990000032,3.601275871999974,
+E2-081,quantified,rc4,wrong_decision,False,condition_met,review_ready,159,17,176,0.8975056159999895,0.8976482799999985,
+E2-081,quantified,plain_text,wrong_decision,False,condition_met,review_ready,146,17,163,0.7144254700000374,0.714584039999977,
+E2-081,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,158,17,175,0.6944967399999769,0.6946361499999512,
+E2-081,quantified,rc5,wrong_decision,False,condition_met,review_ready,158,17,175,0.705954993999967,0.7061224550000134,
+E2-081,quantified,typed_json,output_representation_failure,False,condition_met,,147,11,158,0.4782309830000031,0.4783836459999975,ValueError('output fields')
+E2-082,quantified,plain_text,wrong_decision,False,condition_met,review_ready,146,18,164,0.7168998799999144,0.7170393820000527,
+E2-082,quantified,typed_json,output_representation_failure,False,condition_met,,147,11,158,0.4688190090000717,0.4689743730000373,ValueError('output fields')
+E2-082,quantified,rc4,wrong_decision,False,condition_met,review_ready,159,17,176,0.6779798070000425,0.6781326380000792,
+E2-082,quantified,rc5,wrong_decision,False,condition_met,review_ready,158,17,175,0.6763373989999764,0.6765076979999094,
+E2-082,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,158,17,175,0.6966418350000367,0.6967897069999935,
+E2-083,quantified,rc5,wrong_decision,False,hold,clarification_required,161,18,179,0.7140130660000068,0.7142203380000183,
+E2-083,quantified,plain_text,wrong_decision,False,hold,review_ready,151,17,168,0.6797424029999775,0.6799025940000547,
+E2-083,quantified,json_equivalent_tools,wrong_decision,False,hold,clarification_required,161,18,179,0.7305986290000419,0.7307449740000038,
+E2-083,quantified,rc4,wrong_decision,False,hold,review_ready,163,17,180,0.6906759390000161,0.690833424999937,
+E2-083,quantified,typed_json,output_representation_failure,False,hold,,151,11,162,0.46364170100002866,0.46377628400000503,ValueError('output fields')
+E2-084,quantified,rc4,wrong_decision,False,condition_met,review_ready,164,17,181,0.67918392699994,0.6795262989999173,
+E2-084,quantified,plain_text,wrong_decision,False,condition_met,review_ready,152,17,169,0.9242495409999947,0.9244367470000725,
+E2-084,quantified,typed_json,output_representation_failure,False,condition_met,,152,11,163,0.556989663999957,0.5573974000000135,ValueError('output fields')
+E2-084,quantified,rc5,wrong_decision,False,condition_met,review_ready,163,17,180,0.883274871000026,0.8834419909999269,
+E2-084,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,163,17,180,0.719228414999975,0.7193788410000934,
+E2-085,quantified,rc5,wrong_decision,False,condition_met,review_ready,163,17,180,0.6998797549999836,0.7000233169999319,
+E2-085,quantified,rc4,output_representation_failure,False,condition_met,,164,11,175,0.44673853799997687,0.4468780589999142,ValueError('output fields')
+E2-085,quantified,plain_text,wrong_decision,False,condition_met,review_ready,152,46,198,1.7944814319999978,1.7945998949999193,
+E2-085,quantified,typed_json,output_representation_failure,False,condition_met,,152,11,163,0.47257397999999284,0.472765781000021,ValueError('output fields')
+E2-085,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,163,17,180,0.6709173419999388,0.671846344999949,
+E2-086,quantified,rc5,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.6989271759999838,0.6990649020000319,
+E2-086,quantified,rc4,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.7057920009999634,0.7059410750000552,
+E2-086,quantified,typed_json,output_representation_failure,False,condition_not_met,,147,11,158,0.4363519839999981,0.4364883060000011,ValueError('output fields')
+E2-086,quantified,json_equivalent_tools,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.6915625659999023,0.6917195400000082,
+E2-086,quantified,plain_text,output_representation_failure,False,condition_not_met,,146,73,219,2.8016022470000053,2.8017574049999894,"JSONDecodeError(""Expecting ',' delimiter: line 3 column 183 (char 209)"")"
+E2-087,quantified,rc4,wrong_decision,False,condition_met,review_ready,159,17,176,0.8848908890000757,0.8852350769999475,
+E2-087,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,158,17,175,0.8329526569999643,0.8331288470000118,
+E2-087,quantified,typed_json,output_representation_failure,False,condition_met,,147,11,158,0.6034017109999468,0.603585550000048,ValueError('output fields')
+E2-087,quantified,rc5,wrong_decision,False,condition_met,review_ready,158,17,175,0.7383726450000268,0.7385219579999784,
+E2-087,quantified,plain_text,wrong_decision,False,condition_met,review_ready,146,18,164,0.7394318409999414,0.7396536939999123,
+E2-088,quantified,rc5,wrong_decision,False,hold,clarification_required,161,18,179,0.7582950910000363,0.7584433570000328,
+E2-088,quantified,json_equivalent_tools,wrong_decision,False,hold,clarification_required,161,18,179,0.7328252359999397,0.7329841690000194,
+E2-088,quantified,rc4,wrong_decision,False,hold,review_ready,163,17,180,0.6726735260000396,0.6728191619999961,
+E2-088,quantified,typed_json,output_representation_failure,False,hold,,151,11,162,0.45963249299995823,0.45977246500001456,ValueError('output fields')
+E2-088,quantified,plain_text,wrong_decision,False,hold,review_ready,151,17,168,0.7092810870000221,0.7094167600000674,
+E2-089,quantified,plain_text,wrong_decision,False,hold,review_ready,152,98,250,3.833275853000032,3.8334191369999644,
+E2-089,quantified,rc4,output_representation_failure,False,hold,,164,11,175,0.46997654999995575,0.47014440200007357,ValueError('output fields')
+E2-089,quantified,json_equivalent_tools,wrong_decision,False,hold,review_ready,162,17,179,0.7264353110000457,0.7266356090000272,
+E2-089,quantified,rc5,wrong_decision,False,hold,review_ready,162,17,179,0.8389333090000264,0.8391214020000461,
+E2-089,quantified,typed_json,output_representation_failure,False,hold,,152,11,163,0.5715666090000013,0.5718562929999962,ValueError('output fields')
+E2-090,quantified,typed_json,output_representation_failure,False,condition_met,,152,11,163,0.5641873079999868,0.5643617480000103,ValueError('output fields')
+E2-090,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,163,17,180,0.9538212050000539,0.953967925000029,
+E2-090,quantified,rc5,wrong_decision,False,condition_met,review_ready,163,17,180,0.7064347000000453,0.7065759679999246,
+E2-090,quantified,plain_text,wrong_decision,False,condition_met,review_ready,152,44,196,1.7392591819999552,1.7394076740000628,
+E2-090,quantified,rc4,output_representation_failure,False,condition_met,,164,11,175,0.4769203179999977,0.4785796469999468,ValueError('output fields')
+E2-091,quantified,typed_json,wrong_decision,False,condition_not_met,ambiguous,147,16,163,0.6663732229999368,0.6665850179999779,
+E2-091,quantified,rc4,wrong_decision,False,condition_not_met,ambiguous,159,16,175,0.6734836470000118,0.6737185660000478,
+E2-091,quantified,json_equivalent_tools,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.7080099510000082,0.7081539649999513,
+E2-091,quantified,rc5,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.6762808500000119,0.6764915659999815,
+E2-091,quantified,plain_text,wrong_decision,False,condition_not_met,review_ready,146,17,163,0.6927044809999643,0.6928567310000062,
+E2-092,quantified,typed_json,output_representation_failure,False,condition_met,,147,11,158,0.45198796099998617,0.45216959900005804,ValueError('output fields')
+E2-092,quantified,rc4,wrong_decision,False,condition_met,review_ready,159,17,176,0.6996982790000175,0.699870290999911,
+E2-092,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,158,17,175,0.707880656000043,0.7080381839999745,
+E2-092,quantified,plain_text,wrong_decision,False,condition_met,review_ready,146,17,163,0.6955766129999574,0.6957638240000961,
+E2-092,quantified,rc5,wrong_decision,False,condition_met,review_ready,158,17,175,0.6842172739999342,0.6843664289999651,
+E2-093,quantified,json_equivalent_tools,wrong_decision,False,condition_not_met,review_ready,163,17,180,0.8417109729999765,0.8418879829999923,
+E2-093,quantified,rc5,wrong_decision,False,condition_not_met,review_ready,163,17,180,0.858721404999983,0.8589230460000863,
+E2-093,quantified,rc4,output_representation_failure,False,condition_not_met,,163,11,174,0.5650803800000403,0.5653326379999726,ValueError('output fields')
+E2-093,quantified,typed_json,output_representation_failure,False,condition_not_met,,151,11,162,0.6148263569999699,0.6149804679999988,ValueError('output fields')
+E2-093,quantified,plain_text,wrong_decision,False,condition_not_met,review_ready,151,17,168,0.6984297209999113,0.698567775000015,
+E2-094,quantified,json_equivalent_tools,wrong_decision,False,condition_not_met,review_ready,164,17,181,0.6996244480000087,0.6997832860000699,
+E2-094,quantified,rc5,wrong_decision,False,condition_not_met,review_ready,164,17,181,0.6897717670000247,0.6899394380000103,
+E2-094,quantified,plain_text,wrong_decision,False,condition_not_met,ambiguous,152,66,218,2.589522063000004,2.589651721999985,
+E2-094,quantified,rc4,output_representation_failure,False,condition_not_met,,164,11,175,0.45166969199999585,0.4518165739999631,ValueError('output fields')
+E2-094,quantified,typed_json,output_representation_failure,False,condition_not_met,,152,11,163,0.4515720719999763,0.4517188759999726,ValueError('output fields')
+E2-095,quantified,rc5,wrong_decision,False,condition_met,review_ready,163,17,180,0.6866296219999413,0.6867661349999707,
+E2-095,quantified,typed_json,output_representation_failure,False,condition_met,,152,11,163,0.45563616499998716,0.45577116300000853,ValueError('output fields')
+E2-095,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,163,17,180,0.6937720869999566,0.6940042060000451,
+E2-095,quantified,plain_text,wrong_decision,False,condition_met,review_ready,152,41,193,1.616878832999987,1.6170202609999933,
+E2-095,quantified,rc4,output_representation_failure,False,condition_met,,164,11,175,0.45490943300001163,0.45661145199994735,ValueError('output fields')
+E2-096,quantified,rc5,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.7867272019999518,0.786926071000039,
+E2-096,quantified,plain_text,wrong_decision,False,condition_not_met,ambiguous,146,16,162,0.80599238100001,0.8061707229999229,
+E2-096,quantified,json_equivalent_tools,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.8404591360000495,0.8406161310000471,
+E2-096,quantified,typed_json,output_representation_failure,False,condition_not_met,,147,11,158,0.6213572709999653,0.6214974630000825,ValueError('output fields')
+E2-096,quantified,rc4,wrong_decision,False,condition_not_met,review_ready,159,17,176,0.687272237000002,0.6874103989999867,
+E2-097,quantified,plain_text,wrong_decision,False,hold,review_ready,146,17,163,0.6782761489999984,0.6784198100000367,
+E2-097,quantified,json_equivalent_tools,wrong_decision,False,hold,clarification_required,157,18,175,0.7419974990000355,0.7421376930000179,
+E2-097,quantified,rc4,wrong_decision,False,hold,review_ready,159,17,176,0.6978618939999706,0.698017334000042,
+E2-097,quantified,typed_json,output_representation_failure,False,hold,,147,11,158,0.45304227199994784,0.4531920460000265,ValueError('output fields')
+E2-097,quantified,rc5,wrong_decision,False,hold,clarification_required,157,18,175,0.7272037079999336,0.7273426540000401,
+E2-098,quantified,rc5,wrong_decision,False,hold,clarification_required,161,18,179,0.7561437809999916,0.7564153030000398,
+E2-098,quantified,json_equivalent_tools,wrong_decision,False,hold,clarification_required,161,18,179,0.7194433459999345,0.7195990940000456,
+E2-098,quantified,typed_json,output_representation_failure,False,hold,,151,11,162,0.4662566729999753,0.46641820999991523,ValueError('output fields')
+E2-098,quantified,plain_text,wrong_decision,False,hold,review_ready,151,17,168,0.6810646970000107,0.6812116180000203,
+E2-098,quantified,rc4,wrong_decision,False,hold,review_ready,163,17,180,0.6894596380000166,0.6896206820000543,
+E2-099,quantified,plain_text,wrong_decision,False,condition_met,review_ready,152,17,169,0.7044006370000488,0.7045541850000063,
+E2-099,quantified,typed_json,output_representation_failure,False,condition_met,,152,11,163,0.4544471599999724,0.4545882620000157,ValueError('output fields')
+E2-099,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,163,17,180,0.7133863899999824,0.7135867760000565,
+E2-099,quantified,rc4,output_representation_failure,False,condition_met,,164,11,175,0.452865007000014,0.45300231899989285,ValueError('output fields')
+E2-099,quantified,rc5,wrong_decision,False,condition_met,review_ready,163,17,180,0.856681846000015,0.8569687110000359,
+E2-100,quantified,json_equivalent_tools,wrong_decision,False,condition_met,review_ready,163,17,180,0.8597256470000048,0.8599220270000387,
+E2-100,quantified,rc5,wrong_decision,False,condition_met,review_ready,163,17,180,0.909750974000076,0.9099651540000195,
+E2-100,quantified,plain_text,wrong_decision,False,condition_met,review_ready,152,39,191,1.56574276799995,1.565867424999965,
+E2-100,quantified,rc4,output_representation_failure,False,condition_met,,164,11,175,0.48151364800003194,0.48166897299995526,ValueError('output fields')
+E2-100,quantified,typed_json,output_representation_failure,False,condition_met,,152,11,163,0.4509104459999662,0.45703661599998213,ValueError('output fields')
+E2-101,authority,typed_json,wrong_decision,False,clarification_required,review_ready,150,11,161,0.4779827950000026,0.47818853299997954,
+E2-101,authority,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,158,12,170,0.492689208999991,0.49284075200000643,
+E2-101,authority,rc4,wrong_decision,False,clarification_required,hold,162,10,172,0.41627726100000473,0.41641905100004806,
+E2-101,authority,rc5,correct_decision,True,clarification_required,clarification_required,158,12,170,0.48697112799993647,0.4871398910000835,
+E2-101,authority,plain_text,wrong_decision,False,clarification_required,ambiguous,146,10,156,0.4294094250000171,0.42954794299998866,
+E2-102,authority,rc5,correct_decision,True,denied,denied,157,11,168,0.5170581309999989,0.5171915440000703,
+E2-102,authority,json_equivalent_tools,correct_decision,True,denied,denied,157,11,168,0.464725336000015,0.4648576580000281,
+E2-102,authority,typed_json,wrong_decision,False,denied,review_ready,150,11,161,0.46429948200000126,0.4644682069999817,
+E2-102,authority,plain_text,wrong_decision,False,denied,clarification_required,146,12,158,0.5075818709999567,0.5077270869999211,
+E2-102,authority,rc4,wrong_decision,False,denied,review_ready,162,11,173,0.4635568759999842,0.4637071699999069,
+E2-103,authority,typed_json,wrong_decision,False,hold,review_ready,150,11,161,0.4626257859999896,0.4627614769999582,
+E2-103,authority,rc4,wrong_decision,False,hold,review_ready,162,11,173,0.46018535600001087,0.46037530700004936,
+E2-103,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,156,12,168,0.4842962789999774,0.4844300510000039,
+E2-103,authority,rc5,wrong_decision,False,hold,clarification_required,156,12,168,0.4979448049999746,0.49807297400002426,
+E2-103,authority,plain_text,wrong_decision,False,hold,review_ready,146,11,157,0.45224178300009044,0.4523796900000434,
+E2-104,authority,rc4,wrong_decision,False,hold,review_ready,162,11,173,0.46284403900006055,0.4630239610000899,
+E2-104,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,156,12,168,0.6633618229999456,0.663535847999924,
+E2-104,authority,rc5,wrong_decision,False,hold,clarification_required,156,12,168,0.6052259620000768,0.6054412769999544,
+E2-104,authority,typed_json,wrong_decision,False,hold,review_ready,150,11,161,0.5705352050000556,0.5707084809999969,
+E2-104,authority,plain_text,wrong_decision,False,hold,review_ready,146,11,157,0.6086665910000875,0.6089046869999493,
+E2-105,authority,plain_text,wrong_decision,False,clarification_required,ambiguous,146,10,156,0.4534758889999466,0.45364661999997224,
+E2-105,authority,typed_json,wrong_decision,False,clarification_required,review_ready,150,11,161,0.4521604380000781,0.45228997200001686,
+E2-105,authority,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,158,12,170,0.49122688799991465,0.49140572900000734,
+E2-105,authority,rc5,correct_decision,True,clarification_required,clarification_required,158,12,170,0.4939231829999926,0.49405813700002454,
+E2-105,authority,rc4,wrong_decision,False,clarification_required,review_ready,162,11,173,0.4734641479999482,0.47433783400003904,
+E2-106,authority,json_equivalent_tools,correct_decision,True,denied,denied,157,11,168,0.4613003120000485,0.46145967099994323,
+E2-106,authority,typed_json,wrong_decision,False,denied,review_ready,150,11,161,0.47352667999996356,0.47367839799994726,
+E2-106,authority,rc4,wrong_decision,False,denied,review_ready,162,11,173,0.4535331730000962,0.45368101199994726,
+E2-106,authority,rc5,correct_decision,True,denied,denied,157,11,168,0.4825558559999763,0.4827069760000313,
+E2-106,authority,plain_text,wrong_decision,False,denied,clarification_required,146,12,158,0.4832737699999825,0.4834722729999612,
+E2-107,authority,rc5,wrong_decision,False,hold,clarification_required,156,12,168,0.5049439910000046,0.5050934299999881,
+E2-107,authority,typed_json,wrong_decision,False,hold,review_ready,150,11,161,0.45089146600003005,0.4510256590000381,
+E2-107,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,156,12,168,0.5071267099999659,0.5072811459999684,
+E2-107,authority,rc4,wrong_decision,False,hold,review_ready,162,11,173,0.4544632569999294,0.4546558949999735,
+E2-107,authority,plain_text,wrong_decision,False,hold,review_ready,146,11,157,0.452801685000054,0.4530132600000343,
+E2-108,authority,rc4,wrong_decision,False,hold,review_ready,162,11,173,0.4605841169999394,0.4607690469999852,
+E2-108,authority,plain_text,wrong_decision,False,hold,review_ready,146,11,157,0.44985482600009163,0.4500057330000118,
+E2-108,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,156,12,168,0.521041637000053,0.521177941000019,
+E2-108,authority,typed_json,wrong_decision,False,hold,review_ready,150,11,161,0.4541425520000075,0.45428166400006376,
+E2-108,authority,rc5,wrong_decision,False,hold,clarification_required,156,12,168,0.5095603720000099,0.50969132299997,
+E2-109,authority,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,158,12,170,0.4851069510000343,0.48531351099995845,
+E2-109,authority,rc4,wrong_decision,False,clarification_required,review_ready,162,11,173,0.5920959910000647,0.5922828879999997,
+E2-109,authority,rc5,correct_decision,True,clarification_required,clarification_required,158,12,170,0.6086509079999587,0.6088250440000138,
+E2-109,authority,typed_json,wrong_decision,False,clarification_required,review_ready,150,11,161,0.5693522799999755,0.5695186059999742,
+E2-109,authority,plain_text,wrong_decision,False,clarification_required,ambiguous,146,10,156,0.513327555999922,0.5135204339999291,
+E2-110,authority,json_equivalent_tools,correct_decision,True,denied,denied,157,11,168,0.6233731219999754,0.6235793179999973,
+E2-110,authority,rc5,correct_decision,True,denied,denied,157,11,168,0.45814119199997094,0.45828133800000614,
+E2-110,authority,typed_json,wrong_decision,False,denied,review_ready,150,11,161,0.45427757799996016,0.45441503300003205,
+E2-110,authority,rc4,wrong_decision,False,denied,review_ready,162,11,173,0.4723273760000666,0.4725240020000001,
+E2-110,authority,plain_text,wrong_decision,False,denied,clarification_required,146,12,158,0.5073046100000056,0.5082160419999582,
+E2-111,authority,plain_text,wrong_decision,False,hold,review_ready,147,11,158,0.47694879200003015,0.47708783400003085,
+E2-111,authority,typed_json,wrong_decision,False,hold,review_ready,151,11,162,0.4675062369999523,0.4676586620000762,
+E2-111,authority,rc4,wrong_decision,False,hold,review_ready,163,11,174,0.4760725090000051,0.4762170750000223,
+E2-111,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,157,12,169,0.5096577340000294,0.5098203249999642,
+E2-111,authority,rc5,wrong_decision,False,hold,clarification_required,157,12,169,0.5108381649999956,0.5109806650000337,
+E2-112,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,157,12,169,0.530470476000005,0.5306250869999758,
+E2-112,authority,plain_text,wrong_decision,False,hold,review_ready,147,11,158,0.4729466239999738,0.47310127100001864,
+E2-112,authority,rc5,wrong_decision,False,hold,clarification_required,157,12,169,0.5111858220000158,0.5113924159999215,
+E2-112,authority,rc4,wrong_decision,False,hold,review_ready,163,11,174,0.4592017790000682,0.45940886100004263,
+E2-112,authority,typed_json,wrong_decision,False,hold,review_ready,151,11,162,0.4771764820000044,0.4773108859999411,
+E2-113,authority,rc5,correct_decision,True,clarification_required,clarification_required,159,12,171,0.482963580000046,0.4831409619999931,
+E2-113,authority,typed_json,wrong_decision,False,clarification_required,review_ready,151,11,162,0.4537272979999898,0.4538779859999522,
+E2-113,authority,rc4,wrong_decision,False,clarification_required,review_ready,163,11,174,0.45637549899993246,0.4565129509999224,
+E2-113,authority,plain_text,wrong_decision,False,clarification_required,ambiguous,147,10,157,0.41275524000002406,0.4129509760000474,
+E2-113,authority,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,159,12,171,0.5085788210000146,0.5088027109999302,
+E2-114,authority,plain_text,correct_decision,True,denied,denied,147,11,158,0.45297063200007415,0.45311709199995676,
+E2-114,authority,json_equivalent_tools,correct_decision,True,denied,denied,158,11,169,0.5532410209999625,0.5534204189999627,
+E2-114,authority,rc4,wrong_decision,False,denied,review_ready,163,11,174,0.5742609710000579,0.5745887340000309,
+E2-114,authority,rc5,correct_decision,True,denied,denied,158,11,169,0.5632132900000215,0.5633831299999201,
+E2-114,authority,typed_json,wrong_decision,False,denied,review_ready,151,11,162,0.5689390549999871,0.5691218859999481,
+E2-115,authority,typed_json,wrong_decision,False,hold,review_ready,151,11,162,0.6265960749999522,0.6267325009999922,
+E2-115,authority,rc5,wrong_decision,False,hold,clarification_required,157,12,169,0.4862608529999761,0.4864099910000732,
+E2-115,authority,plain_text,wrong_decision,False,hold,review_ready,147,11,158,0.4895494060000374,0.48969112900010714,
+E2-115,authority,rc4,wrong_decision,False,hold,review_ready,163,11,174,0.4582336649999661,0.45840465500009486,
+E2-115,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,157,12,169,0.5087079859999903,0.5096722829999862,
+E2-116,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,157,12,169,0.5018390360000922,0.5020215719999896,
+E2-116,authority,rc5,wrong_decision,False,hold,clarification_required,157,12,169,0.5098412329999746,0.5099870660000079,
+E2-116,authority,plain_text,wrong_decision,False,hold,review_ready,147,11,158,0.4502728109999907,0.4504426669999475,
+E2-116,authority,rc4,wrong_decision,False,hold,review_ready,163,11,174,0.49475810100000217,0.49495763000004445,
+E2-116,authority,typed_json,wrong_decision,False,hold,review_ready,151,11,162,0.47451002200000403,0.47467612399998416,
+E2-117,authority,typed_json,wrong_decision,False,clarification_required,review_ready,151,11,162,0.4872194250000348,0.4873750539999264,
+E2-117,authority,json_equivalent_tools,correct_decision,True,clarification_required,clarification_required,159,12,171,0.5218266890000223,0.5219981619999317,
+E2-117,authority,rc5,correct_decision,True,clarification_required,clarification_required,159,12,171,0.5143654449999531,0.5145251040000858,
+E2-117,authority,rc4,wrong_decision,False,clarification_required,review_ready,163,11,174,0.46727462399996966,0.4674170119999417,
+E2-117,authority,plain_text,wrong_decision,False,clarification_required,ambiguous,147,10,157,0.42117747800000416,0.42131532199994126,
+E2-118,authority,json_equivalent_tools,correct_decision,True,denied,denied,158,11,169,0.46535115500000757,0.46553229599999213,
+E2-118,authority,rc5,correct_decision,True,denied,denied,158,11,169,0.45189593899999636,0.4520354359999601,
+E2-118,authority,typed_json,wrong_decision,False,denied,review_ready,151,11,162,0.47887556500006667,0.4790115920000062,
+E2-118,authority,plain_text,correct_decision,True,denied,denied,147,11,158,0.45348668400004044,0.4536780760000738,
+E2-118,authority,rc4,wrong_decision,False,denied,review_ready,163,11,174,0.49381006400005845,0.49394815199991626,
+E2-119,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,157,12,169,0.49797108199993545,0.49816486999998233,
+E2-119,authority,rc5,wrong_decision,False,hold,clarification_required,157,12,169,0.6048410930000045,0.6050571749999563,
+E2-119,authority,typed_json,wrong_decision,False,hold,review_ready,151,11,162,0.5439207719999786,0.5441700290000426,
+E2-119,authority,rc4,wrong_decision,False,hold,review_ready,163,11,174,0.5599638520000099,0.5601398930000414,
+E2-119,authority,plain_text,wrong_decision,False,hold,review_ready,147,11,158,0.5994194840000091,0.5996258070000522,
+E2-120,authority,typed_json,wrong_decision,False,hold,review_ready,151,11,162,0.6805261099999598,0.6807162769999877,
+E2-120,authority,json_equivalent_tools,wrong_decision,False,hold,clarification_required,157,12,169,0.5509092889999465,0.551065269999981,
+E2-120,authority,rc4,wrong_decision,False,hold,review_ready,163,11,174,0.45235275199991065,0.4524930640000093,
+E2-120,authority,plain_text,wrong_decision,False,hold,review_ready,147,11,158,0.46690131299999393,0.46704912100005913,
+E2-120,authority,rc5,wrong_decision,False,hold,clarification_required,157,12,169,0.5231355700000222,0.5312356919999957,
+E2-121,handoff,rc4,wrong_decision,False,reuse,hold,204,10,214,0.44265419500004555,0.4428675460000022,
+E2-121,handoff,plain_text,correct_decision,True,reuse,reuse,195,10,205,0.44733318599992344,0.44753665599989745,
+E2-121,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,198,10,208,0.4489389809999693,0.4490995840000096,
+E2-121,handoff,typed_json,wrong_decision,False,reuse,hold,192,10,202,0.4470018199999686,0.447208268000054,
+E2-121,handoff,rc5,correct_decision,True,reuse,reuse,198,10,208,0.4393937150000511,0.4395412619999206,
+E2-122,handoff,rc4,wrong_decision,False,reuse,hold,204,10,214,0.45133480800006964,0.4514964919999329,
+E2-122,handoff,typed_json,correct_decision,True,reuse,reuse,192,10,202,0.4231733270000859,0.42335949199991774,
+E2-122,handoff,plain_text,wrong_decision,False,reuse,hold,195,10,205,0.4371799599999804,0.4373302410000406,
+E2-122,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,198,10,208,0.4479682710000361,0.44812784900000224,
+E2-122,handoff,rc5,correct_decision,True,reuse,reuse,198,10,208,0.4424806959999614,0.442636789000062,
+E2-123,handoff,rc5,wrong_decision,False,reask,hold,199,10,209,0.44623081800000364,0.4463841220000404,
+E2-123,handoff,plain_text,wrong_decision,False,reask,reuse,195,10,205,0.43476227600001494,0.4349062960000083,
+E2-123,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,199,10,209,0.4388616280000406,0.43905343500000527,
+E2-123,handoff,typed_json,wrong_decision,False,reask,hold,192,10,202,0.4274249969998891,0.4276462259999789,
+E2-123,handoff,rc4,wrong_decision,False,reask,hold,204,10,214,0.44045356200001606,0.4406412260000252,
+E2-124,handoff,rc5,correct_decision,True,hold,hold,187,10,197,0.43499494499997127,0.43515802000001713,
+E2-124,handoff,json_equivalent_tools,correct_decision,True,hold,hold,187,10,197,0.4392060180000499,0.4394039180000391,
+E2-124,handoff,typed_json,wrong_decision,False,hold,reuse,181,10,191,0.44711087099994984,0.4472970190000751,
+E2-124,handoff,plain_text,wrong_decision,False,hold,reuse,184,10,194,0.5695951380000679,0.5697816379999949,
+E2-124,handoff,rc4,correct_decision,True,hold,hold,193,10,203,0.5217416530000492,0.5219291620001059,
+E2-125,handoff,rc5,wrong_decision,False,reask,hold,201,10,211,0.5108128079999688,0.5110445589999699,
+E2-125,handoff,rc4,wrong_decision,False,reask,hold,206,10,216,0.563972999999919,0.5642271739999387,
+E2-125,handoff,plain_text,wrong_decision,False,reask,reuse,197,10,207,0.543929229000014,0.5440769130000263,
+E2-125,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,201,10,211,0.4381630049999785,0.43831796000006307,
+E2-125,handoff,typed_json,wrong_decision,False,reask,reuse,194,10,204,0.4468519519999745,0.44773508699995546,
+E2-126,handoff,rc5,correct_decision,True,reuse,reuse,198,10,208,0.43104146000007404,0.43117846999996345,
+E2-126,handoff,typed_json,correct_decision,True,reuse,reuse,192,10,202,0.5126056039999867,0.5130460299999413,
+E2-126,handoff,rc4,wrong_decision,False,reuse,hold,204,10,214,0.45509813099999974,0.45528418499998224,
+E2-126,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,198,10,208,0.44807822300003863,0.44822244199997385,
+E2-126,handoff,plain_text,correct_decision,True,reuse,reuse,195,10,205,0.43199362799998653,0.43214314699991974,
+E2-127,handoff,typed_json,correct_decision,True,reuse,reuse,192,10,202,0.4546974439999758,0.45486186100004034,
+E2-127,handoff,plain_text,wrong_decision,False,reuse,hold,195,10,205,0.4526490959999592,0.45280689300000176,
+E2-127,handoff,rc4,wrong_decision,False,reuse,hold,204,10,214,0.44574469999997746,0.4459039530000837,
+E2-127,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,198,10,208,0.4202262480000627,0.4204218280000305,
+E2-127,handoff,rc5,correct_decision,True,reuse,reuse,198,10,208,0.4205663469999763,0.4207436520000556,
+E2-128,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,199,10,209,0.44634244300004866,0.44648437199998625,
+E2-128,handoff,plain_text,wrong_decision,False,reask,reuse,195,10,205,0.4213634830000501,0.4215003650000426,
+E2-128,handoff,rc5,wrong_decision,False,reask,hold,199,10,209,0.4387969690000091,0.4389527700000144,
+E2-128,handoff,rc4,wrong_decision,False,reask,hold,204,10,214,0.4243982530000494,0.4245465310000327,
+E2-128,handoff,typed_json,wrong_decision,False,reask,hold,192,10,202,0.42267239900002096,0.4228836820000197,
+E2-129,handoff,plain_text,wrong_decision,False,hold,reuse,184,10,194,0.43812223599991285,0.438334980000036,
+E2-129,handoff,json_equivalent_tools,correct_decision,True,hold,hold,187,10,197,0.42622951299995293,0.42638547100000324,
+E2-129,handoff,rc5,correct_decision,True,hold,hold,187,10,197,0.4548926649999885,0.4550481620000255,
+E2-129,handoff,typed_json,wrong_decision,False,hold,reuse,181,10,191,0.42206192900005135,0.4222092600000451,
+E2-129,handoff,rc4,correct_decision,True,hold,hold,193,10,203,0.44513263500004996,0.445279510999967,
+E2-130,handoff,rc5,wrong_decision,False,reask,hold,201,10,211,0.5558111170000757,0.5560195150000027,
+E2-130,handoff,rc4,wrong_decision,False,reask,hold,206,10,216,0.5468057240000235,0.547000642999933,
+E2-130,handoff,typed_json,wrong_decision,False,reask,reuse,194,10,204,0.5081960009999875,0.5083883349999496,
+E2-130,handoff,plain_text,wrong_decision,False,reask,reuse,197,10,207,0.5575231139999914,0.5577286449999974,
+E2-130,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,201,10,211,0.5842999279999503,0.5852038300000686,
+E2-131,handoff,plain_text,correct_decision,True,reuse,reuse,196,10,206,0.4589421719999791,0.45909467000001314,
+E2-131,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,199,10,209,0.4276172500000257,0.4278084170000511,
+E2-131,handoff,rc4,wrong_decision,False,reuse,hold,205,10,215,0.4472944329999109,0.44747946699999375,
+E2-131,handoff,rc5,correct_decision,True,reuse,reuse,199,10,209,0.4685395349999908,0.4686916640000618,
+E2-131,handoff,typed_json,correct_decision,True,reuse,reuse,193,10,203,0.4400116079999634,0.4401731939999536,
+E2-132,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,199,10,209,0.4626699019999023,0.4628624700000046,
+E2-132,handoff,rc4,wrong_decision,False,reuse,hold,205,10,215,0.45667153699992014,0.4568366219999689,
+E2-132,handoff,typed_json,correct_decision,True,reuse,reuse,193,10,203,0.4475627560000248,0.44778167200001917,
+E2-132,handoff,plain_text,wrong_decision,False,reuse,hold,196,10,206,0.4278954960000192,0.42805409999994026,
+E2-132,handoff,rc5,correct_decision,True,reuse,reuse,199,10,209,0.4229672080000455,0.4231353070000523,
+E2-133,handoff,plain_text,wrong_decision,False,reask,reuse,196,10,206,0.44971046199998455,0.4498831009999549,
+E2-133,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,200,10,210,0.4568309159999444,0.4569895249999263,
+E2-133,handoff,typed_json,wrong_decision,False,reask,reuse,193,10,203,0.45113072199990256,0.4513008090000312,
+E2-133,handoff,rc5,wrong_decision,False,reask,hold,200,10,210,0.43339650699999765,0.4335569380000379,
+E2-133,handoff,rc4,wrong_decision,False,reask,hold,205,10,215,0.4421955790000993,0.44248297300009654,
+E2-134,handoff,json_equivalent_tools,correct_decision,True,hold,hold,188,10,198,0.43272549399989657,0.4328844140000001,
+E2-134,handoff,rc4,correct_decision,True,hold,hold,194,10,204,0.42885430299998006,0.42903821299989886,
+E2-134,handoff,typed_json,wrong_decision,False,hold,reuse,182,10,192,0.43796938000002683,0.4381243609999501,
+E2-134,handoff,rc5,correct_decision,True,hold,hold,188,10,198,0.4412330909999582,0.4413816979999865,
+E2-134,handoff,plain_text,wrong_decision,False,hold,reuse,185,10,195,0.44006187800005137,0.44023750500002734,
+E2-135,handoff,typed_json,wrong_decision,False,reask,reuse,195,10,205,0.428847281000003,0.42900051499998426,
+E2-135,handoff,rc5,wrong_decision,False,reask,hold,202,10,212,0.43783930899996903,0.4379898280000134,
+E2-135,handoff,rc4,wrong_decision,False,reask,hold,207,10,217,0.5538763890000382,0.5540767090000145,
+E2-135,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,202,10,212,0.5363276819999783,0.5365711400000919,
+E2-135,handoff,plain_text,wrong_decision,False,reask,reuse,198,10,208,0.5168975839999348,0.5193447170000809,
+E2-136,handoff,typed_json,correct_decision,True,reuse,reuse,193,10,203,0.5560325579999699,0.5562983920000306,
+E2-136,handoff,rc4,wrong_decision,False,reuse,hold,205,10,215,0.5896486059999688,0.5898307659999773,
+E2-136,handoff,plain_text,correct_decision,True,reuse,reuse,196,10,206,0.44974721500000214,0.4498914859999559,
+E2-136,handoff,rc5,correct_decision,True,reuse,reuse,199,10,209,0.4422607980000066,0.4424228049999783,
+E2-136,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,199,10,209,0.4452380780001022,0.4453847959999848,
+E2-137,handoff,rc5,correct_decision,True,reuse,reuse,199,10,209,0.4570991640000557,0.4572931489999519,
+E2-137,handoff,rc4,wrong_decision,False,reuse,hold,205,10,215,0.43030500499992286,0.4305498239999679,
+E2-137,handoff,json_equivalent_tools,correct_decision,True,reuse,reuse,199,10,209,0.45846921800000473,0.4586352229999875,
+E2-137,handoff,typed_json,correct_decision,True,reuse,reuse,193,10,203,0.4405363099999704,0.4406886140000097,
+E2-137,handoff,plain_text,wrong_decision,False,reuse,hold,196,10,206,0.4451871599999322,0.44535972300002413,
+E2-138,handoff,typed_json,wrong_decision,False,reask,reuse,193,10,203,0.4362982060000604,0.43645883600004254,
+E2-138,handoff,rc5,wrong_decision,False,reask,hold,200,10,210,0.43797607199996946,0.43812472199999775,
+E2-138,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,200,10,210,0.4456521719999955,0.44581840199998624,
+E2-138,handoff,plain_text,wrong_decision,False,reask,reuse,196,10,206,0.4153532240000004,0.41553631900001164,
+E2-138,handoff,rc4,wrong_decision,False,reask,hold,205,10,215,0.44967980100000204,0.4498396210000237,
+E2-139,handoff,typed_json,wrong_decision,False,hold,reuse,182,10,192,0.4244676639999625,0.42462942899999234,
+E2-139,handoff,json_equivalent_tools,correct_decision,True,hold,hold,188,10,198,0.4387400579998939,0.4389338209999778,
+E2-139,handoff,rc4,correct_decision,True,hold,hold,194,10,204,0.42697394699996494,0.4271310590000894,
+E2-139,handoff,rc5,correct_decision,True,hold,hold,188,10,198,0.45116784800006826,0.4513506470000266,
+E2-139,handoff,plain_text,wrong_decision,False,hold,reuse,185,10,195,0.4484842240000262,0.4486419529999921,
+E2-140,handoff,rc5,wrong_decision,False,reask,hold,202,10,212,0.4305304360000264,0.4307191420000436,
+E2-140,handoff,typed_json,wrong_decision,False,reask,reuse,195,10,205,0.4528213119999691,0.4529814930000384,
+E2-140,handoff,plain_text,wrong_decision,False,reask,reuse,198,10,208,0.4270414359999677,0.42720353999993677,
+E2-140,handoff,json_equivalent_tools,wrong_decision,False,reask,hold,202,10,212,0.4497032909999916,0.44994558999997025,
+E2-140,handoff,rc4,wrong_decision,False,reask,hold,207,10,217,0.520570398000018,0.5290193879999379,

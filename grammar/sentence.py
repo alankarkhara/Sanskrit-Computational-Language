@@ -35,7 +35,7 @@ SOURCES = {
     '1.4.32':'https://www.bodharesearch.in/library/sections/ashtadhyayi/1.4.32',
 }
 
-def parse_sentence(text: str, *, max_analyses=128):
+def parse_sentence(text: str, *, max_analyses=128, morphology=None):
     """Return every licensed role assignment; never select one by token order.
 
     Syntax: space-separated inflected nominal tokens followed by exactly one verb.
@@ -49,7 +49,7 @@ def parse_sentence(text: str, *, max_analyses=128):
     if verb not in VERBS: raise SentenceError(f'Unsupported finite verb: {verb}')
     if any(w in VERBS for w in words[:-1]):raise SentenceError('Multiple finite verbs unsupported')
     dhatu, predicate, number, frame = VERBS[verb]
-    morph = MorphologyEngine()
+    morph = MorphologyEngine() if morphology is None else morphology
     selections=[]
     for position, word in enumerate(words[:-1]):
         choices=[]

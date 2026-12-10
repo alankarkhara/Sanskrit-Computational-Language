@@ -1,18 +1,11 @@
 cff-version: 1.2.0
-message: "Cite the Zenodo DOI for the exact SCL release you used. The all-versions DOI is listed separately."
-title: "Sanskrit Computational Language (SCL)"
+message: "Please cite the exact released software version and archive checksum; distinguish research-candidate evidence from independent certification."
+title: "Sanskrit Computational Language (SCL): universal prose compatibility and integrated semantic architecture"
 type: software
-version: 1.0.0-rc.4
-date-released: 2026-12-06
-doi: 10.5281/zenodo.24884508
-url: "https://alankarkhara.github.io/Sanskrit-Computational-Language/"
 repository-code: "https://github.com/alankarkhara/Sanskrit-Computational-Language"
 license: Apache-2.0
+version: 1.0.0-rc.5
 authors:
   - family-names: Khara
     given-names: Alankar Sukhdev Singh
     orcid: "https://orcid.org/0009-0000-1757-6450"
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.24708990
-    description: "Zenodo concept DOI for all deposited versions"

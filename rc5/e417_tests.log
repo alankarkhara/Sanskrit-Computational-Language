@@ -1,0 +1,10 @@
+test_agreement (rc5.test_e417_unified.Tests.test_agreement) ... ok
+test_conflict (rc5.test_e417_unified.Tests.test_conflict) ... ok
+test_legacy (rc5.test_e417_unified.Tests.test_legacy) ... ok
+test_questions (rc5.test_e417_unified.Tests.test_questions) ... ok
+test_replay (rc5.test_e417_unified.Tests.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.253s
+
+OK

@@ -1,0 +1,13 @@
+test_branches_restart (rc5.test_e427_authority.Tests.test_branches_restart) ... ok
+test_cache_fresh_authority (rc5.test_e427_authority.Tests.test_cache_fresh_authority) ... ok
+test_concurrent_claim (rc5.test_e427_authority.Tests.test_concurrent_claim) ... ok
+test_failed_and_pending (rc5.test_e427_authority.Tests.test_failed_and_pending) ... ok
+test_invalid_permit (rc5.test_e427_authority.Tests.test_invalid_permit) ... ok
+test_replay (rc5.test_e427_authority.Tests.test_replay) ... ok
+test_tampering_and_context (rc5.test_e427_authority.Tests.test_tampering_and_context) ... ok
+test_wave_atomic (rc5.test_e427_authority.Tests.test_wave_atomic) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.295s
+
+OK

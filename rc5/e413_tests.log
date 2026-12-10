@@ -1,0 +1,12 @@
+test_budget (rc5.test_e413_native.Tests.test_budget) ... ok
+test_dynamic (rc5.test_e413_native.Tests.test_dynamic) ... ok
+test_modifiers (rc5.test_e413_native.Tests.test_modifiers) ... ok
+test_reject (rc5.test_e413_native.Tests.test_reject) ... ok
+test_replay (rc5.test_e413_native.Tests.test_replay) ... ok
+test_roles_permutations (rc5.test_e413_native.Tests.test_roles_permutations) ... ok
+test_versions (rc5.test_e413_native.Tests.test_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.175s
+
+OK

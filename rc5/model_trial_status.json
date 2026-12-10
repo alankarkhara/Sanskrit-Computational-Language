@@ -1,0 +1,12 @@
+{
+  "original_files": 753,
+  "changed": [],
+  "model_calls": 0,
+  "model_token_measurements": null,
+  "fresh_unit_tests": 18,
+  "fresh_unit_failures": 0,
+  "inherited_suite_rerun": false,
+  "fixture_case_arm_rows": 20,
+  "fixture_calls": 120,
+  "independent_cases": 0
+}

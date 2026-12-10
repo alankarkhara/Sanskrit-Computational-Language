@@ -1,0 +1,5 @@
+{
+  "status": "schema example only; no reviewer observations",
+  "review_file_fields": {"reviewer_id": "pseudonym", "independent_attested": "true only after verification", "manifest_sha256": "frozen manifest hash", "packets_sha256": "frozen review packet hash", "ratings": []},
+  "rating_fields": {"token": "review packet token", "outcome": "one rubric outcome", "reuse_decision": "reuse | reask | hold | null", "rationale": "explanation including suspected unblinding, candidate information if exposed, and material defects"}
+}

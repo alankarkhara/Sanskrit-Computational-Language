@@ -1,0 +1,20 @@
+; Controlled Sanskrit clauses with explicit SCL scope and scheduling.
+(pariccheda sanskrit_bridge
+ (vyāpti reading_frame
+   (lakṣya (sūcī read_main read_exception))
+   (avadhi (sīmā "2026-12-07T18:00:00Z" "2026-12-07T18:25:00Z")))
+ (vyāpti later_frame
+   (lakṣya (sūcī read_exception))
+   (mātṛ reading_frame)
+   (niṣedha reading_frame avadhi)
+   (avadhi (sīmā "2026-12-07T18:25:00Z" "2026-12-07T18:50:00Z")))
+ (pada read_main
+   (vākyam "rāmaḥ dīpena gṛhe pustakam paṭhati")
+   (kāla "2026-12-07T18:10:00Z"))
+ (pada read_exception
+   (vākyam "gṛhe pustakam dīpena rāmaḥ paṭhati")
+   (kāla "2026-12-07T18:30:00Z"))
+ (pada carry_fruit
+   (vākyam "rāmaḥ grāmāt sītāyai phalam ānayati")
+   (kāla "2026-12-07T19:00:00Z")
+   (śarta (siddhiśarta read_exception satya))))

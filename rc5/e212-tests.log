@@ -1,0 +1,10 @@
+test_ambiguous_complete (rc5.test_e212.E212Tests.test_ambiguous_complete) ... ok
+test_changed_source (rc5.test_e212.E212Tests.test_changed_source) ... ok
+test_confirmed_subset_not_recipe (rc5.test_e212.E212Tests.test_confirmed_subset_not_recipe) ... ok
+test_no_recipe_if_unsupported (rc5.test_e212.E212Tests.test_no_recipe_if_unsupported) ... ok
+test_tampered_recipe (rc5.test_e212.E212Tests.test_tampered_recipe) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.564s
+
+OK

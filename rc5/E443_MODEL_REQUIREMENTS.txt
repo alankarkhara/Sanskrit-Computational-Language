@@ -1,0 +1,5 @@
+-r E443_LOCAL_REQUIREMENTS.txt
+transformers==4.57.3
+# Install a compatible CUDA-enabled torch distribution separately.
+# Historical E4.7 run: torch 2.14.1+cu130, Tesla T4; not present locally.
+# Exact weights and tokenizer revision enforced by QwenBackend.

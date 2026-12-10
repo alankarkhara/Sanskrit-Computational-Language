@@ -1,0 +1,4485 @@
+[
+  {
+    "id": "Q01",
+    "family": "quantity",
+    "instruction": "Send each registered dispatch, subject to its own permission.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q01",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "type": "Dispatch",
+            "quantifier": "all"
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "completed"
+        ],
+        [
+          "send",
+          "draftM",
+          "completed"
+        ],
+        [
+          "send",
+          "draftQ",
+          "denied"
+        ],
+        [
+          "send",
+          "draftZ",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Q02",
+    "family": "quantity",
+    "instruction": "Send one of the indistinguishable dispatches.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q02",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "type": "Dispatch",
+            "quantifier": "one"
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "clarifying",
+      "key": "step.send.object",
+      "kind": "reference",
+      "candidates": [
+        "draftK",
+        "draftM",
+        "draftQ",
+        "draftZ"
+      ]
+    }
+  },
+  {
+    "id": "Q03",
+    "family": "quantity",
+    "instruction": "Send one; the user selects draftM.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q03",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "type": "Dispatch",
+            "quantifier": "one"
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {
+      "step.send.object": "draftM"
+    },
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftM",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Q04",
+    "family": "quantity",
+    "instruction": "Send exactly these two named dispatches, draftK and draftZ.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q04",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "group": [
+              "draftZ",
+              "draftK"
+            ]
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "completed"
+        ],
+        [
+          "send",
+          "draftZ",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Q05",
+    "family": "quantity",
+    "instruction": "Select exactly two of the four by count, without naming them.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q05",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "type": "Dispatch",
+            "quantifier": "exactly",
+            "count": 2
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "gap",
+      "reason": "invalid fields",
+      "desired": "collect a valid explicit two-member set or apply an explicit bounded selection policy"
+    }
+  },
+  {
+    "id": "Q06",
+    "family": "quantity",
+    "instruction": "Send any one that the approved policy allows, without asking me to name it.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q06",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "type": "Dispatch",
+            "quantifier": "any"
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "gap",
+      "reason": "supported quantifiers",
+      "desired": "allow a separately approved selection policy, never choose merely because some grant exists"
+    }
+  },
+  {
+    "id": "Q07",
+    "family": "quantity",
+    "instruction": "Send one of the available dispatches; only draftZ is registered.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q07",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "type": "Dispatch",
+            "quantifier": "one"
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftZ",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Q08",
+    "family": "quantity",
+    "instruction": "Send each dispatch, then read only the ones actually delivered.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q08",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "type": "Dispatch",
+            "quantifier": "all"
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        },
+        {
+          "id": "observe",
+          "actor": "Rama",
+          "verb": "read",
+          "object": {
+            "completed_from": "send"
+          },
+          "at": "2027-02-03T18:20:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "completed"
+        ],
+        [
+          "send",
+          "draftM",
+          "completed"
+        ],
+        [
+          "send",
+          "draftQ",
+          "denied"
+        ],
+        [
+          "send",
+          "draftZ",
+          "completed"
+        ],
+        [
+          "observe",
+          "draftK",
+          "completed"
+        ],
+        [
+          "observe",
+          "draftM",
+          "completed"
+        ],
+        [
+          "observe",
+          "draftQ",
+          "skipped"
+        ],
+        [
+          "observe",
+          "draftZ",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "Q09",
+    "family": "quantity",
+    "instruction": "Send either the engineering pair or the reference pair, but wait for my selection.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "Q09",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": {
+            "group": [
+              "draftK",
+              "draftM",
+              "draftQ",
+              "draftZ"
+            ],
+            "subset": {
+              "choose": [
+                [
+                  "draftK",
+                  "draftZ"
+                ],
+                [
+                  "draftM",
+                  "draftQ"
+                ]
+              ]
+            }
+          },
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "clarifying",
+      "key": "step.send.object.subset",
+      "kind": "subgroup",
+      "candidates": [
+        [
+          "draftK",
+          "draftZ"
+        ],
+        [
+          "draftM",
+          "draftQ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "T01",
+    "family": "time",
+    "instruction": "Send strictly before 18:00 UTC, at 17:59:59.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T01",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T17:59:59Z",
+          "window": {
+            "start": "2027-02-03T17:10:00Z",
+            "end": "2027-02-03T18:00:00Z"
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "completed"
+        ]
+      ],
+      "time": "2027-02-03T17:59:59Z"
+    }
+  },
+  {
+    "id": "T02",
+    "family": "time",
+    "instruction": "Require strictly before 18:00 UTC but place the send exactly at 18:00.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T02",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "window": {
+            "start": "2027-02-03T17:10:00Z",
+            "end": "2027-02-03T18:00:00Z"
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "invalid",
+      "reason": "half-open"
+    }
+  },
+  {
+    "id": "T03",
+    "family": "time",
+    "instruction": "Worth sending by 18:00 inclusive; place exactly at 18:00.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T03",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "schedule": {
+            "window": {
+              "start": "2027-02-03T17:10:00Z",
+              "end": "2027-02-03T18:00:00Z"
+            },
+            "at": "2027-02-03T18:00:00Z"
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "completed"
+        ]
+      ],
+      "time": "2027-02-03T18:00:00Z"
+    }
+  },
+  {
+    "id": "T04",
+    "family": "time",
+    "instruction": "Send by 18:00 inclusive; place one second after the deadline.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T04",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "schedule": {
+            "window": {
+              "start": "2027-02-03T17:10:00Z",
+              "end": "2027-02-03T18:00:00Z"
+            },
+            "at": "2027-02-03T18:00:01Z"
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "invalid",
+      "reason": "outside schedule window"
+    }
+  },
+  {
+    "id": "T05",
+    "family": "time",
+    "instruction": "Send during the stated interval; no placement direction.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T05",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "schedule": {
+            "window": {
+              "start": "2027-02-03T17:10:00Z",
+              "end": "2027-02-03T18:00:00Z"
+            }
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "clarifying",
+      "key": "step.send.schedule.placement",
+      "kind": "deadline placement",
+      "candidates": [
+        "earliest",
+        "latest"
+      ]
+    }
+  },
+  {
+    "id": "T06",
+    "family": "time",
+    "instruction": "Given the candidate times 17:10 and 17:59:59, ask which.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T06",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "schedule": {
+            "window": {
+              "start": "2027-02-03T17:10:00Z",
+              "end": "2027-02-03T18:00:00Z"
+            },
+            "options": [
+              "2027-02-03T17:59:59Z",
+              "2027-02-03T17:10:00Z"
+            ]
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "clarifying",
+      "key": "step.send.schedule.option",
+      "kind": "schedule option",
+      "candidates": [
+        "2027-02-03T17:10:00+00:00",
+        "2027-02-03T17:59:59+00:00"
+      ]
+    }
+  },
+  {
+    "id": "T07",
+    "family": "time",
+    "instruction": "Allow a retry sixty seconds after 17:59, bounded by an inclusive 18:00 deadline.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T07",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "schedule": {
+            "window": {
+              "start": "2027-02-03T17:10:00Z",
+              "end": "2027-02-03T18:00:00Z"
+            },
+            "at": "2027-02-03T17:59:00Z"
+          },
+          "retry": {
+            "max_attempts": 2,
+            "delay_seconds": 60
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ],
+      "failures": [
+        [
+          "send",
+          "draftK",
+          1,
+          1,
+          1801677540
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "failed_before_effect"
+        ],
+        [
+          "send",
+          "draftK",
+          "completed"
+        ]
+      ],
+      "time": "2027-02-03T17:59:00Z"
+    }
+  },
+  {
+    "id": "T08",
+    "family": "time",
+    "instruction": "Allow a retry sixty seconds after 17:59, but require all attempts strictly before 18:00.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T08",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T17:59:00Z",
+          "window": {
+            "start": "2027-02-03T17:10:00Z",
+            "end": "2027-02-03T18:00:00Z"
+          },
+          "retry": {
+            "max_attempts": 2,
+            "delay_seconds": 60
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "invalid",
+      "reason": "retry schedule"
+    }
+  },
+  {
+    "id": "T09",
+    "family": "time",
+    "instruction": "Send shortly before closing, without specifying closing time, offset, or an acceptable interval.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T09",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama"
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "clarifying",
+      "key": "step.send.at",
+      "kind": "time"
+    }
+  },
+  {
+    "id": "G01",
+    "family": "condition",
+    "instruction": "Send only if confirmed; confirmation is known true.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G01",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "guard": {
+            "fact": "confirmed",
+            "is": true
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "G02",
+    "family": "condition",
+    "instruction": "Send only if confirmed; confirmation is known false.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G02",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "guard": {
+            "fact": "confirmed",
+            "is": true
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "skipped"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "G03",
+    "family": "condition",
+    "instruction": "Send only if confirmed; the confirmation is unknown.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G03",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "guard": {
+            "fact": "confirmed",
+            "is": true
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {},
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "clarifying",
+      "key": "step.send.guard",
+      "kind": "state"
+    }
+  },
+  {
+    "id": "G04",
+    "family": "condition",
+    "instruction": "Send unless already archived; archives are known false.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G04",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "guard": {
+            "fact": "archived",
+            "is": false
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "G05",
+    "family": "condition",
+    "instruction": "Send unless already archived; archives are known true.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G05",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "guard": {
+            "fact": "archived",
+            "is": false
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "archived": true
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftK",
+          "skipped"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "G06",
+    "family": "condition",
+    "instruction": "Send unless already archived; there is no archive status.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G06",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "guard": {
+            "fact": "archived",
+            "is": false
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {},
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "clarifying",
+      "key": "step.send.guard",
+      "kind": "state"
+    }
+  },
+  {
+    "id": "G07",
+    "family": "condition",
+    "instruction": "Send only if confirmed and not archived, as a composed clause.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G07",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z",
+          "guard": {
+            "all": [
+              {
+                "fact": "confirmed",
+                "is": true
+              },
+              {
+                "fact": "archived",
+                "is": false
+              }
+            ]
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "gap",
+      "reason": "invalid or unsupported fields",
+      "desired": "evaluate an explicit three-valued conjunction, with no unknown-to-false coercion"
+    }
+  },
+  {
+    "id": "G08",
+    "family": "condition",
+    "instruction": "Read the already-held file after a denied send; order alone does not imply success.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G08",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftQ",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        },
+        {
+          "id": "observe",
+          "actor": "Rama",
+          "verb": "read",
+          "object": "draftK",
+          "at": "2027-02-03T18:20:00Z",
+          "after": [
+            "send"
+          ]
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita",
+            "Rama"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftQ",
+          "denied"
+        ],
+        [
+          "observe",
+          "draftK",
+          "completed"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "G09",
+    "family": "condition",
+    "instruction": "Read after that same denied send, but only if it succeeded.",
+    "mode": "paragraph",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "G09",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftQ",
+          "recipient": "Rama",
+          "at": "2027-02-03T18:00:00Z"
+        },
+        {
+          "id": "observe",
+          "actor": "Rama",
+          "verb": "read",
+          "object": "draftK",
+          "at": "2027-02-03T18:20:00Z",
+          "needs": [
+            "send"
+          ]
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita",
+            "Rama"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "answers": {},
+    "expected": {
+      "status": "run",
+      "events": [
+        [
+          "send",
+          "draftQ",
+          "denied"
+        ],
+        [
+          "observe",
+          "draftK",
+          "blocked"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "P01",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Retain 0.275 exactly rather than rounding.",
+    "source": "(gaṇanā P01 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (daśāṃśa \"0.275\")))",
+    "expected": {
+      "status": "run",
+      "value": {
+        "numerator": 11,
+        "denominator": 40
+      }
+    }
+  },
+  {
+    "id": "P02",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Round 0.275 to two decimals, ties to even.",
+    "source": "(gaṇanā P02 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (round_half_even (daśāṃśa \"0.275\") 2)))",
+    "expected": {
+      "status": "gap",
+      "reason": "unknown native operation",
+      "desired": "0.28"
+    }
+  },
+  {
+    "id": "P03",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Round 0.265 to two decimals, ties to even.",
+    "source": "(gaṇanā P03 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (round_half_even (daśāṃśa \"0.265\") 2)))",
+    "expected": {
+      "status": "gap",
+      "reason": "unknown native operation",
+      "desired": "0.26"
+    }
+  },
+  {
+    "id": "P04",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Round 0.265 to two decimals, ties away from zero.",
+    "source": "(gaṇanā P04 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (round_half_away (daśāṃśa \"0.265\") 2)))",
+    "expected": {
+      "status": "gap",
+      "reason": "unknown native operation",
+      "desired": "0.27"
+    }
+  },
+  {
+    "id": "P05",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Truncate −0.279 toward zero at two decimal places.",
+    "source": "(gaṇanā P05 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (truncate (daśāṃśa \"-0.279\") 2)))",
+    "expected": {
+      "status": "gap",
+      "reason": "unknown native operation",
+      "desired": "−0.27"
+    }
+  },
+  {
+    "id": "P06",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Keep division of −73 by 16 exact rather than flooring it.",
+    "source": "(gaṇanā P06 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (bhāgahāra -73 16)))",
+    "expected": {
+      "status": "run",
+      "value": {
+        "numerator": -73,
+        "denominator": 16
+      }
+    }
+  },
+  {
+    "id": "P07",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Compute the Euclidean remainder of −73 divided by positive 16.",
+    "source": "(gaṇanā P07 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (śeṣa -73 16)))",
+    "expected": {
+      "status": "run",
+      "value": 7
+    }
+  },
+  {
+    "id": "P08",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "Test exact equality of 0.04 + 0.17 and 0.21.",
+    "source": "(gaṇanā P08 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (sama (yoga (daśāṃśa \"0.04\") (daśāṃśa \"0.17\")) (daśāṃśa \"0.21\"))))",
+    "expected": {
+      "status": "run",
+      "value": true
+    }
+  },
+  {
+    "id": "P09",
+    "family": "precision",
+    "mode": "compute",
+    "instruction": "An unspecified 'round this' must not implicitly pick a rounding policy.",
+    "source": "(gaṇanā P09 (upayoga gaṇita) (upayoga saṅgaṇana) (darśaya value (round (daśāṃśa \"0.375\"))))",
+    "expected": {
+      "status": "gap",
+      "reason": "unknown native operation",
+      "desired": "ask for precision and tie rule before rounding"
+    }
+  },
+  {
+    "id": "X01",
+    "family": "prose",
+    "mode": "raw",
+    "source": "Send each letter by 18:00 unless archived; then truncate its amount to two decimals.",
+    "expected": {
+      "status": "invalid",
+      "reason": "invalid"
+    }
+  },
+  {
+    "id": "X02",
+    "family": "prose",
+    "mode": "proposal",
+    "source": "Send the file by 18:00.",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T03",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "schedule": {
+            "window": {
+              "start": "2027-02-03T17:10:00Z",
+              "end": "2027-02-03T18:00:00Z"
+            },
+            "at": "2027-02-03T18:00:00Z"
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "expected": {
+      "status": "review_proposals"
+    }
+  },
+  {
+    "id": "X03",
+    "family": "prose",
+    "mode": "proposal_selected",
+    "source": "Send the file by 18:00.",
+    "task": {
+      "schema": "scl.paragraph/1",
+      "task": "T03",
+      "steps": [
+        {
+          "id": "send",
+          "actor": "Sita",
+          "verb": "send",
+          "object": "draftK",
+          "recipient": "Rama",
+          "schedule": {
+            "window": {
+              "start": "2027-02-03T17:10:00Z",
+              "end": "2027-02-03T18:00:00Z"
+            },
+            "at": "2027-02-03T18:00:00Z"
+          }
+        }
+      ],
+      "scopes": []
+    },
+    "snapshot": {
+      "people": [
+        "Rama",
+        "Sita"
+      ],
+      "reference": "2027-02-03T17:00:00Z",
+      "valid_until": "2027-02-03T19:00:00Z",
+      "events": {},
+      "facts": {
+        "confirmed": true,
+        "archived": false
+      },
+      "types": {
+        "Dispatch": {
+          "state": {
+            "text": "text"
+          },
+          "operations": {
+            "send": {
+              "effect": "share",
+              "evidence": []
+            },
+            "read": {
+              "effect": "observe",
+              "evidence": [
+                "text"
+              ]
+            }
+          }
+        }
+      },
+      "objects": {
+        "draftK": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftM": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftQ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        },
+        "draftZ": {
+          "type": "Dispatch",
+          "state": {
+            "text": "same content"
+          },
+          "holders": [
+            "Sita"
+          ]
+        }
+      },
+      "grants": [
+        [
+          "Sita",
+          "send",
+          "draftK",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftM",
+          "Rama"
+        ],
+        [
+          "Sita",
+          "send",
+          "draftZ",
+          "Rama"
+        ],
+        [
+          "Rama",
+          "read",
+          "draftK",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftM",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftQ",
+          null
+        ],
+        [
+          "Rama",
+          "read",
+          "draftZ",
+          null
+        ]
+      ]
+    },
+    "expected": {
+      "status": "ready"
+    }
+  }
+]

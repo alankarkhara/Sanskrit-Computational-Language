@@ -1,0 +1,10 @@
+test_cold_and_warm (rc5.test_e424_cache.Tests.test_cold_and_warm) ... ok
+test_failure_and_eviction (rc5.test_e424_cache.Tests.test_failure_and_eviction) ... ok
+test_mutations (rc5.test_e424_cache.Tests.test_mutations) ... ok
+test_stale_permit (rc5.test_e424_cache.Tests.test_stale_permit) ... ok
+test_tamper_and_copy (rc5.test_e424_cache.Tests.test_tamper_and_copy) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.958s
+
+OK

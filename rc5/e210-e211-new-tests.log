@@ -1,0 +1,20 @@
+test_ambiguous_source_recipe_not_single_candidate (rc5.test_e210_e211.GeneratedMorphologyTests.test_ambiguous_source_recipe_not_single_candidate) ... ok
+test_generated_vocative_number (rc5.test_e210_e211.GeneratedMorphologyTests.test_generated_vocative_number) ... ok
+test_incompatible_and_unsupported (rc5.test_e210_e211.GeneratedMorphologyTests.test_incompatible_and_unsupported) ... ok
+test_interacting_modifier_and_participant (rc5.test_e210_e211.GeneratedMorphologyTests.test_interacting_modifier_and_participant) ... ok
+test_syncretism_preserved (rc5.test_e210_e211.GeneratedMorphologyTests.test_syncretism_preserved) ... ok
+test_compact_control_can_reuse_same_morphology (rc5.test_e210_e211.IntegratedWireTests.test_compact_control_can_reuse_same_morphology) ... ok
+test_exact_signed_transport_three_formats (rc5.test_e210_e211.IntegratedWireTests.test_exact_signed_transport_three_formats) ... ok
+test_local_mode_does_not_invent_inference (rc5.test_e210_e211.IntegratedWireTests.test_local_mode_does_not_invent_inference) ... ok
+test_model_proposal_cannot_overwrite_and_replay (rc5.test_e210_e211.IntegratedWireTests.test_model_proposal_cannot_overwrite_and_replay) ... ok
+test_wrong_context_wrong_profile_and_tamper_rejected (rc5.test_e210_e211.IntegratedWireTests.test_wrong_context_wrong_profile_and_tamper_rejected) ... ok
+test_all_inclusion_minimal_sets_not_only_smallest (rc5.test_e210_e211.MinimalWitnessTests.test_all_inclusion_minimal_sets_not_only_smallest) ... ok
+test_authored_and_independent_boolean_oracles (rc5.test_e210_e211.MinimalWitnessTests.test_authored_and_independent_boolean_oracles) ... ok
+test_integrity_and_context (rc5.test_e210_e211.MinimalWitnessTests.test_integrity_and_context) ... ok
+test_preserves_old_proof_and_does_not_silently_switch (rc5.test_e210_e211.MinimalWitnessTests.test_preserves_old_proof_and_does_not_silently_switch) ... ok
+test_truth_only_policy_explicit_and_bounded (rc5.test_e210_e211.MinimalWitnessTests.test_truth_only_policy_explicit_and_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.580s
+
+OK

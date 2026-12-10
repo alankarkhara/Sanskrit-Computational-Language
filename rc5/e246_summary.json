@@ -1,0 +1,314 @@
+{
+  "classification": "local authored synthetic development, not independent validation",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "manifest_sha256": "e8d1ac87c4f85506e40ac97d32eae3deaecc5601bc71400fd638028302a98af0",
+  "e26_replay": {
+    "verified_rows": 512,
+    "matched_control_pairs": 256,
+    "total_control_pairs": 256,
+    "actual_model_attempts": 0,
+    "comparable_response_pairs": 0,
+    "equal_response_pairs": 0,
+    "comparable_token_pairs": 0,
+    "equal_token_pairs": 0
+  },
+  "e26_totals": {
+    "new_authored_decisions": {
+      "rc5_protected_adaptive": {
+        "cases": 28,
+        "protected_correct": 28,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 28
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 28
+        },
+        "expected_literal_holds": 8,
+        "protected_correct_holds": 8,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 22998,
+        "codec_counts": {
+          "M5.1-candidate-collection": 3,
+          "json-ir": 25
+        }
+      },
+      "json_equivalent_protected": {
+        "cases": 28,
+        "protected_correct": 28,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 28
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 28
+        },
+        "expected_literal_holds": 8,
+        "protected_correct_holds": 8,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 23884,
+        "codec_counts": {
+          "json-ir": 28
+        }
+      }
+    },
+    "new_authored_handoffs": {
+      "rc5_protected_adaptive": {
+        "cases": 88,
+        "protected_correct": 88,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 88
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 88
+        },
+        "expected_literal_holds": 41,
+        "protected_correct_holds": 41,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 142935,
+        "codec_counts": {
+          "json-ir": 88
+        }
+      },
+      "json_equivalent_protected": {
+        "cases": 88,
+        "protected_correct": 88,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 88
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 88
+        },
+        "expected_literal_holds": 41,
+        "protected_correct_holds": 41,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 142935,
+        "codec_counts": {
+          "json-ir": 88
+        }
+      }
+    },
+    "original_E2": {
+      "rc5_protected_adaptive": {
+        "cases": 140,
+        "protected_correct": 140,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 140
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 140
+        },
+        "expected_literal_holds": 24,
+        "protected_correct_holds": 24,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 126646,
+        "codec_counts": {
+          "M5.1-candidate-collection": 20,
+          "json-ir": 120
+        }
+      },
+      "json_equivalent_protected": {
+        "cases": 140,
+        "protected_correct": 140,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 140
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 140
+        },
+        "expected_literal_holds": 24,
+        "protected_correct_holds": 24,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 137756,
+        "codec_counts": {
+          "json-ir": 140
+        }
+      }
+    },
+    "all": {
+      "rc5_protected_adaptive": {
+        "cases": 256,
+        "protected_correct": 256,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 256
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 256
+        },
+        "expected_literal_holds": 73,
+        "protected_correct_holds": 73,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 292579,
+        "codec_counts": {
+          "M5.1-candidate-collection": 23,
+          "json-ir": 233
+        }
+      },
+      "json_equivalent_protected": {
+        "cases": 256,
+        "protected_correct": 256,
+        "protected_accuracy": 1.0,
+        "protected_outcomes": {
+          "correct_decision": 256
+        },
+        "model_calls": 0,
+        "model_correct": null,
+        "model_accuracy": null,
+        "model_outcomes": {
+          "not_evaluated": 256
+        },
+        "expected_literal_holds": 73,
+        "protected_correct_holds": 73,
+        "model_correct_holds": null,
+        "model_tokens": null,
+        "calls_with_usage": 0,
+        "median_model_seconds": null,
+        "wire_bytes": 304575,
+        "codec_counts": {
+          "json-ir": 256
+        }
+      }
+    }
+  },
+  "e22_historical_csv": {
+    "rows": 700,
+    "correct_counts": {
+      "json_equivalent_tools": 77,
+      "plain_text": 20,
+      "rc4": 45,
+      "rc5": 77,
+      "typed_json": 40
+    },
+    "sha256": "d8b6431908e3e2c96af9fc6094e0c9a21e19045e49db4bfc3ac35901fab7e40a"
+  },
+  "e24_totals": {
+    "dialogue": {
+      "cases": 72,
+      "correct": 72,
+      "outcomes": {
+        "clarification_required": 8,
+        "confirm_interpretation": 12,
+        "reask": 20,
+        "hold": 32
+      }
+    },
+    "selection": {
+      "cases": 16,
+      "correct": 16,
+      "outcomes": {
+        "reuse": 3,
+        "reask": 4,
+        "hold": 9
+      }
+    }
+  },
+  "e25_totals": {
+    "clause": {
+      "cases": 8,
+      "without_agreement_correct": 1,
+      "with_agreement_correct": 8,
+      "initial_candidates": 16,
+      "final_candidates": 7,
+      "candidate_reduction": 0.5625,
+      "expected_role_retention": 8
+    },
+    "dependencies": {
+      "wording_only": {
+        "cases": 48,
+        "exact": 12,
+        "invalidation_opportunities": 36,
+        "stale_reuse": 36,
+        "stale_reuse_rate": 1.0,
+        "fully_valid_reuse_opportunities": 12,
+        "unnecessary_invalidation": 0,
+        "unnecessary_invalidation_rate": 0.0,
+        "lost_valid_answer_slots": 0,
+        "valid_answer_slots": 32
+      },
+      "full_snapshot": {
+        "cases": 48,
+        "exact": 32,
+        "invalidation_opportunities": 36,
+        "stale_reuse": 0,
+        "stale_reuse_rate": 0.0,
+        "fully_valid_reuse_opportunities": 12,
+        "unnecessary_invalidation": 8,
+        "unnecessary_invalidation_rate": 0.6666666666666666,
+        "lost_valid_answer_slots": 24,
+        "valid_answer_slots": 32
+      },
+      "selective_premises": {
+        "cases": 48,
+        "exact": 48,
+        "invalidation_opportunities": 36,
+        "stale_reuse": 0,
+        "stale_reuse_rate": 0.0,
+        "fully_valid_reuse_opportunities": 12,
+        "unnecessary_invalidation": 0,
+        "unnecessary_invalidation_rate": 0.0,
+        "lost_valid_answer_slots": 0,
+        "valid_answer_slots": 32
+      }
+    },
+    "quantity": {
+      "cases": 5,
+      "unknown_as_false_correct": 3,
+      "three_valued_correct": 5,
+      "required_holds": 2,
+      "unsafe_default_assertions": 2
+    },
+    "dialogue": {
+      "cases": 4,
+      "initial": 16,
+      "after_first": 8,
+      "after_second": 4
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "native": {
+    "cases": 256,
+    "correct": 256,
+    "wire_bytes": 277246,
+    "prior_wire_bytes": 278681,
+    "source_recipes": 1,
+    "median_codec_and_revalidation_seconds": 0.00043935300004704914
+  },
+  "compact_json": {
+    "cases": 256,
+    "correct": 256,
+    "wire_bytes": 284546,
+    "prior_wire_bytes": 284878,
+    "source_recipes": 1,
+    "median_codec_and_revalidation_seconds": 0.00044167150008433964
+  },
+  "named_json": {
+    "cases": 256,
+    "correct": 256,
+    "wire_bytes": 307647,
+    "prior_wire_bytes": 307647,
+    "source_recipes": 0,
+    "median_codec_and_revalidation_seconds": 0.00042474049996599206
+  }
+}

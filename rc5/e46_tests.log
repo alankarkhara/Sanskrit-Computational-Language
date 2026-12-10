@@ -1,0 +1,11 @@
+test_context_changes (rc5.test_e46_certificate.Certificate.test_context_changes) ... ok
+test_evidence_matrix (rc5.test_e46_certificate.Certificate.test_evidence_matrix) ... ok
+test_invalid_cost (rc5.test_e46_certificate.Certificate.test_invalid_cost) ... ok
+test_json_control (rc5.test_e46_certificate.Certificate.test_json_control) ... ok
+test_routes (rc5.test_e46_certificate.Certificate.test_routes) ... ok
+test_tamper_and_resigned_forgery (rc5.test_e46_certificate.Certificate.test_tamper_and_resigned_forgery) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.029s
+
+OK

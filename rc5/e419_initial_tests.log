@@ -1,0 +1,35 @@
+test_confirm_and_replay (rc5.test_e419_subordinate.Tests.test_confirm_and_replay) ... ok
+test_implicit_and_modifier (rc5.test_e419_subordinate.Tests.test_implicit_and_modifier) ... ok
+test_invalid (rc5.test_e419_subordinate.Tests.test_invalid) ... ok
+test_participle (rc5.test_e419_subordinate.Tests.test_participle) ... ERROR
+test_previous (rc5.test_e419_subordinate.Tests.test_previous) ... ok
+test_prior_evidence (rc5.test_e419_subordinate.Tests.test_prior_evidence) ... ok
+test_purpose (rc5.test_e419_subordinate.Tests.test_purpose) ... ok
+test_temporal_guard (rc5.test_e419_subordinate.Tests.test_temporal_guard) ... ok
+test_version_and_chain (rc5.test_e419_subordinate.Tests.test_version_and_chain) ... ok
+
+======================================================================
+ERROR: test_participle (rc5.test_e419_subordinate.Tests.test_participle)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/e419/SCL_v1.0.0-rc.4/rc5/test_e419_subordinate.py", line 28, in test_participle
+    x=fixture('saḥ harim paśyan gacchati');x['predicates']['see']=['actor','object'];x['entities'].append({'id':'hari','version':'1','kind':'object','lemma':'hari'});r=SubordinateGraph().evaluate(x);self.assertEqual(r['status'],'single');e=r['candidates'][0]['events'][1];x['receipts']={digest(e):{'permission':True}};r=SubordinateGraph().evaluate(x);self.assertIn('subordinate_relation_unresolved',r['candidates'][0]['reviews'][1]['blockers']);self.assertEqual(r['candidates'][0]['reviews'][1]['disposition'],'hold')
+                                                                                                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/mnt/data/e419/SCL_v1.0.0-rc.4/rc5/e419_subordinate.py", line 165, in evaluate
+    s,f,r,n=unpack(x)
+            ~~~~~~^^^
+  File "/mnt/data/e419/SCL_v1.0.0-rc.4/rc5/e414_quantified.py", line 20, in unpack
+    y=deepcopy(x); m=y.pop('metadata'); mf=y.pop('member_facts',{});s,f,r,n=split(y)
+                                                                            ~~~~~^^^
+  File "/mnt/data/e419/SCL_v1.0.0-rc.4/rc5/e412_events.py", line 19, in split
+    prior_split(dict(source='',entities=s['entities'],deadline=None,evidence={},now=now))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/e419/SCL_v1.0.0-rc.4/rc5/e411_paragraph.py", line 21, in split
+    if type(a) is not dict or set(a)!={'id','version','lemma','name','kind','pronoun'} or any(type(v) is not str or not v for v in a.values()) or a['kind'] not in ('person','object') or a['pronoun'] not in (('he','she','they') if a['kind']=='person' else ('it',)):raise ValueError('entity')
+                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: entity
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.134s
+
+FAILED (errors=1)

@@ -1,0 +1,2570 @@
+{
+  "owners": {
+    "Rama": "Oyf/weuG5o7HnM8TVobpXN7f51qUB6C6bJVCudP07A4="
+  },
+  "authority": "boXfl89etCO6ZZuM81tZ9VkWpaGtbw5x0JsWiXwUNuU=",
+  "clarification": [
+    {
+      "state": "clarifying",
+      "step": 1,
+      "question": "Which document?",
+      "candidates": [
+        "letterA",
+        "letterB"
+      ]
+    },
+    {
+      "state": "clarifying",
+      "step": 1,
+      "field": "language",
+      "answer_key": "1.language",
+      "question": "Which target language?",
+      "candidates": [
+        "English",
+        "Sanskrit"
+      ]
+    }
+  ],
+  "cases": {
+    "translate_000": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": []
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": []
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "Dh2BmVo2vMh9ZHm6RzcxSC8QT6s/CThRXvxf/LL2Klos32NhSfvsya4LS/92uHmhoGI/frA+M0qcjxn2pKerDg=="
+          },
+          "policy": "F7O1t+E/+BGcArh5+B8BEm9wqh50W0+RQcuxBYtdYwhebYwY9sfYSSnyC1J5aufJZ6JbKSce5gM+kM16DFbBCw=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "denied",
+            "reason": "missing permission",
+            "operation": "read_text",
+            "trace": []
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_001": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "create_document",
+            "Rama",
+            "letterB",
+            "edition"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "create_document",
+              "Rama",
+              "letterB",
+              "edition"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "OfMFsQlJ52XfLYEGItTdq+ejIxKR0Htxu7w0Pmrbo8DayKRjgxmq/f8JMWXQHkQ54LgKl2YUQgi+K7qnAyO6CQ=="
+          },
+          "policy": "oMBFsbIC3OOGDHDhEIwVigAtwhYyQtOJdQJ1lZeuB71fcrFXBCRP3Ohf6vh8KCuFWhBYKPjXQu8tlgcDM9GmCg=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "denied",
+            "reason": "missing permission",
+            "operation": "read_text",
+            "trace": []
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_010": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "lookup_translation",
+            "Rama",
+            "letterB",
+            "English"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "lookup_translation",
+              "Rama",
+              "letterB",
+              "English"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "Fl/aAGoM1Gl+QaK7P3B3mLp4QHNgcQxJoXL/Ty+67YDsof2UIuwksRAGLN1ApPMVV/IDbhUgvwf/zvWnzoM8AQ=="
+          },
+          "policy": "wt07Jhd/4Ke0/mvYJrbbJ9TAI1S+VIzLUFOgaGk6KHQOtEf4EZpj076h8ErKnlEv4aZUEG1R5MLCDCxEMnEJBw=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "denied",
+            "reason": "missing permission",
+            "operation": "read_text",
+            "trace": []
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_011": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "lookup_translation",
+            "Rama",
+            "letterB",
+            "English"
+          ],
+          [
+            "create_document",
+            "Rama",
+            "letterB",
+            "edition"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "lookup_translation",
+              "Rama",
+              "letterB",
+              "English"
+            ],
+            [
+              "create_document",
+              "Rama",
+              "letterB",
+              "edition"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "FL6dwa1Run2MFq6HOe4iwE0ojcqF+fEBe7dlUtQDGnbplxgJ6bSy5fw1Vn2UOSumc8KT5bViKJg2ULgTSUUMBw=="
+          },
+          "policy": "4CYTvAVVQau8a34wxlK9vXlBwQ9mgIxC5XIY3mE4gMyRLbdHUFfpVWdTUPa5eAwbfGdrml7WGWAalL0XBiTyDQ=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "denied",
+            "reason": "missing permission",
+            "operation": "read_text",
+            "trace": []
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_100": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "letterB",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": []
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "letterB",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": []
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "YMqAJrXfCgVs/dHCjmNzc+vK2IFfsAqOJAILg83hDzwvFjMELi96ZKNUIr0vjutusSJGmeIV26eXp9LFbjkUAA=="
+          },
+          "policy": "WTjuDGtsQCxhKt5yE9IQB+VowbBYvRRNWPSHnMvWIyGFIPSZ4gqbjdnnA+lcxWA91uAP1XXgbq678qJdPDXaBg=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "denied",
+            "reason": "missing permission",
+            "operation": "lookup_translation",
+            "trace": [
+              "read_text"
+            ]
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_101": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "letterB",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "create_document",
+            "Rama",
+            "letterB",
+            "edition"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "letterB",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "create_document",
+              "Rama",
+              "letterB",
+              "edition"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "CXRkC4OxgCA7iQAGHX0sfjN0rP+lJ+bcoDndDx0KyLfJRCQSMv4NMJY4y7Sc+uGaerEeSEFqfX+6wwuGo+3JBQ=="
+          },
+          "policy": "y/rw+mn5afbzK7lQpaaCkdXxn6VNhE823v/vsmEJhvNeHDqUdPs/rVFc1W9cJSgLTU65xin7OubSyWRYwg1OAg=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "denied",
+            "reason": "missing permission",
+            "operation": "lookup_translation",
+            "trace": [
+              "read_text"
+            ]
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_110": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "letterB",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "lookup_translation",
+            "Rama",
+            "letterB",
+            "English"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "letterB",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "lookup_translation",
+              "Rama",
+              "letterB",
+              "English"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "gIlx5JtpGccGRtQjRfSDDx4bGX2rcOSqP+eZOiDVw7BQdvnBjZnUhiVCPJv+KiQRLb2ZhHhZSRp00iFvcGC2AQ=="
+          },
+          "policy": "/hLx5WDTniFD2GuTwrQUZ0JJBDPP9GJATOmx9Q4wPgib9bqU9iwQJC27CotFhjMR/fCSIIXJ5/lm4woycnnbAA=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "denied",
+            "reason": "missing permission",
+            "operation": "create_document",
+            "trace": [
+              "read_text",
+              "lookup_translation"
+            ]
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_111": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "letterB",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "lookup_translation",
+            "Rama",
+            "letterB",
+            "English"
+          ],
+          [
+            "create_document",
+            "Rama",
+            "letterB",
+            "edition"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "letterB",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "lookup_translation",
+              "Rama",
+              "letterB",
+              "English"
+            ],
+            [
+              "create_document",
+              "Rama",
+              "letterB",
+              "edition"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "x8yVWFvI1P85ov3uxK/Iz+CqCmEderpM2SAsAXS9xKcenptEDewjfzxwsPsXaLiHnJ3ZHx332GL8RsTr2fmwDQ=="
+          },
+          "policy": "4ZlpML2EPg9Wbohi/IIF55R+jsLmm3BDBQvFSLunfoHtIil5WhduMOC3dFZqxVrbdOVRt2oDH47QnaU0aTaqDw=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "completed",
+            "trace": [
+              "read_text",
+              "lookup_translation",
+              "create_document"
+            ],
+            "result": {
+              "document": "edition",
+              "source": "letterB",
+              "text": "Rama reads the letter."
+            }
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "completed",
+            "result": {
+              "text": "Rama reads the letter."
+            }
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "edition"
+            ],
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।",
+            "edition": "Rama reads the letter."
+          }
+        }
+      }
+    },
+    "missing_translation": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates the letter as edition. Rama reads edition.",
+        "answers": {
+          "1": "letterB",
+          "1.language": "English"
+        },
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {},
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "letterB",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "lookup_translation",
+            "Rama",
+            "letterB",
+            "English"
+          ],
+          [
+            "create_document",
+            "Rama",
+            "letterB",
+            "edition"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates the letter as edition. Rama reads edition.",
+          "answers": {
+            "1": "letterB",
+            "1.language": "English"
+          },
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {},
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "letterB",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "lookup_translation",
+              "Rama",
+              "letterB",
+              "English"
+            ],
+            [
+              "create_document",
+              "Rama",
+              "letterB",
+              "edition"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "JTDj9BN97YyLnhsEOoIuWny4jVDbSQonO9D/3NXp5lMAKaqIvKQgcDHNeAlR9O9jilIit3UNXU+OAChJ+EMxAw=="
+          },
+          "policy": "WT92zEYIWa+VytKUVc+2lHJMHEDy5CirQNjhxQsTGvktF6EXnvd/OLl8vnCf4HgwAWuyehL1GNrolhV70gFzCw=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "output": "edition",
+            "language": "English",
+            "step": 1,
+            "status": "failed",
+            "reason": "no registered translation",
+            "operation": "lookup_translation",
+            "trace": [
+              "read_text"
+            ]
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "edition",
+            "step": 2,
+            "status": "blocked"
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "copy_then_archive": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama copies letterB as edition. Rama archives edition.",
+        "answers": {},
+        "definitions": [
+          {
+            "name": "copy",
+            "forms": [
+              "copy",
+              "copies"
+            ],
+            "arguments": [
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the copy use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {},
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "letterB",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ],
+          [
+            "archive",
+            "Rama",
+            "edition",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "create_document",
+            "Rama",
+            "letterB",
+            "edition"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama copies letterB as edition. Rama archives edition.",
+          "answers": {},
+          "definitions": [
+            {
+              "name": "copy",
+              "forms": [
+                "copy",
+                "copies"
+              ],
+              "arguments": [
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the copy use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {},
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "letterB",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ],
+            [
+              "archive",
+              "Rama",
+              "edition",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "create_document",
+              "Rama",
+              "letterB",
+              "edition"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "d8t9bdC2oXjLyBaEInlb+hCcTrDshIygf0PE8HPMX/oUxS7gcWbyTnxSy5MkPea4HY4H8o8iPcBp3C4wOAnCDA=="
+          },
+          "policy": "/5XJboUcjWFHKlVZLpZNwZ3ujUfO+Vpu9KLHUiApAnDd3ReqBrIeTmcVLyJcagWlkR98Fo01KwHBbLe8fnWcAw=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "copy",
+            "object": "letterB",
+            "output": "edition",
+            "step": 1,
+            "status": "completed",
+            "trace": [
+              "read_text",
+              "create_document"
+            ],
+            "result": {
+              "document": "edition",
+              "source": "letterB",
+              "text": "rāmaḥ patraṃ paṭhati ।"
+            }
+          },
+          {
+            "actor": "Rama",
+            "verb": "archive",
+            "object": "edition",
+            "step": 2,
+            "status": "completed",
+            "result": {
+              "archived_by": "Rama"
+            }
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "edition"
+            ],
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [
+            [
+              "Rama",
+              "edition"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।",
+            "edition": "rāmaḥ patraṃ paṭhati ।"
+          }
+        }
+      }
+    },
+    "translate_then_copy": {
+      "trusted_context": {
+        "task_id": "declarative-example",
+        "people": [
+          "Rama"
+        ],
+        "initial_holders": [
+          [
+            "Rama",
+            "letterB"
+          ]
+        ],
+        "documents": {
+          "letterA": "rāmaḥ patraṃ paṭhati ।",
+          "letterB": "rāmaḥ patraṃ paṭhati ।"
+        },
+        "request": "Rama translates letterB into English as edition. Rama copies edition as duplicate. Rama reads duplicate.",
+        "answers": {},
+        "definitions": [
+          {
+            "name": "translate",
+            "forms": [
+              "translate",
+              "translates"
+            ],
+            "arguments": [
+              {
+                "name": "language",
+                "marker": "into",
+                "type": "enum",
+                "values": [
+                  "English",
+                  "Sanskrit"
+                ],
+                "question": "Which target language?"
+              },
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the new document use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "lookup_translation",
+                "language": "language"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          },
+          {
+            "name": "copy",
+            "forms": [
+              "copy",
+              "copies"
+            ],
+            "arguments": [
+              {
+                "name": "output",
+                "marker": "as",
+                "type": "new_document",
+                "question": "Which ID should the copy use?"
+              }
+            ],
+            "body": [
+              {
+                "op": "read_text"
+              },
+              {
+                "op": "create_document",
+                "output": "output"
+              }
+            ]
+          }
+        ],
+        "translations": {
+          "English": {
+            "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+          }
+        },
+        "grants": [
+          [
+            "read",
+            "Rama",
+            "letterB",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "edition",
+            null
+          ],
+          [
+            "read",
+            "Rama",
+            "duplicate",
+            null
+          ]
+        ],
+        "primitive_grants": [
+          [
+            "lookup_translation",
+            "Rama",
+            "letterB",
+            "English"
+          ],
+          [
+            "create_document",
+            "Rama",
+            "letterB",
+            "edition"
+          ],
+          [
+            "create_document",
+            "Rama",
+            "edition",
+            "duplicate"
+          ]
+        ]
+      },
+      "record": {
+        "context": {
+          "task_id": "declarative-example",
+          "people": [
+            "Rama"
+          ],
+          "initial_holders": [
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।"
+          },
+          "request": "Rama translates letterB into English as edition. Rama copies edition as duplicate. Rama reads duplicate.",
+          "answers": {},
+          "definitions": [
+            {
+              "name": "translate",
+              "forms": [
+                "translate",
+                "translates"
+              ],
+              "arguments": [
+                {
+                  "name": "language",
+                  "marker": "into",
+                  "type": "enum",
+                  "values": [
+                    "English",
+                    "Sanskrit"
+                  ],
+                  "question": "Which target language?"
+                },
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the new document use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "lookup_translation",
+                  "language": "language"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            },
+            {
+              "name": "copy",
+              "forms": [
+                "copy",
+                "copies"
+              ],
+              "arguments": [
+                {
+                  "name": "output",
+                  "marker": "as",
+                  "type": "new_document",
+                  "question": "Which ID should the copy use?"
+                }
+              ],
+              "body": [
+                {
+                  "op": "read_text"
+                },
+                {
+                  "op": "create_document",
+                  "output": "output"
+                }
+              ]
+            }
+          ],
+          "translations": {
+            "English": {
+              "rāmaḥ patraṃ paṭhati ।": "Rama reads the letter."
+            }
+          },
+          "grants": [
+            [
+              "read",
+              "Rama",
+              "letterB",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "edition",
+              null
+            ],
+            [
+              "read",
+              "Rama",
+              "duplicate",
+              null
+            ]
+          ],
+          "primitive_grants": [
+            [
+              "lookup_translation",
+              "Rama",
+              "letterB",
+              "English"
+            ],
+            [
+              "create_document",
+              "Rama",
+              "letterB",
+              "edition"
+            ],
+            [
+              "create_document",
+              "Rama",
+              "edition",
+              "duplicate"
+            ]
+          ]
+        },
+        "proofs": {
+          "actors": {
+            "Rama": "bNhoby8imRwB2V79skiRKcuKWBsxR4pDBKS/qxEOwhv9g7X/7Kyb9pbyzsl9k6rwFawkRZd1GjEGt7PGydaVDA=="
+          },
+          "policy": "UN4TebuDWxCXA4RxmLFjkAroJsCz4GazhUNtfjV9lLV0TPrY6fKRGLBZPY0ZF353ulUdyIcb5RtlUrcUnzeaAw=="
+        },
+        "events": [
+          {
+            "actor": "Rama",
+            "verb": "translate",
+            "object": "letterB",
+            "language": "English",
+            "output": "edition",
+            "step": 1,
+            "status": "completed",
+            "trace": [
+              "read_text",
+              "lookup_translation",
+              "create_document"
+            ],
+            "result": {
+              "document": "edition",
+              "source": "letterB",
+              "text": "Rama reads the letter."
+            }
+          },
+          {
+            "actor": "Rama",
+            "verb": "copy",
+            "object": "edition",
+            "output": "duplicate",
+            "step": 2,
+            "status": "completed",
+            "trace": [
+              "read_text",
+              "create_document"
+            ],
+            "result": {
+              "document": "duplicate",
+              "source": "edition",
+              "text": "Rama reads the letter."
+            }
+          },
+          {
+            "actor": "Rama",
+            "verb": "read",
+            "object": "duplicate",
+            "step": 3,
+            "status": "completed",
+            "result": {
+              "text": "Rama reads the letter."
+            }
+          }
+        ],
+        "final": {
+          "holds": [
+            [
+              "Rama",
+              "duplicate"
+            ],
+            [
+              "Rama",
+              "edition"
+            ],
+            [
+              "Rama",
+              "letterB"
+            ]
+          ],
+          "archived": [],
+          "documents": {
+            "letterA": "rāmaḥ patraṃ paṭhati ।",
+            "letterB": "rāmaḥ patraṃ paṭhati ।",
+            "edition": "Rama reads the letter.",
+            "duplicate": "Rama reads the letter."
+          }
+        }
+      }
+    }
+  },
+  "checks": {
+    "ambiguous identical letters": true,
+    "missing language": true,
+    "invalid language reprompt": true,
+    "resolved roles": true,
+    "replay translate_000": true,
+    "permission matrix translate_000": true,
+    "replay translate_001": true,
+    "permission matrix translate_001": true,
+    "replay translate_010": true,
+    "permission matrix translate_010": true,
+    "replay translate_011": true,
+    "permission matrix translate_011": true,
+    "replay translate_100": true,
+    "permission matrix translate_100": true,
+    "replay translate_101": true,
+    "permission matrix translate_101": true,
+    "replay translate_110": true,
+    "permission matrix translate_110": true,
+    "replay translate_111": true,
+    "subsequent read sees result": true,
+    "permission matrix translate_111": true,
+    "replay missing_translation": true,
+    "unsupported text fails atomically": true,
+    "reject overwriting source registry": true,
+    "replay copy_then_archive": true,
+    "second data definition": true,
+    "source and new copy require clarification": true,
+    "replay translate_then_copy": true,
+    "compose newly created document across verbs": true,
+    "reject altered context": true,
+    "reject altered final": true,
+    "reject altered events": true,
+    "reject changed signed translations": true,
+    "reject changed signed definitions": true,
+    "reject changed signed answers": true,
+    "unknown operation": true,
+    "reordered operations": true,
+    "verb alias collision": true
+  },
+  "counterexamples": []
+}

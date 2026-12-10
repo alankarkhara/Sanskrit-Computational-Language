@@ -1,0 +1,9 @@
+; Structured transcription only: Bhāskara II, Līlāvatī, verse 13 worked layout.
+(gaṇanā lilavati_13
+ (upayoga gaṇita)
+ (sthāna sum (saṃkalita (saṃkalita (saṃkalita 2 5) (saṃkalita 32 193)) (saṃkalita (saṃkalita 18 10) 100)))
+ (darśaya sum_of_seven sum)
+ (darśaya remaining (vyavakalita 10000 sum))
+ (parīkṣā sum_check sum 360)
+ (parīkṣā ordered_subtraction (vyavakalita 10000 sum) 9640)
+ (parīkṣā reversed_operand_control (vyavakalita sum 10000) -9640))

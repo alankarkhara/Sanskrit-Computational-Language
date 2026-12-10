@@ -1,0 +1,18 @@
+; Two internal packages, no network, clock, or external effects.
+(gaṇanā exact_computation
+ (upayoga gaṇita)
+ (upayoga saṅgaṇana)
+ (kārya sq (x) (guṇana x x))
+ (sthāna sorted (kramīkaraṇa (sūcī 9 1 7 3)))
+ (darśaya exact_fraction (yoga (bhinnam 1 3) (bhinnam 1 6)))
+ (darśaya square_of_five (sq 5))
+ (darśaya matrix_product (matrix_multiply (sūcī (sūcī 1 2) (sūcī 3 4)) (sūcī (sūcī 2 0) (sūcī 1 2))))
+ (darśaya linear_solution (solve_linear (sūcī (sūcī 2 0) (sūcī 0 3)) (sūcī 1 2)))
+ (darśaya middle (madhyabhāga sorted))
+ (darśaya set_of_indices (samūhasaṃyoga (sequence_range 1 4) (sūcī 3 5)))
+ (darśaya branch (yadi (set_contains sorted 7) (saṃkhyā sorted) 0))
+ (darśaya exact_numeric_comparison (yadi (laghu (bhinnam 1 3) (bhinnam 2 5)) (pāṭha "smaller") (pāṭha "not smaller")))
+ (parīkṣā exact_decimal (sama (yoga (daśāṃśa "0.1") (daśāṃśa "0.2")) (daśāṃśa "0.3")) satya)
+ (parīkṣā rational_check (bhāgahāra (daśāṃśa "0.3") (daśāṃśa "0.2")) (bhinnam 3 2))
+ (parīkṣā euclidean_check (śeṣa -7 3) 2)
+ (parīkṣā det_check (determinant (sūcī (sūcī 1 2) (sūcī 3 4))) -2))

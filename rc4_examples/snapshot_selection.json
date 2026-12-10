@@ -1,0 +1,66 @@
+{
+  "reference": "2026-12-07T08:00:00-08:00",
+  "valid_until": "2026-12-07T12:00:00-08:00",
+  "people": [
+    "Rama",
+    "Sita"
+  ],
+  "types": {
+    "Document": {
+      "state": {
+        "text": "text"
+      },
+      "operations": {
+        "give": {
+          "effect": "share",
+          "evidence": []
+        },
+        "read": {
+          "effect": "observe",
+          "evidence": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "objects": {
+    "noteA": {
+      "type": "Document",
+      "state": {
+        "text": "Identical contents"
+      },
+      "holders": [
+        "Sita"
+      ]
+    },
+    "noteB": {
+      "type": "Document",
+      "state": {
+        "text": "Identical contents"
+      },
+      "holders": [
+        "Sita"
+      ]
+    }
+  },
+  "grants": [
+    [
+      "Sita",
+      "give",
+      "noteB",
+      "Rama"
+    ],
+    [
+      "Rama",
+      "read",
+      "noteB",
+      null
+    ]
+  ],
+  "events": {},
+  "facts": {
+    "supervisor_confirmed": true,
+    "delivery_cancelled": false
+  }
+}

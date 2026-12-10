@@ -1,0 +1,26 @@
+{
+  "reference": "2026-12-07T18:00:00Z",
+  "valid_until": "2026-12-07T21:00:00Z",
+  "people": ["Rama", "Sita"],
+  "types": {
+    "Book": {"state":{"text":"text"},"operations":{"read":{"effect":"observe","evidence":["text"]}}},
+    "Instrument": {"state":{},"operations":{"give":{"effect":"transfer","evidence":[]}}},
+    "Fruit": {"state":{},"operations":{"bring":{"effect":"transfer","evidence":[]}}}
+  },
+  "objects": {
+    "book01":{"type":"Book","state":{"text":"Synthetic example"},"holders":["Rama"]},
+    "lamp01":{"type":"Instrument","state":{},"holders":["Rama"]},
+    "fruit01":{"type":"Fruit","state":{},"holders":["Rama"]}
+  },
+  "grants": [["Rama","read","book01",null],["Rama","bring","fruit01","Sita"],["Rama","give","lamp01","Sita"]],
+  "events": {},
+  "facts": {},
+  "clause_context": {
+    "people": {"rāma":["Rama"],"sītā":["Sita"]},
+    "objects": {"pustaka":["book01"],"dīpa":["lamp01"],"phala":["fruit01"]},
+    "places": {"gṛha":["House"],"grāma":["Village"]},
+    "predicates": {"paṭhati":"read","ānayati":"bring"},
+    "positions": {"Rama":"House","fruit01":"Village"},
+    "instrument_grants": [["Rama","read","lamp01"]]
+  }
+}

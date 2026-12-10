@@ -1,0 +1,10 @@
+test_generated (rc5.test_review_gateway.ReviewGatewayTests.test_generated) ... ok
+test_generic_no_truth_shortcut (rc5.test_review_gateway.ReviewGatewayTests.test_generic_no_truth_shortcut) ... ok
+test_guard_review (rc5.test_review_gateway.ReviewGatewayTests.test_guard_review) ... ok
+test_truth_scope_reuse (rc5.test_review_gateway.ReviewGatewayTests.test_truth_scope_reuse) ... ok
+test_untrusted_scope_or_anchor (rc5.test_review_gateway.ReviewGatewayTests.test_untrusted_scope_or_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK

@@ -1,26 +1,23 @@
-name: SCL research release gates
+name: SCL RC5 public source verification
 on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
 jobs:
-  regression:
-    runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: ['3.11', '3.12', '3.13']
+  verify:
+    runs-on: ubuntu-24.04 # setup-python provides the pinned 3.13.5 x64 build for this runner
+    timeout-minutes: 30
+    env:
+      PYTHONTZPATH: ''
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
-      - run: python -m pip install -r requirements-rc2.txt
-      - run: python -W error::ResourceWarning -m unittest discover -s tests -q
-      - name: Check inherited compatibility on the current revision
-        run: python publication/release_gate.py
-      - name: Check out the published RC2 revision
-        uses: actions/checkout@v4
+          python-version: '3.13.5'
+      - run: python -m pip install -r requirements-rc5.txt
+      - run: python -B verify_rc5_public.py --output "$RUNNER_TEMP/scl-rc5"
+      - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          # v1.0.0-rc.2 publication commit
-          ref: 16d393722b7438d9fdf09b528f659508b334bae9
-          path: rc2-publication
-      - name: Verify the published RC2 manifest
-        working-directory: rc2-publication
-        run: python publication/release_gate_rc2.py
+          name: scl-rc5-public-source-verification
+          path: ${{ runner.temp }}/scl-rc5

@@ -1,0 +1,15 @@
+test_adapters (rc5.test_e435_e436.Tests.test_adapters) ... ok
+test_calendar (rc5.test_e435_e436.Tests.test_calendar) ... ok
+test_clarify (rc5.test_e435_e436.Tests.test_clarify) ... ok
+test_instant (rc5.test_e435_e436.Tests.test_instant) ... ok
+test_invalid (rc5.test_e435_e436.Tests.test_invalid) ... ok
+test_atomic_rollback (rc5.test_e434_integrated.Tests.test_atomic_rollback) ... ok
+test_checkpoint (rc5.test_e434_integrated.Tests.test_checkpoint) ... ok
+test_mixed_workflow (rc5.test_e434_integrated.Tests.test_mixed_workflow) ... ok
+test_revoke_expiry_clock (rc5.test_e434_integrated.Tests.test_revoke_expiry_clock) ... ok
+test_tamper (rc5.test_e434_integrated.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.175s
+
+OK

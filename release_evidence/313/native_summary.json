@@ -1,0 +1,58 @@
+{
+  "resolved": 384,
+  "unresolved": 12,
+  "checks": {
+    "public_clarification": {
+      "tested": 12,
+      "passed": 12
+    },
+    "unresolved": {
+      "tested": 12,
+      "passed": 12
+    },
+    "public_report": {
+      "tested": 384,
+      "passed": 384
+    },
+    "reference_conformance": {
+      "tested": 384,
+      "passed": 384
+    },
+    "P2_object_identity": {
+      "tested": 384,
+      "passed": 384
+    },
+    "P3_failed_delivery_blocks_read": {
+      "tested": 192,
+      "passed": 192
+    },
+    "P5_replay_agrees_with_spec": {
+      "tested": 384,
+      "passed": 384
+    },
+    "altered_receipt_rejected": {
+      "tested": 192,
+      "passed": 192
+    },
+    "P4_denial_preserves_delivery": {
+      "tested": 96,
+      "passed": 96
+    },
+    "P1_word_order_preserves_roles": {
+      "tested": 64,
+      "passed": 64
+    },
+    "unselected_permissions_invariant": {
+      "tested": 96,
+      "passed": 96
+    }
+  },
+  "outcomes": {
+    "failed/blocked": 192,
+    "completed/denied": 96,
+    "completed/completed": 96
+  },
+  "counterexamples": 0,
+  "python": "3.13.5",
+  "cryptography": "43.0.0"
+}

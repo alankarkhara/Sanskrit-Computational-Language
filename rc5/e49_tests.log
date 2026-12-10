@@ -1,0 +1,15 @@
+test_cost_and_abstain (rc5.test_e49_grammar.E49.test_cost_and_abstain) ... ok
+test_distinct_features (rc5.test_e49_grammar.E49.test_distinct_features) ... ok
+test_hold (rc5.test_e49_grammar.E49.test_hold) ... ok
+test_joint_tam_modifiers (rc5.test_e49_grammar.E49.test_joint_tam_modifiers) ... ok
+test_multiple_complete_sets (rc5.test_e49_grammar.E49.test_multiple_complete_sets) ... ok
+test_question_continuity (rc5.test_e49_grammar.E49.test_question_continuity) ... ok
+test_stale_and_tamper (rc5.test_e49_grammar.E49.test_stale_and_tamper) ... ok
+test_subordinate (rc5.test_e49_grammar.E49.test_subordinate) ... ok
+test_tam (rc5.test_e49_grammar.E49.test_tam) ... ok
+test_time_change (rc5.test_e49_grammar.E49.test_time_change) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.593s
+
+OK

@@ -1,0 +1,15 @@
+test_controls (rc5.test_e22.TestE22.test_controls) ... ok
+test_invalid (rc5.test_e22.TestE22.test_invalid) ... ok
+test_missing (rc5.test_e22.TestE22.test_missing) ... ok
+test_no_gold (rc5.test_e22.TestE22.test_no_gold) ... ok
+test_oracle_in_domain (rc5.test_e22.TestE22.test_oracle_in_domain) ... ok
+test_trie (rc5.test_e22.TestE22.test_trie) ... ok
+test_wrong_valid_not_correct (rc5.test_e22.TestE22.test_wrong_valid_not_correct) ... ok
+test_counts (rc5.test_e23_coverage.TestCoverage.test_counts) ... ok
+test_native (rc5.test_e23_coverage.TestCoverage.test_native) ... ok
+test_no_gold (rc5.test_e23_coverage.TestCoverage.test_no_gold) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.668s
+
+OK

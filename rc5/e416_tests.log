@@ -1,0 +1,14 @@
+test_ambiguity_and_links (rc5.test_e416_discourse.Tests.test_ambiguity_and_links) ... ok
+test_confirm (rc5.test_e416_discourse.Tests.test_confirm) ... ok
+test_groups (rc5.test_e416_discourse.Tests.test_groups) ... ok
+test_no_antecedent (rc5.test_e416_discourse.Tests.test_no_antecedent) ... ok
+test_previous (rc5.test_e416_discourse.Tests.test_previous) ... ok
+test_quantified_temporal (rc5.test_e416_discourse.Tests.test_quantified_temporal) ... ok
+test_replay (rc5.test_e416_discourse.Tests.test_replay) ... ok
+test_singular (rc5.test_e416_discourse.Tests.test_singular) ... ok
+test_versions (rc5.test_e416_discourse.Tests.test_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.206s
+
+OK

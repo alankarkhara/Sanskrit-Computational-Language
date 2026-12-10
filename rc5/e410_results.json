@@ -1,0 +1,2231 @@
+{
+  "rows": [
+    {
+      "trajectory": 0,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5646,
+      "context_bytes": 877,
+      "combined_bytes": 6523,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3205,
+      "context_bytes": 1315,
+      "combined_bytes": 4520,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1315,
+      "combined_bytes": 1520,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1315,
+      "combined_bytes": 1520,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1732,
+      "context_bytes": 1753,
+      "combined_bytes": 3485,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1744,
+      "context_bytes": 1753,
+      "combined_bytes": 3497,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1745,
+      "context_bytes": 1754,
+      "combined_bytes": 3499,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1754,
+      "combined_bytes": 1959,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1754,
+      "combined_bytes": 1959,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1739,
+      "context_bytes": 1754,
+      "combined_bytes": 3493,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1754,
+      "combined_bytes": 1959,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1754,
+      "combined_bytes": 1959,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1742,
+      "context_bytes": 1753,
+      "combined_bytes": 3495,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1732,
+      "context_bytes": 1753,
+      "combined_bytes": 3485,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 0,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1753,
+      "combined_bytes": 1958,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5646,
+      "context_bytes": 877,
+      "combined_bytes": 6523,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3205,
+      "context_bytes": 1315,
+      "combined_bytes": 4520,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1315,
+      "combined_bytes": 1520,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1315,
+      "combined_bytes": 1520,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1735,
+      "context_bytes": 1757,
+      "combined_bytes": 3492,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1747,
+      "context_bytes": 1757,
+      "combined_bytes": 3504,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1748,
+      "context_bytes": 1758,
+      "combined_bytes": 3506,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1742,
+      "context_bytes": 1758,
+      "combined_bytes": 3500,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1745,
+      "context_bytes": 1757,
+      "combined_bytes": 3502,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1735,
+      "context_bytes": 1757,
+      "combined_bytes": 3492,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 1,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5646,
+      "context_bytes": 877,
+      "combined_bytes": 6523,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3211,
+      "context_bytes": 1319,
+      "combined_bytes": 4530,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1735,
+      "context_bytes": 1757,
+      "combined_bytes": 3492,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1747,
+      "context_bytes": 1757,
+      "combined_bytes": 3504,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1748,
+      "context_bytes": 1758,
+      "combined_bytes": 3506,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1742,
+      "context_bytes": 1758,
+      "combined_bytes": 3500,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1745,
+      "context_bytes": 1757,
+      "combined_bytes": 3502,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1735,
+      "context_bytes": 1757,
+      "combined_bytes": 3492,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 2,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5646,
+      "context_bytes": 877,
+      "combined_bytes": 6523,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 877,
+      "combined_bytes": 1082,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3211,
+      "context_bytes": 1319,
+      "combined_bytes": 4530,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1738,
+      "context_bytes": 1761,
+      "combined_bytes": 3499,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1750,
+      "context_bytes": 1761,
+      "combined_bytes": 3511,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1751,
+      "context_bytes": 1762,
+      "combined_bytes": 3513,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1745,
+      "context_bytes": 1762,
+      "combined_bytes": 3507,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1748,
+      "context_bytes": 1761,
+      "combined_bytes": 3509,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1738,
+      "context_bytes": 1761,
+      "combined_bytes": 3499,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 3,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5658,
+      "context_bytes": 881,
+      "combined_bytes": 6539,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3211,
+      "context_bytes": 1319,
+      "combined_bytes": 4530,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1735,
+      "context_bytes": 1757,
+      "combined_bytes": 3492,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1747,
+      "context_bytes": 1757,
+      "combined_bytes": 3504,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1748,
+      "context_bytes": 1758,
+      "combined_bytes": 3506,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1742,
+      "context_bytes": 1758,
+      "combined_bytes": 3500,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1758,
+      "combined_bytes": 1963,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1745,
+      "context_bytes": 1757,
+      "combined_bytes": 3502,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1735,
+      "context_bytes": 1757,
+      "combined_bytes": 3492,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 4,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1757,
+      "combined_bytes": 1962,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5658,
+      "context_bytes": 881,
+      "combined_bytes": 6539,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3211,
+      "context_bytes": 1319,
+      "combined_bytes": 4530,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1319,
+      "combined_bytes": 1524,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1738,
+      "context_bytes": 1761,
+      "combined_bytes": 3499,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1750,
+      "context_bytes": 1761,
+      "combined_bytes": 3511,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1751,
+      "context_bytes": 1762,
+      "combined_bytes": 3513,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1745,
+      "context_bytes": 1762,
+      "combined_bytes": 3507,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1748,
+      "context_bytes": 1761,
+      "combined_bytes": 3509,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1738,
+      "context_bytes": 1761,
+      "combined_bytes": 3499,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 5,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5658,
+      "context_bytes": 881,
+      "combined_bytes": 6539,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3217,
+      "context_bytes": 1323,
+      "combined_bytes": 4540,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1323,
+      "combined_bytes": 1528,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1323,
+      "combined_bytes": 1528,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1738,
+      "context_bytes": 1761,
+      "combined_bytes": 3499,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1750,
+      "context_bytes": 1761,
+      "combined_bytes": 3511,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1751,
+      "context_bytes": 1762,
+      "combined_bytes": 3513,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1745,
+      "context_bytes": 1762,
+      "combined_bytes": 3507,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1762,
+      "combined_bytes": 1967,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1748,
+      "context_bytes": 1761,
+      "combined_bytes": 3509,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1738,
+      "context_bytes": 1761,
+      "combined_bytes": 3499,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 6,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1761,
+      "combined_bytes": 1966,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 0,
+      "mode": "full",
+      "wire_bytes": 10534,
+      "context_bytes": 440,
+      "combined_bytes": 10974,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 0,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 0,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 440,
+      "combined_bytes": 645,
+      "candidates": 8,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 1,
+      "mode": "full",
+      "wire_bytes": 5658,
+      "context_bytes": 881,
+      "combined_bytes": 6539,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 1,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 1,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 881,
+      "combined_bytes": 1086,
+      "candidates": 4,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 2,
+      "mode": "full",
+      "wire_bytes": 3217,
+      "context_bytes": 1323,
+      "combined_bytes": 4540,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 2,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1323,
+      "combined_bytes": 1528,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 2,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1323,
+      "combined_bytes": 1528,
+      "candidates": 2,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 3,
+      "mode": "full",
+      "wire_bytes": 1741,
+      "context_bytes": 1765,
+      "combined_bytes": 3506,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 3,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 3,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 4,
+      "mode": "full",
+      "wire_bytes": 1753,
+      "context_bytes": 1765,
+      "combined_bytes": 3518,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 4,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 4,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 5,
+      "mode": "full",
+      "wire_bytes": 1754,
+      "context_bytes": 1766,
+      "combined_bytes": 3520,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 5,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1766,
+      "combined_bytes": 1971,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 5,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1766,
+      "combined_bytes": 1971,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 6,
+      "mode": "full",
+      "wire_bytes": 1748,
+      "context_bytes": 1766,
+      "combined_bytes": 3514,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 6,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1766,
+      "combined_bytes": 1971,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 6,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1766,
+      "combined_bytes": 1971,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 7,
+      "mode": "full",
+      "wire_bytes": 1751,
+      "context_bytes": 1765,
+      "combined_bytes": 3516,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 7,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 7,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 8,
+      "mode": "full",
+      "wire_bytes": 1741,
+      "context_bytes": 1765,
+      "combined_bytes": 3506,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 8,
+      "mode": "scl_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    },
+    {
+      "trajectory": 7,
+      "state": 8,
+      "mode": "json_recipe",
+      "wire_bytes": 205,
+      "context_bytes": 1765,
+      "combined_bytes": 1970,
+      "candidates": 1,
+      "exact": true
+    }
+  ],
+  "node_counts": {
+    "0": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    },
+    "1": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    },
+    "2": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    },
+    "3": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    },
+    "4": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    },
+    "5": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    },
+    "6": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    },
+    "7": {
+      "grammar": 1,
+      "subordinate": 1,
+      "join": 1,
+      "evidence": 6
+    }
+  },
+  "totals": {
+    "full": {
+      "wire_bytes": 238864,
+      "context_bytes": 105552,
+      "combined_bytes": 344416
+    },
+    "scl_recipe": {
+      "wire_bytes": 14760,
+      "context_bytes": 105552,
+      "combined_bytes": 120312
+    },
+    "json_recipe": {
+      "wire_bytes": 14760,
+      "context_bytes": 105552,
+      "combined_bytes": 120312
+    }
+  }
+}

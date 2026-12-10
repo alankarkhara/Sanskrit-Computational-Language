@@ -1,0 +1,2594 @@
+[
+  {
+    "id": "DIAG-01",
+    "packet": {
+      "source": "Have Student read Letter at 2027-02-03T09:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-02",
+    "packet": {
+      "source": "Have Rama send book to Student at 2027-02-03T09:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          },
+          {
+            "id": "b",
+            "version": "2",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-03",
+    "packet": {
+      "source": "At 2027-02-03T09:30:00Z, Sita must read Letter.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-04",
+    "packet": {
+      "source": "Have Sita read book on 2027-02-03.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-05",
+    "packet": {
+      "source": "Have Student read book by 2027-02-03.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-06",
+    "packet": {
+      "source": "Did Student read Letter at 2027-02-03T09:30:00Z?",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-07",
+    "packet": {
+      "source": "Student composes Letter.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-08",
+    "packet": {
+      "source": "Sita reads the new Letter.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-09",
+    "packet": {
+      "source": "Rama gives Letter to Sita. She reads it.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          },
+          {
+            "id": "letter",
+            "version": "2",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-10",
+    "packet": {
+      "source": "Rama gives book to Sita. Then goes.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-11",
+    "packet": {
+      "source": "Rama gives book to Sita. Sita goes to read it.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-12",
+    "packet": {
+      "source": "Rama gives Letter to Sita. After reading it, Sita goes.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-13",
+    "packet": {
+      "source": "If released is true, Student reads Letter.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-14",
+    "packet": {
+      "source": "If checked is false, have Student share Letter with Sita at 2027-02-03T09:30:00Z. Then have Sita read it at 2027-02-03T10:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-15",
+    "packet": {
+      "source": "Have Student share Letter with Sita at 2027-02-03T09:30:00Z before 2027-02-03T10:30:00Z. Then have Sita read it at 2027-02-03T10:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-16",
+    "packet": {
+      "source": "Have Student share book with Sita at 2027-02-03T09:30:00Z. Then have Sita read it at 2027-02-03T10:30:00Z after the share succeeds.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-17",
+    "packet": {
+      "source": "Have Student read book at 2027-02-03T09:30:00Z. Have Student read Letter at 2027-02-03T10:30:00Z. Then have Student read it at 2027-02-03T11:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          },
+          {
+            "id": "b",
+            "version": "2",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-18",
+    "packet": {
+      "source": "Have Rama share Letter with Sita at 2027-02-03T09:30:00Z. Then have the same actor read it at 2027-02-03T10:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-19",
+    "packet": {
+      "source": "Have Student share Letter with Sita at 2027-02-03T10:30:00Z. Then have Sita read it at 2027-02-03T09:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-20",
+    "packet": {
+      "source": "Have Sita read Letter soon.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-21",
+    "packet": {
+      "source": "Read book at 2027-02-03T09:30:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-22",
+    "packet": {
+      "source": "Have Rama read Letter at 2027-02-03T09:30:00.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-23",
+    "packet": {
+      "source": "Have Rama share all documents with Sita unless any approval is revoked.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  },
+  {
+    "id": "DIAG-24",
+    "packet": {
+      "source": "Have Rama revise Letter, calculate its word count, and send the revised version to Student.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "r",
+            "version": "1",
+            "lemma": "rāma",
+            "name": "Rama",
+            "kind": "person",
+            "pronoun": "he"
+          },
+          {
+            "id": "s",
+            "version": "1",
+            "lemma": "sītā",
+            "name": "Sita",
+            "kind": "person",
+            "pronoun": "she"
+          },
+          {
+            "id": "b",
+            "version": "1",
+            "lemma": "pustaka",
+            "name": "book",
+            "kind": "object",
+            "pronoun": "it"
+          },
+          {
+            "id": "student",
+            "version": "1",
+            "kind": "person",
+            "lemma": "śiṣya",
+            "name": "Student",
+            "pronoun": "he"
+          },
+          {
+            "id": "letter",
+            "version": "1",
+            "kind": "object",
+            "lemma": "patra",
+            "name": "Letter",
+            "pronoun": "it"
+          }
+        ],
+        "predicates": {
+          "give": [
+            "actor",
+            "object",
+            "recipient"
+          ],
+          "read": [
+            "actor",
+            "object"
+          ],
+          "archive": [
+            "actor",
+            "object"
+          ],
+          "go": [
+            "actor"
+          ],
+          "compose": [
+            "actor",
+            "object"
+          ]
+        },
+        "facts": {},
+        "receipts": {},
+        "now": "2027-01-01T00:00:00Z",
+        "lexicon": {
+          "nouns": {
+            "śiṣya": "a_m",
+            "patra": "a_n"
+          },
+          "adjectives": [
+            "śubha"
+          ],
+          "verbs": [
+            {
+              "root": "rac",
+              "predicate": "compose",
+              "stems": {
+                "active": {
+                  "present": "racaya",
+                  "future": "racayiṣya"
+                }
+              },
+              "roles": {
+                "kartā": "prathamā",
+                "karma": "dvitīyā"
+              },
+              "nonfinite": {
+                "tumun": "racayi",
+                "ktvā": "racayi"
+              }
+            }
+          ]
+        },
+        "calendar_zone": null
+      }
+    },
+    "answers": {}
+  }
+]

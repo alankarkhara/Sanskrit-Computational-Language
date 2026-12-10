@@ -1,0 +1,17 @@
+{
+  "previous_entries": 896,
+  "previous_preserved": 896,
+  "original_entries": 753,
+  "original_preserved": 753,
+  "new_benchmark_checks": 207,
+  "new_benchmark_passes": 205,
+  "new_benchmark_failures": 2,
+  "new_unit_tests": 11,
+  "rc5_tests_passed": 94,
+  "inherited_suite": "attempted; interrupted before final counts",
+  "full_gate": "not certified",
+  "new_model_calls": 0,
+  "independent_cases": 0,
+  "publication": false,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+}

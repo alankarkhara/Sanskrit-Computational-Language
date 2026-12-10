@@ -1,0 +1,10 @@
+test_atomic_rollback (rc5.test_e429_workflow.Tests.test_atomic_rollback) ... ok
+test_bad_reference (rc5.test_e429_workflow.Tests.test_bad_reference) ... ok
+test_invalid_authority (rc5.test_e429_workflow.Tests.test_invalid_authority) ... ok
+test_lifecycle_and_reconciliation (rc5.test_e429_workflow.Tests.test_lifecycle_and_reconciliation) ... ok
+test_tamper (rc5.test_e429_workflow.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.256s
+
+OK

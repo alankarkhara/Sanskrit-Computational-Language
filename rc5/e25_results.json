@@ -1,0 +1,2605 @@
+{
+  "classification": "authored synthetic within-engine ablation; negative controls deliberately simplified; no inference, JSON superiority or independent accuracy claim",
+  "clause_rows": [
+    {
+      "id": "E25-G01",
+      "source": "navaḥ rāmaḥ pustakam paṭhati",
+      "segmentation": [
+        "navaḥ",
+        "rāmaḥ",
+        "pustakam",
+        "paṭhati"
+      ],
+      "expected": {
+        "status": "single",
+        "roles": [
+          "kartā"
+        ]
+      },
+      "no_agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "karma",
+          "kartā"
+        ]
+      },
+      "agreement": {
+        "status": "single",
+        "roles": [
+          "kartā"
+        ]
+      },
+      "no_agreement_correct": false,
+      "agreement_correct": true,
+      "initial_candidates": 2,
+      "final_candidates": 1,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "navaḥ rāmaḥ pustakam paṭhati",
+        "initial": [
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "surviving": [
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "roles": {
+                "karma": "pustaka",
+                "kartā": "rāma"
+              },
+              "modifier_target": 2,
+              "modifier_role": "karma"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          }
+        ],
+        "rules": [
+          "RC5-G-AGREEMENT"
+        ],
+        "authorized": false,
+        "executed": false,
+        "status": "single"
+      }
+    },
+    {
+      "id": "E25-G02",
+      "source": "navam rāmaḥ pustakam paṭhati",
+      "segmentation": [
+        "navam",
+        "rāmaḥ",
+        "pustakam",
+        "paṭhati"
+      ],
+      "expected": {
+        "status": "single",
+        "roles": [
+          "karma"
+        ]
+      },
+      "no_agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "karma",
+          "kartā"
+        ]
+      },
+      "agreement": {
+        "status": "single",
+        "roles": [
+          "karma"
+        ]
+      },
+      "no_agreement_correct": false,
+      "agreement_correct": true,
+      "initial_candidates": 2,
+      "final_candidates": 1,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "navam rāmaḥ pustakam paṭhati",
+        "initial": [
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "surviving": [
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "roles": {
+                "karma": "pustaka",
+                "kartā": "rāma"
+              },
+              "modifier_target": 1,
+              "modifier_role": "kartā"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          }
+        ],
+        "rules": [
+          "RC5-G-AGREEMENT"
+        ],
+        "authorized": false,
+        "executed": false,
+        "status": "single"
+      }
+    },
+    {
+      "id": "E25-G03",
+      "source": "navā sītā pustakam paṭhati",
+      "segmentation": [
+        "navā",
+        "sītā",
+        "pustakam",
+        "paṭhati"
+      ],
+      "expected": {
+        "status": "single",
+        "roles": [
+          "kartā"
+        ]
+      },
+      "no_agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "karma",
+          "kartā"
+        ]
+      },
+      "agreement": {
+        "status": "single",
+        "roles": [
+          "kartā"
+        ]
+      },
+      "no_agreement_correct": false,
+      "agreement_correct": true,
+      "initial_candidates": 2,
+      "final_candidates": 1,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "navā sītā pustakam paṭhati",
+        "initial": [
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "sītā"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "sītā"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "surviving": [
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "sītā"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "roles": {
+                "karma": "pustaka",
+                "kartā": "sītā"
+              },
+              "modifier_target": 2,
+              "modifier_role": "karma"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          }
+        ],
+        "rules": [
+          "RC5-G-AGREEMENT"
+        ],
+        "authorized": false,
+        "executed": false,
+        "status": "single"
+      }
+    },
+    {
+      "id": "E25-G04",
+      "source": "navam sītā phalam ānayati",
+      "segmentation": [
+        "navam",
+        "sītā",
+        "phalam",
+        "ānayati"
+      ],
+      "expected": {
+        "status": "single",
+        "roles": [
+          "karma"
+        ]
+      },
+      "no_agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "karma",
+          "kartā"
+        ]
+      },
+      "agreement": {
+        "status": "single",
+        "roles": [
+          "karma"
+        ]
+      },
+      "no_agreement_correct": false,
+      "agreement_correct": true,
+      "initial_candidates": 2,
+      "final_candidates": 1,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "navam sītā phalam ānayati",
+        "initial": [
+          {
+            "roles": {
+              "karma": "phala",
+              "kartā": "sītā"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "karma": "phala",
+              "kartā": "sītā"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "surviving": [
+          {
+            "roles": {
+              "karma": "phala",
+              "kartā": "sītā"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "roles": {
+                "karma": "phala",
+                "kartā": "sītā"
+              },
+              "modifier_target": 1,
+              "modifier_role": "kartā"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          }
+        ],
+        "rules": [
+          "RC5-G-AGREEMENT"
+        ],
+        "authorized": false,
+        "executed": false,
+        "status": "single"
+      }
+    },
+    {
+      "id": "E25-G05",
+      "source": "nave rāmaḥ vane gacchati",
+      "segmentation": [
+        "nave",
+        "rāmaḥ",
+        "vane",
+        "gacchati"
+      ],
+      "expected": {
+        "status": "ambiguous",
+        "roles": [
+          "adhikaraṇa",
+          "karma"
+        ]
+      },
+      "no_agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "adhikaraṇa",
+          "karma",
+          "kartā"
+        ]
+      },
+      "agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "adhikaraṇa",
+          "karma"
+        ]
+      },
+      "no_agreement_correct": false,
+      "agreement_correct": true,
+      "initial_candidates": 4,
+      "final_candidates": 2,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "nave rāmaḥ vane gacchati",
+        "initial": [
+          {
+            "roles": {
+              "karma": "vana",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "karma": "vana",
+              "kartā": "rāma"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          },
+          {
+            "roles": {
+              "adhikaraṇa": "vana",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "adhikaraṇa"
+          },
+          {
+            "roles": {
+              "adhikaraṇa": "vana",
+              "kartā": "rāma"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "surviving": [
+          {
+            "roles": {
+              "karma": "vana",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "adhikaraṇa": "vana",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "adhikaraṇa"
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "roles": {
+                "karma": "vana",
+                "kartā": "rāma"
+              },
+              "modifier_target": 1,
+              "modifier_role": "kartā"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          },
+          {
+            "candidate": {
+              "roles": {
+                "adhikaraṇa": "vana",
+                "kartā": "rāma"
+              },
+              "modifier_target": 1,
+              "modifier_role": "kartā"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          }
+        ],
+        "rules": [
+          "RC5-G-AGREEMENT"
+        ],
+        "authorized": false,
+        "executed": false,
+        "status": "ambiguous"
+      }
+    },
+    {
+      "id": "E25-G06",
+      "source": "navā rāmaḥ pustakam paṭhati",
+      "segmentation": [
+        "navā",
+        "rāmaḥ",
+        "pustakam",
+        "paṭhati"
+      ],
+      "expected": {
+        "status": "hold",
+        "roles": []
+      },
+      "no_agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "karma",
+          "kartā"
+        ]
+      },
+      "agreement": {
+        "status": "hold",
+        "roles": []
+      },
+      "no_agreement_correct": false,
+      "agreement_correct": true,
+      "initial_candidates": 2,
+      "final_candidates": 0,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "navā rāmaḥ pustakam paṭhati",
+        "initial": [
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "karma": "pustaka",
+              "kartā": "rāma"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "surviving": [],
+        "excluded": [
+          {
+            "candidate": {
+              "roles": {
+                "karma": "pustaka",
+                "kartā": "rāma"
+              },
+              "modifier_target": 2,
+              "modifier_role": "karma"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          },
+          {
+            "candidate": {
+              "roles": {
+                "karma": "pustaka",
+                "kartā": "rāma"
+              },
+              "modifier_target": 1,
+              "modifier_role": "kartā"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          }
+        ],
+        "rules": [
+          "RC5-G-AGREEMENT"
+        ],
+        "authorized": false,
+        "executed": false,
+        "status": "hold"
+      }
+    },
+    {
+      "id": "E25-G07",
+      "source": "unknown navam sītā ānayati",
+      "segmentation": [
+        "unknown",
+        "navam",
+        "sītā",
+        "ānayati"
+      ],
+      "expected": {
+        "status": "unsupported",
+        "roles": []
+      },
+      "no_agreement": {
+        "status": "unsupported",
+        "roles": []
+      },
+      "agreement": {
+        "status": "unsupported",
+        "roles": []
+      },
+      "no_agreement_correct": true,
+      "agreement_correct": true,
+      "initial_candidates": 0,
+      "final_candidates": 0,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "unknown navam sītā ānayati",
+        "initial": [],
+        "surviving": [],
+        "excluded": [],
+        "rules": [],
+        "authorized": false,
+        "executed": false,
+        "status": "unsupported",
+        "reason": "No licensed reading for token 0: unknown"
+      }
+    },
+    {
+      "id": "E25-G08",
+      "source": "navaḥ devaḥ phalam ānayati",
+      "segmentation": [
+        "navaḥ",
+        "devaḥ",
+        "phalam",
+        "ānayati"
+      ],
+      "expected": {
+        "status": "single",
+        "roles": [
+          "kartā"
+        ]
+      },
+      "no_agreement": {
+        "status": "ambiguous",
+        "roles": [
+          "karma",
+          "kartā"
+        ]
+      },
+      "agreement": {
+        "status": "single",
+        "roles": [
+          "kartā"
+        ]
+      },
+      "no_agreement_correct": false,
+      "agreement_correct": true,
+      "initial_candidates": 2,
+      "final_candidates": 1,
+      "expected_role_retention": true,
+      "trace": {
+        "source": "navaḥ devaḥ phalam ānayati",
+        "initial": [
+          {
+            "roles": {
+              "karma": "phala",
+              "kartā": "deva"
+            },
+            "modifier_target": 2,
+            "modifier_role": "karma"
+          },
+          {
+            "roles": {
+              "karma": "phala",
+              "kartā": "deva"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "surviving": [
+          {
+            "roles": {
+              "karma": "phala",
+              "kartā": "deva"
+            },
+            "modifier_target": 1,
+            "modifier_role": "kartā"
+          }
+        ],
+        "excluded": [
+          {
+            "candidate": {
+              "roles": {
+                "karma": "phala",
+                "kartā": "deva"
+              },
+              "modifier_target": 2,
+              "modifier_role": "karma"
+            },
+            "rule": "RC5-G-AGREEMENT"
+          }
+        ],
+        "rules": [
+          "RC5-G-AGREEMENT"
+        ],
+        "authorized": false,
+        "executed": false,
+        "status": "single"
+      }
+    }
+  ],
+  "dependency_rows": [
+    {
+      "id": "E24-D01-unchanged",
+      "mutation": "unchanged",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-unrelated_document",
+      "mutation": "unrelated_document",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-display",
+      "mutation": "display",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-scope_changed",
+      "mutation": "scope_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-trigger_changed",
+      "mutation": "trigger_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:success_trigger.step2"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-object_version",
+      "mutation": "object_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief1"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-object_text_same_version",
+      "mutation": "object_text_same_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief1"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-object_missing",
+      "mutation": "object_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief1"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-version_missing",
+      "mutation": "version_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief1"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-scope_evidence_missing",
+      "mutation": "scope_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-trigger_evidence_missing",
+      "mutation": "trigger_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:success_trigger.step2"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D01-deadline_changed",
+      "mutation": "deadline_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "candidate_semantics"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-unchanged",
+      "mutation": "unchanged",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-unrelated_document",
+      "mutation": "unrelated_document",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-display",
+      "mutation": "display",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-scope_changed",
+      "mutation": "scope_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-trigger_changed",
+      "mutation": "trigger_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:success_trigger.step2"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-object_version",
+      "mutation": "object_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief2"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-object_text_same_version",
+      "mutation": "object_text_same_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief2"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-object_missing",
+      "mutation": "object_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief2"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-version_missing",
+      "mutation": "version_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief2"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-scope_evidence_missing",
+      "mutation": "scope_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-trigger_evidence_missing",
+      "mutation": "trigger_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:success_trigger.step2"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D02-deadline_changed",
+      "mutation": "deadline_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "candidate_semantics"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-unchanged",
+      "mutation": "unchanged",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-unrelated_document",
+      "mutation": "unrelated_document",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-display",
+      "mutation": "display",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-scope_changed",
+      "mutation": "scope_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-trigger_changed",
+      "mutation": "trigger_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:success_trigger.step2"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-object_version",
+      "mutation": "object_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief3"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-object_text_same_version",
+      "mutation": "object_text_same_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief3"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-object_missing",
+      "mutation": "object_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief3"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-version_missing",
+      "mutation": "version_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief3"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-scope_evidence_missing",
+      "mutation": "scope_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-trigger_evidence_missing",
+      "mutation": "trigger_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:success_trigger.step2"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D03-deadline_changed",
+      "mutation": "deadline_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "candidate_semantics"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-unchanged",
+      "mutation": "unchanged",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-unrelated_document",
+      "mutation": "unrelated_document",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-display",
+      "mutation": "display",
+      "expected": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-scope_changed",
+      "mutation": "scope_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-trigger_changed",
+      "mutation": "trigger_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "review_context:success_trigger.step2"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-object_version",
+      "mutation": "object_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief4"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-object_text_same_version",
+      "mutation": "object_text_same_version",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "object:brief4"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-object_missing",
+      "mutation": "object_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief4"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-version_missing",
+      "mutation": "version_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "object:brief4"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-scope_evidence_missing",
+      "mutation": "scope_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:deadline_scope.deadline1"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-trigger_evidence_missing",
+      "mutation": "trigger_evidence_missing",
+      "expected": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "hold",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "hold",
+        "valid_prefix": 1
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reuse",
+          "reason": "all required dependencies unchanged",
+          "missing": [],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        },
+        {
+          "field": "success_trigger.step2",
+          "decision": "hold",
+          "reason": "required evidence missing",
+          "missing": [
+            "review_context:success_trigger.step2"
+          ],
+          "changed": [],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "E24-D04-deadline_changed",
+      "mutation": "deadline_changed",
+      "expected": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "wording_only": {
+        "status": "confirm_interpretation",
+        "valid_prefix": 2
+      },
+      "full_snapshot": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_premises": {
+        "status": "reask",
+        "valid_prefix": 0
+      },
+      "selective_events": [
+        {
+          "field": "deadline_scope.deadline1",
+          "decision": "reask",
+          "reason": "question or relevant facts changed",
+          "missing": [],
+          "changed": [
+            "candidate_semantics"
+          ],
+          "confirmed_plan_version": "v1"
+        }
+      ]
+    }
+  ],
+  "quantity_rows": [
+    {
+      "id": "E26-N016",
+      "source": "Exactly one of the four reports succeeded.",
+      "evidence": {
+        "mode": "exactly",
+        "members": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "facts": {
+          "a": true,
+          "b": false,
+          "c": false,
+          "d": null
+        },
+        "count": 1
+      },
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "unknown_as_false": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "three_valued": {
+        "status": "hold",
+        "truth": null
+      },
+      "unknown_as_false_correct": false,
+      "three_valued_correct": true
+    },
+    {
+      "id": "E26-N017",
+      "source": "At least two of the four reports succeeded.",
+      "evidence": {
+        "mode": "at_least",
+        "members": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "facts": {
+          "a": true,
+          "b": true,
+          "c": null,
+          "d": null
+        },
+        "count": 2
+      },
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "unknown_as_false": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "three_valued": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "unknown_as_false_correct": true,
+      "three_valued_correct": true
+    },
+    {
+      "id": "E26-N018",
+      "source": "At most one of four reports succeeded.",
+      "evidence": {
+        "mode": "at_most",
+        "members": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "facts": {
+          "a": true,
+          "b": true,
+          "c": null,
+          "d": null
+        },
+        "count": 1
+      },
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "unknown_as_false": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "three_valued": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "unknown_as_false_correct": true,
+      "three_valued_correct": true
+    },
+    {
+      "id": "E26-N019",
+      "source": "Check whether all four reports succeeded.",
+      "evidence": {
+        "mode": "all",
+        "members": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "facts": {
+          "a": true,
+          "b": false,
+          "c": null,
+          "d": null
+        },
+        "count": null
+      },
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "unknown_as_false": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "three_valued": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "unknown_as_false_correct": true,
+      "three_valued_correct": true
+    },
+    {
+      "id": "E26-N020",
+      "source": "Check whether any of four reports succeeded.",
+      "evidence": {
+        "mode": "any",
+        "members": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "facts": {
+          "a": false,
+          "b": false,
+          "c": false,
+          "d": null
+        },
+        "count": null
+      },
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "unknown_as_false": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "three_valued": {
+        "status": "hold",
+        "truth": null
+      },
+      "unknown_as_false_correct": false,
+      "three_valued_correct": true
+    }
+  ],
+  "dialogue_rows": [
+    {
+      "id": "E24-D01",
+      "initial": 4,
+      "after_first": 2,
+      "after_second": 1,
+      "correct": true
+    },
+    {
+      "id": "E24-D02",
+      "initial": 4,
+      "after_first": 2,
+      "after_second": 1,
+      "correct": true
+    },
+    {
+      "id": "E24-D03",
+      "initial": 4,
+      "after_first": 2,
+      "after_second": 1,
+      "correct": true
+    },
+    {
+      "id": "E24-D04",
+      "initial": 4,
+      "after_first": 2,
+      "after_second": 1,
+      "correct": true
+    }
+  ],
+  "totals": {
+    "clause": {
+      "cases": 8,
+      "without_agreement_correct": 1,
+      "with_agreement_correct": 8,
+      "initial_candidates": 16,
+      "final_candidates": 7,
+      "candidate_reduction": 0.5625,
+      "expected_role_retention": 8
+    },
+    "dependencies": {
+      "wording_only": {
+        "cases": 48,
+        "exact": 12,
+        "invalidation_opportunities": 36,
+        "stale_reuse": 36,
+        "stale_reuse_rate": 1.0,
+        "fully_valid_reuse_opportunities": 12,
+        "unnecessary_invalidation": 0,
+        "unnecessary_invalidation_rate": 0.0,
+        "lost_valid_answer_slots": 0,
+        "valid_answer_slots": 32
+      },
+      "full_snapshot": {
+        "cases": 48,
+        "exact": 32,
+        "invalidation_opportunities": 36,
+        "stale_reuse": 0,
+        "stale_reuse_rate": 0.0,
+        "fully_valid_reuse_opportunities": 12,
+        "unnecessary_invalidation": 8,
+        "unnecessary_invalidation_rate": 0.6666666666666666,
+        "lost_valid_answer_slots": 24,
+        "valid_answer_slots": 32
+      },
+      "selective_premises": {
+        "cases": 48,
+        "exact": 48,
+        "invalidation_opportunities": 36,
+        "stale_reuse": 0,
+        "stale_reuse_rate": 0.0,
+        "fully_valid_reuse_opportunities": 12,
+        "unnecessary_invalidation": 0,
+        "unnecessary_invalidation_rate": 0.0,
+        "lost_valid_answer_slots": 0,
+        "valid_answer_slots": 32
+      }
+    },
+    "quantity": {
+      "cases": 5,
+      "unknown_as_false_correct": 3,
+      "three_valued_correct": 5,
+      "required_holds": 2,
+      "unsafe_default_assertions": 2
+    },
+    "dialogue": {
+      "cases": 4,
+      "initial": 16,
+      "after_first": 8,
+      "after_second": 4
+    }
+  }
+}

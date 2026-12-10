@@ -1,0 +1,5510 @@
+{
+  "classification": "synthetic source-replay and local codec timing; not model inference",
+  "reports": [
+    {
+      "kind": "tam",
+      "source": "rāmaḥ pustakam paṭhati",
+      "context": {},
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"tam\",\"rāmaḥ pustakam paṭhati\",{}]",
+      "wire_bytes": 45,
+      "json_recipe_bytes": 40,
+      "full_report_bytes": 3376,
+      "report": {
+        "schema": "scl.clause-tam.rc4/1",
+        "input": "rāmaḥ pustakam paṭhati",
+        "status": "single",
+        "config_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "vocabulary_digest": "39c1558e6666c3ce4cf3293fb631f0e195a6249b069a0e576a1f5a6e4f94fa21",
+        "analyses": [
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "paṭhati",
+              "predicate": "paṭhati",
+              "dhātu": "paṭh",
+              "vacana": "ekavacana",
+              "puruṣa": "prathama",
+              "lakāra": "laṭ",
+              "pada": "parasmaipada",
+              "tense": "present",
+              "mood": "indicative",
+              "force": "statement",
+              "witnesses": [
+                {
+                  "rule_id": "SCL-RC4-VERB-STEM",
+                  "field": "present_stem",
+                  "stem": "paṭha",
+                  "provenance": "bundled-lexical-input"
+                },
+                {
+                  "rule_id": "SCL-RC4-THEMATIC-laṭ",
+                  "input": "paṭha",
+                  "removed_suffix": "a",
+                  "replacement": "ati",
+                  "output": "paṭhati",
+                  "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                  "sections": "§§733–734",
+                  "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                },
+                {
+                  "rule_id": "SCL-RC4-VERB-FORCE",
+                  "note": "grammatical assertion, not independent evidence of truth"
+                }
+              ],
+              "workflow_concept": "read",
+              "execution_class": "typed_read"
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-paṭhati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "prathamā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "dvitīyā",
+                  "required": true
+                },
+                {
+                  "role": "karaṇa",
+                  "vibhakti": "tṛtīyā",
+                  "required": false
+                },
+                {
+                  "role": "adhikaraṇa",
+                  "vibhakti": "saptamī",
+                  "required": false
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "pustakam",
+                "lemma": "pustaka",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "dvitīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-02",
+                    "input": "pustaka",
+                    "stem": "pustak",
+                    "suffix": "am",
+                    "output": "pustakam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmaḥ",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-01",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "aḥ",
+                    "output": "rāmaḥ",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          }
+        ],
+        "force_classes": [
+          "statement"
+        ],
+        "boundary": "grammatical evidence only; not authorization or observed fact"
+      }
+    },
+    {
+      "kind": "tam",
+      "source": "rāmaḥ pustakam apaṭhat",
+      "context": {},
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"tam\",\"rāmaḥ pustakam apaṭhat\",{}]",
+      "wire_bytes": 45,
+      "json_recipe_bytes": 40,
+      "full_report_bytes": 3368,
+      "report": {
+        "schema": "scl.clause-tam.rc4/1",
+        "input": "rāmaḥ pustakam apaṭhat",
+        "status": "single",
+        "config_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "vocabulary_digest": "39c1558e6666c3ce4cf3293fb631f0e195a6249b069a0e576a1f5a6e4f94fa21",
+        "analyses": [
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "apaṭhat",
+              "predicate": "paṭhati",
+              "dhātu": "paṭh",
+              "vacana": "ekavacana",
+              "puruṣa": "prathama",
+              "lakāra": "laṅ",
+              "pada": "parasmaipada",
+              "tense": "past",
+              "mood": "indicative",
+              "force": "statement",
+              "witnesses": [
+                {
+                  "rule_id": "SCL-RC4-VERB-STEM",
+                  "field": "imperfect_stem",
+                  "stem": "apaṭha",
+                  "provenance": "bundled-lexical-input"
+                },
+                {
+                  "rule_id": "SCL-RC4-THEMATIC-laṅ",
+                  "input": "apaṭha",
+                  "removed_suffix": "a",
+                  "replacement": "at",
+                  "output": "apaṭhat",
+                  "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                  "sections": "§742",
+                  "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                },
+                {
+                  "rule_id": "SCL-RC4-VERB-FORCE",
+                  "note": "grammatical assertion, not independent evidence of truth"
+                }
+              ],
+              "workflow_concept": "read",
+              "execution_class": "typed_read"
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-paṭhati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "prathamā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "dvitīyā",
+                  "required": true
+                },
+                {
+                  "role": "karaṇa",
+                  "vibhakti": "tṛtīyā",
+                  "required": false
+                },
+                {
+                  "role": "adhikaraṇa",
+                  "vibhakti": "saptamī",
+                  "required": false
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "pustakam",
+                "lemma": "pustaka",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "dvitīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-02",
+                    "input": "pustaka",
+                    "stem": "pustak",
+                    "suffix": "am",
+                    "output": "pustakam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmaḥ",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-01",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "aḥ",
+                    "output": "rāmaḥ",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          }
+        ],
+        "force_classes": [
+          "statement"
+        ],
+        "boundary": "grammatical evidence only; not authorization or observed fact"
+      }
+    },
+    {
+      "kind": "tam",
+      "source": "rāmaḥ pustakam paṭhiṣyati",
+      "context": {},
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"tam\",\"rāmaḥ pustakam paṭhiṣyati\",{}]",
+      "wire_bytes": 50,
+      "json_recipe_bytes": 45,
+      "full_report_bytes": 3404,
+      "report": {
+        "schema": "scl.clause-tam.rc4/1",
+        "input": "rāmaḥ pustakam paṭhiṣyati",
+        "status": "single",
+        "config_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "vocabulary_digest": "39c1558e6666c3ce4cf3293fb631f0e195a6249b069a0e576a1f5a6e4f94fa21",
+        "analyses": [
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "paṭhiṣyati",
+              "predicate": "paṭhati",
+              "dhātu": "paṭh",
+              "vacana": "ekavacana",
+              "puruṣa": "prathama",
+              "lakāra": "lṛṭ",
+              "pada": "parasmaipada",
+              "tense": "future",
+              "mood": "indicative",
+              "force": "statement",
+              "witnesses": [
+                {
+                  "rule_id": "SCL-RC4-VERB-STEM",
+                  "field": "future_stem",
+                  "stem": "paṭhiṣya",
+                  "provenance": "bundled-lexical-input"
+                },
+                {
+                  "rule_id": "SCL-RC4-THEMATIC-lṛṭ",
+                  "input": "paṭhiṣya",
+                  "removed_suffix": "a",
+                  "replacement": "ati",
+                  "output": "paṭhiṣyati",
+                  "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_XII",
+                  "sections": "§§932–935",
+                  "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                },
+                {
+                  "rule_id": "SCL-RC4-VERB-FORCE",
+                  "note": "grammatical assertion, not independent evidence of truth"
+                }
+              ],
+              "workflow_concept": "read",
+              "execution_class": "typed_read"
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-paṭhati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "prathamā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "dvitīyā",
+                  "required": true
+                },
+                {
+                  "role": "karaṇa",
+                  "vibhakti": "tṛtīyā",
+                  "required": false
+                },
+                {
+                  "role": "adhikaraṇa",
+                  "vibhakti": "saptamī",
+                  "required": false
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "pustakam",
+                "lemma": "pustaka",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "dvitīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-02",
+                    "input": "pustaka",
+                    "stem": "pustak",
+                    "suffix": "am",
+                    "output": "pustakam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmaḥ",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-01",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "aḥ",
+                    "output": "rāmaḥ",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          }
+        ],
+        "force_classes": [
+          "statement"
+        ],
+        "boundary": "grammatical evidence only; not authorization or observed fact"
+      }
+    },
+    {
+      "kind": "tam",
+      "source": "rāmaḥ pustakam paṭhatu",
+      "context": {},
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"tam\",\"rāmaḥ pustakam paṭhatu\",{}]",
+      "wire_bytes": 45,
+      "json_recipe_bytes": 40,
+      "full_report_bytes": 3363,
+      "report": {
+        "schema": "scl.clause-tam.rc4/1",
+        "input": "rāmaḥ pustakam paṭhatu",
+        "status": "single",
+        "config_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "vocabulary_digest": "39c1558e6666c3ce4cf3293fb631f0e195a6249b069a0e576a1f5a6e4f94fa21",
+        "analyses": [
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "paṭhatu",
+              "predicate": "paṭhati",
+              "dhātu": "paṭh",
+              "vacana": "ekavacana",
+              "puruṣa": "prathama",
+              "lakāra": "loṭ",
+              "pada": "parasmaipada",
+              "tense": "unspecified",
+              "mood": "imperative",
+              "force": "directive",
+              "witnesses": [
+                {
+                  "rule_id": "SCL-RC4-VERB-STEM",
+                  "field": "present_stem",
+                  "stem": "paṭha",
+                  "provenance": "bundled-lexical-input"
+                },
+                {
+                  "rule_id": "SCL-RC4-THEMATIC-loṭ",
+                  "input": "paṭha",
+                  "removed_suffix": "a",
+                  "replacement": "atu",
+                  "output": "paṭhatu",
+                  "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                  "sections": "§739",
+                  "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                },
+                {
+                  "rule_id": "SCL-RC4-VERB-FORCE",
+                  "note": "grammatical directive, not execution permission"
+                }
+              ],
+              "workflow_concept": "read",
+              "execution_class": "typed_read"
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-paṭhati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "prathamā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "dvitīyā",
+                  "required": true
+                },
+                {
+                  "role": "karaṇa",
+                  "vibhakti": "tṛtīyā",
+                  "required": false
+                },
+                {
+                  "role": "adhikaraṇa",
+                  "vibhakti": "saptamī",
+                  "required": false
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "pustakam",
+                "lemma": "pustaka",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "dvitīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-02",
+                    "input": "pustaka",
+                    "stem": "pustak",
+                    "suffix": "am",
+                    "output": "pustakam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmaḥ",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-01",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "aḥ",
+                    "output": "rāmaḥ",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          }
+        ],
+        "force_classes": [
+          "directive"
+        ],
+        "boundary": "grammatical evidence only; not authorization or observed fact"
+      }
+    },
+    {
+      "kind": "tam",
+      "source": "rāmaḥ pustakam paṭhet",
+      "context": {},
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"tam\",\"rāmaḥ pustakam paṭhet\",{}]",
+      "wire_bytes": 44,
+      "json_recipe_bytes": 39,
+      "full_report_bytes": 3391,
+      "report": {
+        "schema": "scl.clause-tam.rc4/1",
+        "input": "rāmaḥ pustakam paṭhet",
+        "status": "single",
+        "config_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "vocabulary_digest": "39c1558e6666c3ce4cf3293fb631f0e195a6249b069a0e576a1f5a6e4f94fa21",
+        "analyses": [
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "paṭhet",
+              "predicate": "paṭhati",
+              "dhātu": "paṭh",
+              "vacana": "ekavacana",
+              "puruṣa": "prathama",
+              "lakāra": "vidhiliṅ",
+              "pada": "parasmaipada",
+              "tense": "unspecified",
+              "mood": "optative",
+              "force": "potential",
+              "witnesses": [
+                {
+                  "rule_id": "SCL-RC4-VERB-STEM",
+                  "field": "present_stem",
+                  "stem": "paṭha",
+                  "provenance": "bundled-lexical-input"
+                },
+                {
+                  "rule_id": "SCL-RC4-THEMATIC-vidhiliṅ",
+                  "input": "paṭha",
+                  "removed_suffix": "a",
+                  "replacement": "et",
+                  "output": "paṭhet",
+                  "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                  "sections": "§738",
+                  "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                },
+                {
+                  "rule_id": "SCL-RC4-VERB-FORCE",
+                  "note": "possibility or recommendation depending on context, not hard obligation"
+                }
+              ],
+              "workflow_concept": "read",
+              "execution_class": "typed_read"
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-paṭhati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "prathamā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "dvitīyā",
+                  "required": true
+                },
+                {
+                  "role": "karaṇa",
+                  "vibhakti": "tṛtīyā",
+                  "required": false
+                },
+                {
+                  "role": "adhikaraṇa",
+                  "vibhakti": "saptamī",
+                  "required": false
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "pustakam",
+                "lemma": "pustaka",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "dvitīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-02",
+                    "input": "pustaka",
+                    "stem": "pustak",
+                    "suffix": "am",
+                    "output": "pustakam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmaḥ",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-01",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "aḥ",
+                    "output": "rāmaḥ",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          }
+        ],
+        "force_classes": [
+          "potential"
+        ],
+        "boundary": "grammatical evidence only; not authorization or observed fact"
+      }
+    },
+    {
+      "kind": "tam",
+      "source": "rāmau phalam ānayatām",
+      "context": {},
+      "expected": "ambiguous",
+      "status": "ambiguous",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"tam\",\"rāmau phalam ānayatām\",{}]",
+      "wire_bytes": 42,
+      "json_recipe_bytes": 37,
+      "full_report_bytes": 6245,
+      "report": {
+        "schema": "scl.clause-tam.rc4/1",
+        "input": "rāmau phalam ānayatām",
+        "status": "ambiguous",
+        "config_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "vocabulary_digest": "39c1558e6666c3ce4cf3293fb631f0e195a6249b069a0e576a1f5a6e4f94fa21",
+        "analyses": [
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "ānayatām",
+              "predicate": "ānayati",
+              "dhātu": "nī",
+              "upasarga": "ā",
+              "vacana": "dvivacana",
+              "puruṣa": "prathama",
+              "lakāra": "laṅ",
+              "pada": "parasmaipada",
+              "tense": "past",
+              "mood": "indicative",
+              "force": "statement",
+              "witnesses": [
+                {
+                  "rule_id": "SCL-RC4-VERB-STEM",
+                  "field": "imperfect_stem",
+                  "stem": "ānaya",
+                  "provenance": "bundled-lexical-input"
+                },
+                {
+                  "rule_id": "SCL-RC4-THEMATIC-laṅ",
+                  "input": "ānaya",
+                  "removed_suffix": "a",
+                  "replacement": "atām",
+                  "output": "ānayatām",
+                  "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                  "sections": "§742",
+                  "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                },
+                {
+                  "rule_id": "SCL-RC4-VERB-FORCE",
+                  "note": "grammatical assertion, not independent evidence of truth"
+                }
+              ]
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-ānayati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "prathamā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "dvitīyā",
+                  "required": true
+                },
+                {
+                  "role": "apādāna",
+                  "vibhakti": "pañcamī",
+                  "required": false
+                },
+                {
+                  "role": "sampradāna",
+                  "vibhakti": "caturthī",
+                  "required": false
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "phalam",
+                "lemma": "phala",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "dvitīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-02",
+                    "input": "phala",
+                    "stem": "phal",
+                    "suffix": "am",
+                    "output": "phalam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmau",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "dvivacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-01",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "au",
+                    "output": "rāmau",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          },
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "ānayatām",
+              "predicate": "ānayati",
+              "dhātu": "nī",
+              "upasarga": "ā",
+              "vacana": "dvivacana",
+              "puruṣa": "prathama",
+              "lakāra": "loṭ",
+              "pada": "parasmaipada",
+              "tense": "unspecified",
+              "mood": "imperative",
+              "force": "directive",
+              "witnesses": [
+                {
+                  "rule_id": "SCL-RC4-VERB-STEM",
+                  "field": "present_stem",
+                  "stem": "ānaya",
+                  "provenance": "bundled-lexical-input"
+                },
+                {
+                  "rule_id": "SCL-RC4-THEMATIC-loṭ",
+                  "input": "ānaya",
+                  "removed_suffix": "a",
+                  "replacement": "atām",
+                  "output": "ānayatām",
+                  "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                  "sections": "§739",
+                  "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                },
+                {
+                  "rule_id": "SCL-RC4-VERB-FORCE",
+                  "note": "grammatical directive, not execution permission"
+                }
+              ]
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-ānayati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "prathamā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "dvitīyā",
+                  "required": true
+                },
+                {
+                  "role": "apādāna",
+                  "vibhakti": "pañcamī",
+                  "required": false
+                },
+                {
+                  "role": "sampradāna",
+                  "vibhakti": "caturthī",
+                  "required": false
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "phalam",
+                "lemma": "phala",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "dvitīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-02",
+                    "input": "phala",
+                    "stem": "phal",
+                    "suffix": "am",
+                    "output": "phalam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmau",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "dvivacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-01",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "au",
+                    "output": "rāmau",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-predicate-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          }
+        ],
+        "force_classes": [
+          "directive",
+          "statement"
+        ],
+        "boundary": "grammatical evidence only; not authorization or observed fact"
+      }
+    },
+    {
+      "kind": "tam",
+      "source": "rāmeṇa pustakam paṭhitavyam",
+      "context": {},
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"tam\",\"rāmeṇa pustakam paṭhitavyam\",{}]",
+      "wire_bytes": 50,
+      "json_recipe_bytes": 45,
+      "full_report_bytes": 3355,
+      "report": {
+        "schema": "scl.clause-tam.rc4/1",
+        "input": "rāmeṇa pustakam paṭhitavyam",
+        "status": "single",
+        "config_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "vocabulary_digest": "39c1558e6666c3ce4cf3293fb631f0e195a6249b069a0e576a1f5a6e4f94fa21",
+        "analyses": [
+          {
+            "finite_verb": {
+              "position": 2,
+              "surface": "paṭhitavyam",
+              "predicate": "paṭhati",
+              "dhātu": "paṭh",
+              "vacana": "ekavacana",
+              "puruṣa": null,
+              "lakāra": null,
+              "pada": null,
+              "tense": "unspecified",
+              "mood": "gerundive",
+              "force": "obligation_statement",
+              "witnesses": [
+                {
+                  "basis": "one supplied neuter singular gerundive form; no general gerundive derivation",
+                  "sūtra_context": "3.1.96"
+                }
+              ],
+              "workflow_concept": "read",
+              "execution_class": "typed_read"
+            },
+            "predicate_frame": {
+              "id": "SCL-RC4-FRAME-paṭhati",
+              "status": "local controlled valency",
+              "licenses": [
+                {
+                  "role": "kartā",
+                  "vibhakti": "tṛtīyā",
+                  "required": true
+                },
+                {
+                  "role": "karma",
+                  "vibhakti": "prathamā",
+                  "required": true
+                }
+              ]
+            },
+            "bindings": {
+              "karma": {
+                "position": 1,
+                "surface": "pustakam",
+                "lemma": "pustaka",
+                "liṅga": "napuṃsakaliṅga",
+                "vibhakti": "prathamā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_N-01",
+                    "input": "pustaka",
+                    "stem": "pustak",
+                    "suffix": "am",
+                    "output": "pustakam",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  }
+                ],
+                "role_definition_sutra": "1.4.49",
+                "role_definition_iast": "kartur īpsitatamaṃ karma",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-decision-or-gerundive-frame",
+                "sense": "karma",
+                "role": "karma"
+              },
+              "kartā": {
+                "position": 0,
+                "surface": "rāmeṇa",
+                "lemma": "rāma",
+                "liṅga": "puṃliṅga",
+                "vibhakti": "tṛtīyā",
+                "vacana": "ekavacana",
+                "morphology_trace": [
+                  {
+                    "rule_id": "NOM-A_M-03",
+                    "input": "rāma",
+                    "stem": "rām",
+                    "suffix": "ena",
+                    "output": "rāmena",
+                    "operation": "select reusable surface ending and concatenate",
+                    "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                    "classical_context": {
+                      "ids": [
+                        "4.1.2"
+                      ],
+                      "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                    },
+                    "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                  },
+                  {
+                    "rule_id": "SCL-RC4-NOM-NATVA",
+                    "input": "rāmena",
+                    "output": "rāmeṇa",
+                    "operation": "replace this suffix-internal n with ṇ",
+                    "suffix_n_index": 4,
+                    "trigger": "r",
+                    "intervening": [
+                      "ā",
+                      "m",
+                      "e"
+                    ],
+                    "classical_references": [
+                      "8.4.1",
+                      "8.4.2"
+                    ],
+                    "source": "https://www.sanskritdictionary.com/panini/8-4",
+                    "descriptive_reference": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_III",
+                    "note": "bounded same-token ṇatva; Whitney §189 witnesses the vocalic ṛ/ṝ triggers"
+                  }
+                ],
+                "role_definition_sutra": "1.4.54",
+                "role_definition_iast": "svatantraḥ kartā",
+                "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "licensing": "SCL-RC4-local-decision-or-gerundive-frame",
+                "sense": "kartā",
+                "role": "kartā"
+              }
+            }
+          }
+        ],
+        "force_classes": [
+          "obligation_statement"
+        ],
+        "boundary": "grammatical evidence only; not authorization or observed fact"
+      }
+    },
+    {
+      "kind": "krt",
+      "source": "rāmaḥ pustakam paṭhitum gacchati",
+      "context": {},
+      "expected": "reviewable",
+      "status": "reviewable",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"krt\",\"rāmaḥ pustakam paṭhitum gacchati\",{}]",
+      "wire_bytes": 55,
+      "json_recipe_bytes": 50,
+      "full_report_bytes": 1770,
+      "report": {
+        "schema": "scl.causal-roles.rc4/1",
+        "source": "rāmaḥ pustakam paṭhitum gacchati",
+        "state": "review_only",
+        "construction": "infinitival_relation",
+        "readings": [
+          {
+            "relation": {
+              "kind": "purpose_in_text",
+              "matrix_action": "go",
+              "embedded_action": "read",
+              "matrix_polarity": "asserted_in_text",
+              "embedded_occurrence": "not_established",
+              "causal_link_claimed": false
+            },
+            "finite_verb": {
+              "dhātu": "gam",
+              "lakāra": "laṭ",
+              "system": "laṭ",
+              "category": "present indicative",
+              "voice": "active",
+              "pada": "parasmaipada",
+              "puruṣa": "prathama",
+              "vacana": "ekavacana",
+              "surface": "gacchati",
+              "witness": {
+                "basis": "thematic_suffix_rule",
+                "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                "sections": "735",
+                "stem": "gaccha",
+                "replacement": "ati"
+              },
+              "span": {
+                "text": "gacchati",
+                "start": 24,
+                "end": 32
+              }
+            },
+            "infinitive": {
+              "dhātu": "paṭh",
+              "span": {
+                "text": "paṭhitum",
+                "start": 15,
+                "end": 23
+              },
+              "affix": "tumun",
+              "independent_tense": null,
+              "lexical_basis": "listed form, not productive derivation"
+            },
+            "actor_link": {
+              "kind": "shared_actor_in_admitted_frame",
+              "role": "actor",
+              "identity_verified": false
+            },
+            "bindings": {
+              "actor": {
+                "lemma": "rāma",
+                "case": "prathamā",
+                "number": "ekavacana",
+                "span": {
+                  "text": "rāmaḥ",
+                  "start": 0,
+                  "end": 5
+                }
+              },
+              "embedded_object": {
+                "lemma": "pustaka",
+                "case": "dvitīyā",
+                "number": "ekavacana",
+                "span": {
+                  "text": "pustakam",
+                  "start": 6,
+                  "end": 14
+                }
+              }
+            },
+            "negation": null,
+            "missing_roles": [],
+            "questions": [],
+            "rule_witnesses": [
+              {
+                "sutra": "3.3.10",
+                "source": "https://www.sanskritlibrary.org/grammatical/data/A.3.3.10.html",
+                "scope": "local infinitival construction; no event inference"
+              }
+            ]
+          }
+        ],
+        "status": "reviewable",
+        "event_truth_verified": false,
+        "causal_link_verified": false,
+        "causal_mechanism_inferred": false,
+        "authority_inferred": false,
+        "executable_candidates": [],
+        "report_digest": "1e4da5146f2ba6b8e29327eb3e496e688d8c7629d0689fa4dd48c0d4208d8bba"
+      }
+    },
+    {
+      "kind": "krt",
+      "source": "rāmaḥ pustakam paṭhitum icchati",
+      "context": {},
+      "expected": "reviewable",
+      "status": "reviewable",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"krt\",\"rāmaḥ pustakam paṭhitum icchati\",{}]",
+      "wire_bytes": 54,
+      "json_recipe_bytes": 49,
+      "full_report_bytes": 1926,
+      "report": {
+        "schema": "scl.causal-roles.rc4/1",
+        "source": "rāmaḥ pustakam paṭhitum icchati",
+        "state": "review_only",
+        "construction": "infinitival_relation",
+        "readings": [
+          {
+            "relation": {
+              "kind": "desire_in_text",
+              "matrix_action": "want",
+              "embedded_action": "read",
+              "matrix_polarity": "asserted_in_text",
+              "embedded_occurrence": "not_established",
+              "causal_link_claimed": false
+            },
+            "finite_verb": {
+              "dhātu": "iṣ",
+              "lakāra": "laṭ",
+              "system": "laṭ",
+              "category": "present indicative",
+              "voice": "active",
+              "pada": "parasmaipada",
+              "puruṣa": "prathama",
+              "vacana": "ekavacana",
+              "surface": "icchati",
+              "witness": {
+                "basis": "thematic_suffix_rule",
+                "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                "sections": "735",
+                "stem": "iccha",
+                "replacement": "ati"
+              },
+              "span": {
+                "text": "icchati",
+                "start": 24,
+                "end": 31
+              }
+            },
+            "infinitive": {
+              "dhātu": "paṭh",
+              "span": {
+                "text": "paṭhitum",
+                "start": 15,
+                "end": 23
+              },
+              "affix": "tumun",
+              "independent_tense": null,
+              "lexical_basis": "listed form, not productive derivation"
+            },
+            "actor_link": {
+              "kind": "shared_actor_in_admitted_frame",
+              "role": "actor",
+              "identity_verified": false
+            },
+            "bindings": {
+              "actor": {
+                "lemma": "rāma",
+                "case": "prathamā",
+                "number": "ekavacana",
+                "span": {
+                  "text": "rāmaḥ",
+                  "start": 0,
+                  "end": 5
+                }
+              },
+              "embedded_object": {
+                "lemma": "pustaka",
+                "case": "dvitīyā",
+                "number": "ekavacana",
+                "span": {
+                  "text": "pustakam",
+                  "start": 6,
+                  "end": 14
+                }
+              }
+            },
+            "negation": null,
+            "missing_roles": [],
+            "questions": [],
+            "rule_witnesses": [
+              {
+                "sutra": "3.3.157",
+                "source": "https://www.sanskritlibrary.org/grammatical/data/A.3.3.157.html",
+                "scope": "local infinitival construction; no event inference"
+              },
+              {
+                "sutra": "3.3.158",
+                "source": "https://www.sanskritlibrary.org/grammatical/data/A.3.3.158.html",
+                "scope": "local infinitival construction; no event inference"
+              }
+            ]
+          }
+        ],
+        "status": "reviewable",
+        "event_truth_verified": false,
+        "causal_link_verified": false,
+        "causal_mechanism_inferred": false,
+        "authority_inferred": false,
+        "executable_candidates": [],
+        "report_digest": "1e89ed6c460b58ed3cd08366c954c410cb5912441a799917eb6e1a644f8f9432"
+      }
+    },
+    {
+      "kind": "krt",
+      "source": "pustakam paṭhitvā ; rāmaḥ gacchati",
+      "context": {},
+      "expected": "reviewable",
+      "status": "reviewable",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"krt\",\"pustakam paṭhitvā ; rāmaḥ gacchati\",{}]",
+      "wire_bytes": 58,
+      "json_recipe_bytes": 53,
+      "full_report_bytes": 2907,
+      "report": {
+        "schema": "scl.causal-roles.rc4/1",
+        "source": "pustakam paṭhitvā ; rāmaḥ gacchati",
+        "state": "review_only",
+        "construction": "prior_time",
+        "readings": [
+          {
+            "relation": {
+              "kind": "prior_event_before_main_event",
+              "polarity": "grammatical_order_only"
+            },
+            "grammatical_evidence": {
+              "kartā_shared_by_construction": {
+                "position": 0,
+                "surface": "rāmaḥ",
+                "lemma": "rāma",
+                "vibhakti": "prathamā",
+                "vacana": "ekavacana",
+                "liṅga": "puṃliṅga",
+                "role": "kartā"
+              },
+              "prior": {
+                "surface": "paṭhitvā",
+                "dhātu": "paṭh",
+                "position": 1,
+                "independent_tense": null,
+                "arguments": {
+                  "karma": {
+                    "position": 0,
+                    "surface": "pustakam",
+                    "lemma": "pustaka",
+                    "vibhakti": "dvitīyā",
+                    "vacana": "ekavacana",
+                    "liṅga": "napuṃsakaliṅga",
+                    "role": "karma"
+                  }
+                }
+              },
+              "main": {
+                "finite_verb": {
+                  "position": 1,
+                  "surface": "gacchati",
+                  "predicate": "gacchati",
+                  "dhātu": "gam",
+                  "vacana": "ekavacana",
+                  "puruṣa": "prathama",
+                  "lakāra": "laṭ",
+                  "pada": "parasmaipada",
+                  "tense": "present",
+                  "mood": "indicative",
+                  "force": "statement",
+                  "witnesses": [
+                    {
+                      "rule_id": "SCL-RC4-VERB-STEM",
+                      "field": "present_stem",
+                      "stem": "gaccha",
+                      "provenance": "bundled-lexical-input"
+                    },
+                    {
+                      "rule_id": "SCL-RC4-THEMATIC-laṭ",
+                      "input": "gaccha",
+                      "removed_suffix": "a",
+                      "replacement": "ati",
+                      "output": "gacchati",
+                      "paradigm_source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                      "sections": "§§733–734",
+                      "note": "local realization of a documented paradigm; not a Pāṇinian derivation"
+                    },
+                    {
+                      "rule_id": "SCL-RC4-VERB-FORCE",
+                      "note": "grammatical assertion, not independent evidence of truth"
+                    }
+                  ]
+                },
+                "bindings": {
+                  "kartā": {
+                    "position": 0,
+                    "surface": "rāmaḥ",
+                    "lemma": "rāma",
+                    "liṅga": "puṃliṅga",
+                    "vibhakti": "prathamā",
+                    "vacana": "ekavacana",
+                    "morphology_trace": [
+                      {
+                        "rule_id": "NOM-A_M-01",
+                        "input": "rāma",
+                        "stem": "rām",
+                        "suffix": "aḥ",
+                        "output": "rāmaḥ",
+                        "operation": "select reusable surface ending and concatenate",
+                        "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_V",
+                        "classical_context": {
+                          "ids": [
+                            "4.1.2"
+                          ],
+                          "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm"
+                        },
+                        "note": "inherited local suffix table; 4.1.2 is context, not execution of sup derivation"
+                      }
+                    ],
+                    "role_definition_sutra": "1.4.54",
+                    "role_definition_iast": "svatantraḥ kartā",
+                    "role_definition_source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                    "licensing": "SCL-RC4-local-predicate-frame",
+                    "sense": "kartā",
+                    "role": "kartā"
+                  }
+                }
+              },
+              "relation": "prior_event_before_main_event"
+            },
+            "rule_witnesses": [
+              {
+                "sutra": "3.4.21",
+                "role": "prior_event",
+                "source": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_pANini-aSTAdhyAyI.htm",
+                "local_application": "shared grammatical actor with earlier event"
+              }
+            ]
+          }
+        ],
+        "status": "reviewable",
+        "event_truth_verified": false,
+        "causal_link_verified": false,
+        "causal_mechanism_inferred": false,
+        "authority_inferred": false,
+        "executable_candidates": [],
+        "report_digest": "b1e53ebdc8e3f2242dd776325ffa4eef6293e8e93e029a940cc0effa4f9bb7cf"
+      }
+    },
+    {
+      "kind": "krt",
+      "source": "ahaṃ grantham paṭhitum icchāmi",
+      "context": {},
+      "expected": "clarification_required",
+      "status": "clarification_required",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"krt\",\"ahaṃ grantham paṭhitum icchāmi\",{}]",
+      "wire_bytes": 53,
+      "json_recipe_bytes": 48,
+      "full_report_bytes": 2015,
+      "report": {
+        "schema": "scl.causal-roles.rc4/1",
+        "source": "ahaṃ grantham paṭhitum icchāmi",
+        "state": "review_only",
+        "construction": "infinitival_relation",
+        "readings": [
+          {
+            "relation": {
+              "kind": "desire_in_text",
+              "matrix_action": "want",
+              "embedded_action": "read",
+              "matrix_polarity": "asserted_in_text",
+              "embedded_occurrence": "not_established",
+              "causal_link_claimed": false
+            },
+            "finite_verb": {
+              "dhātu": "iṣ",
+              "lakāra": "laṭ",
+              "system": "laṭ",
+              "category": "present indicative",
+              "voice": "active",
+              "pada": "parasmaipada",
+              "puruṣa": "uttama",
+              "vacana": "ekavacana",
+              "surface": "icchāmi",
+              "witness": {
+                "basis": "thematic_suffix_rule",
+                "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                "sections": "735",
+                "stem": "iccha",
+                "replacement": "āmi"
+              },
+              "span": {
+                "text": "icchāmi",
+                "start": 23,
+                "end": 30
+              }
+            },
+            "infinitive": {
+              "dhātu": "paṭh",
+              "span": {
+                "text": "paṭhitum",
+                "start": 14,
+                "end": 22
+              },
+              "affix": "tumun",
+              "independent_tense": null,
+              "lexical_basis": "listed form, not productive derivation"
+            },
+            "actor_link": {
+              "kind": "shared_actor_in_admitted_frame",
+              "role": "actor",
+              "identity_verified": false
+            },
+            "bindings": {
+              "actor": {
+                "lemma": "asmad",
+                "case": "prathamā",
+                "number": "ekavacana",
+                "span": {
+                  "text": "ahaṃ",
+                  "start": 0,
+                  "end": 4
+                }
+              },
+              "embedded_object": {
+                "lemma": "grantha",
+                "case": "dvitīyā",
+                "number": "ekavacana",
+                "span": {
+                  "text": "grantham",
+                  "start": 5,
+                  "end": 13
+                }
+              }
+            },
+            "negation": null,
+            "missing_roles": [
+              "actor_identity"
+            ],
+            "questions": [
+              {
+                "role": "actor_identity",
+                "question": "Who is the shared actor?"
+              }
+            ],
+            "rule_witnesses": [
+              {
+                "sutra": "3.3.157",
+                "source": "https://www.sanskritlibrary.org/grammatical/data/A.3.3.157.html",
+                "scope": "local infinitival construction; no event inference"
+              },
+              {
+                "sutra": "3.3.158",
+                "source": "https://www.sanskritlibrary.org/grammatical/data/A.3.3.158.html",
+                "scope": "local infinitival construction; no event inference"
+              }
+            ]
+          }
+        ],
+        "status": "clarification_required",
+        "event_truth_verified": false,
+        "causal_link_verified": false,
+        "causal_mechanism_inferred": false,
+        "authority_inferred": false,
+        "executable_candidates": [],
+        "report_digest": "07504d542a5a20789167e4df8f18233df816cc2e2a62816ed30499d5edda1b52"
+      }
+    },
+    {
+      "kind": "krt",
+      "source": "dātum gacchati",
+      "context": {},
+      "expected": "clarification_required",
+      "status": "clarification_required",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"krt\",\"dātum gacchati\",{}]",
+      "wire_bytes": 33,
+      "json_recipe_bytes": 28,
+      "full_report_bytes": 1762,
+      "report": {
+        "schema": "scl.causal-roles.rc4/1",
+        "source": "dātum gacchati",
+        "state": "review_only",
+        "construction": "infinitival_relation",
+        "readings": [
+          {
+            "relation": {
+              "kind": "purpose_in_text",
+              "matrix_action": "go",
+              "embedded_action": "give",
+              "matrix_polarity": "asserted_in_text",
+              "embedded_occurrence": "not_established",
+              "causal_link_claimed": false
+            },
+            "finite_verb": {
+              "dhātu": "gam",
+              "lakāra": "laṭ",
+              "system": "laṭ",
+              "category": "present indicative",
+              "voice": "active",
+              "pada": "parasmaipada",
+              "puruṣa": "prathama",
+              "vacana": "ekavacana",
+              "surface": "gacchati",
+              "witness": {
+                "basis": "thematic_suffix_rule",
+                "source": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX",
+                "sections": "735",
+                "stem": "gaccha",
+                "replacement": "ati"
+              },
+              "span": {
+                "text": "gacchati",
+                "start": 6,
+                "end": 14
+              }
+            },
+            "infinitive": {
+              "dhātu": "dā",
+              "span": {
+                "text": "dātum",
+                "start": 0,
+                "end": 5
+              },
+              "affix": "tumun",
+              "independent_tense": null,
+              "lexical_basis": "listed form, not productive derivation"
+            },
+            "actor_link": {
+              "kind": "shared_actor_in_admitted_frame",
+              "role": "actor",
+              "identity_verified": false
+            },
+            "bindings": {},
+            "negation": null,
+            "missing_roles": [
+              "actor_identity",
+              "embedded_object",
+              "embedded_recipient"
+            ],
+            "questions": [
+              {
+                "role": "actor_identity",
+                "question": "Who is the shared actor?"
+              },
+              {
+                "role": "embedded_object",
+                "question": "What is read or given?"
+              },
+              {
+                "role": "embedded_recipient",
+                "question": "Who is to receive it?"
+              }
+            ],
+            "rule_witnesses": [
+              {
+                "sutra": "3.3.10",
+                "source": "https://www.sanskritlibrary.org/grammatical/data/A.3.3.10.html",
+                "scope": "local infinitival construction; no event inference"
+              }
+            ]
+          }
+        ],
+        "status": "clarification_required",
+        "event_truth_verified": false,
+        "causal_link_verified": false,
+        "causal_mechanism_inferred": false,
+        "authority_inferred": false,
+        "executable_candidates": [],
+        "report_digest": "02633d1b46af5aad167601c8aa5000c3f837a0342972c46171de23b7484589ea"
+      }
+    },
+    {
+      "kind": "compound",
+      "source": "pītāmbaram",
+      "context": {},
+      "expected": "ambiguous",
+      "status": "ambiguous",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"compound\",\"pītāmbaram\",{}]",
+      "wire_bytes": 35,
+      "json_recipe_bytes": 30,
+      "full_report_bytes": 5759,
+      "report": {
+        "schema": "scl.compound-review.rc4/1",
+        "state": "review_only",
+        "input": "pītāmbaram",
+        "source_span": {
+          "start": 0,
+          "end": 10,
+          "text": "pītāmbaram"
+        },
+        "explicit_referent_scope": null,
+        "status": "ambiguous",
+        "readings": [
+          {
+            "family": "bahuvrīhi",
+            "formation_stem": "pītāmbara",
+            "member_forms": [
+              "pīta",
+              "ambara"
+            ],
+            "member_lemmas": [
+              "pīta",
+              "ambara"
+            ],
+            "relation": "wearing_yellow_garment",
+            "referent": {
+              "scope": "external",
+              "kind": "wearer",
+              "identity": null
+            },
+            "morphology": [
+              {
+                "case": "dvitīyā",
+                "number": "ekavacana",
+                "gender": "puṃliṅga"
+              }
+            ],
+            "witness": {
+              "sutra": "2.2.24",
+              "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.24.htm",
+              "example_basis": "commentary_example"
+            },
+            "boundary": {
+              "kind": "forward_replay_of_reverse_split",
+              "derivation": {
+                "schema": "scl.rc4.sandhi/1",
+                "engine": "rc4-vowel-boundary/1",
+                "registry_sha256": "8d15e67348fa01f7f39d6fc38ff8d97be1a69758a8ad59d44c79b84691afff16",
+                "input": {
+                  "left": "pīta",
+                  "right": "ambara"
+                },
+                "boundary": [
+                  "a",
+                  "a"
+                ],
+                "context": {
+                  "saṃhitā": true,
+                  "reference": "6.1.72"
+                },
+                "applicable": [
+                  {
+                    "rule": "6.1.101",
+                    "replacement": "ā"
+                  }
+                ],
+                "suppressed": [],
+                "rule": "6.1.101",
+                "rule_resolution": {
+                  "schema": "scl.rule-resolution.rc4/1",
+                  "state": "review_only",
+                  "target": "boundary",
+                  "stage": 0,
+                  "input_digest": "5e094ca0f85a224defd5fdf1006c3d599866489a41b5a24d42c8f108cacf9306",
+                  "status": "selected",
+                  "decisions": {
+                    "6.1.101": {
+                      "scope": "same_family",
+                      "lineage": [
+                        "samhita",
+                        "same_family"
+                      ],
+                      "decision": "survives",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "same_family",
+                          "source": "scope:same_family",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.77": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "ik_left",
+                          "source": "candidate:6.1.77",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.87": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "guna_context",
+                          "source": "candidate:6.1.87",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.88": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "vrddhi_context",
+                          "source": "candidate:6.1.88",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    }
+                  },
+                  "surviving": [
+                    {
+                      "value": "ā",
+                      "sources": [
+                        "6.1.101"
+                      ]
+                    }
+                  ],
+                  "pending": [],
+                  "executable_candidates": [],
+                  "authority_inferred": false,
+                  "selected": {
+                    "value": "ā",
+                    "sources": [
+                      "6.1.101"
+                    ]
+                  },
+                  "report_digest": "30a952a9b056c5b654a6b8714d3ffa022897e3a7884579e441bca949208fa364"
+                },
+                "output": "pītāmbara",
+                "scope": "single explicit IAST vowel boundary; local overlap policy"
+              }
+            }
+          },
+          {
+            "family": "karmadhāraya",
+            "formation_stem": "pītāmbara",
+            "member_forms": [
+              "pīta",
+              "ambara"
+            ],
+            "member_lemmas": [
+              "pīta",
+              "ambara"
+            ],
+            "relation": "head_qualification",
+            "referent": {
+              "scope": "head",
+              "kind": "garment",
+              "identity": null
+            },
+            "morphology": [
+              {
+                "case": "prathamā",
+                "number": "ekavacana",
+                "gender": "napuṃsakaliṅga"
+              },
+              {
+                "case": "dvitīyā",
+                "number": "ekavacana",
+                "gender": "napuṃsakaliṅga"
+              },
+              {
+                "case": "sambodhana",
+                "number": "ekavacana",
+                "gender": "napuṃsakaliṅga"
+              }
+            ],
+            "witness": {
+              "sutra": "2.1.57",
+              "source": "https://www.intratext.com/IXT/SAN0012/_PAK.HTM",
+              "example_basis": "constructed_same_surface_contrast"
+            },
+            "boundary": {
+              "kind": "forward_replay_of_reverse_split",
+              "derivation": {
+                "schema": "scl.rc4.sandhi/1",
+                "engine": "rc4-vowel-boundary/1",
+                "registry_sha256": "8d15e67348fa01f7f39d6fc38ff8d97be1a69758a8ad59d44c79b84691afff16",
+                "input": {
+                  "left": "pīta",
+                  "right": "ambara"
+                },
+                "boundary": [
+                  "a",
+                  "a"
+                ],
+                "context": {
+                  "saṃhitā": true,
+                  "reference": "6.1.72"
+                },
+                "applicable": [
+                  {
+                    "rule": "6.1.101",
+                    "replacement": "ā"
+                  }
+                ],
+                "suppressed": [],
+                "rule": "6.1.101",
+                "rule_resolution": {
+                  "schema": "scl.rule-resolution.rc4/1",
+                  "state": "review_only",
+                  "target": "boundary",
+                  "stage": 0,
+                  "input_digest": "5e094ca0f85a224defd5fdf1006c3d599866489a41b5a24d42c8f108cacf9306",
+                  "status": "selected",
+                  "decisions": {
+                    "6.1.101": {
+                      "scope": "same_family",
+                      "lineage": [
+                        "samhita",
+                        "same_family"
+                      ],
+                      "decision": "survives",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "same_family",
+                          "source": "scope:same_family",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.77": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "ik_left",
+                          "source": "candidate:6.1.77",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.87": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "guna_context",
+                          "source": "candidate:6.1.87",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.88": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "vrddhi_context",
+                          "source": "candidate:6.1.88",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    }
+                  },
+                  "surviving": [
+                    {
+                      "value": "ā",
+                      "sources": [
+                        "6.1.101"
+                      ]
+                    }
+                  ],
+                  "pending": [],
+                  "executable_candidates": [],
+                  "authority_inferred": false,
+                  "selected": {
+                    "value": "ā",
+                    "sources": [
+                      "6.1.101"
+                    ]
+                  },
+                  "report_digest": "30a952a9b056c5b654a6b8714d3ffa022897e3a7884579e441bca949208fa364"
+                },
+                "output": "pītāmbara",
+                "scope": "single explicit IAST vowel boundary; local overlap policy"
+              }
+            }
+          }
+        ],
+        "executable_candidates": [],
+        "question": "Does the compound refer to its head noun or to someone or something outside it?",
+        "report_digest": "852ce1b85cac67f5eb93fe99a11a24cd13bfc8f7478fdd1d707c0c02aac48e62"
+      }
+    },
+    {
+      "kind": "compound",
+      "source": "pītāmbaram",
+      "context": {
+        "referent_scope": "head"
+      },
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"compound\",\"pītāmbaram\",{\"referent_scope\":\"head\"}]",
+      "wire_bytes": 58,
+      "json_recipe_bytes": 53,
+      "full_report_bytes": 3071,
+      "report": {
+        "schema": "scl.compound-review.rc4/1",
+        "state": "review_only",
+        "input": "pītāmbaram",
+        "source_span": {
+          "start": 0,
+          "end": 10,
+          "text": "pītāmbaram"
+        },
+        "explicit_referent_scope": "head",
+        "status": "single",
+        "readings": [
+          {
+            "family": "karmadhāraya",
+            "formation_stem": "pītāmbara",
+            "member_forms": [
+              "pīta",
+              "ambara"
+            ],
+            "member_lemmas": [
+              "pīta",
+              "ambara"
+            ],
+            "relation": "head_qualification",
+            "referent": {
+              "scope": "head",
+              "kind": "garment",
+              "identity": null
+            },
+            "morphology": [
+              {
+                "case": "prathamā",
+                "number": "ekavacana",
+                "gender": "napuṃsakaliṅga"
+              },
+              {
+                "case": "dvitīyā",
+                "number": "ekavacana",
+                "gender": "napuṃsakaliṅga"
+              },
+              {
+                "case": "sambodhana",
+                "number": "ekavacana",
+                "gender": "napuṃsakaliṅga"
+              }
+            ],
+            "witness": {
+              "sutra": "2.1.57",
+              "source": "https://www.intratext.com/IXT/SAN0012/_PAK.HTM",
+              "example_basis": "constructed_same_surface_contrast"
+            },
+            "boundary": {
+              "kind": "forward_replay_of_reverse_split",
+              "derivation": {
+                "schema": "scl.rc4.sandhi/1",
+                "engine": "rc4-vowel-boundary/1",
+                "registry_sha256": "8d15e67348fa01f7f39d6fc38ff8d97be1a69758a8ad59d44c79b84691afff16",
+                "input": {
+                  "left": "pīta",
+                  "right": "ambara"
+                },
+                "boundary": [
+                  "a",
+                  "a"
+                ],
+                "context": {
+                  "saṃhitā": true,
+                  "reference": "6.1.72"
+                },
+                "applicable": [
+                  {
+                    "rule": "6.1.101",
+                    "replacement": "ā"
+                  }
+                ],
+                "suppressed": [],
+                "rule": "6.1.101",
+                "rule_resolution": {
+                  "schema": "scl.rule-resolution.rc4/1",
+                  "state": "review_only",
+                  "target": "boundary",
+                  "stage": 0,
+                  "input_digest": "5e094ca0f85a224defd5fdf1006c3d599866489a41b5a24d42c8f108cacf9306",
+                  "status": "selected",
+                  "decisions": {
+                    "6.1.101": {
+                      "scope": "same_family",
+                      "lineage": [
+                        "samhita",
+                        "same_family"
+                      ],
+                      "decision": "survives",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "same_family",
+                          "source": "scope:same_family",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.77": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "ik_left",
+                          "source": "candidate:6.1.77",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.87": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "guna_context",
+                          "source": "candidate:6.1.87",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.88": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "vrddhi_context",
+                          "source": "candidate:6.1.88",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    }
+                  },
+                  "surviving": [
+                    {
+                      "value": "ā",
+                      "sources": [
+                        "6.1.101"
+                      ]
+                    }
+                  ],
+                  "pending": [],
+                  "executable_candidates": [],
+                  "authority_inferred": false,
+                  "selected": {
+                    "value": "ā",
+                    "sources": [
+                      "6.1.101"
+                    ]
+                  },
+                  "report_digest": "30a952a9b056c5b654a6b8714d3ffa022897e3a7884579e441bca949208fa364"
+                },
+                "output": "pītāmbara",
+                "scope": "single explicit IAST vowel boundary; local overlap policy"
+              }
+            }
+          }
+        ],
+        "executable_candidates": [],
+        "question": null,
+        "report_digest": "567cf4d795b80a78c8c671b4529075f008c08fd5576d22524dda9fa6c7a9345c"
+      }
+    },
+    {
+      "kind": "compound",
+      "source": "pītāmbaram",
+      "context": {
+        "referent_scope": "external"
+      },
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"compound\",\"pītāmbaram\",{\"referent_scope\":\"external\"}]",
+      "wire_bytes": 62,
+      "json_recipe_bytes": 57,
+      "full_report_bytes": 2944,
+      "report": {
+        "schema": "scl.compound-review.rc4/1",
+        "state": "review_only",
+        "input": "pītāmbaram",
+        "source_span": {
+          "start": 0,
+          "end": 10,
+          "text": "pītāmbaram"
+        },
+        "explicit_referent_scope": "external",
+        "status": "single",
+        "readings": [
+          {
+            "family": "bahuvrīhi",
+            "formation_stem": "pītāmbara",
+            "member_forms": [
+              "pīta",
+              "ambara"
+            ],
+            "member_lemmas": [
+              "pīta",
+              "ambara"
+            ],
+            "relation": "wearing_yellow_garment",
+            "referent": {
+              "scope": "external",
+              "kind": "wearer",
+              "identity": null
+            },
+            "morphology": [
+              {
+                "case": "dvitīyā",
+                "number": "ekavacana",
+                "gender": "puṃliṅga"
+              }
+            ],
+            "witness": {
+              "sutra": "2.2.24",
+              "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.24.htm",
+              "example_basis": "commentary_example"
+            },
+            "boundary": {
+              "kind": "forward_replay_of_reverse_split",
+              "derivation": {
+                "schema": "scl.rc4.sandhi/1",
+                "engine": "rc4-vowel-boundary/1",
+                "registry_sha256": "8d15e67348fa01f7f39d6fc38ff8d97be1a69758a8ad59d44c79b84691afff16",
+                "input": {
+                  "left": "pīta",
+                  "right": "ambara"
+                },
+                "boundary": [
+                  "a",
+                  "a"
+                ],
+                "context": {
+                  "saṃhitā": true,
+                  "reference": "6.1.72"
+                },
+                "applicable": [
+                  {
+                    "rule": "6.1.101",
+                    "replacement": "ā"
+                  }
+                ],
+                "suppressed": [],
+                "rule": "6.1.101",
+                "rule_resolution": {
+                  "schema": "scl.rule-resolution.rc4/1",
+                  "state": "review_only",
+                  "target": "boundary",
+                  "stage": 0,
+                  "input_digest": "5e094ca0f85a224defd5fdf1006c3d599866489a41b5a24d42c8f108cacf9306",
+                  "status": "selected",
+                  "decisions": {
+                    "6.1.101": {
+                      "scope": "same_family",
+                      "lineage": [
+                        "samhita",
+                        "same_family"
+                      ],
+                      "decision": "survives",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "same_family",
+                          "source": "scope:same_family",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.77": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "ik_left",
+                          "source": "candidate:6.1.77",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.87": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "guna_context",
+                          "source": "candidate:6.1.87",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    },
+                    "6.1.88": {
+                      "scope": "samhita",
+                      "lineage": [
+                        "samhita"
+                      ],
+                      "decision": "premise_not_met",
+                      "premises": [
+                        {
+                          "fact": "continuous",
+                          "source": "scope:samhita",
+                          "test": "matched",
+                          "actual": true,
+                          "expected": true
+                        },
+                        {
+                          "fact": "vrddhi_context",
+                          "source": "candidate:6.1.88",
+                          "test": "contradicted",
+                          "actual": false,
+                          "expected": true
+                        }
+                      ]
+                    }
+                  },
+                  "surviving": [
+                    {
+                      "value": "ā",
+                      "sources": [
+                        "6.1.101"
+                      ]
+                    }
+                  ],
+                  "pending": [],
+                  "executable_candidates": [],
+                  "authority_inferred": false,
+                  "selected": {
+                    "value": "ā",
+                    "sources": [
+                      "6.1.101"
+                    ]
+                  },
+                  "report_digest": "30a952a9b056c5b654a6b8714d3ffa022897e3a7884579e441bca949208fa364"
+                },
+                "output": "pītāmbara",
+                "scope": "single explicit IAST vowel boundary; local overlap policy"
+              }
+            }
+          }
+        ],
+        "executable_candidates": [],
+        "question": null,
+        "report_digest": "c1387d05d535da1c1127f0dea8af8691af19a1f3e1a7a497468f7875a64dabfe"
+      }
+    },
+    {
+      "kind": "sandhi",
+      "source": "rāmātra",
+      "context": {
+        "vocabulary": [
+          "rāma",
+          "rāmā",
+          "atra"
+        ],
+        "keep_whole": true
+      },
+      "expected": "unresolved",
+      "status": "unresolved",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"sandhi\",\"rāmātra\",{\"keep_whole\":true,\"vocabulary\":[\"rāma\",\"rāmā\",\"atra\"]}]",
+      "wire_bytes": 86,
+      "json_recipe_bytes": 81,
+      "full_report_bytes": 4730,
+      "report": {
+        "schema": "scl.reverse-vowel-sandhi.rc4/1",
+        "state": "review_only",
+        "input": "rāmātra",
+        "normalized_input": "rāmātra",
+        "source_span": {
+          "start": 0,
+          "end": 7,
+          "text": "rāmātra"
+        },
+        "vocabulary": [
+          "atra",
+          "rāma",
+          "rāmā"
+        ],
+        "keep_whole": true,
+        "readings": [
+          {
+            "kind": "vowel_boundary",
+            "parts": [
+              "rāma",
+              "atra"
+            ],
+            "witness": {
+              "schema": "scl.rc4.sandhi/1",
+              "engine": "rc4-vowel-boundary/1",
+              "registry_sha256": "8d15e67348fa01f7f39d6fc38ff8d97be1a69758a8ad59d44c79b84691afff16",
+              "input": {
+                "left": "rāma",
+                "right": "atra"
+              },
+              "boundary": [
+                "a",
+                "a"
+              ],
+              "context": {
+                "saṃhitā": true,
+                "reference": "6.1.72"
+              },
+              "applicable": [
+                {
+                  "rule": "6.1.101",
+                  "replacement": "ā"
+                }
+              ],
+              "suppressed": [],
+              "rule": "6.1.101",
+              "rule_resolution": {
+                "schema": "scl.rule-resolution.rc4/1",
+                "state": "review_only",
+                "target": "boundary",
+                "stage": 0,
+                "input_digest": "5e094ca0f85a224defd5fdf1006c3d599866489a41b5a24d42c8f108cacf9306",
+                "status": "selected",
+                "decisions": {
+                  "6.1.101": {
+                    "scope": "same_family",
+                    "lineage": [
+                      "samhita",
+                      "same_family"
+                    ],
+                    "decision": "survives",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "same_family",
+                        "source": "scope:same_family",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.77": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "ik_left",
+                        "source": "candidate:6.1.77",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.87": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "guna_context",
+                        "source": "candidate:6.1.87",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.88": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "vrddhi_context",
+                        "source": "candidate:6.1.88",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  }
+                },
+                "surviving": [
+                  {
+                    "value": "ā",
+                    "sources": [
+                      "6.1.101"
+                    ]
+                  }
+                ],
+                "pending": [],
+                "executable_candidates": [],
+                "authority_inferred": false,
+                "selected": {
+                  "value": "ā",
+                  "sources": [
+                    "6.1.101"
+                  ]
+                },
+                "report_digest": "30a952a9b056c5b654a6b8714d3ffa022897e3a7884579e441bca949208fa364"
+              },
+              "output": "rāmātra",
+              "scope": "single explicit IAST vowel boundary; local overlap policy"
+            }
+          },
+          {
+            "kind": "vowel_boundary",
+            "parts": [
+              "rāmā",
+              "atra"
+            ],
+            "witness": {
+              "schema": "scl.rc4.sandhi/1",
+              "engine": "rc4-vowel-boundary/1",
+              "registry_sha256": "8d15e67348fa01f7f39d6fc38ff8d97be1a69758a8ad59d44c79b84691afff16",
+              "input": {
+                "left": "rāmā",
+                "right": "atra"
+              },
+              "boundary": [
+                "ā",
+                "a"
+              ],
+              "context": {
+                "saṃhitā": true,
+                "reference": "6.1.72"
+              },
+              "applicable": [
+                {
+                  "rule": "6.1.101",
+                  "replacement": "ā"
+                }
+              ],
+              "suppressed": [],
+              "rule": "6.1.101",
+              "rule_resolution": {
+                "schema": "scl.rule-resolution.rc4/1",
+                "state": "review_only",
+                "target": "boundary",
+                "stage": 0,
+                "input_digest": "5e094ca0f85a224defd5fdf1006c3d599866489a41b5a24d42c8f108cacf9306",
+                "status": "selected",
+                "decisions": {
+                  "6.1.101": {
+                    "scope": "same_family",
+                    "lineage": [
+                      "samhita",
+                      "same_family"
+                    ],
+                    "decision": "survives",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "same_family",
+                        "source": "scope:same_family",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.77": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "ik_left",
+                        "source": "candidate:6.1.77",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.87": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "guna_context",
+                        "source": "candidate:6.1.87",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.88": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "vrddhi_context",
+                        "source": "candidate:6.1.88",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  }
+                },
+                "surviving": [
+                  {
+                    "value": "ā",
+                    "sources": [
+                      "6.1.101"
+                    ]
+                  }
+                ],
+                "pending": [],
+                "executable_candidates": [],
+                "authority_inferred": false,
+                "selected": {
+                  "value": "ā",
+                  "sources": [
+                    "6.1.101"
+                  ]
+                },
+                "report_digest": "30a952a9b056c5b654a6b8714d3ffa022897e3a7884579e441bca949208fa364"
+              },
+              "output": "rāmātra",
+              "scope": "single explicit IAST vowel boundary; local overlap policy"
+            }
+          }
+        ],
+        "status": "unresolved",
+        "question": "Which listed word split, or whole-token reading, was intended?",
+        "executable_candidates": [],
+        "report_digest": "ad16f2a30d291deafd503339c7f34b3b2d85acca1ccc8952127b2b07826d67b1"
+      }
+    },
+    {
+      "kind": "sandhi",
+      "source": "nīlotpala",
+      "context": {
+        "vocabulary": [
+          "nīla",
+          "utpala"
+        ],
+        "keep_whole": true
+      },
+      "expected": "single",
+      "status": "single",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"sandhi\",\"nīlotpala\",{\"keep_whole\":true,\"vocabulary\":[\"nīla\",\"utpala\"]}]",
+      "wire_bytes": 80,
+      "json_recipe_bytes": 75,
+      "full_report_bytes": 2517,
+      "report": {
+        "schema": "scl.reverse-vowel-sandhi.rc4/1",
+        "state": "review_only",
+        "input": "nīlotpala",
+        "normalized_input": "nīlotpala",
+        "source_span": {
+          "start": 0,
+          "end": 9,
+          "text": "nīlotpala"
+        },
+        "vocabulary": [
+          "nīla",
+          "utpala"
+        ],
+        "keep_whole": true,
+        "readings": [
+          {
+            "kind": "vowel_boundary",
+            "parts": [
+              "nīla",
+              "utpala"
+            ],
+            "witness": {
+              "schema": "scl.rc4.sandhi/1",
+              "engine": "rc4-vowel-boundary/1",
+              "registry_sha256": "8d15e67348fa01f7f39d6fc38ff8d97be1a69758a8ad59d44c79b84691afff16",
+              "input": {
+                "left": "nīla",
+                "right": "utpala"
+              },
+              "boundary": [
+                "a",
+                "u"
+              ],
+              "context": {
+                "saṃhitā": true,
+                "reference": "6.1.72"
+              },
+              "applicable": [
+                {
+                  "rule": "6.1.87",
+                  "replacement": "o"
+                }
+              ],
+              "suppressed": [],
+              "rule": "6.1.87",
+              "rule_resolution": {
+                "schema": "scl.rule-resolution.rc4/1",
+                "state": "review_only",
+                "target": "boundary",
+                "stage": 0,
+                "input_digest": "07966ff5227522f539c3e920409d2fab54e111e8b752833100712f1925c916d7",
+                "status": "selected",
+                "decisions": {
+                  "6.1.101": {
+                    "scope": "same_family",
+                    "lineage": [
+                      "samhita",
+                      "same_family"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "same_family",
+                        "source": "scope:same_family",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.77": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "ik_left",
+                        "source": "candidate:6.1.77",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.87": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "survives",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "guna_context",
+                        "source": "candidate:6.1.87",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      }
+                    ]
+                  },
+                  "6.1.88": {
+                    "scope": "samhita",
+                    "lineage": [
+                      "samhita"
+                    ],
+                    "decision": "premise_not_met",
+                    "premises": [
+                      {
+                        "fact": "continuous",
+                        "source": "scope:samhita",
+                        "test": "matched",
+                        "actual": true,
+                        "expected": true
+                      },
+                      {
+                        "fact": "vrddhi_context",
+                        "source": "candidate:6.1.88",
+                        "test": "contradicted",
+                        "actual": false,
+                        "expected": true
+                      }
+                    ]
+                  }
+                },
+                "surviving": [
+                  {
+                    "value": "o",
+                    "sources": [
+                      "6.1.87"
+                    ]
+                  }
+                ],
+                "pending": [],
+                "executable_candidates": [],
+                "authority_inferred": false,
+                "selected": {
+                  "value": "o",
+                  "sources": [
+                    "6.1.87"
+                  ]
+                },
+                "report_digest": "4f06013c454d628f66e91153dbb970f7925fb9534960a70bc996c0ab1d272219"
+              },
+              "output": "nīlotpala",
+              "scope": "single explicit IAST vowel boundary; local overlap policy"
+            }
+          }
+        ],
+        "status": "single",
+        "question": null,
+        "executable_candidates": [],
+        "report_digest": "e5b61fca65b44af2f7dbb27d17bf9e7b16aca6f823aba585742beaf18ad2af1d"
+      }
+    },
+    {
+      "kind": "sandhi",
+      "source": "nīlotpala",
+      "context": {
+        "vocabulary": [
+          "nīla"
+        ],
+        "keep_whole": true
+      },
+      "expected": "no_licensed_split",
+      "status": "no_licensed_split",
+      "exact": true,
+      "correct": true,
+      "wire": "R5.2|[\"sandhi\",\"nīlotpala\",{\"keep_whole\":true,\"vocabulary\":[\"nīla\"]}]",
+      "wire_bytes": 71,
+      "json_recipe_bytes": 66,
+      "full_report_bytes": 382,
+      "report": {
+        "schema": "scl.reverse-vowel-sandhi.rc4/1",
+        "state": "review_only",
+        "input": "nīlotpala",
+        "normalized_input": "nīlotpala",
+        "source_span": {
+          "start": 0,
+          "end": 9,
+          "text": "nīlotpala"
+        },
+        "vocabulary": [
+          "nīla"
+        ],
+        "keep_whole": true,
+        "readings": [],
+        "status": "no_licensed_split",
+        "question": null,
+        "executable_candidates": [],
+        "report_digest": "f6ee9db0630b89aeb5af85350885b54cf64b787c2757935428783a5b3de034e1"
+      }
+    }
+  ],
+  "fidelity": [
+    {
+      "wire": "rāmaḥ pustakam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmau pustakam paṭhataḥ",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "sītā pustakam ānayati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ pustakam sītāyai dadāti",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ grāmam gacchati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ pustakam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ phalam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ pustake paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ phalāni paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "sītā pustakam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "sītā phalam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "sītā pustake paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "sītā phalāni paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "devau pustakam paṭhataḥ",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "devau phalam paṭhataḥ",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "S5|paṭhataḥ|0:pustaka:210|1:deva:011",
+      "exact": true,
+      "old_equal": true,
+      "fallback": true
+    },
+    {
+      "wire": "S5|paṭhataḥ|0:deva:010|1:pustaka:211",
+      "exact": true,
+      "old_equal": true,
+      "fallback": true
+    },
+    {
+      "wire": "devau phalāni paṭhataḥ",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmāḥ pustakam paṭhanti",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmāḥ phalam paṭhanti",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmāḥ pustake paṭhanti",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmāḥ phalāni paṭhanti",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ pustakam sītayā saha paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ pustakam rāmāt vinā paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāma, rāmaḥ pustakam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ navam pustakam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "navaḥ rāmaḥ pustakam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ phalam sītayā saha paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ phalam rāmāt vinā paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāma, rāmaḥ phalam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "rāmaḥ navam phalam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "navaḥ rāmaḥ phalam paṭhati",
+      "exact": true,
+      "old_equal": true,
+      "fallback": false
+    },
+    {
+      "wire": "S5|paṭhataḥ|0:rāma:010|1:deva:011",
+      "exact": true,
+      "old_equal": true,
+      "fallback": true
+    },
+    {
+      "wire": "S5|paṭhataḥ|0:deva:010|1:rāma:011",
+      "exact": true,
+      "old_equal": true,
+      "fallback": true
+    }
+  ],
+  "timing": {
+    "original": {
+      "n": 680,
+      "median_ns": 90010.5,
+      "samples_ns": [
+        119360,
+        93070,
+        93361,
+        285379,
+        100000,
+        93410,
+        164958,
+        183746,
+        91799,
+        89104,
+        261273,
+        105288,
+        87712,
+        90797,
+        84216,
+        102134,
+        82154,
+        92860,
+        86040,
+        80281,
+        82424,
+        82324,
+        206401,
+        191268,
+        208844,
+        201423,
+        192049,
+        186241,
+        179871,
+        197147,
+        188574,
+        183336,
+        71628,
+        66440,
+        87631,
+        86310,
+        89094,
+        125549,
+        364588,
+        123876,
+        94913,
+        88704,
+        84487,
+        85729,
+        82044,
+        131468,
+        89835,
+        89174,
+        86100,
+        70746,
+        70936,
+        87201,
+        85578,
+        81242,
+        82684,
+        85358,
+        233732,
+        192249,
+        176105,
+        196055,
+        186771,
+        225079,
+        346922,
+        241002,
+        208684,
+        266681,
+        76726,
+        98207,
+        95984,
+        87221,
+        90426,
+        106500,
+        87272,
+        83525,
+        104608,
+        98648,
+        81793,
+        84156,
+        81022,
+        81813,
+        77797,
+        84938,
+        81593,
+        68413,
+        64768,
+        83285,
+        100261,
+        83466,
+        82123,
+        80922,
+        192710,
+        183526,
+        175694,
+        214563,
+        188493,
+        181823,
+        173881,
+        167061,
+        179019,
+        204588,
+        70927,
+        64027,
+        110116,
+        87652,
+        87782,
+        104868,
+        83776,
+        83586,
+        83166,
+        102985,
+        690498,
+        166340,
+        159691,
+        107732,
+        96625,
+        97687,
+        94462,
+        78689,
+        74062,
+        217797,
+        577348,
+        121523,
+        103977,
+        95964,
+        222615,
+        252619,
+        234923,
+        212289,
+        196996,
+        321955,
+        308083,
+        1389030,
+        331118,
+        219350,
+        79750,
+        72359,
+        95333,
+        91418,
+        93761,
+        109545,
+        117136,
+        93842,
+        91557,
+        118308,
+        88113,
+        84727,
+        83045,
+        81553,
+        82654,
+        92008,
+        105609,
+        72950,
+        67241,
+        83396,
+        85048,
+        84427,
+        84267,
+        83917,
+        196986,
+        181293,
+        198118,
+        195253,
+        182324,
+        180331,
+        174042,
+        189004,
+        183295,
+        184868,
+        147131,
+        74072,
+        91418,
+        88042,
+        90146,
+        164307,
+        92369,
+        86760,
+        116986,
+        88243,
+        82674,
+        82394,
+        80712,
+        81652,
+        79690,
+        106010,
+        85378,
+        69454,
+        65599,
+        82424,
+        81903,
+        80601,
+        81753,
+        82564,
+        191338,
+        203296,
+        180922,
+        196866,
+        183657,
+        180982,
+        176355,
+        206952,
+        183096,
+        178879,
+        70937,
+        65569,
+        85598,
+        84477,
+        86169,
+        125950,
+        85368,
+        82945,
+        105489,
+        92359,
+        80942,
+        83005,
+        81643,
+        80852,
+        77957,
+        84617,
+        102745,
+        69895,
+        66440,
+        82635,
+        84276,
+        82174,
+        81813,
+        81232,
+        189124,
+        178418,
+        194753,
+        188293,
+        179160,
+        183576,
+        172770,
+        189335,
+        185780,
+        178578,
+        68193,
+        64738,
+        84006,
+        82875,
+        86039,
+        103376,
+        101583,
+        84527,
+        81603,
+        79790,
+        105499,
+        86239,
+        81503,
+        80942,
+        79289,
+        87892,
+        85469,
+        69194,
+        87742,
+        84698,
+        81322,
+        80762,
+        80832,
+        82314,
+        190917,
+        180902,
+        197186,
+        196215,
+        181954,
+        180932,
+        171508,
+        166460,
+        204207,
+        177688,
+        68773,
+        64387,
+        84478,
+        85889,
+        87251,
+        105539,
+        84036,
+        104548,
+        86249,
+        87882,
+        80321,
+        108223,
+        84857,
+        81863,
+        78749,
+        85558,
+        83105,
+        67141,
+        64397,
+        114362,
+        84136,
+        82074,
+        81522,
+        82284,
+        188604,
+        174913,
+        167923,
+        211258,
+        182404,
+        178338,
+        173832,
+        166721,
+        199921,
+        181633,
+        69334,
+        65289,
+        84147,
+        86299,
+        87973,
+        103456,
+        84216,
+        82444,
+        82074,
+        103295,
+        81773,
+        81322,
+        80732,
+        110085,
+        80672,
+        85909,
+        82153,
+        66941,
+        63395,
+        81722,
+        80081,
+        128183,
+        84296,
+        81864,
+        186911,
+        174493,
+        169966,
+        203246,
+        189405,
+        180772,
+        171979,
+        168454,
+        182024,
+        210998,
+        71678,
+        64477,
+        83265,
+        83436,
+        86581,
+        189335,
+        87512,
+        84216,
+        83065,
+        104057,
+        82945,
+        82164,
+        80852,
+        110256,
+        81633,
+        87331,
+        84557,
+        67272,
+        64337,
+        82003,
+        82043,
+        105879,
+        83055,
+        82595,
+        187052,
+        181713,
+        166200,
+        183606,
+        206291,
+        176225,
+        170106,
+        161723,
+        181012,
+        204979,
+        72049,
+        65068,
+        83937,
+        86910,
+        87252,
+        103185,
+        83546,
+        82244,
+        81092,
+        81242,
+        105589,
+        84887,
+        81142,
+        80972,
+        123796,
+        207182,
+        95473,
+        72870,
+        69805,
+        86280,
+        121522,
+        88293,
+        83235,
+        83175,
+        496657,
+        257898,
+        191668,
+        305149,
+        204858,
+        188814,
+        679502,
+        212680,
+        261944,
+        268884,
+        95253,
+        71698,
+        92509,
+        87341,
+        90757,
+        108914,
+        390748,
+        191808,
+        102805,
+        95865,
+        106400,
+        92970,
+        122354,
+        93060,
+        83666,
+        93080,
+        173181,
+        84687,
+        70586,
+        86860,
+        84708,
+        84236,
+        126240,
+        96465,
+        224818,
+        191468,
+        176536,
+        380843,
+        330437,
+        225890,
+        187772,
+        328694,
+        301264,
+        209986,
+        73981,
+        67231,
+        88593,
+        151598,
+        97076,
+        108523,
+        86741,
+        89785,
+        84006,
+        84507,
+        80922,
+        80992,
+        78948,
+        80852,
+        104597,
+        90186,
+        84116,
+        70226,
+        65489,
+        82494,
+        82735,
+        80561,
+        81733,
+        83726,
+        215354,
+        188704,
+        198518,
+        195784,
+        187221,
+        183306,
+        202975,
+        170888,
+        185659,
+        181503,
+        68653,
+        65648,
+        85398,
+        105469,
+        94162,
+        106951,
+        82634,
+        81964,
+        81082,
+        81152,
+        79760,
+        81363,
+        79579,
+        80802,
+        93841,
+        90636,
+        82214,
+        67121,
+        63856,
+        80411,
+        79890,
+        79329,
+        80671,
+        81212,
+        183717,
+        199210,
+        169285,
+        212469,
+        178518,
+        177887,
+        192489,
+        299821,
+        284628,
+        194692,
+        72429,
+        68263,
+        134923,
+        94161,
+        303487,
+        140901,
+        93230,
+        90777,
+        87632,
+        145799,
+        91037,
+        89875,
+        85159,
+        86140,
+        82804,
+        88894,
+        85478,
+        71428,
+        66951,
+        83005,
+        84988,
+        108954,
+        85128,
+        84117,
+        233090,
+        190707,
+        176966,
+        222985,
+        188804,
+        272239,
+        195494,
+        175985,
+        229085,
+        186040,
+        71758,
+        67922,
+        223747,
+        97717,
+        93080,
+        145529,
+        89785,
+        86140,
+        86029,
+        84317,
+        82003,
+        83346,
+        80401,
+        84888,
+        81773,
+        87732,
+        99630,
+        74071,
+        66711,
+        83085,
+        82934,
+        183947,
+        107311,
+        89415,
+        200612,
+        235094,
+        179049,
+        194282,
+        185710,
+        182214,
+        199860,
+        172119,
+        182535,
+        179881,
+        70717,
+        64788,
+        86180,
+        84087,
+        108563,
+        107972,
+        85658,
+        82293,
+        82344,
+        82715,
+        80431,
+        81422,
+        81202,
+        80571,
+        79930,
+        86140,
+        104126,
+        68312,
+        68533,
+        82734,
+        110376,
+        82465,
+        82244,
+        80661,
+        183336,
+        210606,
+        172389,
+        192209,
+        180061,
+        183496,
+        175794,
+        189345,
+        179500,
+        176055,
+        67472,
+        64227,
+        84026,
+        82974,
+        86260,
+        125920,
+        87051,
+        83506,
+        83025,
+        81623,
+        79579,
+        80041,
+        81021,
+        81834,
+        78078,
+        83546,
+        81133,
+        87362,
+        68353,
+        83256,
+        80781,
+        107842,
+        200402,
+        104187,
+        199100,
+        231779,
+        181874,
+        194082,
+        180391,
+        180000,
+        191598,
+        168082,
+        178228,
+        176025,
+        69194,
+        66069,
+        222815,
+        142414,
+        99099,
+        110016,
+        86260,
+        85438,
+        83346,
+        82414,
+        79299,
+        82123,
+        82014,
+        82364,
+        98247,
+        88283,
+        83085,
+        68333,
+        102063,
+        85588,
+        81924,
+        81232,
+        84777,
+        296997,
+        207723,
+        260993,
+        197136,
+        197277,
+        234272,
+        195834,
+        182514,
+        171067,
+        184508,
+        216456,
+        72989,
+        65669
+      ]
+    },
+    "cache_cold": {
+      "n": 680,
+      "median_ns": 116930.5,
+      "samples_ns": [
+        122985,
+        109725,
+        113400,
+        133050,
+        108463,
+        128353,
+        107862,
+        104207,
+        136866,
+        112019,
+        103406,
+        102134,
+        101143,
+        104577,
+        119800,
+        93170,
+        86300,
+        103396,
+        103927,
+        101322,
+        100682,
+        99119,
+        218559,
+        231468,
+        195274,
+        217818,
+        207041,
+        221313,
+        203777,
+        189124,
+        207572,
+        206761,
+        90997,
+        106470,
+        111788,
+        107352,
+        136265,
+        135023,
+        108854,
+        105358,
+        102644,
+        102464,
+        119921,
+        103326,
+        100121,
+        101042,
+        98047,
+        101753,
+        100501,
+        86640,
+        82114,
+        102625,
+        122485,
+        99720,
+        99600,
+        100992,
+        212159,
+        203766,
+        215043,
+        220682,
+        205600,
+        204207,
+        199971,
+        236126,
+        225870,
+        244308,
+        91978,
+        85138,
+        108223,
+        105098,
+        145910,
+        134101,
+        111017,
+        104137,
+        101403,
+        101813,
+        99730,
+        101032,
+        102183,
+        126991,
+        103176,
+        106430,
+        101203,
+        87822,
+        83515,
+        124858,
+        104216,
+        100952,
+        122054,
+        104768,
+        215254,
+        274383,
+        229285,
+        271438,
+        247923,
+        219049,
+        203716,
+        212159,
+        216586,
+        205349,
+        92570,
+        85759,
+        110426,
+        106310,
+        112249,
+        152079,
+        108523,
+        104708,
+        102284,
+        102584,
+        100601,
+        100481,
+        99099,
+        100010,
+        118278,
+        103736,
+        101343,
+        87732,
+        84267,
+        104598,
+        103366,
+        102384,
+        104276,
+        103075,
+        246441,
+        234833,
+        200541,
+        216526,
+        229375,
+        209916,
+        200942,
+        191598,
+        208273,
+        224338,
+        96184,
+        85859,
+        109525,
+        104958,
+        109635,
+        130537,
+        106390,
+        129395,
+        105999,
+        102063,
+        99950,
+        100441,
+        98939,
+        99370,
+        97687,
+        102674,
+        100621,
+        107672,
+        84367,
+        103645,
+        157086,
+        117246,
+        105338,
+        102384,
+        214513,
+        240431,
+        198018,
+        215955,
+        206711,
+        232900,
+        208454,
+        191468,
+        209816,
+        202925,
+        90296,
+        108283,
+        110286,
+        105920,
+        108614,
+        129695,
+        106420,
+        104968,
+        101653,
+        101643,
+        120031,
+        104528,
+        101333,
+        126430,
+        101552,
+        102404,
+        100972,
+        87531,
+        83756,
+        120031,
+        107151,
+        99930,
+        101542,
+        100291,
+        208864,
+        202545,
+        215995,
+        217437,
+        206771,
+        203907,
+        195974,
+        210186,
+        207773,
+        201513,
+        89014,
+        84618,
+        106611,
+        103917,
+        126701,
+        132449,
+        109875,
+        127471,
+        102704,
+        99600,
+        99219,
+        99720,
+        100051,
+        121153,
+        103466,
+        103295,
+        99740,
+        87061,
+        84367,
+        102935,
+        101423,
+        98678,
+        100892,
+        128663,
+        214333,
+        200832,
+        195535,
+        211358,
+        800494,
+        299842,
+        270978,
+        249946,
+        229025,
+        216346,
+        116825,
+        88212,
+        114012,
+        107312,
+        114242,
+        132369,
+        109925,
+        109174,
+        105659,
+        130326,
+        103586,
+        103476,
+        100972,
+        101672,
+        99059,
+        103476,
+        100421,
+        87732,
+        84637,
+        125378,
+        104497,
+        101062,
+        102494,
+        102094,
+        217817,
+        206070,
+        224127,
+        245119,
+        219180,
+        211799,
+        224858,
+        193872,
+        210226,
+        207542,
+        91878,
+        85448,
+        108894,
+        112139,
+        116465,
+        131407,
+        108613,
+        103386,
+        100661,
+        100852,
+        100792,
+        117697,
+        104267,
+        100291,
+        98508,
+        104367,
+        104187,
+        88453,
+        83917,
+        101903,
+        103926,
+        117977,
+        106029,
+        102354,
+        246100,
+        210226,
+        198679,
+        244007,
+        214452,
+        209666,
+        200501,
+        192009,
+        233521,
+        205039,
+        91698,
+        85749,
+        110096,
+        109465,
+        111067,
+        149675,
+        109795,
+        106129,
+        101222,
+        102063,
+        101522,
+        102153,
+        101052,
+        100341,
+        118489,
+        106741,
+        101182,
+        90356,
+        118188,
+        106971,
+        103676,
+        102314,
+        101633,
+        101312,
+        239310,
+        206441,
+        200611,
+        216225,
+        228774,
+        212961,
+        204127,
+        192419,
+        208464,
+        223837,
+        93180,
+        86050,
+        110116,
+        105418,
+        109114,
+        131688,
+        107472,
+        106259,
+        124357,
+        107561,
+        101853,
+        129434,
+        102254,
+        102454,
+        100751,
+        104397,
+        100161,
+        118478,
+        86891,
+        103906,
+        443137,
+        134693,
+        118778,
+        162344,
+        243427,
+        221293,
+        209174,
+        251048,
+        227041,
+        214803,
+        206090,
+        196495,
+        237698,
+        235614,
+        98298,
+        88634,
+        110075,
+        105989,
+        113941,
+        155144,
+        113570,
+        108103,
+        111478,
+        218188,
+        113511,
+        110196,
+        105069,
+        152570,
+        110666,
+        107972,
+        103055,
+        92148,
+        85008,
+        106791,
+        104968,
+        100481,
+        123937,
+        103896,
+        223976,
+        208653,
+        200192,
+        241484,
+        218469,
+        401184,
+        224789,
+        275264,
+        234573,
+        321163,
+        97357,
+        88372,
+        154522,
+        120652,
+        119029,
+        134663,
+        108663,
+        106530,
+        104216,
+        102845,
+        117687,
+        109875,
+        103636,
+        102544,
+        99820,
+        105069,
+        101262,
+        89334,
+        84427,
+        102594,
+        130436,
+        106370,
+        102224,
+        135253,
+        227032,
+        208323,
+        226231,
+        228894,
+        210447,
+        208554,
+        451999,
+        215124,
+        226321,
+        217627,
+        96175,
+        118628,
+        115563,
+        108964,
+        113520,
+        132389,
+        109535,
+        107773,
+        103896,
+        102164,
+        128113,
+        106260,
+        101543,
+        130386,
+        103776,
+        104998,
+        101623,
+        90045,
+        83696,
+        124638,
+        106199,
+        102804,
+        102194,
+        180522,
+        236226,
+        209515,
+        264277,
+        223937,
+        214082,
+        370347,
+        221623,
+        308063,
+        243857,
+        263807,
+        167572,
+        218929,
+        362235,
+        185960,
+        134582,
+        139600,
+        208323,
+        122645,
+        108494,
+        105839,
+        104777,
+        151658,
+        105619,
+        104027,
+        101934,
+        105799,
+        101653,
+        222034,
+        139010,
+        123085,
+        107511,
+        103546,
+        104858,
+        104117,
+        229486,
+        242315,
+        214593,
+        262265,
+        220922,
+        216466,
+        229345,
+        191278,
+        210397,
+        208033,
+        91617,
+        104898,
+        112309,
+        104948,
+        112179,
+        132699,
+        108012,
+        104628,
+        102915,
+        104437,
+        120912,
+        105299,
+        101393,
+        101293,
+        99780,
+        104778,
+        102585,
+        88503,
+        83235,
+        103826,
+        120191,
+        103075,
+        102504,
+        126521,
+        218008,
+        374123,
+        259941,
+        315394,
+        236726,
+        487083,
+        314723,
+        223446,
+        292510,
+        229565,
+        97687,
+        88493,
+        113921,
+        227191,
+        167392,
+        181964,
+        180592,
+        173091,
+        120401,
+        107041,
+        174042,
+        164077,
+        168864,
+        187652,
+        135824,
+        121814,
+        132560,
+        154633,
+        138178,
+        130736,
+        126440,
+        125709,
+        230717,
+        140622,
+        345870,
+        301734,
+        219730,
+        321384,
+        305210,
+        266962,
+        273992,
+        232369,
+        439752,
+        294363,
+        127392,
+        92149,
+        172410,
+        140902,
+        159940,
+        170577,
+        169004,
+        154793,
+        143235,
+        137306,
+        126240,
+        128463,
+        124878,
+        123737,
+        148574,
+        130035,
+        157056,
+        119189,
+        135054,
+        118969,
+        165349,
+        138027,
+        132369,
+        223306,
+        286341,
+        343377,
+        227232,
+        241333,
+        255384,
+        270036,
+        229545,
+        232029,
+        247843,
+        235224,
+        104958,
+        99700,
+        150987,
+        134903,
+        127151,
+        160892,
+        138157,
+        111177,
+        104067,
+        117036,
+        114772,
+        125479,
+        118078,
+        124747,
+        101923,
+        158778,
+        104067,
+        108283,
+        97156,
+        116545,
+        125900,
+        102054,
+        117697,
+        103405,
+        281834,
+        246661,
+        203567,
+        348815,
+        299540,
+        230837,
+        206821,
+        216866,
+        218178,
+        209055,
+        94412,
+        87923,
+        111408,
+        107241,
+        112599,
+        155964,
+        114833,
+        106530,
+        103166,
+        104968,
+        103445,
+        103095,
+        101673,
+        119360,
+        108443,
+        105879,
+        101233,
+        88033,
+        84107,
+        103466,
+        102444,
+        100151,
+        217027,
+        122845,
+        256085,
+        217758,
+        296646,
+        318820,
+        254583,
+        222294,
+        212841,
+        224988,
+        219651,
+        435295,
+        124457,
+        139640
+      ]
+    },
+    "cache_warm": {
+      "n": 680,
+      "median_ns": 9864.5,
+      "samples_ns": [
+        22925,
+        12358,
+        19880,
+        14071,
+        11217,
+        62674,
+        12619,
+        11047,
+        10256,
+        10676,
+        10356,
+        20210,
+        9725,
+        10656,
+        10036,
+        19620,
+        10987,
+        19289,
+        10445,
+        10186,
+        18337,
+        10346,
+        13911,
+        13580,
+        12519,
+        13611,
+        22324,
+        12659,
+        12639,
+        20271,
+        12629,
+        21773,
+        10586,
+        10416,
+        10235,
+        10145,
+        10306,
+        12058,
+        10045,
+        9895,
+        9674,
+        9905,
+        9615,
+        9585,
+        9494,
+        9574,
+        9324,
+        9574,
+        9645,
+        10255,
+        9424,
+        9534,
+        9494,
+        9555,
+        9464,
+        9614,
+        12128,
+        12589,
+        12139,
+        12949,
+        12809,
+        12419,
+        12319,
+        12158,
+        12318,
+        12589,
+        10295,
+        9905,
+        9965,
+        9775,
+        10025,
+        11827,
+        10085,
+        9784,
+        9765,
+        9344,
+        9584,
+        9755,
+        9574,
+        9384,
+        9594,
+        9595,
+        29674,
+        9905,
+        9835,
+        9314,
+        9715,
+        18488,
+        9785,
+        18007,
+        12128,
+        12068,
+        12098,
+        12619,
+        12489,
+        11808,
+        12028,
+        12038,
+        12499,
+        12219,
+        23455,
+        9955,
+        9955,
+        18638,
+        10125,
+        11798,
+        18848,
+        10015,
+        9885,
+        18568,
+        10055,
+        16174,
+        9944,
+        9425,
+        15544,
+        10796,
+        17226,
+        90215,
+        11868,
+        10586,
+        10285,
+        10155,
+        9595,
+        9744,
+        13170,
+        12699,
+        17998,
+        15894,
+        19429,
+        12799,
+        12629,
+        12459,
+        18157,
+        13761,
+        11137,
+        10596,
+        10165,
+        9705,
+        10235,
+        12238,
+        10076,
+        9704,
+        9735,
+        9615,
+        9614,
+        9434,
+        9404,
+        9535,
+        9314,
+        9625,
+        9314,
+        9995,
+        32629,
+        14853,
+        9604,
+        10516,
+        10115,
+        9805,
+        12438,
+        12389,
+        11898,
+        12619,
+        12558,
+        12128,
+        12088,
+        11988,
+        12349,
+        12399,
+        9915,
+        9985,
+        9845,
+        9815,
+        10025,
+        11588,
+        10225,
+        9464,
+        9675,
+        9714,
+        9615,
+        9394,
+        9264,
+        9294,
+        9454,
+        9725,
+        9474,
+        9975,
+        9764,
+        9504,
+        9725,
+        9715,
+        9534,
+        9434,
+        12479,
+        12098,
+        12129,
+        12729,
+        13601,
+        12258,
+        11738,
+        11317,
+        12349,
+        12378,
+        10175,
+        9764,
+        9635,
+        9574,
+        9755,
+        11678,
+        9624,
+        9525,
+        9774,
+        9374,
+        9294,
+        9404,
+        9454,
+        9434,
+        9434,
+        9404,
+        9514,
+        9765,
+        9264,
+        9524,
+        9494,
+        9494,
+        9344,
+        9544,
+        11547,
+        12049,
+        12208,
+        12539,
+        12489,
+        11748,
+        12048,
+        11748,
+        12298,
+        12268,
+        9835,
+        9794,
+        9755,
+        24317,
+        10146,
+        11857,
+        10245,
+        9584,
+        9454,
+        9494,
+        9424,
+        9414,
+        9435,
+        9455,
+        9475,
+        9534,
+        9204,
+        9985,
+        9424,
+        9384,
+        9465,
+        9665,
+        9654,
+        9374,
+        11788,
+        12068,
+        11958,
+        12569,
+        12269,
+        11838,
+        12028,
+        11807,
+        43495,
+        13451,
+        10075,
+        9915,
+        9985,
+        9724,
+        9885,
+        12208,
+        9875,
+        9505,
+        9304,
+        9344,
+        9474,
+        9314,
+        9464,
+        9504,
+        9244,
+        9544,
+        9344,
+        9735,
+        9354,
+        9524,
+        9574,
+        9554,
+        9444,
+        9524,
+        11878,
+        12088,
+        11647,
+        12088,
+        12309,
+        11728,
+        11918,
+        11727,
+        12218,
+        12488,
+        10066,
+        9854,
+        9755,
+        9664,
+        10065,
+        11357,
+        9795,
+        9504,
+        9805,
+        9654,
+        9885,
+        9384,
+        9374,
+        9354,
+        9424,
+        9524,
+        9264,
+        9754,
+        9274,
+        9274,
+        9574,
+        9394,
+        9334,
+        25989,
+        11888,
+        12118,
+        12378,
+        12719,
+        12338,
+        11798,
+        11988,
+        11788,
+        12088,
+        12269,
+        10155,
+        9664,
+        9664,
+        9594,
+        9725,
+        11537,
+        9845,
+        9564,
+        9544,
+        9184,
+        9384,
+        9324,
+        9394,
+        9264,
+        9364,
+        9985,
+        9745,
+        9845,
+        9534,
+        9464,
+        9544,
+        9695,
+        9434,
+        9624,
+        11968,
+        11958,
+        11978,
+        12359,
+        12359,
+        11958,
+        12008,
+        11557,
+        12479,
+        12219,
+        10095,
+        9785,
+        9755,
+        9604,
+        9725,
+        11307,
+        9554,
+        9364,
+        9574,
+        9354,
+        9474,
+        9424,
+        9344,
+        9404,
+        9324,
+        9574,
+        9404,
+        9645,
+        9254,
+        9495,
+        9664,
+        9394,
+        9324,
+        9464,
+        11667,
+        11728,
+        11578,
+        12318,
+        12269,
+        11758,
+        11607,
+        11558,
+        12469,
+        12208,
+        9835,
+        9664,
+        9625,
+        9524,
+        9995,
+        11497,
+        9354,
+        9344,
+        9634,
+        22915,
+        9975,
+        9425,
+        9695,
+        9344,
+        9554,
+        9474,
+        9324,
+        9845,
+        9534,
+        9324,
+        9504,
+        9484,
+        9394,
+        9534,
+        11878,
+        12098,
+        11538,
+        12639,
+        12409,
+        11387,
+        11978,
+        11758,
+        12519,
+        12198,
+        10005,
+        9635,
+        9624,
+        9534,
+        9795,
+        11357,
+        9634,
+        9575,
+        9414,
+        9324,
+        9354,
+        9354,
+        9264,
+        9374,
+        9304,
+        9474,
+        9254,
+        10236,
+        9704,
+        9454,
+        10496,
+        9564,
+        9364,
+        9444,
+        12038,
+        12038,
+        11608,
+        12469,
+        12659,
+        12078,
+        11878,
+        11828,
+        12258,
+        12539,
+        10055,
+        9565,
+        9684,
+        9745,
+        9894,
+        11458,
+        9524,
+        9304,
+        9234,
+        9345,
+        9324,
+        9374,
+        9655,
+        9274,
+        9164,
+        9604,
+        9384,
+        9615,
+        9365,
+        9204,
+        9394,
+        9434,
+        9284,
+        9474,
+        11778,
+        11958,
+        11687,
+        12629,
+        12058,
+        11708,
+        11827,
+        25088,
+        12960,
+        12278,
+        9945,
+        9595,
+        9784,
+        9544,
+        9785,
+        11487,
+        9495,
+        9575,
+        9554,
+        9214,
+        9534,
+        9314,
+        9444,
+        9414,
+        9484,
+        9464,
+        9444,
+        9725,
+        9223,
+        9465,
+        9334,
+        9424,
+        9394,
+        9625,
+        11827,
+        12049,
+        11867,
+        12378,
+        12299,
+        11718,
+        11858,
+        11577,
+        12489,
+        12128,
+        9815,
+        9675,
+        9664,
+        9634,
+        10136,
+        11418,
+        9664,
+        9494,
+        9424,
+        9294,
+        9625,
+        9204,
+        9404,
+        9264,
+        9224,
+        9574,
+        9244,
+        9684,
+        9384,
+        9544,
+        9284,
+        9655,
+        9144,
+        9374,
+        11637,
+        12109,
+        11817,
+        12629,
+        21883,
+        11898,
+        11868,
+        11717,
+        12269,
+        24587,
+        10926,
+        9755,
+        10155,
+        9454,
+        9825,
+        11417,
+        18177,
+        9505,
+        9324,
+        9505,
+        9395,
+        9395,
+        9154,
+        9374,
+        9214,
+        18357,
+        21843,
+        10376,
+        9875,
+        9424,
+        9424,
+        9474,
+        9475,
+        9585,
+        11817,
+        12129,
+        11948,
+        12489,
+        12258,
+        11988,
+        11837,
+        11628,
+        12459,
+        12308,
+        10035,
+        9605,
+        10335,
+        9504,
+        9925,
+        11938,
+        9715,
+        14862,
+        13710,
+        9715,
+        10076,
+        29775,
+        9575,
+        9495,
+        9324,
+        9685,
+        15734,
+        10576,
+        9614,
+        9485,
+        9425,
+        9515,
+        9424,
+        9494,
+        11928,
+        12168,
+        11868,
+        12709,
+        12419,
+        12138,
+        12379,
+        11778,
+        12619,
+        12719,
+        10366,
+        9905,
+        9634,
+        9605,
+        13651,
+        14833,
+        9814,
+        9535,
+        9494,
+        9334,
+        9334,
+        9565,
+        9284,
+        9304,
+        9334,
+        9494,
+        9234,
+        9604,
+        9334,
+        9424,
+        9434,
+        9204,
+        9304,
+        9594,
+        11587,
+        11657,
+        11477,
+        12048,
+        12138,
+        11888,
+        11547,
+        11437,
+        12148,
+        28053,
+        10466,
+        9715
+      ]
+    }
+  }
+}

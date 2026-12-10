@@ -1,0 +1,2025 @@
+{
+  "cases": 288,
+  "exact": 288,
+  "adapter_match": 288,
+  "extra": 0,
+  "missing": 0,
+  "rows": [
+    {
+      "id": "D001",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D002",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D003",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D004",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D005",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D006",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D007",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D008",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D009",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D010",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D011",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D012",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D013",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D014",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D015",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D016",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D017",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D018",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D019",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D020",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D021",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D022",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D023",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D024",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D025",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D026",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D027",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D028",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D029",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D030",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D031",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D032",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D033",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D034",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D035",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D036",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D037",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D038",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D039",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D040",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D041",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D042",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D043",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D044",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D045",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D046",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D047",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D048",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D049",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D050",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D051",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D052",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D053",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D054",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D055",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D056",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D057",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D058",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D059",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D060",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D061",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D062",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D063",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D064",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D065",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D066",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D067",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D068",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D069",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D070",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D071",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D072",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D073",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D074",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D075",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D076",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D077",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D078",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D079",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D080",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D081",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D082",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D083",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D084",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D085",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D086",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D087",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D088",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D089",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D090",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D091",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D092",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D093",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D094",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D095",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D096",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D097",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D098",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D099",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D100",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D101",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D102",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D103",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D104",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D105",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D106",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D107",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D108",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D109",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D110",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D111",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D112",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D113",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D114",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D115",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D116",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D117",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D118",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D119",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D120",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D121",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D122",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D123",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D124",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D125",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D126",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D127",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D128",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D129",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D130",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D131",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D132",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D133",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D134",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D135",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D136",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D137",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D138",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D139",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D140",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D141",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D142",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D143",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D144",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D145",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D146",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D147",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D148",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D149",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D150",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D151",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D152",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D153",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D154",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D155",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D156",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D157",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D158",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D159",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D160",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D161",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D162",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D163",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D164",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D165",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D166",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D167",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D168",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D169",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D170",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D171",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D172",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D173",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D174",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D175",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D176",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D177",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D178",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D179",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D180",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D181",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D182",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D183",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D184",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D185",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D186",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D187",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D188",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D189",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D190",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D191",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D192",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D193",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D194",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D195",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D196",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D197",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D198",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D199",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D200",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D201",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D202",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D203",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D204",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D205",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D206",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D207",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D208",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D209",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D210",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D211",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D212",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D213",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D214",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D215",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D216",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D217",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D218",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D219",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D220",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D221",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D222",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D223",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D224",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D225",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D226",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D227",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D228",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D229",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D230",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D231",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D232",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D233",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D234",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D235",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D236",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D237",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D238",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D239",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D240",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D241",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D242",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D243",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D244",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D245",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D246",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D247",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D248",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D249",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D250",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D251",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D252",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D253",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D254",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D255",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D256",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D257",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D258",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D259",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D260",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D261",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D262",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D263",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D264",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D265",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D266",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D267",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D268",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D269",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D270",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D271",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D272",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D273",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D274",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D275",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D276",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D277",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D278",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D279",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D280",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D281",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D282",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D283",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D284",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D285",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D286",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D287",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    },
+    {
+      "id": "D288",
+      "adapter_match": true,
+      "exact": true,
+      "extra": 0,
+      "missing": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "Fixed pattern scan for obvious credential-like strings; no secret values retained; not complete privacy, security, rights or dependency review.",
+  "files_scanned": 1504,
+  "matches": [],
+  "suffix_counts": {
+    ".md": 243,
+    ".yml": 3,
+    "(none)": 6,
+    ".json": 418,
+    ".cff": 4,
+    ".scl": 33,
+    ".log": 182,
+    ".py": 542,
+    ".csv": 8,
+    ".txt": 41,
+    ".conllu": 1,
+    ".lean": 1,
+    ".wav": 4,
+    ".exit": 3,
+    ".jsonl": 9,
+    ".gz": 3,
+    ".zip": 2,
+    ".ipynb": 1
+  }
+}

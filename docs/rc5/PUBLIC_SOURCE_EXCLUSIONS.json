@@ -1,0 +1,12 @@
+{
+  "schema": "scl.rc5.public_source.exclusions/1",
+  "scope": "UFAL corpus content only; not general redistribution clearance",
+  "excluded": {
+    "EXTERNAL_RESULTS_076.json": "81feceec81f8e057a92d1cb93ecc207b77cb89eac52b1599f662642ab3802656",
+    "external/ufal_published_excerpt_076.conllu": "52852fc8ab0d0c2c22e1d2e04b521d7b68b29bf4e40fb859b70c065401f38d6f",
+    "research/history/SCL_RC3_Complete_Research_Package.zip": "de378c6b04a2c023a827517e7a9eeac20761c749b6244e2bbb4e92c079e00e2e",
+    "rc4/EXTERNAL_RESULTS_076.json": "81feceec81f8e057a92d1cb93ecc207b77cb89eac52b1599f662642ab3802656",
+    "rc4/external/ufal_published_excerpt_076.conllu": "52852fc8ab0d0c2c22e1d2e04b521d7b68b29bf4e40fb859b70c065401f38d6f",
+    "rc4/research/history/SCL_RC3_Complete_Research_Package.zip": "de378c6b04a2c023a827517e7a9eeac20761c749b6244e2bbb4e92c079e00e2e"
+  }
+}

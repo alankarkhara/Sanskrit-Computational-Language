@@ -1,0 +1,13 @@
+test_all_codecs (rc5.test_e13.E13.test_all_codecs) ... ok
+test_equal_model_boundary (rc5.test_e13.E13.test_equal_model_boundary) ... ok
+test_fixture (rc5.test_e13.E13.test_fixture) ... ok
+test_invalid_and_hold (rc5.test_e13.E13.test_invalid_and_hold) ... ok
+test_invalid_prose (rc5.test_e13.E13.test_invalid_prose) ... ok
+test_morph_payload (rc5.test_e13.E13.test_morph_payload) ... ok
+test_runtime_error (rc5.test_e13.E13.test_runtime_error) ... ok
+test_wrong (rc5.test_e13.E13.test_wrong) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.064s
+
+OK

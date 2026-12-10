@@ -1,0 +1,11 @@
+test_ambiguity_and_missing_permit (rc5.test_e422_expression.Tests.test_ambiguity_and_missing_permit) ... ok
+test_binding (rc5.test_e422_expression.Tests.test_binding) ... ok
+test_exact (rc5.test_e422_expression.Tests.test_exact) ... ok
+test_malformed (rc5.test_e422_expression.Tests.test_malformed) ... ok
+test_no_execution_during_permit (rc5.test_e422_expression.Tests.test_no_execution_during_permit) ... ok
+test_runtime_invalid (rc5.test_e422_expression.Tests.test_runtime_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.239s
+
+OK

@@ -1,0 +1,9 @@
+(krama
+ (upayoga rc3_rules)
+ ; A researcher's program checks its already-bound grammatical roles against a receipt.
+ (darśaya (āhvāna delivery_binding
+   (karma (pāṭha letterB)) (sampradāna (pāṭha Rama))
+   (receipt_object (pāṭha letterB)) (receipt_recipient (pāṭha Rama))))
+ (darśaya (āhvāna delivery_binding
+   (karma (pāṭha letterB)) (sampradāna (pāṭha Rama))
+   (receipt_object (pāṭha letterA)) (receipt_recipient (pāṭha Rama)))))
