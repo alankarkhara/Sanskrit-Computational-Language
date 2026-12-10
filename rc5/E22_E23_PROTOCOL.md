@@ -1,0 +1,12 @@
+# E2.2 / E2.3 private development
+E2.2 keeps the original E2 five arms, prompts (plus one common constraint instruction), manifest, model revision, and partial RC4 adapter. Every arm receives the same finite output domain per case. A token trie restricts greedy decoding to one canonical JSON record in that domain plus EOS. This is finite-output constrained generation, not an unrestricted JSON Schema engine. Candidate domains are constructed from the group contract and public source/evidence only, never expected answers or tool hints. The domain supplies structural knowledge to every arm: allowed group statuses, valid Boolean/status pairings, bounded counts 0–32, permutations of known candidate IDs (max 8), source-mentioned dates/times or null, and finite grammatical role names. It is not an independently validated semantic parser. Wrong valid choices still count as wrong. All 140 existing expected decisions are in the output domain; this is a development check, not evidence of accuracy. All 700 pending rows are retained. Actual model inference, tokenization verification against the pinned tokenizer, and timing remain pending. Compare to E2 descriptively: prompt and output decoding both changed. No inference exception versus output failure separation in this prototype; raw error retained. No live actions, no authorization.
+
+E2.3 is a partial coverage audit and native RC4 adapter extension, NOT a complete RC4 integration. Eight additional all/any cases use archived RC4 Strong Kleene guard evaluation with a new output projection. Original 60 cases still use the previous partial adapter; 72 are not integrated. For the 8 newly wired cases all native projections match development expectations. Original E2.2 retains the old adapter to isolate the decoding change; E2.3 is a separate callable, not yet wired into the five-arm runner. Reference, cardinality quantifiers, authority and handoff require further contract mapping; do not use RC5 logic under the RC4 label. No new Paninian rules. Existing archive members preserved; independent pilot and release gate outstanding.
+
+Commands (from extracted root, install pinned RC4 dependencies):
+```
+python -B -m unittest rc5.test_e22 rc5.test_e23_coverage -v
+python -B -m unittest discover -s rc5 -p 'test_*.py' -q
+python -B -m rc5.e22 --actual --output e22_actual.json
+```
+The GPU experiment is 700 planned model calls; no actual model calls performed locally. Preserve all previous evidence and do not publish.

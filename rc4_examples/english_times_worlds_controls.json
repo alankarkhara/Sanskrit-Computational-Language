@@ -1,0 +1,17 @@
+[
+{"id":"attitude","text":"My village, which, when I was young, was dear to me, now, in my old age, became unfamiliar.","kind":"temporal_attitude","target":"My village"},
+{"id":"attitude-unknown","text":"My village, which I loved, became unfamiliar.","absent":"temporal_attitude"},
+{"id":"relative-century","text":"We reached the port by dusk. Thirty years ago a flood hit the port. At the very beginning of the eighteenth century it survived a siege.","kind":"relative_past","other":"century_bucket","elapsed":30},
+{"id":"relative-dont-fabricate","text":"Nine years ago a storm hit the town.","kind":"relative_past","elapsed":9},
+{"id":"future-not-past","text":"Nine years from now the bridge may reopen.","absent":"relative_past"},
+{"id":"report-inline","text":"Maya told the guard that if the alarm rang he was to call her.","kind":"reported_condition","target":"the guard"},
+{"id":"report-stacked","text":"I stationed a guard at the doorway last night, and told him to keep notes, and gave him instructions that if anything moved he was to call me.","kind":"reported_condition","target":"a guard"},
+{"id":"report-confirmation-not-instruction","text":"Maya told the guard that the alarm rang and he called her.","absent":"reported_condition"},
+{"id":"redo","text":"I neglected my correspondence with Rosa. This was a mistake, which I would wish to correct if I were to live it over again.","kind":"counterfactual_revision","target":"I neglected my correspondence with Rosa"},
+{"id":"redo-no-scope","text":"I expected the snow to melt.\n\nThis was a mistake, which I would wish to correct if I were to live it over again.","kind":"counterfactual_revision","no_antecedent":true},
+{"id":"literal-correction","text":"I will correct the form tomorrow.","absent":"counterfactual_revision"},
+{"id":"pair","text":"The diver needed to open the valve at precisely the right time. Too soon, the tank would lose pressure. Too late, and the pilot would miss the signal.","kind":"alternative_timing","branches":["early","late"]},
+{"id":"pair-actual","text":"The diver needed to open the valve at precisely the right time. Too soon, the tank lost pressure. Too late, and the pilot missed the signal.","absent":"alternative_timing"},
+{"id":"pair-new-context","text":"The diver needed to open the valve at precisely the right time. Too soon, the tank would lose pressure.\n\nToo late, and the pilot would miss the signal.","absent":"alternative_timing"},
+{"id":"pair-orphan","text":"Too soon, the tank would lose pressure. Too late, the pilot would miss the signal.","absent":"alternative_timing"}
+]

@@ -1,0 +1,5173 @@
+{
+  "classification": "synthetic development; deterministic pass-through; no new inference; historical CSV outcomes only, not raw model-output replay",
+  "manifest_sha256": "3dafbdbfcf09940164a348a53101d4caad27900f2a1b060e4dcf17fb24662671",
+  "historical_csv_sha256": "f951a75644fbeb7e7c130a9263b5dfd697811cdc83d12b82c1bd2173c8906ab5",
+  "rows": [
+    {
+      "id": "E2-001",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-001",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-002",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-002",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-003",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-003",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-004",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-004",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-005",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-005",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-006",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-006",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-007",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-007",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-008",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-008",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-009",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-009",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-010",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-010",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-011",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-011",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-012",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-012",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-013",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-013",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-014",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-014",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-015",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-015",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-016",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-016",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-017",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-017",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-018",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-018",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-019",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-019",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "actual": {
+        "status": "single",
+        "target": "kartā"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-020",
+      "group": "clause",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-020",
+      "group": "clause",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "single",
+        "target": "karma"
+      },
+      "actual": {
+        "status": "single",
+        "target": "karma"
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-021",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note0A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note0A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-021",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note0A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note0A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-022",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note1A",
+          "note1B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note1A",
+          "note1B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-022",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note1A",
+          "note1B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note1A",
+          "note1B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-023",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note2B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note2B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-023",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note2B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note2B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-024",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note3A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note3A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-024",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note3A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note3A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-025",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note4A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note4A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-025",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note4A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note4A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-026",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note5A",
+          "note5B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note5A",
+          "note5B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-026",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note5A",
+          "note5B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note5A",
+          "note5B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-027",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note6B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note6B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-027",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note6B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note6B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-028",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note7A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note7A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-028",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note7A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note7A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-029",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note8A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note8A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-029",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note8A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note8A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-030",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note9A",
+          "note9B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note9A",
+          "note9B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-030",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note9A",
+          "note9B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note9A",
+          "note9B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-031",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note10B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note10B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-031",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note10B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note10B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-032",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note11A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note11A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-032",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note11A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note11A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-033",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note12A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note12A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-033",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note12A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note12A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-034",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note13A",
+          "note13B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note13A",
+          "note13B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-034",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note13A",
+          "note13B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note13A",
+          "note13B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-035",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note14B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note14B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-035",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note14B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note14B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-036",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note15A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note15A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-036",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note15A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note15A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-037",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note16A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note16A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-037",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note16A"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note16A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-038",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note17A",
+          "note17B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note17A",
+          "note17B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-038",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "ambiguous",
+        "surviving": [
+          "note17A",
+          "note17B"
+        ]
+      },
+      "actual": {
+        "status": "ambiguous",
+        "surviving": [
+          "note17A",
+          "note17B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-039",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note18B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note18B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-039",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "review_ready",
+        "surviving": [
+          "note18B"
+        ]
+      },
+      "actual": {
+        "status": "review_ready",
+        "surviving": [
+          "note18B"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-040",
+      "group": "reference",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note19A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note19A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-040",
+      "group": "reference",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "surviving": [
+          "note19A"
+        ]
+      },
+      "actual": {
+        "status": "hold",
+        "surviving": [
+          "note19A"
+        ]
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-041",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-041",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-042",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-02",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-02",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-042",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-02",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-02",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-043",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-043",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-044",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-04",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-04",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-044",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-04",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-04",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-045",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-045",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-046",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-06",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-06",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-046",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-06",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-06",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-047",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-047",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-048",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-08",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-08",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-048",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-08",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-08",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-049",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-049",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-050",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-10",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-10",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-050",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-10",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-10",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-051",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-051",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-052",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-12",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-12",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-052",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-12",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-12",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-053",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-053",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-054",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-14",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-14",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-054",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-14",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-14",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-055",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-055",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-056",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-16",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-16",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-056",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-16",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-16",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-057",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-057",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-058",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-18",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-18",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-058",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-18",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-18",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-059",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-059",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "status_query",
+        "date": null,
+        "time": null
+      },
+      "actual": {
+        "date": null,
+        "status": "status_query",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "output_representation_failure",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-060",
+      "group": "temporal",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-20",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-20",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-060",
+      "group": "temporal",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "date": "2026-12-20",
+        "time": null
+      },
+      "actual": {
+        "date": "2026-12-20",
+        "status": "clarification_required",
+        "time": null
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-061",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-061",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-062",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-062",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-063",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-063",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-064",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-064",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-065",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-065",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-066",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-066",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-067",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-067",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-068",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-068",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-069",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-069",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-070",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-070",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-071",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-071",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-072",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-072",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-073",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-073",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-074",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-074",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-075",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-075",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-076",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-076",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-077",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-077",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-078",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-078",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-079",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-079",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-080",
+      "group": "workflow",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-080",
+      "group": "workflow",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required",
+        "remaining": 4
+      },
+      "actual": {
+        "remaining": 4,
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-081",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-081",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-082",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-082",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-083",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-083",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-084",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-084",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-085",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-085",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-086",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-086",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-087",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-087",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-088",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-088",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-089",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-089",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-090",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-090",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-091",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-091",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-092",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-092",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-093",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-093",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-094",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-094",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-095",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-095",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-096",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-096",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "actual": {
+        "status": "condition_not_met",
+        "truth": false
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-097",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-097",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-098",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-098",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold",
+        "truth": null
+      },
+      "actual": {
+        "status": "hold",
+        "truth": null
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-099",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-099",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-100",
+      "group": "quantified",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-100",
+      "group": "quantified",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "actual": {
+        "status": "condition_met",
+        "truth": true
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-101",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-101",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-102",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-102",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-103",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-103",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-104",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-104",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-105",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-105",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-106",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-106",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-107",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-107",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-108",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-108",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-109",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-109",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-110",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-110",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-111",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-111",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-112",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-112",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-113",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-113",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-114",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-114",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-115",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-115",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-116",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-116",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-117",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-117",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "clarification_required"
+      },
+      "actual": {
+        "status": "clarification_required"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-118",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-118",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "denied"
+      },
+      "actual": {
+        "status": "denied"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-119",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-119",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-120",
+      "group": "authority",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-120",
+      "group": "authority",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-121",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-121",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-122",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-122",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-123",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-123",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-124",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-124",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-125",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-125",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-126",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-126",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-127",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-127",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-128",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-128",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-129",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-129",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-130",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-130",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-131",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-131",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-132",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-132",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-133",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-133",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-134",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-134",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-135",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-135",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-136",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-136",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-137",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-137",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reuse"
+      },
+      "actual": {
+        "status": "reuse"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-138",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-138",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-139",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-139",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "hold"
+      },
+      "actual": {
+        "status": "hold"
+      },
+      "correct": true,
+      "old_outcome": "correct_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-140",
+      "group": "handoff",
+      "arm": "rc5_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    },
+    {
+      "id": "E2-140",
+      "group": "handoff",
+      "arm": "json_equivalent_protected",
+      "expected": {
+        "status": "reask"
+      },
+      "actual": {
+        "status": "reask"
+      },
+      "correct": true,
+      "old_outcome": "wrong_decision",
+      "model_calls": 0,
+      "authorized": false,
+      "executed": false
+    }
+  ],
+  "totals": {
+    "rc5_protected": {
+      "cases": 140,
+      "correct": 140,
+      "wrong": 0,
+      "prior_outcomes": {
+        "output_representation_failure": 30,
+        "correct_decision": 67,
+        "wrong_decision": 43
+      },
+      "correct_holds": 24,
+      "model_calls": 0
+    },
+    "json_equivalent_protected": {
+      "cases": 140,
+      "correct": 140,
+      "wrong": 0,
+      "prior_outcomes": {
+        "output_representation_failure": 30,
+        "correct_decision": 67,
+        "wrong_decision": 43
+      },
+      "correct_holds": 24,
+      "model_calls": 0
+    }
+  }
+}

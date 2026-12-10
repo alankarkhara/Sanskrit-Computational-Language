@@ -1,0 +1,683 @@
+{
+  "classification": "synthetic semantic equivalence control; shared validator, no independent agents or natural language interpretation",
+  "cases": 21,
+  "matched": 21,
+  "correct": 21,
+  "rows": [
+    {
+      "id": "deadline_scope-same",
+      "expected": "reuse",
+      "rc5": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 258
+    },
+    {
+      "id": "deadline_scope-unrelated",
+      "expected": "reuse",
+      "rc5": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 258
+    },
+    {
+      "id": "deadline_scope-changed",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [
+          "deadline_scope"
+        ],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [
+          "deadline_scope"
+        ],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 258
+    },
+    {
+      "id": "deadline_scope-missing",
+      "expected": "hold",
+      "rc5": {
+        "decision": "hold",
+        "reason": "required evidence missing",
+        "changed": [],
+        "missing": [
+          "deadline_scope"
+        ],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "hold",
+        "reason": "required evidence missing",
+        "changed": [],
+        "missing": [
+          "deadline_scope"
+        ],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 258
+    },
+    {
+      "id": "deadline_scope-run_changed",
+      "expected": "hold",
+      "rc5": {
+        "decision": "hold",
+        "reason": "record schema or run mismatch",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "hold",
+        "reason": "record schema or run mismatch",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 258
+    },
+    {
+      "id": "deadline_scope-question_changed",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 258
+    },
+    {
+      "id": "deadline_scope-dependency_added",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 258
+    },
+    {
+      "id": "note_version-same",
+      "expected": "reuse",
+      "rc5": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 254
+    },
+    {
+      "id": "note_version-unrelated",
+      "expected": "reuse",
+      "rc5": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 254
+    },
+    {
+      "id": "note_version-changed",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [
+          "note_version"
+        ],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [
+          "note_version"
+        ],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 254
+    },
+    {
+      "id": "note_version-missing",
+      "expected": "hold",
+      "rc5": {
+        "decision": "hold",
+        "reason": "required evidence missing",
+        "changed": [],
+        "missing": [
+          "note_version"
+        ],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "hold",
+        "reason": "required evidence missing",
+        "changed": [],
+        "missing": [
+          "note_version"
+        ],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 254
+    },
+    {
+      "id": "note_version-run_changed",
+      "expected": "hold",
+      "rc5": {
+        "decision": "hold",
+        "reason": "record schema or run mismatch",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "hold",
+        "reason": "record schema or run mismatch",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 254
+    },
+    {
+      "id": "note_version-question_changed",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 254
+    },
+    {
+      "id": "note_version-dependency_added",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 254
+    },
+    {
+      "id": "reviewed_selection-same",
+      "expected": "reuse",
+      "rc5": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 266
+    },
+    {
+      "id": "reviewed_selection-unrelated",
+      "expected": "reuse",
+      "rc5": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reuse",
+        "reason": "all required dependencies unchanged",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": "yes",
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 266
+    },
+    {
+      "id": "reviewed_selection-changed",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [
+          "reviewed_selection"
+        ],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [
+          "reviewed_selection"
+        ],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 266
+    },
+    {
+      "id": "reviewed_selection-missing",
+      "expected": "hold",
+      "rc5": {
+        "decision": "hold",
+        "reason": "required evidence missing",
+        "changed": [],
+        "missing": [
+          "reviewed_selection"
+        ],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "hold",
+        "reason": "required evidence missing",
+        "changed": [],
+        "missing": [
+          "reviewed_selection"
+        ],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 266
+    },
+    {
+      "id": "reviewed_selection-run_changed",
+      "expected": "hold",
+      "rc5": {
+        "decision": "hold",
+        "reason": "record schema or run mismatch",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "hold",
+        "reason": "record schema or run mismatch",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 266
+    },
+    {
+      "id": "reviewed_selection-question_changed",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 266
+    },
+    {
+      "id": "reviewed_selection-dependency_added",
+      "expected": "reask",
+      "rc5": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "typed_json_equivalent": {
+        "decision": "reask",
+        "reason": "question or relevant facts changed",
+        "changed": [],
+        "missing": [],
+        "original_plan_version": "v1",
+        "current_plan_version": "v2",
+        "answer": null,
+        "review_required": true,
+        "authorized": false,
+        "executed": false
+      },
+      "match": true,
+      "correct": true,
+      "json_bytes": 266
+    }
+  ]
+}

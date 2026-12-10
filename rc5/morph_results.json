@@ -1,0 +1,544 @@
+[
+  {
+    "group": "E12",
+    "source": "rāmaḥ pustakam paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ pustakam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 27,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      }
+    ]
+  },
+  {
+    "group": "E12",
+    "source": "rāmau pustakam paṭhataḥ",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmau pustakam paṭhataḥ",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 28,
+        "prior_bytes": 41,
+        "json_bytes": 59
+      }
+    ]
+  },
+  {
+    "group": "E12",
+    "source": "sītā pustakam ānayati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "sītā pustakam ānayati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 24,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      }
+    ]
+  },
+  {
+    "group": "E12",
+    "source": "rāmaḥ sītāyai pustakam dadāti",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ pustakam sītāyai dadāti",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 35,
+        "prior_bytes": 49,
+        "json_bytes": 73
+      }
+    ]
+  },
+  {
+    "group": "E12",
+    "source": "rāmaḥ grāmam gacchati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ grāmam gacchati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 25,
+        "prior_bytes": 36,
+        "json_bytes": 54
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmaḥ pustakam paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ pustakam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 27,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmaḥ phalam paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ phalam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 25,
+        "prior_bytes": 36,
+        "json_bytes": 54
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmaḥ pustake paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ pustake paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 26,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmaḥ phalāni paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ phalāni paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 27,
+        "prior_bytes": 36,
+        "json_bytes": 54
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "sītā pustakam paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "sītā pustakam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 25,
+        "prior_bytes": 39,
+        "json_bytes": 57
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "sītā phalam paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "sītā phalam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 23,
+        "prior_bytes": 37,
+        "json_bytes": 55
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "sītā pustake paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "sītā pustake paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 24,
+        "prior_bytes": 39,
+        "json_bytes": 57
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "sītā phalāni paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "sītā phalāni paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 25,
+        "prior_bytes": 37,
+        "json_bytes": 55
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "devau pustakam paṭhataḥ",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "devau pustakam paṭhataḥ",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 27,
+        "prior_bytes": 40,
+        "json_bytes": 58
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "devau phalam paṭhataḥ",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "devau phalam paṭhataḥ",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 25,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "devau pustake paṭhataḥ",
+    "status": "ambiguous",
+    "candidate_count": 2,
+    "candidates": [
+      {
+        "wire": "S5|paṭhataḥ|0:pustaka:210|1:deva:011",
+        "mode": "explicit",
+        "exact": true,
+        "bytes": 40,
+        "prior_bytes": 40,
+        "json_bytes": 58
+      },
+      {
+        "wire": "S5|paṭhataḥ|0:deva:010|1:pustaka:211",
+        "mode": "explicit",
+        "exact": true,
+        "bytes": 40,
+        "prior_bytes": 40,
+        "json_bytes": 58
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "devau phalāni paṭhataḥ",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "devau phalāni paṭhataḥ",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 27,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmāḥ pustakam paṭhanti",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmāḥ pustakam paṭhanti",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 29,
+        "prior_bytes": 39,
+        "json_bytes": 57
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmāḥ phalam paṭhanti",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmāḥ phalam paṭhanti",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 27,
+        "prior_bytes": 37,
+        "json_bytes": 55
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmāḥ pustake paṭhanti",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmāḥ pustake paṭhanti",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 28,
+        "prior_bytes": 39,
+        "json_bytes": 57
+      }
+    ]
+  },
+  {
+    "group": "base",
+    "source": "rāmāḥ phalāni paṭhanti",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmāḥ phalāni paṭhanti",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 29,
+        "prior_bytes": 37,
+        "json_bytes": 55
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ pustakam sītayā saha paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ pustakam sītayā saha paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 41,
+        "prior_bytes": 567,
+        "json_bytes": 564
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ pustakam rāmāt vinā paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ pustakam rāmāt vinā paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 41,
+        "prior_bytes": 576,
+        "json_bytes": 573
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ pustakam rāma, paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāma, rāmaḥ pustakam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 34,
+        "prior_bytes": 562,
+        "json_bytes": 559
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ pustakam navam paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ navam pustakam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 33,
+        "prior_bytes": 615,
+        "json_bytes": 612
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ pustakam navaḥ paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "navaḥ rāmaḥ pustakam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 35,
+        "prior_bytes": 610,
+        "json_bytes": 607
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ phalam sītayā saha paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ phalam sītayā saha paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 39,
+        "prior_bytes": 565,
+        "json_bytes": 562
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ phalam rāmāt vinā paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ phalam rāmāt vinā paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 39,
+        "prior_bytes": 574,
+        "json_bytes": 571
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ phalam rāma, paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāma, rāmaḥ phalam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 32,
+        "prior_bytes": 560,
+        "json_bytes": 557
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ phalam navam paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "rāmaḥ navam phalam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 31,
+        "prior_bytes": 613,
+        "json_bytes": 610
+      }
+    ]
+  },
+  {
+    "group": "extended",
+    "source": "rāmaḥ phalam navaḥ paṭhati",
+    "status": "single",
+    "candidate_count": 1,
+    "candidates": [
+      {
+        "wire": "navaḥ rāmaḥ phalam paṭhati",
+        "mode": "inflected",
+        "exact": true,
+        "bytes": 33,
+        "prior_bytes": 608,
+        "json_bytes": 605
+      }
+    ]
+  },
+  {
+    "group": "ambiguous",
+    "source": "rāmaḥ devaḥ gacchati",
+    "status": "unsupported",
+    "candidate_count": 0,
+    "candidates": []
+  },
+  {
+    "group": "ambiguous",
+    "source": "rāmau devau paṭhataḥ",
+    "status": "ambiguous",
+    "candidate_count": 2,
+    "candidates": [
+      {
+        "wire": "S5|paṭhataḥ|0:rāma:010|1:deva:011",
+        "mode": "explicit",
+        "exact": true,
+        "bytes": 38,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      },
+      {
+        "wire": "S5|paṭhataḥ|0:deva:010|1:rāma:011",
+        "mode": "explicit",
+        "exact": true,
+        "bytes": 38,
+        "prior_bytes": 38,
+        "json_bytes": 56
+      }
+    ]
+  },
+  {
+    "group": "unsupported",
+    "source": "rāmaḥ nonsense paṭhati",
+    "status": "unsupported",
+    "candidate_count": 0,
+    "candidates": []
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "schema":"scl.inflection-input.rc4/1",
+  "verbs":[
+    {"root":"bhū","stems":{"active":{"present":"bhava","imperfect":"abhava","future":"bhaviṣya","conditional":"abhaviṣya"},"middle":{"present":"bhava"}}},
+    {"root":"paṭh","stems":{"active":{"present":"paṭha","imperfect":"apaṭha","future":"paṭhiṣya","conditional":"apaṭhiṣya"},"passive":{"present":"paṭhya","imperfect":"apaṭhya"}}},
+    {"root":"nī"},
+    {"root":"dā","agent_nominative":["dātā","dātārau","dātāraḥ"]}
+  ]
+}

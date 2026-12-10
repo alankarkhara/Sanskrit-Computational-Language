@@ -1,0 +1,62 @@
+{
+  "release": "1.0.0-rc.5",
+  "implementation_profile": "E4.46",
+  "release_status": "private staging candidate; not published or independently scientifically certified",
+  "fresh_clean_e446": {
+    "rc5_regression": {
+      "passed": 404,
+      "total": 404,
+      "seconds": 46.843
+    },
+    "rc4_regression": {
+      "passed": 1366,
+      "total": 1366,
+      "seconds": 23.116
+    },
+    "combined_unit_tests": {
+      "passed": 1770,
+      "total": 1770
+    },
+    "inherited_gate": {
+      "passed": 68,
+      "total": 68,
+      "rc4_hashes": 752,
+      "inherited_hashes": 476,
+      "language_contract": {
+        "passed": 17,
+        "total": 17
+      },
+      "two_agent_demo": {
+        "passed": 7,
+        "total": 7
+      }
+    }
+  },
+  "fresh_direct_grammar": {
+    "verbal_derivations": 54,
+    "structured_premise_checks": 72,
+    "directly_exercised_sutra_ids": 20,
+    "vowel_boundary_examples": 4,
+    "consonant_boundary_examples": 2,
+    "marker_probe": 1
+  },
+  "register_regeneration": "byte-identical",
+  "quickstart_preflight": "passed",
+  "historical_metadata_reconstruction": "752/752 hash matches",
+  "new_markdown_local_links": "passed",
+  "CI_and_CITATION_yaml_syntax": "passed; actual GitHub Actions not run",
+  "final_archive_checks": "see separate wrapper/packaging evidence",
+  "credential_pattern_scan": {
+    "files_scanned": 1504,
+    "pattern_matches": 0,
+    "scope": "limited, non-exhaustive"
+  },
+  "open": [
+    "independent Sanskrit scholarly validation",
+    "complete source and asset ownership/provenance/privacy review",
+    "actual no-SCL vs SCL live inference and blinded semantic adjudication",
+    "actual comparative model tokens",
+    "independent reproduction",
+    "GitHub staging CI and maintainer approval"
+  ]
+}

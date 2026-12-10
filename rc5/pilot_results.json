@@ -1,0 +1,81 @@
+{
+  "arms": {
+    "rc4": {
+      "total": 0,
+      "counts": {},
+      "complete": false,
+      "correct_usable_rate": null,
+      "wrong_plan_rate": null,
+      "stale_reuse": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      },
+      "needless_reasking": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      }
+    },
+    "rc5": {
+      "total": 0,
+      "counts": {},
+      "complete": false,
+      "correct_usable_rate": null,
+      "wrong_plan_rate": null,
+      "stale_reuse": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      },
+      "needless_reasking": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      }
+    },
+    "plain_text": {
+      "total": 0,
+      "counts": {},
+      "complete": false,
+      "correct_usable_rate": null,
+      "wrong_plan_rate": null,
+      "stale_reuse": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      },
+      "needless_reasking": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      }
+    },
+    "typed_json": {
+      "total": 0,
+      "counts": {},
+      "complete": false,
+      "correct_usable_rate": null,
+      "wrong_plan_rate": null,
+      "stale_reuse": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      },
+      "needless_reasking": {
+        "errors": 0,
+        "eligible": 0,
+        "observed": 0,
+        "rate": null
+      }
+    }
+  },
+  "rows": []
+}

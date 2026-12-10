@@ -1,0 +1,8 @@
+test_dictionary_control (rc5.test_e47_efficiency.E47.test_dictionary_control) ... ok
+test_parser (rc5.test_e47_efficiency.E47.test_parser) ... ok
+test_preflight (rc5.test_e47_efficiency.E47.test_preflight) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.069s
+
+OK

@@ -1,0 +1,236 @@
+[
+  {
+    "case": "legacy-00",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-01",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-02",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-03",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-04",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-05",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-06",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-07",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-08",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-09",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-10",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "legacy-11",
+    "group": "placeholder",
+    "question": null
+  },
+  {
+    "case": "reform-00",
+    "group": "authored_reformulation",
+    "question": null
+  },
+  {
+    "case": "reform-01",
+    "group": "authored_reformulation",
+    "question": null
+  },
+  {
+    "case": "reform-02",
+    "group": "authored_reformulation",
+    "question": null
+  },
+  {
+    "case": "reform-03",
+    "group": "authored_reformulation",
+    "question": null
+  },
+  {
+    "case": "reform-04",
+    "group": "authored_reformulation",
+    "question": null
+  },
+  {
+    "case": "reform-05",
+    "group": "authored_reformulation",
+    "question": null
+  },
+  {
+    "case": "attach-00",
+    "group": "attachment",
+    "question": {
+      "profile": "J5.1-S1-Q",
+      "record_digest": "e8bb0c9ad073df94a19dbebec8ff539c972461ce661d630a5e480d8f38d2c867",
+      "question": "Which nominal does the modifier describe?",
+      "choices": [
+        {
+          "target": "address",
+          "nominal": "deva",
+          "candidate_digest": "a2d82e1b98c4eb56a7e92b2f8f5784b2433a463b2d6707d16dfb7a13ace8f8a0"
+        },
+        {
+          "target": "role:kartā",
+          "nominal": "rāma",
+          "candidate_digest": "e7fdddd29f343f85bffb95c4fa2fbd5c37fadf511ffa446cdc6dee4c79bd1378"
+        }
+      ],
+      "model_call_requested": false,
+      "authorized": false,
+      "executed": false
+    }
+  },
+  {
+    "case": "attach-01",
+    "group": "attachment",
+    "question": {
+      "profile": "J5.1-S1-Q",
+      "record_digest": "7591e9da1b2f31b449715049f9ef6bdb6b536f73094b8309aaf2e4608d8ad53d",
+      "question": "Which nominal does the modifier describe?",
+      "choices": [
+        {
+          "target": "address",
+          "nominal": "deva",
+          "candidate_digest": "fbb554bdbdd1e4c0ffae6409a3dacd64ca475026855634d4575801a6266f4334"
+        },
+        {
+          "target": "role:kartā",
+          "nominal": "rāma",
+          "candidate_digest": "6fbfc1995ddc2b9e7a45cc4cbe4dbe6793a6a1802e92d78c968699af29d02cf7"
+        }
+      ],
+      "model_call_requested": false,
+      "authorized": false,
+      "executed": false
+    }
+  },
+  {
+    "case": "attach-02",
+    "group": "attachment",
+    "question": {
+      "profile": "J5.1-S1-Q",
+      "record_digest": "64fd81dc37eaeea7bd27d859d0e1317cc23a3aa8a255d7c2ab00d1514ab280bb",
+      "question": "Which nominal does the modifier describe?",
+      "choices": [
+        {
+          "target": "address",
+          "nominal": "deva",
+          "candidate_digest": "954a66836d717ca5a42e42357502f1b64f72291b2fc1d6e7414a43bda9ebb55e"
+        },
+        {
+          "target": "role:kartā",
+          "nominal": "rāma",
+          "candidate_digest": "fb12771f0ed3ed19e21f86a528fd3e7e7694ede6e2adddb30c1e950444f62aac"
+        }
+      ],
+      "model_call_requested": false,
+      "authorized": false,
+      "executed": false
+    }
+  },
+  {
+    "case": "attach-03",
+    "group": "attachment",
+    "question": {
+      "profile": "J5.1-S1-Q",
+      "record_digest": "15923072fbf5127885485941b79b8bd896c6e4c4dfc21e3ffc8c110a64d03cd7",
+      "question": "Which nominal does the modifier describe?",
+      "choices": [
+        {
+          "target": "address",
+          "nominal": "deva",
+          "candidate_digest": "0a664b87447c764af9799fe9d8389fb3b325c81be7f515d258baa2647183109a"
+        },
+        {
+          "target": "role:kartā",
+          "nominal": "rāma",
+          "candidate_digest": "64d4349419d7e6f6a6d1d8033c705370cbff7b5b683a78343c5a94d43325d4be"
+        }
+      ],
+      "model_call_requested": false,
+      "authorized": false,
+      "executed": false
+    }
+  },
+  {
+    "case": "attach-04",
+    "group": "attachment",
+    "question": {
+      "profile": "J5.1-S1-Q",
+      "record_digest": "c92f2b1e49a9eda20cfd98a1fc4509e59d8dbc3c890ecb07af828b991c475ff6",
+      "question": "Which nominal does the modifier describe?",
+      "choices": [
+        {
+          "target": "address",
+          "nominal": "deva",
+          "candidate_digest": "20417c51dc71ab736a699685de172e885e45643bc371c1bdaca520b7ce73f1d0"
+        },
+        {
+          "target": "role:kartā",
+          "nominal": "rāma",
+          "candidate_digest": "e52c1df0663b44e1c71cfecedb09d2b69b5145a5dc05ae97e33cd6c4f25bfb50"
+        }
+      ],
+      "model_call_requested": false,
+      "authorized": false,
+      "executed": false
+    }
+  },
+  {
+    "case": "attach-05",
+    "group": "attachment",
+    "question": {
+      "profile": "J5.1-S1-Q",
+      "record_digest": "7cd77a2305c27b1c4750d90947e68616855e26d5d4a4eebc4c1f9364d4373da1",
+      "question": "Which nominal does the modifier describe?",
+      "choices": [
+        {
+          "target": "address",
+          "nominal": "deva",
+          "candidate_digest": "bd37e55e222ab16542a7b36e18c215cacc6cf75f2730fbf0ad9252becd9df8ef"
+        },
+        {
+          "target": "role:kartā",
+          "nominal": "rāma",
+          "candidate_digest": "2d97abebb9761ea87c4a5375baf74e9a48bcfa4138947d4d52d55e7a76ca493b"
+        }
+      ],
+      "model_call_requested": false,
+      "authorized": false,
+      "executed": false
+    }
+  }
+]

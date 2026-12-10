@@ -1,0 +1,26 @@
+{
+  "paninian_reference_count": 119,
+  "paninian_classes": {
+    "structured_premise_recognizer": 36,
+    "bounded_direct_operation": 20,
+    "context_dependency_or_exclusion": 11,
+    "joint_bounded_operation_attribution": 4,
+    "definition_and_local_frame_witness": 6,
+    "bounded_review_witness": 34,
+    "bounded_grammatical_constraint_profile": 8
+  },
+  "native_function_count": 45,
+  "native_registered_rc3_rule_count": 15,
+  "historical_named_policy_count": 40,
+  "documented_later_policy_groups": 43,
+  "scl_register_rows": 128,
+  "scl_classes": {
+    "native_function": 45,
+    "historical_named_policy": 40,
+    "architectural_policy_group": 37,
+    "assurance_policy_group": 6
+  },
+  "verbal_derivations": 54,
+  "recognizer_positive_negative_checks": 72,
+  "architecture_subsystems": 12
+}

@@ -1,0 +1,18 @@
+test_ablation (rc5.test_e246.E246Tests.test_ablation) ... ok
+test_dialogue_mutations_and_selection (rc5.test_e246.E246Tests.test_dialogue_mutations_and_selection) ... ok
+test_missing_evidence_blocks_answer (rc5.test_e246.E246Tests.test_missing_evidence_blocks_answer) ... ok
+test_model_conflict_diagnostic_only (rc5.test_e246.E246Tests.test_model_conflict_diagnostic_only) ... ok
+test_model_errors_are_distinguished (rc5.test_e246.E246Tests.test_model_errors_are_distinguished) ... ok
+test_morphology_and_explicit_fallback (rc5.test_e246.E246Tests.test_morphology_and_explicit_fallback) ... ok
+test_no_gold_in_protected_record_or_prompt (rc5.test_e246.E246Tests.test_no_gold_in_protected_record_or_prompt) ... ok
+test_pending_reply_evidence_binding (rc5.test_e246.E246Tests.test_pending_reply_evidence_binding) ... ok
+test_reanswer_preserves_valid_prefix (rc5.test_e246.E246Tests.test_reanswer_preserves_valid_prefix) ... ok
+test_replay_and_missing_model_attempt (rc5.test_e246.E246Tests.test_replay_and_missing_model_attempt) ... ok
+test_selection_missing_review_and_reorder (rc5.test_e246.E246Tests.test_selection_missing_review_and_reorder) ... ok
+test_signature_not_just_digest (rc5.test_e246.E246Tests.test_signature_not_just_digest) ... ok
+test_tampered_or_stale_wire_rejected (rc5.test_e246.E246Tests.test_tampered_or_stale_wire_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.945s
+
+OK

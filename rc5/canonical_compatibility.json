@@ -1,0 +1,12 @@
+{
+  "original_files": 753,
+  "original_differences": [],
+  "prior_changed": [
+    "SCL_v1.0.0-rc.4/rc5/README.md",
+    "SCL_v1.0.0-rc.4/rc5/RELEASE_NOTES_DEVELOPMENT.md",
+    "SCL_v1.0.0-rc.4/rc5/RULE_CATALOG.md"
+  ],
+  "inherited_rerun": "1366 passed; 0 failures/errors",
+  "rc5_unit": "14 passed",
+  "canonical_benchmark": "79 passed"
+}

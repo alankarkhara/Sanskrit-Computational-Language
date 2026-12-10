@@ -1,0 +1,8 @@
+{
+  "truth": null,
+  "lower": 1,
+  "upper": 2,
+  "status": "hold",
+  "authorized": false,
+  "executed": false
+}

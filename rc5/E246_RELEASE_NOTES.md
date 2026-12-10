@@ -1,0 +1,3 @@
+# RC5 development snapshot — E2.4–E2.6
+
+Additive research build: signed multi-turn clarification, selective expiry, stale pending-response challenge binding, ordered selection confirmation, within-engine ablations, and integrated protected review transport with matched JSON control and constrained diagnostic model experiment. Per-case local results and the previous E2.2 report/CSV included. All 83 development and 1366 inherited unit tests pass. The actual E2.6 GPU run remains pending; the full RC4 gate and independent evaluation remain outstanding. This is not a final release and must not be published. See E246_PROTOCOL.md for results, reproduction, and limitations.

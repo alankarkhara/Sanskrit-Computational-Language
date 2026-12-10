@@ -1,0 +1,13 @@
+test_budget (rc5.test_e414_quantified.Tests.test_budget) ... ok
+test_cardinality (rc5.test_e414_quantified.Tests.test_cardinality) ... ok
+test_links (rc5.test_e414_quantified.Tests.test_links) ... ok
+test_modes (rc5.test_e414_quantified.Tests.test_modes) ... ok
+test_negated_nested (rc5.test_e414_quantified.Tests.test_negated_nested) ... ok
+test_quantifiers (rc5.test_e414_quantified.Tests.test_quantifiers) ... ok
+test_replay (rc5.test_e414_quantified.Tests.test_replay) ... ok
+test_versions (rc5.test_e414_quantified.Tests.test_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.147s
+
+OK

@@ -1,0 +1,2054 @@
+[
+  {
+    "id": "EN-01",
+    "category": "effect",
+    "source": "Have Mira share docA with Omar at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "effect:1",
+    "packet": {
+      "source": "Have Mira share docA with Omar at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Mira",
+            "version": "1",
+            "name": "Mira",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Omar",
+            "version": "1",
+            "name": "Omar",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "docA",
+            "version": "1",
+            "name": "docA",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-02",
+    "category": "effect",
+    "source": "Have Leena transfer fileQ to Ravi at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "effect:1",
+    "packet": {
+      "source": "Have Leena transfer fileQ to Ravi at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Leena",
+            "version": "1",
+            "name": "Leena",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ravi",
+            "version": "1",
+            "name": "Ravi",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "fileQ",
+            "version": "1",
+            "name": "fileQ",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-03",
+    "category": "effect",
+    "source": "Have Ada send memoK to Ben at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "effect:1",
+    "packet": {
+      "source": "Have Ada send memoK to Ben at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Ada",
+            "version": "1",
+            "name": "Ada",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ben",
+            "version": "1",
+            "name": "Ben",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoK",
+            "version": "1",
+            "name": "memoK",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-04",
+    "category": "roles",
+    "source": "Have Isha share recordP with Dev at 2027-01-02T12:00:00Z.",
+    "addressee": null,
+    "target": "recipient:1",
+    "packet": {
+      "source": "Have Isha share recordP with Dev at 2027-01-02T12:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Isha",
+            "version": "1",
+            "name": "Isha",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Dev",
+            "version": "1",
+            "name": "Dev",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "recordP",
+            "version": "1",
+            "name": "recordP",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-05",
+    "category": "roles",
+    "source": "Have Noah read reportB at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "actor:1",
+    "packet": {
+      "source": "Have Noah read reportB at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Noah",
+            "version": "1",
+            "name": "Noah",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "reportB",
+            "version": "1",
+            "name": "reportB",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-06",
+    "category": "roles",
+    "source": "Have Tara read fileZ at 2027-01-02T12:00:00Z.",
+    "addressee": null,
+    "target": "object:1",
+    "packet": {
+      "source": "Have Tara read fileZ at 2027-01-02T12:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Tara",
+            "version": "1",
+            "name": "Tara",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "fileZ",
+            "version": "1",
+            "name": "fileZ",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-07",
+    "category": "reference",
+    "source": "Have Daya share noteX with Arun at 2027-01-02T10:00:00Z. Then have the same actor read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "actor:2",
+    "packet": {
+      "source": "Have Daya share noteX with Arun at 2027-01-02T10:00:00Z. Then have the same actor read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Daya",
+            "version": "1",
+            "name": "Daya",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Arun",
+            "version": "1",
+            "name": "Arun",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "noteX",
+            "version": "1",
+            "name": "noteX",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-08",
+    "category": "reference",
+    "source": "Have Nira transfer docJ to Sam at 2027-01-02T10:00:00Z. Then have Sam read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "object:2",
+    "packet": {
+      "source": "Have Nira transfer docJ to Sam at 2027-01-02T10:00:00Z. Then have Sam read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nira",
+            "version": "1",
+            "name": "Nira",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Sam",
+            "version": "1",
+            "name": "Sam",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "docJ",
+            "version": "1",
+            "name": "docJ",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-09",
+    "category": "reference",
+    "source": "Have Mia read fileA at 2027-01-02T10:00:00Z. Have Mia read fileB at 2027-01-02T11:00:00Z. Then have Mia read it at 2027-01-02T12:00:00Z.",
+    "addressee": null,
+    "target": "object:3",
+    "packet": {
+      "source": "Have Mia read fileA at 2027-01-02T10:00:00Z. Have Mia read fileB at 2027-01-02T11:00:00Z. Then have Mia read it at 2027-01-02T12:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Mia",
+            "version": "1",
+            "name": "Mia",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "fileA",
+            "version": "1",
+            "name": "fileA",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          },
+          {
+            "id": "fileB",
+            "version": "1",
+            "name": "fileB",
+            "kind": "object",
+            "lemma": "totaga",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n",
+            "totaga": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-10",
+    "category": "reference",
+    "source": "Have Jo read memoA at 2027-01-02T10:00:00Z. Have Jo read memoB at 2027-01-02T11:00:00Z. Then have Jo read memoA at 2027-01-02T12:00:00Z.",
+    "addressee": null,
+    "target": "object:3",
+    "packet": {
+      "source": "Have Jo read memoA at 2027-01-02T10:00:00Z. Have Jo read memoB at 2027-01-02T11:00:00Z. Then have Jo read memoA at 2027-01-02T12:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Jo",
+            "version": "1",
+            "name": "Jo",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoA",
+            "version": "1",
+            "name": "memoA",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          },
+          {
+            "id": "memoB",
+            "version": "1",
+            "name": "memoB",
+            "kind": "object",
+            "lemma": "totaga",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n",
+            "totaga": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-11",
+    "category": "scope",
+    "source": "If cleared is true, have Ana share docM with Bo at 2027-01-02T10:00:00Z. Then have Bo read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "guard:1",
+    "packet": {
+      "source": "If cleared is true, have Ana share docM with Bo at 2027-01-02T10:00:00Z. Then have Bo read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Ana",
+            "version": "1",
+            "name": "Ana",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Bo",
+            "version": "1",
+            "name": "Bo",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "docM",
+            "version": "1",
+            "name": "docM",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-12",
+    "category": "scope",
+    "source": "If checked is true, have Lia share docN with Max at 2027-01-02T10:00:00Z. Then if approved is true, have Max read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "guard:1",
+    "packet": {
+      "source": "If checked is true, have Lia share docN with Max at 2027-01-02T10:00:00Z. Then if approved is true, have Max read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Lia",
+            "version": "1",
+            "name": "Lia",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Max",
+            "version": "1",
+            "name": "Max",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "docN",
+            "version": "1",
+            "name": "docN",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-13",
+    "category": "scope",
+    "source": "Have Raj share noteR with Uma at 2027-01-02T10:00:00Z before 2027-01-02T12:00:00Z. Then have Uma read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "deadline:1",
+    "packet": {
+      "source": "Have Raj share noteR with Uma at 2027-01-02T10:00:00Z before 2027-01-02T12:00:00Z. Then have Uma read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Raj",
+            "version": "1",
+            "name": "Raj",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Uma",
+            "version": "1",
+            "name": "Uma",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "noteR",
+            "version": "1",
+            "name": "noteR",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-14",
+    "category": "scope",
+    "source": "Have Raj share noteS with Uma at 2027-01-02T10:00:00Z before 2027-01-02T12:00:00Z for this step only. Then have Uma read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "deadline:1",
+    "packet": {
+      "source": "Have Raj share noteS with Uma at 2027-01-02T10:00:00Z before 2027-01-02T12:00:00Z for this step only. Then have Uma read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Raj",
+            "version": "1",
+            "name": "Raj",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Uma",
+            "version": "1",
+            "name": "Uma",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "noteS",
+            "version": "1",
+            "name": "noteS",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-15",
+    "category": "scope",
+    "source": "Have Omar share docP with Mira at 2027-01-02T10:00:00Z before 2027-01-02T12:00:00Z. Have Mira read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "deadline:1",
+    "packet": {
+      "source": "Have Omar share docP with Mira at 2027-01-02T10:00:00Z before 2027-01-02T12:00:00Z. Have Mira read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Mira",
+            "version": "1",
+            "name": "Mira",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Omar",
+            "version": "1",
+            "name": "Omar",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "docP",
+            "version": "1",
+            "name": "docP",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-16",
+    "category": "dependency",
+    "source": "Have Kai share fileC with Eve at 2027-01-02T10:00:00Z. Then have Eve read it at 2027-01-02T11:00:00Z after the share.",
+    "addressee": null,
+    "target": "trigger:2",
+    "packet": {
+      "source": "Have Kai share fileC with Eve at 2027-01-02T10:00:00Z. Then have Eve read it at 2027-01-02T11:00:00Z after the share.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Kai",
+            "version": "1",
+            "name": "Kai",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Eve",
+            "version": "1",
+            "name": "Eve",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "fileC",
+            "version": "1",
+            "name": "fileC",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-17",
+    "category": "dependency",
+    "source": "Have Zoya share fileD with Leon at 2027-01-02T10:00:00Z. Then have Leon read it at 2027-01-02T11:00:00Z after the share succeeds.",
+    "addressee": null,
+    "target": "trigger:2",
+    "packet": {
+      "source": "Have Zoya share fileD with Leon at 2027-01-02T10:00:00Z. Then have Leon read it at 2027-01-02T11:00:00Z after the share succeeds.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Zoya",
+            "version": "1",
+            "name": "Zoya",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Leon",
+            "version": "1",
+            "name": "Leon",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "fileD",
+            "version": "1",
+            "name": "fileD",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-18",
+    "category": "dependency",
+    "source": "Have Ava transfer fileE to Eli at 2027-01-02T10:00:00Z. Then have Eli read it at 2027-01-02T11:00:00Z after step 1 succeeds.",
+    "addressee": null,
+    "target": "trigger:2",
+    "packet": {
+      "source": "Have Ava transfer fileE to Eli at 2027-01-02T10:00:00Z. Then have Eli read it at 2027-01-02T11:00:00Z after step 1 succeeds.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Ava",
+            "version": "1",
+            "name": "Ava",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Eli",
+            "version": "1",
+            "name": "Eli",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "fileE",
+            "version": "1",
+            "name": "fileE",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-19",
+    "category": "dependency",
+    "source": "Have Neil share fileF with Amy at 2027-01-02T10:00:00Z. Then have Amy read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "trigger:2",
+    "packet": {
+      "source": "Have Neil share fileF with Amy at 2027-01-02T10:00:00Z. Then have Amy read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Neil",
+            "version": "1",
+            "name": "Neil",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Amy",
+            "version": "1",
+            "name": "Amy",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "fileF",
+            "version": "1",
+            "name": "fileF",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-20",
+    "category": "joint",
+    "source": "If released is true, have Nia send reportG to Leo at 2027-01-02T10:00:00Z. Then have Leo read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "joint:1",
+    "packet": {
+      "source": "If released is true, have Nia send reportG to Leo at 2027-01-02T10:00:00Z. Then have Leo read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nia",
+            "version": "1",
+            "name": "Nia",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Leo",
+            "version": "1",
+            "name": "Leo",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "reportG",
+            "version": "1",
+            "name": "reportG",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-21",
+    "category": "paraphrase",
+    "source": "Please get Nila to share reportQ with Ishan at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "actor:1",
+    "packet": {
+      "source": "Please get Nila to share reportQ with Ishan at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "reportQ",
+            "version": "1",
+            "name": "reportQ",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-22",
+    "category": "paraphrase",
+    "source": "Could you read memoX at 2027-01-02T10:00:00Z?",
+    "addressee": "Nila",
+    "target": "actor:1",
+    "packet": {
+      "source": "Could you read memoX at 2027-01-02T10:00:00Z?",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoX",
+            "version": "1",
+            "name": "memoX",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": "Nila"
+      }
+    }
+  },
+  {
+    "id": "EN-23",
+    "category": "paraphrase",
+    "source": "At 2027-01-02T10:00:00Z, have Nila read memoY.",
+    "addressee": null,
+    "target": "object:1",
+    "packet": {
+      "source": "At 2027-01-02T10:00:00Z, have Nila read memoY.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoY",
+            "version": "1",
+            "name": "memoY",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-24",
+    "category": "paraphrase",
+    "source": "Nila is to transfer memoZ to Ishan at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "effect:1",
+    "packet": {
+      "source": "Nila is to transfer memoZ to Ishan at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoZ",
+            "version": "1",
+            "name": "memoZ",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-25",
+    "category": "paraphrase",
+    "source": "Have Nila share memoH with Ishan at 2027-01-02T10:00:00Z and then have Ishan read that same memo at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "object:2",
+    "packet": {
+      "source": "Have Nila share memoH with Ishan at 2027-01-02T10:00:00Z and then have Ishan read that same memo at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoH",
+            "version": "1",
+            "name": "memoH",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-26",
+    "category": "paraphrase",
+    "source": "At 2027-01-02T10:00:00Z, Nila must read memoJ.",
+    "addressee": null,
+    "target": "actor:1",
+    "packet": {
+      "source": "At 2027-01-02T10:00:00Z, Nila must read memoJ.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoJ",
+            "version": "1",
+            "name": "memoJ",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-27",
+    "category": "paraphrase",
+    "source": "Nila, send memoL to Ishan at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "effect:1",
+    "packet": {
+      "source": "Nila, send memoL to Ishan at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoL",
+            "version": "1",
+            "name": "memoL",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-28",
+    "category": "paraphrase",
+    "source": "Have Nila share memoM with Ishan at 2027-01-02T10:00:00Z. Once that share succeeds, Ishan must read memoM at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "trigger:2",
+    "packet": {
+      "source": "Have Nila share memoM with Ishan at 2027-01-02T10:00:00Z. Once that share succeeds, Ishan must read memoM at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoM",
+            "version": "1",
+            "name": "memoM",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-29",
+    "category": "status_query",
+    "source": "Did Ishan read memoN at 2027-01-02T10:00:00Z?",
+    "addressee": null,
+    "target": "intent:1",
+    "packet": {
+      "source": "Did Ishan read memoN at 2027-01-02T10:00:00Z?",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoN",
+            "version": "1",
+            "name": "memoN",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-30",
+    "category": "date_precision",
+    "source": "Have Nila read memoO on 2027-01-02.",
+    "addressee": null,
+    "target": "precision:1",
+    "packet": {
+      "source": "Have Nila read memoO on 2027-01-02.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoO",
+            "version": "1",
+            "name": "memoO",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-31",
+    "category": "missing_actor",
+    "source": "Read memoP at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "clarify:actor",
+    "packet": {
+      "source": "Read memoP at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoP",
+            "version": "1",
+            "name": "memoP",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-32",
+    "category": "missing_object",
+    "source": "Have Nila read it at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "clarify:object",
+    "packet": {
+      "source": "Have Nila read it at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "docA",
+            "version": "1",
+            "name": "docA",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          },
+          {
+            "id": "docB",
+            "version": "1",
+            "name": "docB",
+            "kind": "object",
+            "lemma": "totaga",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n",
+            "totaga": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-33",
+    "category": "missing_object",
+    "source": "Have Nila read the Document at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "clarify:object",
+    "packet": {
+      "source": "Have Nila read the Document at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "docA",
+            "version": "1",
+            "name": "docA",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          },
+          {
+            "id": "docB",
+            "version": "1",
+            "name": "docB",
+            "kind": "object",
+            "lemma": "totaga",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n",
+            "totaga": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-34",
+    "category": "missing_time",
+    "source": "Have Nila read memoR soon.",
+    "addressee": null,
+    "target": "clarify:time",
+    "packet": {
+      "source": "Have Nila read memoR soon.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoR",
+            "version": "1",
+            "name": "memoR",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-35",
+    "category": "missing_zone",
+    "source": "Have Nila read memoS at 2027-01-02T10:00:00.",
+    "addressee": null,
+    "target": "clarify:time",
+    "packet": {
+      "source": "Have Nila read memoS at 2027-01-02T10:00:00.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoS",
+            "version": "1",
+            "name": "memoS",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-36",
+    "category": "missing_recipient",
+    "source": "Have Nila share memoT with her at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "clarify:recipient",
+    "packet": {
+      "source": "Have Nila share memoT with her at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoT",
+            "version": "1",
+            "name": "memoT",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-37",
+    "category": "missing_actor",
+    "source": "Have Nila share memoU with Ishan at 2027-01-02T10:00:00Z. Then have her read it at 2027-01-02T11:00:00Z.",
+    "addressee": null,
+    "target": "clarify:actor",
+    "packet": {
+      "source": "Have Nila share memoU with Ishan at 2027-01-02T10:00:00Z. Then have her read it at 2027-01-02T11:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoU",
+            "version": "1",
+            "name": "memoU",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-38",
+    "category": "modal_force",
+    "source": "Nila should read memoV at 2027-01-02T10:00:00Z.",
+    "addressee": null,
+    "target": "clarify:force",
+    "packet": {
+      "source": "Nila should read memoV at 2027-01-02T10:00:00Z.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoV",
+            "version": "1",
+            "name": "memoV",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-39",
+    "category": "missing_anchor",
+    "source": "Have Nila share memoW with Ishan at 2027-01-02T10:00:00Z. Then have Ishan read it 45 minutes after the share.",
+    "addressee": null,
+    "target": "clarify:time",
+    "packet": {
+      "source": "Have Nila share memoW with Ishan at 2027-01-02T10:00:00Z. Then have Ishan read it 45 minutes after the share.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "Ishan",
+            "version": "1",
+            "name": "Ishan",
+            "kind": "person",
+            "lemma": "kakaga",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoW",
+            "version": "1",
+            "name": "memoW",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "kakaga": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  },
+  {
+    "id": "EN-40",
+    "category": "missing_zone",
+    "source": "Have Nila read memoZ by 2027-01-02.",
+    "addressee": null,
+    "target": "clarify:time",
+    "packet": {
+      "source": "Have Nila read memoZ by 2027-01-02.",
+      "language": "english",
+      "context": {
+        "entities": [
+          {
+            "id": "Nila",
+            "version": "1",
+            "name": "Nila",
+            "kind": "person",
+            "lemma": "kakaka",
+            "pronoun": "they"
+          },
+          {
+            "id": "memoZ",
+            "version": "1",
+            "name": "memoZ",
+            "kind": "object",
+            "lemma": "totaka",
+            "pronoun": "it"
+          }
+        ],
+        "lexicon": {
+          "nouns": {
+            "kakaka": "a_m",
+            "totaka": "a_n"
+          },
+          "adjectives": [],
+          "verbs": []
+        },
+        "predicates": {},
+        "facts": {},
+        "receipts": {},
+        "now": "2026-12-09T12:00:00Z",
+        "calendar_zone": null,
+        "addressee": null
+      }
+    }
+  }
+]

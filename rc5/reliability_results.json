@@ -1,0 +1,950 @@
+{
+  "classification": "synthetic deterministic development; no model or independent reviewers",
+  "cases": 110,
+  "passed": 110,
+  "sizes": {
+    "native": {
+      "payload": 202,
+      "envelope": 2412
+    },
+    "compact_json": {
+      "payload": 298,
+      "envelope": 2602
+    },
+    "named_json": {
+      "payload": 2261,
+      "envelope": 4917
+    }
+  },
+  "median_local_ns_per_hop": {
+    "native": 52684.45,
+    "compact_json": 89287.65,
+    "named_json": 41214.15
+  },
+  "model_tokens": null,
+  "agent_results": null,
+  "rows": [
+    {
+      "family": "manual_semantic_oracle",
+      "passed": true,
+      "source": "rāmaḥ pustakam paṭhati",
+      "expected_roles": {
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "ekavacana",
+          "prathamā"
+        ],
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ]
+      },
+      "actual_roles": {
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ],
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "ekavacana",
+          "prathamā"
+        ]
+      },
+      "fields_checked": 10,
+      "status": "single"
+    },
+    {
+      "family": "manual_semantic_oracle",
+      "passed": true,
+      "source": "rāmau pustakam paṭhataḥ",
+      "expected_roles": {
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "dvivacana",
+          "prathamā"
+        ],
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ]
+      },
+      "actual_roles": {
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ],
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "dvivacana",
+          "prathamā"
+        ]
+      },
+      "fields_checked": 10,
+      "status": "single"
+    },
+    {
+      "family": "manual_semantic_oracle",
+      "passed": true,
+      "source": "sītā pustakam ānayati",
+      "expected_roles": {
+        "kartā": [
+          "sītā",
+          "strīliṅga",
+          "ekavacana",
+          "prathamā"
+        ],
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ]
+      },
+      "actual_roles": {
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ],
+        "kartā": [
+          "sītā",
+          "strīliṅga",
+          "ekavacana",
+          "prathamā"
+        ]
+      },
+      "fields_checked": 10,
+      "status": "single"
+    },
+    {
+      "family": "manual_semantic_oracle",
+      "passed": true,
+      "source": "rāmaḥ sītāyai pustakam dadāti",
+      "expected_roles": {
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "ekavacana",
+          "prathamā"
+        ],
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ],
+        "sampradāna": [
+          "sītā",
+          "strīliṅga",
+          "ekavacana",
+          "caturthī"
+        ]
+      },
+      "actual_roles": {
+        "karma": [
+          "pustaka",
+          "napuṃsakaliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ],
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "ekavacana",
+          "prathamā"
+        ],
+        "sampradāna": [
+          "sītā",
+          "strīliṅga",
+          "ekavacana",
+          "caturthī"
+        ]
+      },
+      "fields_checked": 14,
+      "status": "single"
+    },
+    {
+      "family": "manual_semantic_oracle",
+      "passed": true,
+      "source": "rāmaḥ grāmam gacchati",
+      "expected_roles": {
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "ekavacana",
+          "prathamā"
+        ],
+        "karma": [
+          "grāma",
+          "puṃliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ]
+      },
+      "actual_roles": {
+        "karma": [
+          "grāma",
+          "puṃliṅga",
+          "ekavacana",
+          "dvitīyā"
+        ],
+        "kartā": [
+          "rāma",
+          "puṃliṅga",
+          "ekavacana",
+          "prathamā"
+        ]
+      },
+      "fields_checked": 10,
+      "status": "single"
+    },
+    {
+      "family": "nonunique_control",
+      "passed": true,
+      "source": "rāmaḥ vane gacchati",
+      "expected": "ambiguous",
+      "actual": "ambiguous"
+    },
+    {
+      "family": "nonunique_control",
+      "passed": true,
+      "source": "xyz rāmaḥ paṭhati",
+      "expected": "unsupported",
+      "actual": "unsupported"
+    },
+    {
+      "family": "nonunique_control",
+      "passed": true,
+      "source": "rāmaḥ pustakam",
+      "expected": "unsupported",
+      "actual": "unsupported"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 0,
+      "format": "native",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "native",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "native",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "native",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "native",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "native",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 0,
+      "format": "compact_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "compact_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "compact_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "compact_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "compact_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "compact_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 0,
+      "format": "named_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "named_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "named_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "named_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "named_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 0,
+      "format": "named_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 1,
+      "format": "native",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "native",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "native",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "native",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "native",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "native",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 1,
+      "format": "compact_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "compact_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "compact_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "compact_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "compact_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "compact_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 1,
+      "format": "named_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "named_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "named_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "named_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "named_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 1,
+      "format": "named_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 2,
+      "format": "native",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "native",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "native",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "native",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "native",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "native",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 2,
+      "format": "compact_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "compact_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "compact_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "compact_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "compact_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "compact_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 2,
+      "format": "named_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "named_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "named_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "named_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "named_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 2,
+      "format": "named_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 3,
+      "format": "native",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "native",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "native",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "native",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "native",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "native",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 3,
+      "format": "compact_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "compact_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "compact_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "compact_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "compact_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "compact_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 3,
+      "format": "named_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "named_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "named_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "named_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "named_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 3,
+      "format": "named_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 4,
+      "format": "native",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "native",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "native",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "native",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "native",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "native",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 4,
+      "format": "compact_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "compact_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "compact_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "compact_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "compact_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "compact_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "anchored_handoff",
+      "passed": true,
+      "case": 4,
+      "format": "named_json",
+      "hops": 20
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "named_json",
+      "mutation": "payload"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "named_json",
+      "mutation": "digest"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "named_json",
+      "mutation": "answer"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "named_json",
+      "mutation": "authority"
+    },
+    {
+      "family": "anchored_tamper",
+      "passed": true,
+      "case": 4,
+      "format": "named_json",
+      "mutation": "coordinated_payload_digest"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "native",
+      "expected": "reuse",
+      "actual": "reuse"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "native",
+      "expected": "reask",
+      "actual": "reask"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "native",
+      "expected": "hold",
+      "actual": "hold"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "native",
+      "expected": "reuse",
+      "actual": "reuse"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "compact_json",
+      "expected": "reuse",
+      "actual": "reuse"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "compact_json",
+      "expected": "reask",
+      "actual": "reask"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "compact_json",
+      "expected": "hold",
+      "actual": "hold"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "compact_json",
+      "expected": "reuse",
+      "actual": "reuse"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "named_json",
+      "expected": "reuse",
+      "actual": "reuse"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "named_json",
+      "expected": "reask",
+      "actual": "reask"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "named_json",
+      "expected": "hold",
+      "actual": "hold"
+    },
+    {
+      "family": "evidence_revalidation",
+      "passed": true,
+      "format": "named_json",
+      "expected": "reuse",
+      "actual": "reuse"
+    }
+  ]
+}

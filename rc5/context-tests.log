@@ -1,0 +1,15 @@
+test_compounds (rc5.test_context_review.ContextTests.test_compounds) ... ok
+test_guards (rc5.test_context_review.ContextTests.test_guards) ... ok
+test_negation (rc5.test_context_review.ContextTests.test_negation) ... ok
+test_quantifiers (rc5.test_context_review.ContextTests.test_quantifiers) ... ok
+test_reference (rc5.test_context_review.ContextTests.test_reference) ... ok
+test_signed (rc5.test_context_review.ContextTests.test_signed) ... ok
+test_dependencies (rc5.test_rc5.Tests.test_dependencies) ... ok
+test_missing_evidence_at_confirmation (rc5.test_rc5.Tests.test_missing_evidence_at_confirmation) ... ok
+test_missing_observation (rc5.test_rc5.Tests.test_missing_observation) ... ok
+test_wrong_plan_denominator (rc5.test_rc5.Tests.test_wrong_plan_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.267s
+
+OK

@@ -1,0 +1,10 @@
+test_all_candidates (rc5.test_morph_transport.MorphTests.test_all_candidates) ... ok
+test_ambiguity (rc5.test_morph_transport.MorphTests.test_ambiguity) ... ok
+test_e2 (rc5.test_morph_transport.MorphTests.test_e2) ... ok
+test_extended (rc5.test_morph_transport.MorphTests.test_extended) ... ok
+test_unknown (rc5.test_morph_transport.MorphTests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.126s
+
+OK

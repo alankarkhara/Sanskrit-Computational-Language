@@ -1,0 +1,12 @@
+test_attachment (rc5.test_e48_selective.Selective.test_attachment) ... ok
+test_exact_attachment_question (rc5.test_e48_selective.Selective.test_exact_attachment_question) ... ok
+test_inherited_failure_contexts (rc5.test_e48_selective.Selective.test_inherited_failure_contexts) ... ok
+test_invalid (rc5.test_e48_selective.Selective.test_invalid) ... ok
+test_no_call (rc5.test_e48_selective.Selective.test_no_call) ... ok
+test_stale (rc5.test_e48_selective.Selective.test_stale) ... ok
+test_untrusted_reformulation (rc5.test_e48_selective.Selective.test_untrusted_reformulation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.030s
+
+OK

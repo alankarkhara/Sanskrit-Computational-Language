@@ -1,0 +1,15 @@
+{
+  "original_files_compared": 753,
+  "original_files_changed": [],
+  "python": "3.13.5",
+  "inherited_tests": 1366,
+  "inherited_failures": 0,
+  "rc5_unit_tests": 10,
+  "development_checks": 1106,
+  "development_failures": 0,
+  "full_gate": "not certified",
+  "independent_evaluation": "not conducted",
+  "development_checks_previous": 1106,
+  "new_context_scenarios": 404,
+  "previous_benchmarks_rerun_this_cycle": false
+}

@@ -1,0 +1,8 @@
+{
+  "name": "copy",
+  "forms": ["copy", "copies"],
+  "arguments": [
+    {"name":"output","marker":"as","type":"new_document","question":"Which ID should the copy use?"}
+  ],
+  "body": [{"op":"read_text"},{"op":"create_document","output":"output"}]
+}

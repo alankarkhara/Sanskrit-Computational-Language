@@ -1,0 +1,728 @@
+{
+  "registry": {
+    "schema": "scl.panini.registry/1",
+    "editorial_policy": "Only identified subcases are executable. Reference metadata does not imply full sutra coverage.",
+    "rules": [
+      {
+        "id": "1.3.10",
+        "iast": "yathāsaṃkhyam anudeśaḥ samānām",
+        "kind": "interpretive",
+        "implementation": "dependency_only",
+        "source": "https://www.learnsanskrit.org/vyakarana/sandhi/substitution-rules/",
+        "dependencies": [],
+        "scope": "Ordered substitution correspondences"
+      },
+      {
+        "id": "6.1.72",
+        "iast": "saṃhitāyām",
+        "kind": "adhikāra",
+        "implementation": "context_only",
+        "source": "https://www.learnsanskrit.org/vyakarana/sounds/ac-sandhi/",
+        "dependencies": [],
+        "scope": "Continuous phonetic context"
+      },
+      {
+        "id": "6.1.77",
+        "iast": "iko yaṇ aci",
+        "kind": "vidhi",
+        "implementation": "bounded_executable",
+        "source": "https://www.sanskritlibrary.org/grammatical/data/A.6.1.77.html",
+        "dependencies": [
+          "1.3.10",
+          "6.1.72"
+        ],
+        "scope": "i ī u ū ṛ ṝ ḷ before unlike vowel, bounded external sandhi"
+      },
+      {
+        "id": "6.1.101",
+        "iast": "akaḥ savarṇe dīrghaḥ",
+        "kind": "vidhi",
+        "implementation": "bounded_executable",
+        "source": "https://www.bodharesearch.in/library/sections/ashtadhyayi/6.1.101",
+        "dependencies": [
+          "6.1.72"
+        ],
+        "scope": "homogeneous vowel pairs, bounded external sandhi"
+      }
+    ]
+  },
+  "recognizers": {
+    "schema": "scl.panini.coverage/0.6.5",
+    "rules": [
+      {
+        "id": "1.1.1",
+        "iast": "vṛddhir ādaic",
+        "operation": "vowel_in",
+        "input_field": "sound",
+        "allowed_values": [
+          "ā",
+          "ai",
+          "au"
+        ],
+        "positive_value": "ā",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.2",
+        "iast": "adeṅ guṇaḥ",
+        "operation": "vowel_in",
+        "input_field": "sound",
+        "allowed_values": [
+          "a",
+          "e",
+          "o"
+        ],
+        "positive_value": "e",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.3",
+        "iast": "iko guṇavṛddhī",
+        "operation": "feature_equals",
+        "input_field": "class",
+        "allowed_values": [
+          "ik"
+        ],
+        "positive_value": "ik",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.4",
+        "iast": "na dhātulopa ārdhadhātuke",
+        "operation": "feature_equals",
+        "input_field": "environment",
+        "allowed_values": [
+          "ārdhadhātuka_with_root_loss"
+        ],
+        "positive_value": "ārdhadhātuka_with_root_loss",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.5",
+        "iast": "kṅiti ca",
+        "operation": "feature_in",
+        "input_field": "affix_marker",
+        "allowed_values": [
+          "kit",
+          "ṅit"
+        ],
+        "positive_value": "kit",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.6",
+        "iast": "dīdhīvevīṭāṃ ca",
+        "operation": "feature_in",
+        "input_field": "lexical_item",
+        "allowed_values": [
+          "dīdhī",
+          "vevī",
+          "iṭ"
+        ],
+        "positive_value": "dīdhī",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.7",
+        "iast": "halo ’nantarāḥ saṃyogaḥ",
+        "operation": "feature_equals",
+        "input_field": "sequence_shape",
+        "allowed_values": [
+          "consecutive_consonants"
+        ],
+        "positive_value": "consecutive_consonants",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.8",
+        "iast": "mukhanāsikāvacano ’nunāsikaḥ",
+        "operation": "feature_equals",
+        "input_field": "articulation",
+        "allowed_values": [
+          "oral_nasal"
+        ],
+        "positive_value": "oral_nasal",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.9",
+        "iast": "tulyāsyaprayatnaṃ savarṇam",
+        "operation": "feature_equals",
+        "input_field": "sound_relation",
+        "allowed_values": [
+          "same_place_and_manner"
+        ],
+        "positive_value": "same_place_and_manner",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.10",
+        "iast": "nājjhalau",
+        "operation": "feature_equals",
+        "input_field": "sound_relation",
+        "allowed_values": [
+          "vowel_consonant_pair"
+        ],
+        "positive_value": "vowel_consonant_pair",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.11",
+        "iast": "īdūdeddvivacanaṃ pragṛhyam",
+        "operation": "feature_in",
+        "input_field": "dual_word_final",
+        "allowed_values": [
+          "ī",
+          "ū",
+          "e"
+        ],
+        "positive_value": "ī",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.12",
+        "iast": "adaso māt",
+        "operation": "feature_equals",
+        "input_field": "environment",
+        "allowed_values": [
+          "adas_after_m"
+        ],
+        "positive_value": "adas_after_m",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.13",
+        "iast": "śe",
+        "operation": "feature_equals",
+        "input_field": "affix",
+        "allowed_values": [
+          "śe_affix"
+        ],
+        "positive_value": "śe_affix",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.14",
+        "iast": "nipāta ekājanāṅ",
+        "operation": "feature_equals",
+        "input_field": "particle_class",
+        "allowed_values": [
+          "single_vowel_particle_except_āṅ"
+        ],
+        "positive_value": "single_vowel_particle_except_āṅ",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.15",
+        "iast": "ot",
+        "operation": "feature_equals",
+        "input_field": "particle_class",
+        "allowed_values": [
+          "o_ending_particle"
+        ],
+        "positive_value": "o_ending_particle",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.16",
+        "iast": "sambuddhau śākalyasyetāvanārṣe",
+        "operation": "feature_equals",
+        "input_field": "environment",
+        "allowed_values": [
+          "nonvedic_vocative_before_iti"
+        ],
+        "positive_value": "nonvedic_vocative_before_iti",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.17",
+        "iast": "uñ aḥ",
+        "operation": "feature_equals",
+        "input_field": "particle",
+        "allowed_values": [
+          "uñ_particle"
+        ],
+        "positive_value": "uñ_particle",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.18",
+        "iast": "ūṃ",
+        "operation": "feature_equals",
+        "input_field": "environment",
+        "allowed_values": [
+          "ūṃ_after_uñ"
+        ],
+        "positive_value": "ūṃ_after_uñ",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.19",
+        "iast": "īdūtau ca saptamyarthe",
+        "operation": "feature_in",
+        "input_field": "locative_final",
+        "allowed_values": [
+          "ī",
+          "ū"
+        ],
+        "positive_value": "ī",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.20",
+        "iast": "dādhā ghvadāp",
+        "operation": "feature_in",
+        "input_field": "root_except_dāp",
+        "allowed_values": [
+          "dā",
+          "dhā"
+        ],
+        "positive_value": "dā",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.21",
+        "iast": "ādyantavad ekasmin",
+        "operation": "feature_equals",
+        "input_field": "term_shape",
+        "allowed_values": [
+          "singleton_unit"
+        ],
+        "positive_value": "singleton_unit",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.22",
+        "iast": "taraptamapau ghaḥ",
+        "operation": "feature_in",
+        "input_field": "suffix",
+        "allowed_values": [
+          "tarap",
+          "tamap"
+        ],
+        "positive_value": "tarap",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.23",
+        "iast": "bahugaṇavatuḍati saṃkhyā",
+        "operation": "feature_in",
+        "input_field": "number_marker",
+        "allowed_values": [
+          "bahu",
+          "gaṇa",
+          "vatu",
+          "ḍati"
+        ],
+        "positive_value": "bahu",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.24",
+        "iast": "ṣṇāntā ṣaṭ",
+        "operation": "feature_in",
+        "input_field": "number_final",
+        "allowed_values": [
+          "ṣ",
+          "n"
+        ],
+        "positive_value": "ṣ",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.25",
+        "iast": "ḍati ca",
+        "operation": "feature_equals",
+        "input_field": "number_marker",
+        "allowed_values": [
+          "ḍati"
+        ],
+        "positive_value": "ḍati",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.26",
+        "iast": "ktaktavatū niṣṭhā",
+        "operation": "feature_in",
+        "input_field": "suffix",
+        "allowed_values": [
+          "kta",
+          "ktavatu"
+        ],
+        "positive_value": "kta",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.27",
+        "iast": "sarvādīni sarvanāmāni",
+        "operation": "feature_equals",
+        "input_field": "lexical_class",
+        "allowed_values": [
+          "sarvādi_lexicon_member"
+        ],
+        "positive_value": "sarvādi_lexicon_member",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.28",
+        "iast": "vibhāṣā dik samāse bahuvrīhau",
+        "operation": "feature_equals",
+        "input_field": "compound_class",
+        "allowed_values": [
+          "directional_bahuvrīhi"
+        ],
+        "positive_value": "directional_bahuvrīhi",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.29",
+        "iast": "na bahuvrīhau",
+        "operation": "feature_equals",
+        "input_field": "compound_class",
+        "allowed_values": [
+          "non_directional_bahuvrīhi"
+        ],
+        "positive_value": "non_directional_bahuvrīhi",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.30",
+        "iast": "tṛtīyāsamāse",
+        "operation": "feature_equals",
+        "input_field": "compound_class",
+        "allowed_values": [
+          "instrumental_tatpuruṣa"
+        ],
+        "positive_value": "instrumental_tatpuruṣa",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.31",
+        "iast": "dvandve ca",
+        "operation": "feature_equals",
+        "input_field": "compound_class",
+        "allowed_values": [
+          "dvandva"
+        ],
+        "positive_value": "dvandva",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.32",
+        "iast": "vibhāṣā jasi",
+        "operation": "feature_equals",
+        "input_field": "environment",
+        "allowed_values": [
+          "nominative_plural_optional"
+        ],
+        "positive_value": "nominative_plural_optional",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.33",
+        "iast": "prathamacaramatayālpārdhakatipayanemāś ca",
+        "operation": "feature_in",
+        "input_field": "lexical_item",
+        "allowed_values": [
+          "prathama",
+          "carama",
+          "alpa",
+          "ardha",
+          "katipaya",
+          "nema",
+          "taya"
+        ],
+        "positive_value": "prathama",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.34",
+        "iast": "pūrvaparāvaradakṣiṇottarāparādharāṇi vyavasthāyām asaṃjñāyām",
+        "operation": "feature_equals",
+        "input_field": "environment",
+        "allowed_values": [
+          "directional_spatial_nonnamed"
+        ],
+        "positive_value": "directional_spatial_nonnamed",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.35",
+        "iast": "svam ajñātidhanākhyāyām",
+        "operation": "feature_equals",
+        "input_field": "environment",
+        "allowed_values": [
+          "sva_not_kinship_or_property"
+        ],
+        "positive_value": "sva_not_kinship_or_property",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      },
+      {
+        "id": "1.1.36",
+        "iast": "antaraṃ bahiryogopasaṃvyānayoḥ",
+        "operation": "feature_in",
+        "input_field": "sense",
+        "allowed_values": [
+          "outer",
+          "undergarment"
+        ],
+        "positive_value": "outer",
+        "source": "https://www.learnsanskrit.org/texts/ashtadhyayi/book1-1/",
+        "coverage": "bounded_recognizer",
+        "note": "Structured premise recognizer only; does not independently establish the premise or all inherited conditions."
+      }
+    ]
+  },
+  "registry_status_counts": {
+    "dependency_only": 1,
+    "context_only": 1,
+    "bounded_executable": 2
+  },
+  "recognizer_status_counts": {
+    "bounded_recognizer": 36
+  },
+  "catalogue_sources": [
+    {
+      "path": "rc5/AMBIGUITY_PROTOCOL.md",
+      "sha256": "fd3445489d86a22207fabd5770dc097749e12abe66af57de526e62d970bdde2d"
+    },
+    {
+      "path": "rc5/COMPARATIVE_PROTOCOL.md",
+      "sha256": "e2ae10900f88c9a024ed2dba039eb4168f14d02ace199ca0531353ed1a3a5908"
+    },
+    {
+      "path": "rc5/E11_PROTOCOL.md",
+      "sha256": "5b0143867d325c51009fbe236e4a19509aadde8e4541f407ab960f3e8d5ab766"
+    },
+    {
+      "path": "rc5/E12_PROTOCOL.md",
+      "sha256": "00caa8e79936523d05b333f74a497d902ac7e4100259ddb0a2a0715b0af94113"
+    },
+    {
+      "path": "rc5/E13_PROTOCOL.md",
+      "sha256": "6d62c5433185357f2917bbef460b40b64b96918c1ec8c4da5593c76aff5b191f"
+    },
+    {
+      "path": "rc5/E210_E211_PROTOCOL.md",
+      "sha256": "ecc5645a651005faa11f4170cac9687cd5812565a9e5bf21021c817269d81a22"
+    },
+    {
+      "path": "rc5/E210_E211_RULE_CATALOG.md",
+      "sha256": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5"
+    },
+    {
+      "path": "rc5/E21_PROTOCOL.md",
+      "sha256": "5ead512c0cd97fd580774379f051b69c08904622250c3da714be6914ea9d39c9"
+    },
+    {
+      "path": "rc5/E22_E23_PROTOCOL.md",
+      "sha256": "b6254163b83529003c5516813c509f7810ca34423b004b1442e5775a9fdc5509"
+    },
+    {
+      "path": "rc5/E246_PROTOCOL.md",
+      "sha256": "50f9eb052f41e97ce3fd108a3a25d5c905da5ba1d9b978f3880d17a5be95c5e5"
+    },
+    {
+      "path": "rc5/E246_RULE_CATALOG.md",
+      "sha256": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+    },
+    {
+      "path": "rc5/E2789_PROTOCOL.md",
+      "sha256": "43067a9d09b519aa40d18e46de588ef8ec0edd2886ef98aead6ae548b232dc49"
+    },
+    {
+      "path": "rc5/E3_E212_PROTOCOL.md",
+      "sha256": "3c19dbfc36eaf546e89c8ca47446211e92abcb0847f636477cd742d15dd0ad8b"
+    },
+    {
+      "path": "rc5/E3_E212_RULE_CATALOG.md",
+      "sha256": "24f79753923df955405ec85c33556ed86c06683f82fb50fd4d7d3cd0e118aeb5"
+    },
+    {
+      "path": "rc5/E410_PROTOCOL.md",
+      "sha256": "9088047488279d7ac7c84834e2a77bfc1b003a244500fc0eb35517586b9b1a93"
+    },
+    {
+      "path": "rc5/E411_PROTOCOL.md",
+      "sha256": "217a79de7ae6d9b779df973aa28fd87d694bef42ee95df5f2d28615ff30ac8db"
+    },
+    {
+      "path": "rc5/E412_PROTOCOL.md",
+      "sha256": "56fe6d3bc5ec0208592176b4094c136b99cfc590740613e9d098f3532199d95a"
+    },
+    {
+      "path": "rc5/E413_PROTOCOL.md",
+      "sha256": "58af2c2d9f704906c0c139890ba7354445f051fa125b3d28778a342859db31d6"
+    },
+    {
+      "path": "rc5/E414_PROTOCOL.md",
+      "sha256": "01932fec73ddc30f5cb068f544a5c2c49c4555fd5f9bc571b267a34ce4771b39"
+    },
+    {
+      "path": "rc5/E415_PROTOCOL.md",
+      "sha256": "b1f96aaaf9e96445469e7df1b53e19d90889859a0af102f58042136202e53285"
+    },
+    {
+      "path": "rc5/E416_PROTOCOL.md",
+      "sha256": "5f7f91bad5147495035c21e4b95d39d5fe9c8eca88052d421fa1a8b7d6e5dd6f"
+    },
+    {
+      "path": "rc5/E417_PROTOCOL.md",
+      "sha256": "f666ae3e8a8e2ead62a1ae4d660aab0cca75e8dacb73c66f0a49ed213dbab152"
+    },
+    {
+      "path": "rc5/E418_PROTOCOL.md",
+      "sha256": "42af2fe2fc93b964947bc0aac808ed2fe37c5851a23323e5fbae9ad7b34050a5"
+    },
+    {
+      "path": "rc5/E419_PROTOCOL.md",
+      "sha256": "a9f70906ff126c92be85230fa4994826c17f1cecab7ae126883fa16307948308"
+    },
+    {
+      "path": "rc5/E420_PROTOCOL.md",
+      "sha256": "e2562a30cc65a927c8fdc92c60a32196d5677ffbba03a0f2cc7c994c5c8dc54b"
+    },
+    {
+      "path": "rc5/E421_PROTOCOL.md",
+      "sha256": "1f94f79e8e7118f09aaf40322aeb9b4000354fd9b7323a4a175b24a817ca1349"
+    },
+    {
+      "path": "rc5/E422_PROTOCOL.md",
+      "sha256": "9745d8fff484ce63cb3477bdb5312361ca1f6324b878c87fb3d7a024c9e334b4"
+    },
+    {
+      "path": "rc5/E423_PROTOCOL.md",
+      "sha256": "b6328a7904f04593a55f4b0916a89ca6e4356c4182edba4628b62b5796ee75c1"
+    },
+    {
+      "path": "rc5/E424_PROTOCOL.md",
+      "sha256": "614e8affcf8a3a9b2da41b83705adea3bc17018e70a1bfef3f91cda41fc78177"
+    },
+    {
+      "path": "rc5/E425_PROTOCOL.md",
+      "sha256": "861c77de6ae00fd34b0d0856baab0ea853ebb3e16a5bd0ad6c6a613045538704"
+    },
+    {
+      "path": "rc5/E426_PROTOCOL.md",
+      "sha256": "a8787d0944981b3b4595120c34e8ffc650ca163f9bec8022fc6466a5b312d497"
+    },
+    {
+      "path": "rc5/E427_PROTOCOL.md",
+      "sha256": "98ad062d852c9ab24930725c8057f3abc3ffd339a1bfdeaa12659105c7c9ce60"
+    },
+    {
+      "path": "rc5/E428_PROTOCOL.md",
+      "sha256": "377e49cb0faaeaae5d393eaed227300c31a399bb2a87f969eefc4872af139cd0"
+    },
+    {
+      "path": "rc5/E435_E438_READINESS.md",
+      "sha256": "5bd553dc72ab96b6d8abb320e3f8739ac1bcb7d448b538205066d7d7398e1fff"
+    },
+    {
+      "path": "rc5/E44_DELTA_PROTOCOL.md",
+      "sha256": "7abdae2e93f9f0f658c61ed946e9894fbbab76fef943d7a34c868dae9b55cbac"
+    },
+    {
+      "path": "rc5/E46_PROTOCOL.md",
+      "sha256": "3f1f144a2f506595d9a59dda8986ad4e15157a55a48c48958e2ea7914bcae8aa"
+    },
+    {
+      "path": "rc5/E47_PROTOCOL.md",
+      "sha256": "05ce757f5ae8e93be51ecb9b66f756d1306782c752e74e8350f03dfa3c06c40a"
+    },
+    {
+      "path": "rc5/E48_PROTOCOL.md",
+      "sha256": "ae5993a6fd661cdf4ab6cdb9c2ec4083793b53f5379cb22ba170f458baa72a2f"
+    },
+    {
+      "path": "rc5/E49_PROTOCOL.md",
+      "sha256": "926e86cff6d0a7b0d141381d41edd27656537087e044e0438072026546b57b6b"
+    },
+    {
+      "path": "rc5/E4_JOINT_PROTOCOL.md",
+      "sha256": "935a5e93c67336ee2ebd87c71919e7965a707d43167d493255d724191814890a"
+    },
+    {
+      "path": "rc5/MORPH_E2_PROTOCOL.md",
+      "sha256": "b1c02f337da07ae25bf6ba5a95526498f0037015c33d290c533e9301c405853b"
+    },
+    {
+      "path": "rc5/PRE_CERTIFICATION.md",
+      "sha256": "b7ff7b57e68fd8048be514171b98a27c2c45161a394255b3ba3909ffe67d176b"
+    },
+    {
+      "path": "rc5/RULE_CATALOG.md",
+      "sha256": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+    }
+  ]
+}

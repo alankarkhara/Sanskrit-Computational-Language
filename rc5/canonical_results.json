@@ -1,0 +1,1085 @@
+{
+  "classification": "synthetic development; repeated permutations, no token or agent results",
+  "cases": 79,
+  "passed": 79,
+  "clause_bytes": {
+    "native_bytes": 2532,
+    "json_bytes": 28434,
+    "compact_json_bytes": 3756
+  },
+  "workflow_bytes": {
+    "native_bytes": 3562,
+    "json_bytes": 4260,
+    "compact_json_bytes": 0
+  },
+  "rows": [
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ sītāyai pustakam dadāti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ sītāyai dadāti pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ pustakam sītāyai dadāti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ pustakam dadāti sītāyai",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ dadāti sītāyai pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ dadāti pustakam sītāyai",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītāyai rāmaḥ pustakam dadāti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītāyai rāmaḥ dadāti pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītāyai pustakam rāmaḥ dadāti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītāyai pustakam dadāti rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītāyai dadāti rāmaḥ pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītāyai dadāti pustakam rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam rāmaḥ sītāyai dadāti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam rāmaḥ dadāti sītāyai",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam sītāyai rāmaḥ dadāti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam sītāyai dadāti rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam dadāti rāmaḥ sītāyai",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam dadāti sītāyai rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "dadāti rāmaḥ sītāyai pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "dadāti rāmaḥ pustakam sītāyai",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "dadāti sītāyai rāmaḥ pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "dadāti sītāyai pustakam rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "dadāti pustakam rāmaḥ sītāyai",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "dadāti pustakam sītāyai rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"},\"sampradāna\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"sampradāna\",\"vacana\":\"ekavacana\",\"vibhakti\":\"caturthī\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"dā\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"dadāti\",\"puruṣa\":\"prathama\",\"surface\":\"dadāti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"dadāti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"],[3,\"sītā\",\"103\"]]",
+          "native_bytes": 49,
+          "json_bytes": 544,
+          "compact_json_bytes": 73
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ pustakam paṭhati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 38,
+          "json_bytes": 427,
+          "compact_json_bytes": 56
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ paṭhati pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 38,
+          "json_bytes": 427,
+          "compact_json_bytes": 56
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam rāmaḥ paṭhati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 38,
+          "json_bytes": 427,
+          "compact_json_bytes": 56
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam paṭhati rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 38,
+          "json_bytes": 427,
+          "compact_json_bytes": 56
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "paṭhati rāmaḥ pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 38,
+          "json_bytes": 427,
+          "compact_json_bytes": 56
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "paṭhati pustakam rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 38,
+          "json_bytes": 427,
+          "compact_json_bytes": 56
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ pustakam ānayati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|ānayati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"nī\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"ānayati\",\"puruṣa\":\"prathama\",\"surface\":\"ānayati\",\"upasarga\":\"ā\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"ānayati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 37,
+          "json_bytes": 438,
+          "compact_json_bytes": 55
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ ānayati pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|ānayati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"nī\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"ānayati\",\"puruṣa\":\"prathama\",\"surface\":\"ānayati\",\"upasarga\":\"ā\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"ānayati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 37,
+          "json_bytes": 438,
+          "compact_json_bytes": 55
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam rāmaḥ ānayati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|ānayati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"nī\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"ānayati\",\"puruṣa\":\"prathama\",\"surface\":\"ānayati\",\"upasarga\":\"ā\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"ānayati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 37,
+          "json_bytes": 438,
+          "compact_json_bytes": 55
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam ānayati rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|ānayati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"nī\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"ānayati\",\"puruṣa\":\"prathama\",\"surface\":\"ānayati\",\"upasarga\":\"ā\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"ānayati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 37,
+          "json_bytes": 438,
+          "compact_json_bytes": 55
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "ānayati rāmaḥ pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|ānayati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"nī\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"ānayati\",\"puruṣa\":\"prathama\",\"surface\":\"ānayati\",\"upasarga\":\"ā\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"ānayati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 37,
+          "json_bytes": 438,
+          "compact_json_bytes": 55
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "ānayati pustakam rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|ānayati|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"nī\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"ānayati\",\"puruṣa\":\"prathama\",\"surface\":\"ānayati\",\"upasarga\":\"ā\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"ānayati\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 37,
+          "json_bytes": 438,
+          "compact_json_bytes": 55
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmau pustakam paṭhataḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"dvivacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhataḥ\",\"vacana\":\"dvivacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 41,
+          "json_bytes": 430,
+          "compact_json_bytes": 59
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmau paṭhataḥ pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"dvivacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhataḥ\",\"vacana\":\"dvivacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 41,
+          "json_bytes": 430,
+          "compact_json_bytes": 59
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam rāmau paṭhataḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"dvivacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhataḥ\",\"vacana\":\"dvivacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 41,
+          "json_bytes": 430,
+          "compact_json_bytes": 59
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam paṭhataḥ rāmau",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"dvivacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhataḥ\",\"vacana\":\"dvivacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 41,
+          "json_bytes": 430,
+          "compact_json_bytes": 59
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "paṭhataḥ rāmau pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"dvivacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhataḥ\",\"vacana\":\"dvivacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 41,
+          "json_bytes": 430,
+          "compact_json_bytes": 59
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "paṭhataḥ pustakam rāmau",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhataḥ|0:rāma:010|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"dvivacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhataḥ\",\"vacana\":\"dvivacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhataḥ\",[0,\"rāma\",\"010\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 41,
+          "json_bytes": 430,
+          "compact_json_bytes": 59
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītā pustakam paṭhati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:sītā:100|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 39,
+          "json_bytes": 428,
+          "compact_json_bytes": 57
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "sītā paṭhati pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:sītā:100|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 39,
+          "json_bytes": 428,
+          "compact_json_bytes": 57
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam sītā paṭhati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:sītā:100|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 39,
+          "json_bytes": 428,
+          "compact_json_bytes": 57
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam paṭhati sītā",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:sītā:100|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 39,
+          "json_bytes": 428,
+          "compact_json_bytes": 57
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "paṭhati sītā pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:sītā:100|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 39,
+          "json_bytes": 428,
+          "compact_json_bytes": 57
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "paṭhati pustakam sītā",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|paṭhati|0:sītā:100|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"sītā\",\"liṅga\":\"strīliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"paṭh\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"paṭhati\",\"puruṣa\":\"prathama\",\"surface\":\"paṭhati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"paṭhati\",[0,\"sītā\",\"100\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 39,
+          "json_bytes": 428,
+          "compact_json_bytes": 57
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ grāmam gacchati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"grāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"motion-goal\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"gam\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"gacchati\",\"puruṣa\":\"prathama\",\"surface\":\"gacchati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "native_bytes": 36,
+          "json_bytes": 421,
+          "compact_json_bytes": 54
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ gacchati grāmam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"grāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"motion-goal\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"gam\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"gacchati\",\"puruṣa\":\"prathama\",\"surface\":\"gacchati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "native_bytes": 36,
+          "json_bytes": 421,
+          "compact_json_bytes": 54
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "grāmam rāmaḥ gacchati",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"grāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"motion-goal\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"gam\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"gacchati\",\"puruṣa\":\"prathama\",\"surface\":\"gacchati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "native_bytes": 36,
+          "json_bytes": 421,
+          "compact_json_bytes": 54
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "grāmam gacchati rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"grāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"motion-goal\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"gam\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"gacchati\",\"puruṣa\":\"prathama\",\"surface\":\"gacchati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "native_bytes": 36,
+          "json_bytes": 421,
+          "compact_json_bytes": 54
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "gacchati rāmaḥ grāmam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"grāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"motion-goal\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"gam\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"gacchati\",\"puruṣa\":\"prathama\",\"surface\":\"gacchati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "native_bytes": 36,
+          "json_bytes": 421,
+          "compact_json_bytes": 54
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "gacchati grāmam rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|gacchati|0:rāma:000|1:grāma:001",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"grāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"motion-goal\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"gam\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"gacchati\",\"puruṣa\":\"prathama\",\"surface\":\"gacchati\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"gacchati\",[0,\"rāma\",\"000\"],[1,\"grāma\",\"001\"]]",
+          "native_bytes": 36,
+          "json_bytes": 421,
+          "compact_json_bytes": 54
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ pustakam karoti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|karoti|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"kṛ\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"karoti\",\"puruṣa\":\"prathama\",\"surface\":\"karoti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"karoti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 35,
+          "json_bytes": 419,
+          "compact_json_bytes": 53
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "rāmaḥ karoti pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|karoti|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"kṛ\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"karoti\",\"puruṣa\":\"prathama\",\"surface\":\"karoti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"karoti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 35,
+          "json_bytes": 419,
+          "compact_json_bytes": 53
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam rāmaḥ karoti",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|karoti|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"kṛ\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"karoti\",\"puruṣa\":\"prathama\",\"surface\":\"karoti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"karoti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 35,
+          "json_bytes": 419,
+          "compact_json_bytes": 53
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "pustakam karoti rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|karoti|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"kṛ\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"karoti\",\"puruṣa\":\"prathama\",\"surface\":\"karoti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"karoti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 35,
+          "json_bytes": 419,
+          "compact_json_bytes": 53
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "karoti rāmaḥ pustakam",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|karoti|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"kṛ\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"karoti\",\"puruṣa\":\"prathama\",\"surface\":\"karoti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"karoti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 35,
+          "json_bytes": 419,
+          "compact_json_bytes": 53
+        }
+      ]
+    },
+    {
+      "family": "clause_permutation",
+      "source": "karoti pustakam rāmaḥ",
+      "passed": true,
+      "representations": [
+        {
+          "native": "S5|karoti|0:rāma:000|1:pustaka:201",
+          "json": "{\"roles\":{\"karma\":{\"lemma\":\"pustaka\",\"liṅga\":\"napuṃsakaliṅga\",\"sense\":\"karma\",\"vacana\":\"ekavacana\",\"vibhakti\":\"dvitīyā\"},\"kartā\":{\"lemma\":\"rāma\",\"liṅga\":\"puṃliṅga\",\"sense\":\"kartā\",\"vacana\":\"ekavacana\",\"vibhakti\":\"prathamā\"}},\"schema\":\"scl.clause.rc5/1\",\"verb\":{\"dhātu\":\"kṛ\",\"lakāra\":\"laṭ\",\"pada\":\"parasmaipada\",\"predicate\":\"karoti\",\"puruṣa\":\"prathama\",\"surface\":\"karoti\",\"vacana\":\"ekavacana\"}}",
+          "compact_json": "[\"S5\",\"karoti\",[0,\"rāma\",\"000\"],[1,\"pustaka\",\"201\"]]",
+          "native_bytes": 35,
+          "json_bytes": 419,
+          "compact_json_bytes": 53
+        }
+      ]
+    },
+    {
+      "family": "distinct_meanings",
+      "passed": true
+    },
+    {
+      "family": "ambiguity",
+      "source": "rāmaḥ vane gacchati",
+      "passed": true
+    },
+    {
+      "family": "unsupported",
+      "source": "xyz rāmaḥ paṭhati",
+      "passed": true
+    },
+    {
+      "family": "unsupported",
+      "source": "rāmaḥ pustakam",
+      "passed": true
+    },
+    {
+      "family": "unsupported",
+      "source": "navaḥ rāmaḥ pustakam paṭhati",
+      "passed": true
+    },
+    {
+      "family": "malformed_wire",
+      "wire": "S5|dadāti|0:rāma:000|1:pustaka:201|3:sītā:103|0:rāma:000",
+      "passed": true
+    },
+    {
+      "family": "malformed_wire",
+      "wire": "S5|dadāti|0:rāma:100|1:pustaka:201|3:sītā:103",
+      "passed": true
+    },
+    {
+      "family": "malformed_wire",
+      "wire": "S5|paṭhati|0:rāma:000|1:pustaka:201|3:sītā:103",
+      "passed": true
+    },
+    {
+      "family": "malformed_wire",
+      "wire": "S5|dadāti|0:unknown:000|1:pustaka:201|3:sītā:103",
+      "passed": true
+    },
+    {
+      "family": "malformed_wire",
+      "wire": "S5|dadāti|0:rāma:000|1:pustaka:200|3:sītā:103",
+      "passed": true
+    },
+    {
+      "family": "proof_tampering",
+      "field": "digest",
+      "passed": true
+    },
+    {
+      "family": "proof_tampering",
+      "field": "authorized",
+      "passed": true
+    },
+    {
+      "family": "proof_tampering",
+      "field": "candidate_count",
+      "passed": true
+    },
+    {
+      "family": "proof_tampering",
+      "field": "source",
+      "passed": true
+    },
+    {
+      "family": "workflow_roundtrip",
+      "source": "Have Sita share noteB with Rama at 2026-12-07T17:30:00Z before 2026-12-07T18:00:00Z. Then have Rama read it at 2026-12-07T18:15:00Z after the share.",
+      "expected": 4,
+      "actual": 4,
+      "passed": true,
+      "representations": [
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (apekṣā step1) (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1 step2)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\",\"step2\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:30:00Z\",\"expected_effect\":\"share\",\"id\":\"step1\",\"object\":\"noteB\",\"recipient\":\"Rama\",\"verb\":\"give\"},{\"actor\":\"Rama\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"needs\":[\"step1\"],\"object\":{\"same_as\":\"step1\"},\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 391,
+          "json_bytes": 463
+        },
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1 step2)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\",\"step2\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:30:00Z\",\"expected_effect\":\"share\",\"id\":\"step1\",\"object\":\"noteB\",\"recipient\":\"Rama\",\"verb\":\"give\"},{\"actor\":\"Rama\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"object\":{\"same_as\":\"step1\"},\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 373,
+          "json_bytes": 445
+        },
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (apekṣā step1) (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:30:00Z\",\"expected_effect\":\"share\",\"id\":\"step1\",\"object\":\"noteB\",\"recipient\":\"Rama\",\"verb\":\"give\"},{\"actor\":\"Rama\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"needs\":[\"step1\"],\"object\":{\"same_as\":\"step1\"},\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 385,
+          "json_bytes": 455
+        },
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:30:00Z\",\"expected_effect\":\"share\",\"id\":\"step1\",\"object\":\"noteB\",\"recipient\":\"Rama\",\"verb\":\"give\"},{\"actor\":\"Rama\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"object\":{\"same_as\":\"step1\"},\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 367,
+          "json_bytes": 437
+        }
+      ]
+    },
+    {
+      "family": "workflow_roundtrip",
+      "source": "Have Sita read noteA and noteB at 2026-12-07T17:25:00Z before 2026-12-07T18:00:00Z. Then have Sita read it at 2026-12-07T18:15:00Z.",
+      "expected": 4,
+      "actual": 4,
+      "passed": true,
+      "representations": [
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā read) (kriyāphala observe) (karma (samūha noteA noteB)) (kāla \"2026-12-07T17:25:00Z\"))\n (pada step2 (kartā Sita) (kriyā read) (kriyāphala observe) (karma noteA) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1 step2)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\",\"step2\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:25:00Z\",\"expected_effect\":\"observe\",\"id\":\"step1\",\"object\":{\"group\":[\"noteA\",\"noteB\"]},\"verb\":\"read\"},{\"actor\":\"Sita\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"object\":\"noteA\",\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 366,
+          "json_bytes": 436
+        },
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā read) (kriyāphala observe) (karma (samūha noteA noteB)) (kāla \"2026-12-07T17:25:00Z\"))\n (pada step2 (kartā Sita) (kriyā read) (kriyāphala observe) (karma noteB) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1 step2)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\",\"step2\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:25:00Z\",\"expected_effect\":\"observe\",\"id\":\"step1\",\"object\":{\"group\":[\"noteA\",\"noteB\"]},\"verb\":\"read\"},{\"actor\":\"Sita\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"object\":\"noteB\",\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 366,
+          "json_bytes": 436
+        },
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā read) (kriyāphala observe) (karma (samūha noteA noteB)) (kāla \"2026-12-07T17:25:00Z\"))\n (pada step2 (kartā Sita) (kriyā read) (kriyāphala observe) (karma noteA) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:25:00Z\",\"expected_effect\":\"observe\",\"id\":\"step1\",\"object\":{\"group\":[\"noteA\",\"noteB\"]},\"verb\":\"read\"},{\"actor\":\"Sita\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"object\":\"noteA\",\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 360,
+          "json_bytes": 428
+        },
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā read) (kriyāphala observe) (karma (samūha noteA noteB)) (kāla \"2026-12-07T17:25:00Z\"))\n (pada step2 (kartā Sita) (kriyā read) (kriyāphala observe) (karma noteB) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n (vyāpti deadline1 (lakṣya (sūcī step1)) (antima \"2026-12-07T18:00:00Z\"))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[{\"id\":\"deadline1\",\"set\":{\"deadline\":\"2026-12-07T18:00:00Z\"},\"targets\":[\"step1\"]}],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:25:00Z\",\"expected_effect\":\"observe\",\"id\":\"step1\",\"object\":{\"group\":[\"noteA\",\"noteB\"]},\"verb\":\"read\"},{\"actor\":\"Sita\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"object\":\"noteB\",\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 360,
+          "json_bytes": 428
+        }
+      ]
+    },
+    {
+      "family": "workflow_roundtrip",
+      "source": "Have Sita share noteB with Rama at 2026-12-07T17:30:00Z. Then have Rama read it at 2026-12-07T18:15:00Z after the share.",
+      "expected": 2,
+      "actual": 2,
+      "passed": true,
+      "representations": [
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (apekṣā step1) (paścāt step1))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:30:00Z\",\"expected_effect\":\"share\",\"id\":\"step1\",\"object\":\"noteB\",\"recipient\":\"Rama\",\"verb\":\"give\"},{\"actor\":\"Rama\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"needs\":[\"step1\"],\"object\":{\"same_as\":\"step1\"},\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 306,
+          "json_bytes": 375
+        },
+        {
+          "native": "(pariccheda english_workflow\n (pada step1 (kartā Sita) (kriyā give) (kriyāphala share) (karma noteB) (kāla \"2026-12-07T17:30:00Z\") (sampradāna Rama))\n (pada step2 (kartā Rama) (kriyā read) (kriyāphala observe) (karma (tad step1)) (kāla \"2026-12-07T18:15:00Z\") (paścāt step1))\n)",
+          "json": "{\"schema\":\"scl.paragraph/1\",\"scopes\":[],\"steps\":[{\"actor\":\"Sita\",\"at\":\"2026-12-07T17:30:00Z\",\"expected_effect\":\"share\",\"id\":\"step1\",\"object\":\"noteB\",\"recipient\":\"Rama\",\"verb\":\"give\"},{\"actor\":\"Rama\",\"after\":[\"step1\"],\"at\":\"2026-12-07T18:15:00Z\",\"expected_effect\":\"observe\",\"id\":\"step2\",\"object\":{\"same_as\":\"step1\"},\"verb\":\"read\"}],\"task\":\"english_workflow\"}",
+          "native_bytes": 288,
+          "json_bytes": 357
+        }
+      ]
+    },
+    {
+      "family": "workflow_unresolved",
+      "source": "Have Sita read noteB",
+      "status": "unsupported",
+      "passed": true
+    },
+    {
+      "family": "workflow_unresolved",
+      "source": "xyz",
+      "status": "unsupported",
+      "passed": true
+    }
+  ]
+}

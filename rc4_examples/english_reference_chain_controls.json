@@ -1,0 +1,16 @@
+[
+ {"id":"book","text":"I found a book by Elena Crane. My uncle glanced at my volume and said, “Elena Crane! Dear Lina, do not read this.”","kind":"quoted_object","target":"book by Elena Crane"},
+ {"id":"book-two","text":"I found a book by Elena Crane. I found a second book by Elena Crane. My uncle glanced at my volume and said, “Elena Crane! Dear Lina, do not read this.”","absent":"quoted_object"},
+ {"id":"book-other","text":"I found a book by Elena Crane. My uncle glanced at my volume and said, “Owen Lewis! Dear Lina, do not read this.”","absent":"quoted_object"},
+ {"id":"book-new-paragraph","text":"I found a book by Elena Crane.\n\nMy uncle glanced at my volume and said, “Elena Crane! Dear Lina, do not read this.”","absent":"quoted_object"},
+ {"id":"figure","text":"I saw the figure of a visitor. I watched as the shape came nearer and realized that it was the courier. He approached.","kind":"recognition_chain","target":"the courier"},
+ {"id":"figure-two","text":"I saw the figure of a visitor. I saw the figure of a stranger. I watched as the shape came nearer and realized that it was the courier. He approached.","absent":"recognition_chain"},
+ {"id":"address","text":"He turned to Nadia, and said to her: “Hold the card, and tap the bell, and only once.”","kind":"quote_addressee","target":"Nadia","focused":"tap the bell"},
+ {"id":"address-conflict","text":"He turned to Nadia, and said to her: “Dear Rosa, hold the card, and tap the bell, and only once.”","absent":"quote_addressee"},
+ {"id":"focus-unclear","text":"He turned to Nadia, and said to her: “Only once, tap the bell and hold the card.”","kind":"quote_addressee","target":"Nadia","no_focus":true},
+ {"id":"topic","text":"But to return to Mr. Sharma, and to my time in the office. He, like Mr. Lee, inspected the lists; but, unlike Mr. Lee, he also gave us time to discuss them. He worked us hard.","kind":"contrastive_topic","target":"Mr. Sharma"},
+ {"id":"topic-conflict","text":"But to return to Mr. Sharma, and to my time in the office. He, like Mr. Lee, inspected the lists; but, unlike Mr. Singh, he also gave us time to discuss them. He worked us hard.","absent":"contrastive_topic"},
+ {"id":"helping","text":"I spent the afternoon helping Nadia in finding her samples, after she had tagged them.","kind":"assisted_prior_event","target":"Nadia"},
+ {"id":"helping-other","text":"I spent the afternoon helping Nadia in finding her samples, after Lucia had tagged them.","absent":"assisted_prior_event"},
+ {"id":"helping-role","text":"I helped Arun in finding his letters, after he had sorted them.","kind":"assisted_prior_event","target":"Arun"}
+]

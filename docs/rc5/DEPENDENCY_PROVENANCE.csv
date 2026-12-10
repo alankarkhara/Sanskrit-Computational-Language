@@ -1,0 +1,10 @@
+component,version,reported_license_or_basis,source_or_basis,status
+cryptography,46.0.4,Apache-2.0 OR BSD-3-Clause,Installed distribution METADATA; requirements-rc5.txt,Metadata only; not legal clearance
+cffi,2.0.0,MIT,Installed distribution METADATA; requirements-rc5.txt,Metadata only; not legal clearance
+pycparser,3.0,BSD-3-Clause,Installed distribution METADATA; requirements-rc5.txt,Metadata only; not legal clearance
+tzdata,2026.6,Apache-2.0,Installed distribution METADATA; requirements-rc5.txt,Metadata only; not legal clearance
+transformers,4.57.3,not locally checked,rc5/E443_MODEL_REQUIREMENTS.txt,Optional; not executed
+CUDA Torch,runtime specific,not locally checked,rc5/E443_MODEL_REQUIREMENTS.txt,Optional; install separately; not executed
+Qwen2.5-3B-Instruct,aa8e72537993ba99e69dfaafa59ed015b17504d1,not locally checked,rc5/E443_RESEARCH_SCOPE.md,Optional model not bundled; verify weights license independently
+UD Sanskrit UFAL excerpt,three sentences,CC BY-SA 4.0,external/ufal_published_excerpt_076.conllu; THIRD_PARTY_NOTICES.md,Omitted from proposed RC5 source tree; historical licenses and attribution remain applicable
+Other research assets,historical,not exhaustively determined,THIRD_PARTY_NOTICES.md,Open provenance and privacy review

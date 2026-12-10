@@ -1,0 +1,188 @@
+{
+  "rows": [
+    {
+      "changed_event": 1,
+      "phase": "initial",
+      "original_calls": 20,
+      "cached_calls": 4,
+      "original_seconds": 0.05789290099983191,
+      "cached_seconds": 0.04105263899964484,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 45,
+        "e4": 55
+      }
+    },
+    {
+      "changed_event": 1,
+      "phase": "changed",
+      "original_calls": 20,
+      "cached_calls": 3,
+      "original_seconds": 0.05689812600030564,
+      "cached_seconds": 0.05786378799984959,
+      "exact": true,
+      "results": {
+        "e1": 40,
+        "e2": 10,
+        "e3": 50,
+        "e4": 60
+      }
+    },
+    {
+      "changed_event": 1,
+      "phase": "unchanged",
+      "original_calls": 20,
+      "cached_calls": 0,
+      "original_seconds": 0.054202426000301784,
+      "cached_seconds": 0.04438412600029551,
+      "exact": true,
+      "results": {
+        "e1": 40,
+        "e2": 10,
+        "e3": 50,
+        "e4": 60
+      }
+    },
+    {
+      "changed_event": 2,
+      "phase": "initial",
+      "original_calls": 20,
+      "cached_calls": 4,
+      "original_seconds": 0.053276880999874265,
+      "cached_seconds": 0.04581449000033899,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 45,
+        "e4": 55
+      }
+    },
+    {
+      "changed_event": 2,
+      "phase": "changed",
+      "original_calls": 20,
+      "cached_calls": 2,
+      "original_seconds": 0.051394045999586524,
+      "cached_seconds": 0.04417920300056721,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 11,
+        "e3": 45,
+        "e4": 56
+      }
+    },
+    {
+      "changed_event": 2,
+      "phase": "unchanged",
+      "original_calls": 20,
+      "cached_calls": 0,
+      "original_seconds": 0.053300795000723156,
+      "cached_seconds": 0.04690385799949581,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 11,
+        "e3": 45,
+        "e4": 56
+      }
+    },
+    {
+      "changed_event": 3,
+      "phase": "initial",
+      "original_calls": 20,
+      "cached_calls": 4,
+      "original_seconds": 0.05573577899940574,
+      "cached_seconds": 0.04426778600009129,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 45,
+        "e4": 55
+      }
+    },
+    {
+      "changed_event": 3,
+      "phase": "changed",
+      "original_calls": 20,
+      "cached_calls": 2,
+      "original_seconds": 0.055532471999867994,
+      "cached_seconds": 0.04328552300012234,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 46,
+        "e4": 56
+      }
+    },
+    {
+      "changed_event": 3,
+      "phase": "unchanged",
+      "original_calls": 20,
+      "cached_calls": 0,
+      "original_seconds": 0.05749197900058789,
+      "cached_seconds": 0.03976910700021108,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 46,
+        "e4": 56
+      }
+    },
+    {
+      "changed_event": 4,
+      "phase": "initial",
+      "original_calls": 20,
+      "cached_calls": 4,
+      "original_seconds": 0.05645330300012574,
+      "cached_seconds": 0.04200273999958881,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 45,
+        "e4": 55
+      }
+    },
+    {
+      "changed_event": 4,
+      "phase": "changed",
+      "original_calls": 20,
+      "cached_calls": 1,
+      "original_seconds": 0.05968411100002413,
+      "cached_seconds": 0.04287697199924878,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 45,
+        "e4": 35
+      }
+    },
+    {
+      "changed_event": 4,
+      "phase": "unchanged",
+      "original_calls": 20,
+      "cached_calls": 0,
+      "original_seconds": 0.05797746600001119,
+      "cached_seconds": 0.043268796000120346,
+      "exact": true,
+      "results": {
+        "e1": 35,
+        "e2": 10,
+        "e3": 45,
+        "e4": 35
+      }
+    }
+  ],
+  "original_calls": 240,
+  "cached_calls": 24,
+  "original_seconds": 0.669840285000646,
+  "cached_seconds": 0.5356690279995746
+}

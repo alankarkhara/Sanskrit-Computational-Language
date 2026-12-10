@@ -1,0 +1,1212 @@
+{
+  "totals": {
+    "full": {
+      "review_bytes": 636520,
+      "context_bytes": 345483,
+      "verified": 108
+    },
+    "scl_recipe": {
+      "review_bytes": 21816,
+      "context_bytes": 345483,
+      "verified": 108
+    },
+    "json_recipe": {
+      "review_bytes": 21816,
+      "context_bytes": 345483,
+      "verified": 108
+    }
+  },
+  "cold": 108,
+  "cached": 4,
+  "rows": [
+    {
+      "events": 3,
+      "permission": true,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 1434,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 1424,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 1435,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 1444,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 1444,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 1444,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 1445,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 1446,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": true,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 1446,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 1482,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 1464,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 1484,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 1502,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 1502,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 1502,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 1503,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 1504,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": false,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 1504,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 1480,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 1461,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 1481,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 1499,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 1499,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 1499,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 1500,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 1501,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 3,
+      "permission": null,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 1501,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 3215,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 3205,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 3216,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 3275,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 3275,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 3275,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 3281,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 3282,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": true,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 3282,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 3328,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 3309,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 3329,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 3442,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 3442,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 3442,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 3448,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 3449,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": false,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 3449,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 3320,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 3301,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 3321,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 3434,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 3434,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 3434,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 3440,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 3441,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 8,
+      "permission": null,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 3441,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 6071,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 6061,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 6072,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 6211,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 6211,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 6211,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 6225,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 6226,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": true,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 6226,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 6288,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 6269,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 6289,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 6554,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 6554,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 6554,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 6568,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 6569,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": false,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 6569,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 6272,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 6253,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 6273,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 6538,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 6538,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 6538,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 6552,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 6553,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 16,
+      "permission": null,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 6553,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 11783,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 11773,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 11784,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 12083,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 12083,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 12083,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 12113,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 12114,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": true,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 12114,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 12208,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 12189,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 12209,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 12778,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 12778,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 12778,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 12808,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 12809,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": false,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 12809,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": true,
+      "revoked": true,
+      "bytes": {
+        "full": 12176,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": true,
+      "revoked": false,
+      "bytes": {
+        "full": 12158,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": true,
+      "revoked": null,
+      "bytes": {
+        "full": 12178,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": false,
+      "revoked": true,
+      "bytes": {
+        "full": 12747,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": false,
+      "revoked": false,
+      "bytes": {
+        "full": 12747,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": false,
+      "revoked": null,
+      "bytes": {
+        "full": 12747,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": null,
+      "revoked": true,
+      "bytes": {
+        "full": 12777,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": null,
+      "revoked": false,
+      "bytes": {
+        "full": 12778,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    },
+    {
+      "events": 32,
+      "permission": null,
+      "completion": null,
+      "revoked": null,
+      "bytes": {
+        "full": 12778,
+        "scl_recipe": 202,
+        "json_recipe": 202
+      }
+    }
+  ],
+  "actual_model_calls": 0
+}

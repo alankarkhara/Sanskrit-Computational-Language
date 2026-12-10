@@ -1,0 +1,121 @@
+{
+  "classification": "synthetic development; not held out",
+  "cases": [
+    {
+      "id": "D01",
+      "source": "rāmaḥ pustakam paṭhati",
+      "expected": {
+        "predicate": "paṭhati",
+        "number": "ekavacana",
+        "roles": {
+          "kartā": [
+            "rāma",
+            "puṃliṅga",
+            "ekavacana",
+            "prathamā"
+          ],
+          "karma": [
+            "pustaka",
+            "napuṃsakaliṅga",
+            "ekavacana",
+            "dvitīyā"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D02",
+      "source": "rāmau pustakam paṭhataḥ",
+      "expected": {
+        "predicate": "paṭhataḥ",
+        "number": "dvivacana",
+        "roles": {
+          "kartā": [
+            "rāma",
+            "puṃliṅga",
+            "dvivacana",
+            "prathamā"
+          ],
+          "karma": [
+            "pustaka",
+            "napuṃsakaliṅga",
+            "ekavacana",
+            "dvitīyā"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D03",
+      "source": "sītā pustakam ānayati",
+      "expected": {
+        "predicate": "ānayati",
+        "number": "ekavacana",
+        "roles": {
+          "kartā": [
+            "sītā",
+            "strīliṅga",
+            "ekavacana",
+            "prathamā"
+          ],
+          "karma": [
+            "pustaka",
+            "napuṃsakaliṅga",
+            "ekavacana",
+            "dvitīyā"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D04",
+      "source": "rāmaḥ sītāyai pustakam dadāti",
+      "expected": {
+        "predicate": "dadāti",
+        "number": "ekavacana",
+        "roles": {
+          "kartā": [
+            "rāma",
+            "puṃliṅga",
+            "ekavacana",
+            "prathamā"
+          ],
+          "karma": [
+            "pustaka",
+            "napuṃsakaliṅga",
+            "ekavacana",
+            "dvitīyā"
+          ],
+          "sampradāna": [
+            "sītā",
+            "strīliṅga",
+            "ekavacana",
+            "caturthī"
+          ]
+        }
+      }
+    },
+    {
+      "id": "D05",
+      "source": "rāmaḥ grāmam gacchati",
+      "expected": {
+        "predicate": "gacchati",
+        "number": "ekavacana",
+        "roles": {
+          "kartā": [
+            "rāma",
+            "puṃliṅga",
+            "ekavacana",
+            "prathamā"
+          ],
+          "karma": [
+            "grāma",
+            "puṃliṅga",
+            "ekavacana",
+            "dvitīyā"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Observed local development versions, Python 3.13.5
+cryptography==46.0.4
+cffi==2.0.0
+pycparser==3.0
+tzdata==2026.6

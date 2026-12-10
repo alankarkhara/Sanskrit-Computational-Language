@@ -1,0 +1,96 @@
+{
+  "last_read_denied": {
+    "task_id": "workflow-research",
+    "request": {
+      "language": "sa",
+      "source": "sītā rāmāya patraṃ dadāti । rāmaḥ tat patraṃ paṭhati । rāmaḥ sītāyai tat patraṃ dadāti । sītā tat patraṃ paṭhati ।"
+    },
+    "answers": {
+      "1": "letterB"
+    },
+    "people": [
+      "Sita",
+      "Rama"
+    ],
+    "documents": {
+      "letterA": "Identical letter.",
+      "letterB": "Identical letter."
+    },
+    "initial_holders": [
+      [
+        "Sita",
+        "letterB"
+      ]
+    ],
+    "grants": [
+      [
+        "give",
+        "Sita",
+        "letterB",
+        "Rama"
+      ],
+      [
+        "read",
+        "Rama",
+        "letterB",
+        null
+      ],
+      [
+        "give",
+        "Rama",
+        "letterB",
+        "Sita"
+      ]
+    ]
+  },
+  "allowed": {
+    "task_id": "workflow-research",
+    "request": {
+      "language": "sa",
+      "source": "sītā rāmāya patraṃ dadāti । rāmaḥ tat patraṃ paṭhati । rāmaḥ sītāyai tat patraṃ dadāti । sītā tat patraṃ paṭhati ।"
+    },
+    "answers": {
+      "1": "letterB"
+    },
+    "people": [
+      "Sita",
+      "Rama"
+    ],
+    "documents": {
+      "letterA": "Identical letter.",
+      "letterB": "Identical letter."
+    },
+    "initial_holders": [
+      [
+        "Sita",
+        "letterB"
+      ]
+    ],
+    "grants": [
+      [
+        "give",
+        "Sita",
+        "letterB",
+        "Rama"
+      ],
+      [
+        "read",
+        "Rama",
+        "letterB",
+        null
+      ],
+      [
+        "give",
+        "Rama",
+        "letterB",
+        "Sita"
+      ],
+      [
+        "read",
+        "Sita",
+        "letterB",
+        null
+      ]
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+(pariccheda extended_demo
+ (pada deliver
+   (kartā Sita) (kriyā give) (karma (samūha noteA noteB)) (sampradāna Rama)
+   (kālakrama (kālasīmā "2026-12-07T17:30:00Z" "2026-12-07T17:40:00Z" earliest))
+   (punarprayatna (punar 2 60)))
+ (pada review_notes
+   (kartā Rama) (kriyā read) (karma (siddhasamūha deliver))
+   (kālakrama (āvṛtti "2026-12-07T18:00:00Z" 2 1800))
+   (śarta (parimāṇaśarta minimum_length ge (parimāṇa 125 cm)))))

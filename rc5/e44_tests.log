@@ -1,0 +1,10 @@
+test_fallback (rc5.test_e44_delta.Delta.test_fallback) ... ok
+test_matrix (rc5.test_e44_delta.Delta.test_matrix) ... ok
+test_noncanonical_patch (rc5.test_e44_delta.Delta.test_noncanonical_patch) ... ok
+test_paths (rc5.test_e44_delta.Delta.test_paths) ... ok
+test_reject (rc5.test_e44_delta.Delta.test_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.159s
+
+OK

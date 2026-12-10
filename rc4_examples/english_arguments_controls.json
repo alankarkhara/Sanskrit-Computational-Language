@@ -1,0 +1,15 @@
+[
+{"id":"preference","text":"In this handbook is offered not so much a list of answers, as the company of a mentor.","kind":"contrastive_framing","target":"the company of a mentor"},
+{"id":"plain-difference","text":"The handbook has a list of answers and a page about a mentor.","absent":"contrastive_framing"},
+{"id":"attribution","text":"I am aware that Dr. Elena Price, who wrote about the harbor, believes that the wall cracked from frost; and that the first report missed it. But I am not satisfied with this theory.","kind":"attribution_with_disagreement","target":"Dr. Elena Price","claims":2},
+{"id":"attribution-no-rejection","text":"I am aware that Dr. Elena Price believes that the wall cracked from frost; and that the first report missed it. I agree with her theory.","absent":"attribution_with_disagreement"},
+{"id":"outline","text":"Urban Transport: costs under constraints, service options, fare integration. Route design. On staffing levels. Equipment choice. Delays in winter. Explains the role of the operator.","kind":"synopsis"},
+{"id":"not-outline","text":"Urban Transport: the bus arrived late. Riders left. The planner changed the route. We went home. The rain stopped.","absent":"synopsis"},
+{"id":"rejected-question","text":"Do the scratches show that the key was forced? I think not. For why should a forced key leave a clean handle? Why should the lock still work?","kind":"rhetorical_rejection_chain"},
+{"id":"interview","text":"Do the scratches show that the key was forced? Tell me what you think. Why should a forced key leave a clean handle? Why should the lock still work?","absent":"rhetorical_rejection_chain"},
+{"id":"positive-question","text":"If then the battery sits in the sun, why should we doubt that the cells would warm up? Why, if a test panel warms, should a larger panel fail to warm? The theory of shading seems to me to be probable.","kind":"rhetorical_conditional_support"},
+{"id":"unanswered-question","text":"If then the battery sits in the sun, why should we doubt that the cells would warm up? Can you measure it tomorrow?","absent":"rhetorical_conditional_support"},
+{"id":"examples","text":"Compare this documented survey with our usual judgments, about the cautious managers, and the careless clerks, and so on. All these are generalizations drawn from samples, but the samples are selected by a method that is unsound. How many hiring decisions follow from one story? The tendency is to seize on a sample that confirms our prejudices.","kind":"criticized_examples"},
+{"id":"examples-endorsed","text":"Compare this documented survey with our usual judgments, about the cautious managers, and the careless clerks, and so on. All these are generalizations drawn from samples, but the samples are selected by a sound method. How many hiring decisions follow from one story? The tendency is to seize on a sample that confirms our prejudices.","absent":"criticized_examples"},
+{"id":"quoted-limits","text":"“Do the scratches show that the key was forced?” I think not. Why should the lock work? Why should the key be intact?","absent":"rhetorical_rejection_chain"}
+]

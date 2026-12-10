@@ -1,5 +1,7 @@
 # RC4 release assessment
 
+> Historical record. The RC5 public-source candidate does not bundle the UFAL excerpt, its per-case result JSON, or the omnibus archive that contains copies. See [the published RC3 record](https://doi.org/10.5281/zenodo.24857216) and [RC4 record](https://doi.org/10.5281/zenodo.24884508) for the untouched historical distributions.
+
 ## Preservation and packaging
 
 Only RC4 documentation and validation were added or updated in the cleanup:

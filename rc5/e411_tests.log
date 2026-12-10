@@ -1,0 +1,13 @@
+test_approval_and_request (rc5.test_e411_paragraph.ParagraphTests.test_approval_and_request) ... ok
+test_dialogue (rc5.test_e411_paragraph.ParagraphTests.test_dialogue) ... ok
+test_evidence (rc5.test_e411_paragraph.ParagraphTests.test_evidence) ... ok
+test_exact_example_and_multiple_versions (rc5.test_e411_paragraph.ParagraphTests.test_exact_example_and_multiple_versions) ... ok
+test_no_deadline_and_grammar_cache (rc5.test_e411_paragraph.ParagraphTests.test_no_deadline_and_grammar_cache) ... ok
+test_sources (rc5.test_e411_paragraph.ParagraphTests.test_sources) ... ok
+test_unsupported (rc5.test_e411_paragraph.ParagraphTests.test_unsupported) ... ok
+test_version_evidence_not_reused (rc5.test_e411_paragraph.ParagraphTests.test_version_evidence_not_reused) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.145s
+
+OK

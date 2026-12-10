@@ -1,0 +1,11 @@
+test_lowering (rc5.test_e415_connectives.Tests.test_lowering) ... ok
+test_nested (rc5.test_e415_connectives.Tests.test_nested) ... ok
+test_plural_not_universal (rc5.test_e415_connectives.Tests.test_plural_not_universal) ... ok
+test_rejections (rc5.test_e415_connectives.Tests.test_rejections) ... ok
+test_replay (rc5.test_e415_connectives.Tests.test_replay) ... ok
+test_temporal (rc5.test_e415_connectives.Tests.test_temporal) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.219s
+
+OK

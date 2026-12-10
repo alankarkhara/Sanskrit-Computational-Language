@@ -1,0 +1,19 @@
+{
+  "status": "schema example only; not a real or synthetic evaluation case",
+  "fields": {
+    "id": "pseudonymous unique identifier",
+    "classification": "permission_cleared_real (only after actual consent and intent confirmation)",
+    "non_sensitive_confirmed": "true only after confirmation",
+    "permission_reference": "private consent record reference, not personal information",
+    "intent_confirmation_reference": "private confirmation record reference",
+    "author_group": "pseudonymous author group",
+    "template_group": "preassigned instruction family",
+    "source": "original de-identified instruction",
+    "context": "JSON object of supplied fictional evidence; no hidden gold labels",
+    "stratum": "clear | resolvable | hold",
+    "author_confirmed_intent": "nonempty JSON object; private gold",
+    "clarification_answers": "common question-ID to permitted answer string or null mapping",
+    "expected_hold": "boolean; true only for hold stratum",
+    "reuse_expected": "reuse | invalidate | null"
+  }
+}

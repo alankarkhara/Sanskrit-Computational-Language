@@ -1,0 +1,36 @@
+{
+  "language": "en",
+  "text": "Have Maya read the report.",
+  "words": [
+    {
+      "start": 0,
+      "end": 4,
+      "start_ms": 100,
+      "end_ms": 288
+    },
+    {
+      "start": 5,
+      "end": 9,
+      "start_ms": 328,
+      "end_ms": 516
+    },
+    {
+      "start": 10,
+      "end": 14,
+      "start_ms": 556,
+      "end_ms": 744
+    },
+    {
+      "start": 15,
+      "end": 18,
+      "start_ms": 784,
+      "end_ms": 947
+    },
+    {
+      "start": 19,
+      "end": 25,
+      "start_ms": 987,
+      "end_ms": 1337
+    }
+  ]
+}

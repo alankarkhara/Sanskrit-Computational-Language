@@ -1,0 +1,11 @@
+{
+  "model_id": null,
+  "model_revision": null,
+  "model_parameters": {},
+  "question_budget": null,
+  "compute_budget": {"max_total_tokens": null, "timeout_seconds": null},
+  "validator_sha256": null,
+  "adapter_sha256": {"rc4": null, "rc5": null, "plain_text": null, "typed_json": null},
+  "rubric_version": "E3-v1-draft",
+  "blind_seed": null
+}

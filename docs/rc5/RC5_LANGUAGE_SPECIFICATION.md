@@ -1,0 +1,33 @@
+# RC5 language specification — current profile index
+
+## Normative scope and precedence
+
+The code and profile-specific schemas define the implemented bounded language. This consolidated document specifies the active public entry points, obligations and scope. For native syntax and typed operations see [SPEC.md](../../SPEC.md), [SEMANTIC_CORE_080.md](../../SEMANTIC_CORE_080.md) and [RC4_LANGUAGE_CONTRACT.md](../../RC4_LANGUAGE_CONTRACT.md). For RC5 profiles see [E437_SPEC_SOURCES.md](../../rc5/E437_SPEC_SOURCES.md), [E443_RESEARCH_SCOPE.md](../../rc5/E443_RESEARCH_SCOPE.md), [E446_PROTOCOL.md](../../rc5/E446_PROTOCOL.md) and the [historical index](HISTORICAL_INDEX.md). E4.46 is the active prose profile; E4.45 is the active execution/large-candidate extension. Earlier documents do not supersede later profile behavior. No previously unimplemented classical rule is introduced by these documentation files.
+
+## 1. Inputs and types
+
+The active English packet is a JSON-compatible object with exactly `language='english'`, `source` (valid Unicode scalar string), and `context` (object). The source may be empty or longer than the formal parser limit. Native packets enter `rc5.runtime.evaluate` under `language='native'` and the bounded profile contract. IAST Sanskrit forms, declarations and typed identities use the historical native representations; the ordinary prose gateway preserves English source byte content when encoded UTF-8. It rejects malformed surrogate codepoints rather than silently repairing them. Context is supplied independently by a trusted caller: identities use `(id, version)` pairs, named lexical aliases and declared role signatures; facts and receipts are explicit, with unknown distinguished from false. Registry membership and grammatical gender are not proof of real-world identity or authorization.
+
+## 2. Grammatical semantics
+
+For an admitted finite native construction, generate all supported role and modifier bindings using case, number, gender, grammatical person, predicate valency and declared lexical classes. Do not conflate kāraka with surface case: licensing is frame-dependent. Preserve alternative forms and compatible role bindings rather than preferring a likely actor by probability alone. The productive nominal profile generates selected regular paradigms and bounded nasal transformations. Prepared verbal stems support declared frames and selected finite/nonfinite forms, not arbitrary root discovery. Traditional phonology includes the 14 Māheśvara rows, five admitted pratyāhāras and bounded sandhi/derivation profiles; these historical mechanisms remain available but not all are invoked during English lowering. The exact reference inventory and limitations are in the [Pāṇinian register](PANINIAN_RULE_REGISTER.csv).
+
+## 3. Sentence and paragraph semantics
+
+Represent events as bounded typed role records. The finite event graph preserves identity/version, actor/object/recipient, explicit modifiers, conditional guards, temporal declarations, dependency relations and admissible alternatives. Cross-event identity is an exact binding, not an approximate name match. A pronoun or omitted actor may bind only to an admissible antecedent under the declared profile. Distinguish scheduled order from successful completion; textual assertions, commands, questions, hypothetical/reported content and evidence of real-world effects are different. Guard truth is strong three-valued logic over verified premises. Quantification operates on declared finite groups. Missing clocks, zone or permission require clarification or a hold as appropriate; date-only precision is never replaced by an invented time. A source query about status is not permission to perform the action. See `rc5/e410_graph.py`–`e420_productive.py`, `e440_review.py`, `english_native.py` and `integrated.py`.
+
+## 4. Candidate review and clarification
+
+Let S be the collection admitted by the implemented grammar and declared context. Constraint filtering may eliminate incompatible elements of S, but no unsupported branch may be silently converted to a unique meaning. Review status and per-event disposition are distinct: `single`, `ambiguous`, `hold`, `conflict`, `unsupported`, `clarify_source` are profile-specific; not all are possible in every function. A singleton may still be denied or held. If the source is insufficient, preserve the uncertainty. The controller supplies explicit answers using authenticated ordered histories, and maintains current anchors independently. Static premises conservatively bind confirmations; changed dynamic facts require fresh disposition review. See [clarification](RC5_CLARIFICATION.md).
+
+## 5. Prose semantics and execution
+
+Full mode admits a whole-source candidate set. Hybrid mode contains only isolated local hypotheses and full original source; no inference of global scope is warranted. Ordinary mode has no applicable formal result and sends ordinary input with no SCL annotations. Hybrid and ordinary modes cannot enter `execute_prose`. Formal admission is not authority. The separately called execution entry point requires complete supported semantics, trusted context and independently granted permit. Computation and local transaction records are distinct from advisory answers. See [communication](RC5_COMMUNICATION.md) and [security](RC5_SECURITY.md).
+
+## 6. Wire and verification obligations
+
+A semantic handoff binds the original source, session, current head, expected source digest, context digest and reconstructed report digest with signature. The receiver independently recomputes the report under independently maintained trust inputs. A signed record does not prove external evidence or an ordinary model interpretation. Full communication APIs can separately bind source amendments and confirmed-answer histories; E4.46 prose handoff is a replay of unamended analysis. Execution certificates bind computation/effect results to the corresponding reviewed and authorized inputs. The JSON syntax of a wire recipe does not imply ordinary JSON semantics. Model output is advisory and cannot mutate protected reports or grant execution.
+
+## 7. Conformance
+
+Use the declared schemas and limits, preserve original source, do not conflate grammatical review, ordinary advisory output and authority, reject invalid signatures/anchors or unsupported execution routes, and verify the appropriate profile on the receiving side. No claim of full unrestricted natural-language semantic completeness or universal correctness follows from these requirements. This document is a profile index and implementation contract, not a replacement for every historical grammar and evaluator specification.

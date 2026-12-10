@@ -1,0 +1,16 @@
+test_bad_signature_or_anchor (rc5.test_e2789.DependencyTests.test_bad_signature_or_anchor) ... ok
+test_discovery (rc5.test_e2789.DependencyTests.test_discovery) ... ok
+test_missing_dominated_branch_conservative (rc5.test_e2789.DependencyTests.test_missing_dominated_branch_conservative) ... ok
+test_no_confirmation_without_evidence (rc5.test_e2789.DependencyTests.test_no_confirmation_without_evidence) ... ok
+test_relevant (rc5.test_e2789.DependencyTests.test_relevant) ... ok
+test_unknown_predicate (rc5.test_e2789.DependencyTests.test_unknown_predicate) ... ok
+test_unrelated (rc5.test_e2789.DependencyTests.test_unrelated) ... ok
+test_all_formats (rc5.test_e2789.WorkflowWireTests.test_all_formats) ... ok
+test_changed_context (rc5.test_e2789.WorkflowWireTests.test_changed_context) ... ok
+test_tampered_signature (rc5.test_e2789.WorkflowWireTests.test_tampered_signature) ... ok
+test_wrong_format (rc5.test_e2789.WorkflowWireTests.test_wrong_format) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.324s
+
+OK

@@ -1,0 +1,28 @@
+test_bounds_and_duplicate_guard (rc5.test_e412_events.Tests.test_bounds_and_duplicate_guard) ... ok
+test_guards (rc5.test_e412_events.Tests.test_guards) ... ok
+test_long_and_generic (rc5.test_e412_events.Tests.test_long_and_generic) ... ok
+test_refs (rc5.test_e412_events.Tests.test_refs) ... ok
+test_reject (rc5.test_e412_events.Tests.test_reject) ... ok
+test_replay (rc5.test_e412_events.Tests.test_replay) ... ok
+test_request_and_any (rc5.test_e412_events.Tests.test_request_and_any) ... ok
+test_temporal_and_stale_receipts (rc5.test_e412_events.Tests.test_temporal_and_stale_receipts) ... ok
+test_approval_and_request (rc5.test_e411_paragraph.ParagraphTests.test_approval_and_request) ... ok
+test_dialogue (rc5.test_e411_paragraph.ParagraphTests.test_dialogue) ... ok
+test_evidence (rc5.test_e411_paragraph.ParagraphTests.test_evidence) ... ok
+test_exact_example_and_multiple_versions (rc5.test_e411_paragraph.ParagraphTests.test_exact_example_and_multiple_versions) ... ok
+test_no_deadline_and_grammar_cache (rc5.test_e411_paragraph.ParagraphTests.test_no_deadline_and_grammar_cache) ... ok
+test_sources (rc5.test_e411_paragraph.ParagraphTests.test_sources) ... ok
+test_unsupported (rc5.test_e411_paragraph.ParagraphTests.test_unsupported) ... ok
+test_version_evidence_not_reused (rc5.test_e411_paragraph.ParagraphTests.test_version_evidence_not_reused) ... ok
+test_all_dialogues (rc5.test_e410_graph.GraphTests.test_all_dialogues) ... ok
+test_cache_and_evidence (rc5.test_e410_graph.GraphTests.test_cache_and_evidence) ... ok
+test_complete_product (rc5.test_e410_graph.GraphTests.test_complete_product) ... ok
+test_reject (rc5.test_e410_graph.GraphTests.test_reject) ... ok
+test_subordinate_and_invalid (rc5.test_e410_graph.GraphTests.test_subordinate_and_invalid) ... ok
+test_transport (rc5.test_e410_graph.GraphTests.test_transport) ... ok
+test_workflow_and_modifier (rc5.test_e410_graph.GraphTests.test_workflow_and_modifier) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.116s
+
+OK

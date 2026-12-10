@@ -1,0 +1,119 @@
+{
+  "replay": {
+    "verified_rows": 768,
+    "matched_control_groups": 256,
+    "total_control_groups": 256,
+    "actual_model_attempts": 0,
+    "comparable_response_groups": 0,
+    "equal_response_groups": 0,
+    "comparable_token_groups": 0,
+    "equal_token_groups": 0
+  },
+  "context_mismatch_rejected": 768,
+  "signature_tamper_rejected": 768,
+  "eligible_wire_records": 768,
+  "by_group": {
+    "authority": {
+      "cases": 24,
+      "bytes": {
+        "native": 14704,
+        "compact_json": 14704,
+        "named_json": 14704
+      }
+    },
+    "clause": {
+      "cases": 25,
+      "bytes": {
+        "native": 19162,
+        "compact_json": 18059,
+        "named_json": 31428
+      }
+    },
+    "dialogue": {
+      "cases": 72,
+      "bytes": {
+        "native": 132288,
+        "compact_json": 133164,
+        "named_json": 134292
+      }
+    },
+    "handoff": {
+      "cases": 24,
+      "bytes": {
+        "native": 14486,
+        "compact_json": 14486,
+        "named_json": 14486
+      }
+    },
+    "quantified": {
+      "cases": 25,
+      "bytes": {
+        "native": 16094,
+        "compact_json": 16094,
+        "named_json": 16094
+      }
+    },
+    "reference": {
+      "cases": 24,
+      "bytes": {
+        "native": 15904,
+        "compact_json": 15904,
+        "named_json": 15904
+      }
+    },
+    "selection": {
+      "cases": 16,
+      "bytes": {
+        "native": 9699,
+        "compact_json": 9699,
+        "named_json": 9699
+      }
+    },
+    "temporal": {
+      "cases": 24,
+      "bytes": {
+        "native": 16384,
+        "compact_json": 16384,
+        "named_json": 16384
+      }
+    },
+    "workflow": {
+      "cases": 22,
+      "bytes": {
+        "native": 39960,
+        "compact_json": 46384,
+        "named_json": 54656
+      }
+    }
+  },
+  "comparisons": {
+    "compact_json": {
+      "matched_pairs": 256,
+      "native_smaller": 34,
+      "equal": 221,
+      "native_larger": 1,
+      "native_extra_bytes": [
+        {
+          "id": "E26-N001",
+          "bytes": 1103
+        }
+      ],
+      "bytes_saved": 6197,
+      "reduction": 0.02175317153307732
+    },
+    "named_json": {
+      "matched_pairs": 256,
+      "native_smaller": 56,
+      "equal": 199,
+      "native_larger": 1,
+      "native_extra_bytes": [
+        {
+          "id": "E26-N001",
+          "bytes": 246
+        }
+      ],
+      "bytes_saved": 28966,
+      "reduction": 0.09415336408286124
+    }
+  }
+}

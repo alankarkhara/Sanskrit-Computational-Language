@@ -1,0 +1,13 @@
+test_explicit (rc5.test_e418_implicit.Tests.test_explicit) ... ok
+test_implicit_motion (rc5.test_e418_implicit.Tests.test_implicit_motion) ... ok
+test_missing (rc5.test_e418_implicit.Tests.test_missing) ... ok
+test_modifier (rc5.test_e418_implicit.Tests.test_modifier) ... ok
+test_number (rc5.test_e418_implicit.Tests.test_number) ... ok
+test_replay (rc5.test_e418_implicit.Tests.test_replay) ... ok
+test_signed (rc5.test_e418_implicit.Tests.test_signed) ... ok
+test_temporal (rc5.test_e418_implicit.Tests.test_temporal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.201s
+
+OK

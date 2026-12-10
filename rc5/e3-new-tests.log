@@ -1,0 +1,18 @@
+test_blind_failure (rc5.test_e3_independent.E3Tests.test_blind_failure) ... ok
+test_development_exclusion (rc5.test_e3_independent.E3Tests.test_development_exclusion) ... ok
+test_equal_reviewers_invalid (rc5.test_e3_independent.E3Tests.test_equal_reviewers_invalid) ... ok
+test_full_denominator_missing (rc5.test_e3_independent.E3Tests.test_full_denominator_missing) ... ok
+test_holdout_leakage (rc5.test_e3_independent.E3Tests.test_holdout_leakage) ... ok
+test_manifest_tamper (rc5.test_e3_independent.E3Tests.test_manifest_tamper) ... ok
+test_metrics (rc5.test_e3_independent.E3Tests.test_metrics) ... ok
+test_no_gold (rc5.test_e3_independent.E3Tests.test_no_gold) ... ok
+test_permission (rc5.test_e3_independent.E3Tests.test_permission) ... ok
+test_pilot_balance (rc5.test_e3_independent.E3Tests.test_pilot_balance) ... ok
+test_pin_settings (rc5.test_e3_independent.E3Tests.test_pin_settings) ... ok
+test_review_disagreement (rc5.test_e3_independent.E3Tests.test_review_disagreement) ... ok
+test_review_only (rc5.test_e3_independent.E3Tests.test_review_only) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.016s
+
+OK

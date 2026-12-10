@@ -1,0 +1,9 @@
+test_adapter (rc5.test_e430_ambiguity.Tests.test_adapter) ... ok
+test_changed_source (rc5.test_e430_ambiguity.Tests.test_changed_source) ... ok
+test_counterexamples (rc5.test_e430_ambiguity.Tests.test_counterexamples) ... ok
+test_frozen_comparison (rc5.test_e430_ambiguity.Tests.test_frozen_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.132s
+
+OK

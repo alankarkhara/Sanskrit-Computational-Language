@@ -1,0 +1,9 @@
+test_dependencies (rc5.test_rc5.Tests.test_dependencies) ... ok
+test_missing_evidence_at_confirmation (rc5.test_rc5.Tests.test_missing_evidence_at_confirmation) ... ok
+test_missing_observation (rc5.test_rc5.Tests.test_missing_observation) ... ok
+test_wrong_plan_denominator (rc5.test_rc5.Tests.test_wrong_plan_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

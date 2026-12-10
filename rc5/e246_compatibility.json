@@ -1,0 +1,16 @@
+{
+  "prior_archive_entries": 876,
+  "prior_entries_preserved": 876,
+  "original_rc4_entries": 753,
+  "original_rc4_entries_matched": 753,
+  "original_source_modified": 0,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "fresh_rc5_tests": 83,
+  "fresh_rc5_failures": 0,
+  "fresh_inherited_tests": 1366,
+  "fresh_inherited_failures": 0,
+  "full_original_gate": "not certified in this cycle",
+  "model_inference_calls": 0,
+  "independent_pilot_cases": 0,
+  "publication": false
+}

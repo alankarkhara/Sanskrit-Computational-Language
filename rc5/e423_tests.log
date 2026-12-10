@@ -1,0 +1,11 @@
+test_denied_and_changed_source (rc5.test_e423_workflow.Tests.test_denied_and_changed_source) ... ok
+test_exact (rc5.test_e423_workflow.Tests.test_exact) ... ok
+test_failed_operation_blocks (rc5.test_e423_workflow.Tests.test_failed_operation_blocks) ... ok
+test_invalid_refs (rc5.test_e423_workflow.Tests.test_invalid_refs) ... ok
+test_order_and_missing_permit (rc5.test_e423_workflow.Tests.test_order_and_missing_permit) ... ok
+test_tamper (rc5.test_e423_workflow.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.376s
+
+OK

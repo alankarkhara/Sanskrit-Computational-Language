@@ -1,0 +1,11 @@
+test_branches (rc5.test_e425_parallel.Tests.test_branches) ... ok
+test_invalid_guards (rc5.test_e425_parallel.Tests.test_invalid_guards) ... ok
+test_nonboolean_guard (rc5.test_e425_parallel.Tests.test_nonboolean_guard) ... ok
+test_parallel_overlap (rc5.test_e425_parallel.Tests.test_parallel_overlap) ... ok
+test_permit_denied (rc5.test_e425_parallel.Tests.test_permit_denied) ... ok
+test_tamper (rc5.test_e425_parallel.Tests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.139s
+
+OK

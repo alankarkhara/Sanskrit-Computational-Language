@@ -1,0 +1,2917 @@
+{
+  "scope": "12 authored trajectories, 8 transitions each; no actual model calls",
+  "initial_bytes": 38725,
+  "verified": 288,
+  "routes": {
+    "clarify": 64,
+    "advisory_parse": 12,
+    "review_ready": 8,
+    "hold": 20,
+    "denied": 4
+  },
+  "summary": {
+    "full": {
+      "transition_bytes": 308303,
+      "including_initial_bytes": 347028,
+      "delta_count": 0,
+      "median_encode_ms": 0.1317990000302416,
+      "median_receive_ms": 1.2109414999486035
+    },
+    "json_delta": {
+      "transition_bytes": 107540,
+      "including_initial_bytes": 146265,
+      "delta_count": 96,
+      "median_encode_ms": 0.4496050000284413,
+      "median_receive_ms": 1.5246915000375338
+    },
+    "native_delta": {
+      "transition_bytes": 94687,
+      "including_initial_bytes": 133412,
+      "delta_count": 96,
+      "median_encode_ms": 0.4197299999759707,
+      "median_receive_ms": 1.5140705000362686
+    }
+  },
+  "rows": [
+    {
+      "session": "delta-0",
+      "step": 1,
+      "format": "full",
+      "bytes": 5269,
+      "mode": "full",
+      "encode_ms": 0.20242600010078604,
+      "receive_ms": 1.8775800000412346,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 1130,
+      "mode": "delta",
+      "encode_ms": 0.8032450000428071,
+      "receive_ms": 2.312297999992552,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 822,
+      "mode": "delta",
+      "encode_ms": 0.7929289999992761,
+      "receive_ms": 2.1366929998976048,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 2,
+      "format": "full",
+      "bytes": 5332,
+      "mode": "full",
+      "encode_ms": 0.2129320000676671,
+      "receive_ms": 1.6931310000245503,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 1102,
+      "mode": "delta",
+      "encode_ms": 0.8658499999683045,
+      "receive_ms": 5.269480999913867,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 851,
+      "mode": "delta",
+      "encode_ms": 0.8159349999914411,
+      "receive_ms": 2.565260999972452,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 3,
+      "format": "full",
+      "bytes": 5408,
+      "mode": "full",
+      "encode_ms": 0.1949240000840291,
+      "receive_ms": 1.6383280000127343,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 830,
+      "mode": "delta",
+      "encode_ms": 0.6981770000038523,
+      "receive_ms": 2.1968629999946643,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 724,
+      "mode": "delta",
+      "encode_ms": 0.7162729999663497,
+      "receive_ms": 2.2299929999007873,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 4,
+      "format": "full",
+      "bytes": 5414,
+      "mode": "full",
+      "encode_ms": 0.19062800004121527,
+      "receive_ms": 1.721564000035869,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 1136,
+      "mode": "delta",
+      "encode_ms": 1.0076840000010634,
+      "receive_ms": 2.3406899999827147,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 828,
+      "mode": "delta",
+      "encode_ms": 0.8222429999023007,
+      "receive_ms": 2.3230939999621114,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 5,
+      "format": "full",
+      "bytes": 5237,
+      "mode": "full",
+      "encode_ms": 0.19284200004676677,
+      "receive_ms": 1.8512000000328044,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 1487,
+      "mode": "delta",
+      "encode_ms": 0.8584279999013233,
+      "receive_ms": 2.5663519999170603,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 1011,
+      "mode": "delta",
+      "encode_ms": 0.8702459999767598,
+      "receive_ms": 2.2891030000664614,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 6,
+      "format": "full",
+      "bytes": 5237,
+      "mode": "full",
+      "encode_ms": 0.18718299997999566,
+      "receive_ms": 1.6277130000617035,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 722,
+      "mode": "delta",
+      "encode_ms": 0.7708959999490617,
+      "receive_ms": 2.2409499999866966,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 582,
+      "mode": "delta",
+      "encode_ms": 0.8133200000202123,
+      "receive_ms": 2.266348000034668,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.17658700005540595,
+      "receive_ms": 1.08622299990202,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-0",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.3238200000623692,
+      "receive_ms": 1.2528349999456623,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-0",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.2773290000277484,
+      "receive_ms": 1.2268049999875075,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-0",
+      "step": 8,
+      "format": "full",
+      "bytes": 5197,
+      "mode": "full",
+      "encode_ms": 0.15084899996509193,
+      "receive_ms": 1.180395000005774,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 5063,
+      "mode": "delta",
+      "encode_ms": 0.5133459999342449,
+      "receive_ms": 2.2687420000693237,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-0",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 4983,
+      "mode": "delta",
+      "encode_ms": 0.4886589999841817,
+      "receive_ms": 2.075008000019807,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-1",
+      "step": 1,
+      "format": "full",
+      "bytes": 1626,
+      "mode": "full",
+      "encode_ms": 0.0908680000293316,
+      "receive_ms": 1.0430279999127379,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 603,
+      "mode": "delta",
+      "encode_ms": 0.28792600005544955,
+      "receive_ms": 1.1401149999983318,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 530,
+      "mode": "delta",
+      "encode_ms": 0.2903089999790609,
+      "receive_ms": 1.035446000059892,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 2,
+      "format": "full",
+      "bytes": 1647,
+      "mode": "full",
+      "encode_ms": 0.08865399991009326,
+      "receive_ms": 0.8361039999726927,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 547,
+      "mode": "delta",
+      "encode_ms": 0.2584909999541196,
+      "receive_ms": 1.194996999970499,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 510,
+      "mode": "delta",
+      "encode_ms": 0.3054930000416789,
+      "receive_ms": 1.354899000034493,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 3,
+      "format": "full",
+      "bytes": 1666,
+      "mode": "full",
+      "encode_ms": 0.1723609999544351,
+      "receive_ms": 0.9475339999198695,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 566,
+      "mode": "delta",
+      "encode_ms": 0.35003000004962814,
+      "receive_ms": 1.018400000020847,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 529,
+      "mode": "delta",
+      "encode_ms": 0.2604439999913666,
+      "receive_ms": 1.004469000008612,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 4,
+      "format": "full",
+      "bytes": 1669,
+      "mode": "full",
+      "encode_ms": 0.18006200002673722,
+      "receive_ms": 0.8723199999849385,
+      "route": "denied"
+    },
+    {
+      "session": "delta-1",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 606,
+      "mode": "delta",
+      "encode_ms": 0.33930300003248703,
+      "receive_ms": 1.0322719999749097,
+      "route": "denied"
+    },
+    {
+      "session": "delta-1",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 533,
+      "mode": "delta",
+      "encode_ms": 0.2753069999243962,
+      "receive_ms": 1.0374490000231162,
+      "route": "denied"
+    },
+    {
+      "session": "delta-1",
+      "step": 5,
+      "format": "full",
+      "bytes": 1624,
+      "mode": "full",
+      "encode_ms": 0.09190900004796276,
+      "receive_ms": 0.808342000027551,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 601,
+      "mode": "delta",
+      "encode_ms": 0.27777999991940305,
+      "receive_ms": 1.0527019999244658,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 528,
+      "mode": "delta",
+      "encode_ms": 0.2946659999452095,
+      "receive_ms": 1.0165280000364874,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 6,
+      "format": "full",
+      "bytes": 1624,
+      "mode": "full",
+      "encode_ms": 0.090867000039907,
+      "receive_ms": 0.7929099999728351,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 507,
+      "mode": "delta",
+      "encode_ms": 0.25360400002227834,
+      "receive_ms": 1.0096370000383104,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 472,
+      "mode": "delta",
+      "encode_ms": 0.2581600000439721,
+      "receive_ms": 0.9837280000510873,
+      "route": "hold"
+    },
+    {
+      "session": "delta-1",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.07228000004033674,
+      "receive_ms": 0.684354999975767,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-1",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 703,
+      "mode": "delta",
+      "encode_ms": 0.17479500002082204,
+      "receive_ms": 0.8144319999701111,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-1",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 649,
+      "mode": "delta",
+      "encode_ms": 0.1699570000255335,
+      "receive_ms": 0.8444979999921998,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-1",
+      "step": 8,
+      "format": "full",
+      "bytes": 1622,
+      "mode": "full",
+      "encode_ms": 0.08052099997257756,
+      "receive_ms": 0.6890519999842581,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-1",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 1430,
+      "mode": "delta",
+      "encode_ms": 0.2341040000146677,
+      "receive_ms": 0.8615530000497529,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-1",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 1376,
+      "mode": "delta",
+      "encode_ms": 0.5572329999949943,
+      "receive_ms": 1.0689169999977821,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-2",
+      "step": 1,
+      "format": "full",
+      "bytes": 1626,
+      "mode": "full",
+      "encode_ms": 0.08823400003166171,
+      "receive_ms": 1.1111709999340746,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 603,
+      "mode": "delta",
+      "encode_ms": 0.40928900000380963,
+      "receive_ms": 1.1789530000214654,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 530,
+      "mode": "delta",
+      "encode_ms": 0.28867699995771545,
+      "receive_ms": 1.2456440000505609,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 2,
+      "format": "full",
+      "bytes": 1647,
+      "mode": "full",
+      "encode_ms": 0.0900659999842901,
+      "receive_ms": 0.8180979999679039,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 547,
+      "mode": "delta",
+      "encode_ms": 0.2661820000184889,
+      "receive_ms": 0.9879139998929531,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 510,
+      "mode": "delta",
+      "encode_ms": 0.2508899999611458,
+      "receive_ms": 1.1197040000752168,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 3,
+      "format": "full",
+      "bytes": 1666,
+      "mode": "full",
+      "encode_ms": 0.09717700004330254,
+      "receive_ms": 0.795692999986386,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 566,
+      "mode": "delta",
+      "encode_ms": 0.29127100003734085,
+      "receive_ms": 0.9838180000087959,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 529,
+      "mode": "delta",
+      "encode_ms": 0.2566480000041338,
+      "receive_ms": 1.0160970000470115,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 4,
+      "format": "full",
+      "bytes": 1669,
+      "mode": "full",
+      "encode_ms": 0.0874629999998433,
+      "receive_ms": 0.8007810000663085,
+      "route": "denied"
+    },
+    {
+      "session": "delta-2",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 606,
+      "mode": "delta",
+      "encode_ms": 0.2823269999225886,
+      "receive_ms": 1.0168189999149035,
+      "route": "denied"
+    },
+    {
+      "session": "delta-2",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 533,
+      "mode": "delta",
+      "encode_ms": 0.31209200005832827,
+      "receive_ms": 1.0538839999298943,
+      "route": "denied"
+    },
+    {
+      "session": "delta-2",
+      "step": 5,
+      "format": "full",
+      "bytes": 1624,
+      "mode": "full",
+      "encode_ms": 0.11308099999496335,
+      "receive_ms": 1.1304099999733808,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 601,
+      "mode": "delta",
+      "encode_ms": 0.32927900008417055,
+      "receive_ms": 1.5977470000052563,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 528,
+      "mode": "delta",
+      "encode_ms": 0.37680000002637826,
+      "receive_ms": 1.0673450000240337,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 6,
+      "format": "full",
+      "bytes": 1624,
+      "mode": "full",
+      "encode_ms": 0.08762200002365717,
+      "receive_ms": 1.0185810000393758,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 507,
+      "mode": "delta",
+      "encode_ms": 0.39969399995243293,
+      "receive_ms": 1.3445329999512978,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 472,
+      "mode": "delta",
+      "encode_ms": 0.2701490000163176,
+      "receive_ms": 1.0452010000108203,
+      "route": "hold"
+    },
+    {
+      "session": "delta-2",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.07384200000615238,
+      "receive_ms": 0.6833840000126656,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-2",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 703,
+      "mode": "delta",
+      "encode_ms": 0.1728519999915079,
+      "receive_ms": 0.942486000099052,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-2",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 649,
+      "mode": "delta",
+      "encode_ms": 0.18188499996085739,
+      "receive_ms": 0.8951540000907698,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-2",
+      "step": 8,
+      "format": "full",
+      "bytes": 1622,
+      "mode": "full",
+      "encode_ms": 0.07951999998567771,
+      "receive_ms": 0.8618740000656544,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-2",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 1430,
+      "mode": "delta",
+      "encode_ms": 0.30871699993895163,
+      "receive_ms": 0.8673620000081428,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-2",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 1376,
+      "mode": "delta",
+      "encode_ms": 0.35305400001561793,
+      "receive_ms": 1.0802740000599442,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-3",
+      "step": 1,
+      "format": "full",
+      "bytes": 5270,
+      "mode": "full",
+      "encode_ms": 0.36094600000069477,
+      "receive_ms": 1.893805000008797,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 1130,
+      "mode": "delta",
+      "encode_ms": 1.2024789999713903,
+      "receive_ms": 2.464447999955155,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 822,
+      "mode": "delta",
+      "encode_ms": 0.8300360000248475,
+      "receive_ms": 2.1916050000072573,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 2,
+      "format": "full",
+      "bytes": 5396,
+      "mode": "full",
+      "encode_ms": 0.2701180000030945,
+      "receive_ms": 1.7348839999158372,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 962,
+      "mode": "delta",
+      "encode_ms": 0.8042370000111987,
+      "receive_ms": 46.88085600002978,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 810,
+      "mode": "delta",
+      "encode_ms": 0.8261299999503535,
+      "receive_ms": 2.2867600000608945,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 3,
+      "format": "full",
+      "bytes": 5472,
+      "mode": "full",
+      "encode_ms": 0.24728400001094997,
+      "receive_ms": 1.6490340000245851,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 1098,
+      "mode": "delta",
+      "encode_ms": 1.0057709999955478,
+      "receive_ms": 2.2599679999757427,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 890,
+      "mode": "delta",
+      "encode_ms": 1.0065820000590975,
+      "receive_ms": 2.411758999983249,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 4,
+      "format": "full",
+      "bytes": 5478,
+      "mode": "full",
+      "encode_ms": 0.20742399999562622,
+      "receive_ms": 1.638448999983666,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 1136,
+      "mode": "delta",
+      "encode_ms": 0.8282630000167046,
+      "receive_ms": 2.2540700000490688,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 828,
+      "mode": "delta",
+      "encode_ms": 0.8251780000136932,
+      "receive_ms": 2.2673699999131713,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 5,
+      "format": "full",
+      "bytes": 5238,
+      "mode": "full",
+      "encode_ms": 0.20160500002930348,
+      "receive_ms": 1.676466000049004,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 1098,
+      "mode": "delta",
+      "encode_ms": 0.8527200000116864,
+      "receive_ms": 2.3329690000082337,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 790,
+      "mode": "delta",
+      "encode_ms": 0.9252890000652769,
+      "receive_ms": 2.3805710000033287,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 6,
+      "format": "full",
+      "bytes": 5238,
+      "mode": "full",
+      "encode_ms": 0.19279200000710262,
+      "receive_ms": 2.0288289999825793,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 722,
+      "mode": "delta",
+      "encode_ms": 0.8027640000136671,
+      "receive_ms": 2.2360129999015044,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 582,
+      "mode": "delta",
+      "encode_ms": 0.8303360000354587,
+      "receive_ms": 2.163643000017146,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.1090959999601182,
+      "receive_ms": 1.3505629999599478,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-3",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.28786600000785256,
+      "receive_ms": 1.274598000009064,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-3",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.4068849999612212,
+      "receive_ms": 1.4454260000320573,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-3",
+      "step": 8,
+      "format": "full",
+      "bytes": 5198,
+      "mode": "full",
+      "encode_ms": 0.16504899997471512,
+      "receive_ms": 1.2213769999789292,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 5064,
+      "mode": "delta",
+      "encode_ms": 0.7032940000044619,
+      "receive_ms": 2.097593000030429,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-3",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 4984,
+      "mode": "delta",
+      "encode_ms": 0.5286889999069899,
+      "receive_ms": 1.8128620000652518,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 1,
+      "format": "full",
+      "bytes": 3814,
+      "mode": "full",
+      "encode_ms": 0.15124899994134466,
+      "receive_ms": 1.5910569999277868,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 908,
+      "mode": "delta",
+      "encode_ms": 0.5899730000464842,
+      "receive_ms": 1.931882000008045,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 698,
+      "mode": "delta",
+      "encode_ms": 0.6653760000290276,
+      "receive_ms": 1.7490860000179964,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 2,
+      "format": "full",
+      "bytes": 3856,
+      "mode": "full",
+      "encode_ms": 0.1502270000628414,
+      "receive_ms": 1.3630120000698298,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 834,
+      "mode": "delta",
+      "encode_ms": 0.6000380000159566,
+      "receive_ms": 1.7622159999746145,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 688,
+      "mode": "delta",
+      "encode_ms": 0.603734000037548,
+      "receive_ms": 1.9759790000080102,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 3,
+      "format": "full",
+      "bytes": 3932,
+      "mode": "full",
+      "encode_ms": 0.15478500006338436,
+      "receive_ms": 1.5967849999469763,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 830,
+      "mode": "delta",
+      "encode_ms": 0.5893420000120386,
+      "receive_ms": 2.1341179999581072,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 724,
+      "mode": "delta",
+      "encode_ms": 0.5813689999740745,
+      "receive_ms": 1.7921300000125484,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 4,
+      "format": "full",
+      "bytes": 3936,
+      "mode": "full",
+      "encode_ms": 0.15458400002898998,
+      "receive_ms": 1.382681999984925,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 912,
+      "mode": "delta",
+      "encode_ms": 0.607839999929638,
+      "receive_ms": 1.778750999960721,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 702,
+      "mode": "delta",
+      "encode_ms": 0.6258470000375382,
+      "receive_ms": 1.7778000000134853,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 5,
+      "format": "full",
+      "bytes": 3806,
+      "mode": "full",
+      "encode_ms": 0.1522509999176691,
+      "receive_ms": 1.51554199999282,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 1104,
+      "mode": "delta",
+      "encode_ms": 0.6295919999956823,
+      "receive_ms": 1.7924310000125843,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 808,
+      "mode": "delta",
+      "encode_ms": 0.6630730000551921,
+      "receive_ms": 2.133136999987073,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 6,
+      "format": "full",
+      "bytes": 3806,
+      "mode": "full",
+      "encode_ms": 0.2943150000191963,
+      "receive_ms": 1.6213330000027781,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 636,
+      "mode": "delta",
+      "encode_ms": 0.700248999919495,
+      "receive_ms": 1.770508000049631,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 538,
+      "mode": "delta",
+      "encode_ms": 0.575770999944325,
+      "receive_ms": 1.76689299996724,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.09567500001139706,
+      "receive_ms": 0.916647000053672,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-4",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.26335799998378207,
+      "receive_ms": 1.1134650000030888,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-4",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.24120499995206046,
+      "receive_ms": 1.0950459999321538,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-4",
+      "step": 8,
+      "format": "full",
+      "bytes": 3766,
+      "mode": "full",
+      "encode_ms": 0.12520899997525703,
+      "receive_ms": 1.0131920000731043,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 3632,
+      "mode": "delta",
+      "encode_ms": 0.41071099997225247,
+      "receive_ms": 1.4648960000158695,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-4",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 3552,
+      "mode": "delta",
+      "encode_ms": 0.42480299998715054,
+      "receive_ms": 1.5290829999230482,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 1,
+      "format": "full",
+      "bytes": 2360,
+      "mode": "full",
+      "encode_ms": 0.11764800001401454,
+      "receive_ms": 1.3781750000134707,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 686,
+      "mode": "delta",
+      "encode_ms": 0.4301809999560646,
+      "receive_ms": 1.3978740000766265,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 574,
+      "mode": "delta",
+      "encode_ms": 0.4146569999647909,
+      "receive_ms": 1.5865700000858851,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 2,
+      "format": "full",
+      "bytes": 2402,
+      "mode": "full",
+      "encode_ms": 0.12278600001991435,
+      "receive_ms": 1.3879800000040632,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 630,
+      "mode": "delta",
+      "encode_ms": 0.3838200000245706,
+      "receive_ms": 1.471304999995482,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 570,
+      "mode": "delta",
+      "encode_ms": 0.3764289999708126,
+      "receive_ms": 1.3183040000512847,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 3,
+      "format": "full",
+      "bytes": 2440,
+      "mode": "full",
+      "encode_ms": 0.11120800002117903,
+      "receive_ms": 1.0159460000522813,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 668,
+      "mode": "delta",
+      "encode_ms": 0.49386700004561135,
+      "receive_ms": 1.3411090000090553,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 608,
+      "mode": "delta",
+      "encode_ms": 0.3733439999678012,
+      "receive_ms": 1.4987570000357664,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 4,
+      "format": "full",
+      "bytes": 2442,
+      "mode": "full",
+      "encode_ms": 0.1140430000532433,
+      "receive_ms": 1.2496399999690766,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 688,
+      "mode": "delta",
+      "encode_ms": 0.4420180000579421,
+      "receive_ms": 1.725520999912078,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 576,
+      "mode": "delta",
+      "encode_ms": 0.37220299998352857,
+      "receive_ms": 1.718800000048759,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 5,
+      "format": "full",
+      "bytes": 2356,
+      "mode": "full",
+      "encode_ms": 0.11027699997612217,
+      "receive_ms": 1.221618000045055,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 682,
+      "mode": "delta",
+      "encode_ms": 0.44491300002391654,
+      "receive_ms": 1.6070309999349774,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 570,
+      "mode": "delta",
+      "encode_ms": 0.40601500006687274,
+      "receive_ms": 1.3732469999467867,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 6,
+      "format": "full",
+      "bytes": 2356,
+      "mode": "full",
+      "encode_ms": 0.11787799996909598,
+      "receive_ms": 1.3393560000167781,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 550,
+      "mode": "delta",
+      "encode_ms": 0.38143699998727243,
+      "receive_ms": 1.3375129999531055,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 494,
+      "mode": "delta",
+      "encode_ms": 0.3632090000564858,
+      "receive_ms": 1.51813700006187,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.08392699999149045,
+      "receive_ms": 0.7933499999808191,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-5",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.2001829999471738,
+      "receive_ms": 0.9220450000384517,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-5",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.3097989999787387,
+      "receive_ms": 1.1371900000085589,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-5",
+      "step": 8,
+      "format": "full",
+      "bytes": 2336,
+      "mode": "full",
+      "encode_ms": 0.10021200000664976,
+      "receive_ms": 0.832560000048943,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 2202,
+      "mode": "delta",
+      "encode_ms": 0.29777999998259475,
+      "receive_ms": 1.362321000101474,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-5",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 2122,
+      "mode": "delta",
+      "encode_ms": 0.35778099993422074,
+      "receive_ms": 1.2651640000740372,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 1,
+      "format": "full",
+      "bytes": 7452,
+      "mode": "full",
+      "encode_ms": 0.2548950000118566,
+      "receive_ms": 2.1862170000304104,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 1463,
+      "mode": "delta",
+      "encode_ms": 1.1602850000826948,
+      "receive_ms": 2.868449000061446,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 1008,
+      "mode": "delta",
+      "encode_ms": 1.145473000065067,
+      "receive_ms": 2.9100219999236288,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 2,
+      "format": "full",
+      "bytes": 7641,
+      "mode": "full",
+      "encode_ms": 0.25582699993265123,
+      "receive_ms": 2.523817999986022,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 1211,
+      "mode": "delta",
+      "encode_ms": 1.1232889999064355,
+      "receive_ms": 2.893026000037935,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 990,
+      "mode": "delta",
+      "encode_ms": 1.165653000043676,
+      "receive_ms": 2.91087300001891,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 3,
+      "format": "full",
+      "bytes": 7755,
+      "mode": "full",
+      "encode_ms": 0.3070039999784058,
+      "receive_ms": 2.141499999993357,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 1576,
+      "mode": "delta",
+      "encode_ms": 1.115718000050947,
+      "receive_ms": 2.9282899999998335,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 1199,
+      "mode": "delta",
+      "encode_ms": 1.223932000016248,
+      "receive_ms": 3.3399420000250757,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 4,
+      "format": "full",
+      "bytes": 7764,
+      "mode": "full",
+      "encode_ms": 0.2584110000043438,
+      "receive_ms": 2.358117000085258,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 1472,
+      "mode": "delta",
+      "encode_ms": 1.289940999981809,
+      "receive_ms": 3.0468600000403967,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 1017,
+      "mode": "delta",
+      "encode_ms": 1.1510809999890625,
+      "receive_ms": 13.116050000007817,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 5,
+      "format": "full",
+      "bytes": 7404,
+      "mode": "full",
+      "encode_ms": 0.2511290000484223,
+      "receive_ms": 2.1099709999816696,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 1415,
+      "mode": "delta",
+      "encode_ms": 1.1737959999891245,
+      "receive_ms": 2.933277000011003,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 960,
+      "mode": "delta",
+      "encode_ms": 1.117800999963947,
+      "receive_ms": 2.8758199999856515,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 6,
+      "format": "full",
+      "bytes": 7404,
+      "mode": "full",
+      "encode_ms": 0.24779500006388844,
+      "receive_ms": 2.10722799999985,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 851,
+      "mode": "delta",
+      "encode_ms": 1.125872999978128,
+      "receive_ms": 3.4149250000155007,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 648,
+      "mode": "delta",
+      "encode_ms": 1.0930839999900854,
+      "receive_ms": 2.725333000057617,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.12532000005194277,
+      "receive_ms": 1.1955579999494148,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-6",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.43320600002516585,
+      "receive_ms": 1.758659999950396,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-6",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.33256300002904027,
+      "receive_ms": 1.525307000065368,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-6",
+      "step": 8,
+      "format": "full",
+      "bytes": 7344,
+      "mode": "full",
+      "encode_ms": 0.1881050000065443,
+      "receive_ms": 1.561602000037965,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 7210,
+      "mode": "delta",
+      "encode_ms": 0.6190759999071815,
+      "receive_ms": 2.590688000054797,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-6",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 7130,
+      "mode": "delta",
+      "encode_ms": 0.6364920000123675,
+      "receive_ms": 2.7711709999493905,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 1,
+      "format": "full",
+      "bytes": 3087,
+      "mode": "full",
+      "encode_ms": 0.17580600001565472,
+      "receive_ms": 1.4225609999130029,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 797,
+      "mode": "delta",
+      "encode_ms": 0.5122149999579051,
+      "receive_ms": 1.69522400005917,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 636,
+      "mode": "delta",
+      "encode_ms": 0.5193949999693359,
+      "receive_ms": 1.6637459999628845,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 2,
+      "format": "full",
+      "bytes": 3150,
+      "mode": "full",
+      "encode_ms": 0.13773800003491488,
+      "receive_ms": 1.2693700000454555,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 713,
+      "mode": "delta",
+      "encode_ms": 0.5191550000063216,
+      "receive_ms": 1.5390780000643645,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 630,
+      "mode": "delta",
+      "encode_ms": 0.4942869999240429,
+      "receive_ms": 1.7260710000073232,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 3,
+      "format": "full",
+      "bytes": 3207,
+      "mode": "full",
+      "encode_ms": 0.13705700007449195,
+      "receive_ms": 1.2497109999003442,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 770,
+      "mode": "delta",
+      "encode_ms": 0.5082590000711207,
+      "receive_ms": 1.5721979999625546,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 687,
+      "mode": "delta",
+      "encode_ms": 0.4972230000248601,
+      "receive_ms": 1.5739209999310333,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 4,
+      "format": "full",
+      "bytes": 3210,
+      "mode": "full",
+      "encode_ms": 0.1424850000830702,
+      "receive_ms": 1.1868859999140113,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 800,
+      "mode": "delta",
+      "encode_ms": 0.5314840000210097,
+      "receive_ms": 1.6439169999102887,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 639,
+      "mode": "delta",
+      "encode_ms": 0.650113999995483,
+      "receive_ms": 1.7983110000159286,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 5,
+      "format": "full",
+      "bytes": 3081,
+      "mode": "full",
+      "encode_ms": 0.13192900007652497,
+      "receive_ms": 1.2861859999020453,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 791,
+      "mode": "delta",
+      "encode_ms": 0.699757999996109,
+      "receive_ms": 1.7160449999664706,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 630,
+      "mode": "delta",
+      "encode_ms": 0.49064199993154034,
+      "receive_ms": 1.600230000008196,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 6,
+      "format": "full",
+      "bytes": 3081,
+      "mode": "full",
+      "encode_ms": 0.1316689999839582,
+      "receive_ms": 1.2005059999182777,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 593,
+      "mode": "delta",
+      "encode_ms": 0.4700810000031197,
+      "receive_ms": 1.5607809999664823,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 516,
+      "mode": "delta",
+      "encode_ms": 0.46630500003175257,
+      "receive_ms": 1.5013610000096378,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.08924499991280754,
+      "receive_ms": 0.8562349999010621,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-7",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.22547100002157094,
+      "receive_ms": 1.0193519999575074,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-7",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.21696800001791416,
+      "receive_ms": 1.0081450000143377,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-7",
+      "step": 8,
+      "format": "full",
+      "bytes": 3051,
+      "mode": "full",
+      "encode_ms": 0.1310379999495126,
+      "receive_ms": 0.8975980000514028,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 2917,
+      "mode": "delta",
+      "encode_ms": 0.3560679999736749,
+      "receive_ms": 1.276269999948454,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-7",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 2837,
+      "mode": "delta",
+      "encode_ms": 0.37329399992813705,
+      "receive_ms": 1.5841660000432967,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 1,
+      "format": "full",
+      "bytes": 5268,
+      "mode": "full",
+      "encode_ms": 0.19897099991794676,
+      "receive_ms": 1.7207430000780732,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 1130,
+      "mode": "delta",
+      "encode_ms": 0.8180869999705465,
+      "receive_ms": 2.2038640000801024,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 822,
+      "mode": "delta",
+      "encode_ms": 0.8037860000058572,
+      "receive_ms": 2.223222999987229,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 2,
+      "format": "full",
+      "bytes": 5331,
+      "mode": "full",
+      "encode_ms": 0.2162869999438044,
+      "receive_ms": 1.6792100000202481,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 1121,
+      "mode": "delta",
+      "encode_ms": 0.8317780000197672,
+      "receive_ms": 2.212035999946238,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 866,
+      "mode": "delta",
+      "encode_ms": 0.8286440000802031,
+      "receive_ms": 2.2174539999468834,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 3,
+      "format": "full",
+      "bytes": 5445,
+      "mode": "full",
+      "encode_ms": 0.19798000005266658,
+      "receive_ms": 1.7317299999604074,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 1013,
+      "mode": "delta",
+      "encode_ms": 0.8339219999697889,
+      "receive_ms": 2.2055670000327154,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 861,
+      "mode": "delta",
+      "encode_ms": 0.8098750000726795,
+      "receive_ms": 2.257685000017773,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 4,
+      "format": "full",
+      "bytes": 5451,
+      "mode": "full",
+      "encode_ms": 0.22039300006326812,
+      "receive_ms": 1.9162490000326216,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 1136,
+      "mode": "delta",
+      "encode_ms": 0.8400299999493654,
+      "receive_ms": 2.3090130000582576,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 828,
+      "mode": "delta",
+      "encode_ms": 0.8615439999175578,
+      "receive_ms": 2.231075000054261,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 5,
+      "format": "full",
+      "bytes": 5256,
+      "mode": "full",
+      "encode_ms": 0.200523999978941,
+      "receive_ms": 1.7480340000020078,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 1526,
+      "mode": "delta",
+      "encode_ms": 0.876705999985461,
+      "receive_ms": 3.1225840000388416,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 1046,
+      "mode": "delta",
+      "encode_ms": 0.9508379999942917,
+      "receive_ms": 2.565469999922243,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 6,
+      "format": "full",
+      "bytes": 5256,
+      "mode": "full",
+      "encode_ms": 0.19381399999929272,
+      "receive_ms": 1.7898270000387129,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 722,
+      "mode": "delta",
+      "encode_ms": 0.8861910000632633,
+      "receive_ms": 2.4886339999738993,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 582,
+      "mode": "delta",
+      "encode_ms": 0.7615719999876092,
+      "receive_ms": 2.3167150000062975,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.10949599993637094,
+      "receive_ms": 1.1309199999232078,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-8",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.3431890000911153,
+      "receive_ms": 1.5826339999875927,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-8",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.27583700000377576,
+      "receive_ms": 1.4206089999788674,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-8",
+      "step": 8,
+      "format": "full",
+      "bytes": 5196,
+      "mode": "full",
+      "encode_ms": 0.20981700004085724,
+      "receive_ms": 1.2881979999974646,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 5062,
+      "mode": "delta",
+      "encode_ms": 0.5758710000236533,
+      "receive_ms": 2.0389850000128718,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-8",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 4982,
+      "mode": "delta",
+      "encode_ms": 0.5385050000086267,
+      "receive_ms": 1.9465049999780604,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 1,
+      "format": "full",
+      "bytes": 3087,
+      "mode": "full",
+      "encode_ms": 0.13410300005034514,
+      "receive_ms": 1.3161009999294038,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 797,
+      "mode": "delta",
+      "encode_ms": 0.5393860000140194,
+      "receive_ms": 1.51299900005597,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 636,
+      "mode": "delta",
+      "encode_ms": 0.4954400000087844,
+      "receive_ms": 1.8877759999895716,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 2,
+      "format": "full",
+      "bytes": 3150,
+      "mode": "full",
+      "encode_ms": 0.1360960000056366,
+      "receive_ms": 1.3678699999672972,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 713,
+      "mode": "delta",
+      "encode_ms": 0.6576250000307482,
+      "receive_ms": 1.8591830000787013,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 630,
+      "mode": "delta",
+      "encode_ms": 0.6193869999151502,
+      "receive_ms": 1.6460599999845726,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 3,
+      "format": "full",
+      "bytes": 3188,
+      "mode": "full",
+      "encode_ms": 0.1673530000516621,
+      "receive_ms": 1.2215680000053908,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 668,
+      "mode": "delta",
+      "encode_ms": 0.454297000032966,
+      "receive_ms": 1.5055280000524363,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 608,
+      "mode": "delta",
+      "encode_ms": 0.4420989999971425,
+      "receive_ms": 1.5100040000106674,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 4,
+      "format": "full",
+      "bytes": 3191,
+      "mode": "full",
+      "encode_ms": 0.13670700002421654,
+      "receive_ms": 1.303631999917343,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 800,
+      "mode": "delta",
+      "encode_ms": 0.5028409999567884,
+      "receive_ms": 1.5728890000445972,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 639,
+      "mode": "delta",
+      "encode_ms": 0.49946599995109864,
+      "receive_ms": 1.569293999978072,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 5,
+      "format": "full",
+      "bytes": 3071,
+      "mode": "full",
+      "encode_ms": 0.13889000001654495,
+      "receive_ms": 1.1656630000516088,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 781,
+      "mode": "delta",
+      "encode_ms": 0.5394160000378179,
+      "receive_ms": 1.5102249999472406,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 620,
+      "mode": "delta",
+      "encode_ms": 0.5098010000210706,
+      "receive_ms": 1.5088620000369701,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 6,
+      "format": "full",
+      "bytes": 3071,
+      "mode": "full",
+      "encode_ms": 0.1381089999767937,
+      "receive_ms": 1.1646920000885075,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 593,
+      "mode": "delta",
+      "encode_ms": 0.5098510000607348,
+      "receive_ms": 1.4725979999639094,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 516,
+      "mode": "delta",
+      "encode_ms": 0.5373230000031981,
+      "receive_ms": 1.4689820000057807,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 7,
+      "format": "full",
+      "bytes": 895,
+      "mode": "full",
+      "encode_ms": 0.09090799994737608,
+      "receive_ms": 0.8310870000514115,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-9",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 761,
+      "mode": "delta",
+      "encode_ms": 0.2203230000077383,
+      "receive_ms": 1.0041489999821351,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-9",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 681,
+      "mode": "delta",
+      "encode_ms": 0.2710999999635533,
+      "receive_ms": 1.0127520000651202,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-9",
+      "step": 8,
+      "format": "full",
+      "bytes": 3051,
+      "mode": "full",
+      "encode_ms": 0.10875399993892643,
+      "receive_ms": 1.071841999987555,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 2917,
+      "mode": "delta",
+      "encode_ms": 0.45710199992754497,
+      "receive_ms": 1.3131870000506751,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-9",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 2837,
+      "mode": "delta",
+      "encode_ms": 0.3516320000471751,
+      "receive_ms": 1.4309749999483756,
+      "route": "clarify"
+    },
+    {
+      "session": "delta-10",
+      "step": 1,
+      "format": "full",
+      "bytes": 1627,
+      "mode": "full",
+      "encode_ms": 0.095514000008734,
+      "receive_ms": 0.8647479999126517,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 603,
+      "mode": "delta",
+      "encode_ms": 0.28355900008136814,
+      "receive_ms": 1.070269000024382,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 530,
+      "mode": "delta",
+      "encode_ms": 0.2778410000701115,
+      "receive_ms": 1.034103999927538,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 2,
+      "format": "full",
+      "bytes": 1648,
+      "mode": "full",
+      "encode_ms": 0.09218000002420013,
+      "receive_ms": 0.8204510000950904,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 547,
+      "mode": "delta",
+      "encode_ms": 0.2663929999471293,
+      "receive_ms": 1.0122220000994275,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 510,
+      "mode": "delta",
+      "encode_ms": 0.27721899994048727,
+      "receive_ms": 0.9837380000590201,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 3,
+      "format": "full",
+      "bytes": 1667,
+      "mode": "full",
+      "encode_ms": 0.09504299998752685,
+      "receive_ms": 0.812418999998954,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 566,
+      "mode": "delta",
+      "encode_ms": 0.27140099996358913,
+      "receive_ms": 1.0286460000088482,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 529,
+      "mode": "delta",
+      "encode_ms": 0.26387899993096653,
+      "receive_ms": 1.0082950000196433,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 4,
+      "format": "full",
+      "bytes": 1670,
+      "mode": "full",
+      "encode_ms": 0.09133800006111414,
+      "receive_ms": 0.8123789999672226,
+      "route": "denied"
+    },
+    {
+      "session": "delta-10",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 606,
+      "mode": "delta",
+      "encode_ms": 0.30382900001768576,
+      "receive_ms": 1.3668369999777497,
+      "route": "denied"
+    },
+    {
+      "session": "delta-10",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 533,
+      "mode": "delta",
+      "encode_ms": 0.2960369999982504,
+      "receive_ms": 1.086412999939057,
+      "route": "denied"
+    },
+    {
+      "session": "delta-10",
+      "step": 5,
+      "format": "full",
+      "bytes": 1625,
+      "mode": "full",
+      "encode_ms": 0.10407800004941237,
+      "receive_ms": 1.2711329999319787,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 601,
+      "mode": "delta",
+      "encode_ms": 0.30228799994347355,
+      "receive_ms": 1.1988030000793515,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 528,
+      "mode": "delta",
+      "encode_ms": 0.34212699995350704,
+      "receive_ms": 1.046373000008316,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 6,
+      "format": "full",
+      "bytes": 1625,
+      "mode": "full",
+      "encode_ms": 0.09221899995282001,
+      "receive_ms": 0.8291950000511861,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 507,
+      "mode": "delta",
+      "encode_ms": 0.2638590000287877,
+      "receive_ms": 1.0603140000284839,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 472,
+      "mode": "delta",
+      "encode_ms": 0.27916200008348824,
+      "receive_ms": 0.9922309999410572,
+      "route": "hold"
+    },
+    {
+      "session": "delta-10",
+      "step": 7,
+      "format": "full",
+      "bytes": 896,
+      "mode": "full",
+      "encode_ms": 0.07573400000637776,
+      "receive_ms": 0.6563420000702536,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-10",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 703,
+      "mode": "delta",
+      "encode_ms": 0.20037299998421076,
+      "receive_ms": 0.7827939999742739,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-10",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 649,
+      "mode": "delta",
+      "encode_ms": 0.21151999999347026,
+      "receive_ms": 0.7858789999772853,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-10",
+      "step": 8,
+      "format": "full",
+      "bytes": 1623,
+      "mode": "full",
+      "encode_ms": 0.08263500001248758,
+      "receive_ms": 0.6714559999636549,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-10",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 1430,
+      "mode": "delta",
+      "encode_ms": 0.2631279999150138,
+      "receive_ms": 0.8445369999208197,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-10",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 1376,
+      "mode": "delta",
+      "encode_ms": 0.2426569999443018,
+      "receive_ms": 0.8878129999629891,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-11",
+      "step": 1,
+      "format": "full",
+      "bytes": 1627,
+      "mode": "full",
+      "encode_ms": 0.09053700000549725,
+      "receive_ms": 0.8266009999715607,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 1,
+      "format": "json_delta",
+      "bytes": 603,
+      "mode": "delta",
+      "encode_ms": 0.3807159999951182,
+      "receive_ms": 1.5363840000190976,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 1,
+      "format": "native_delta",
+      "bytes": 530,
+      "mode": "delta",
+      "encode_ms": 0.30298899991976214,
+      "receive_ms": 1.2308520000487988,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 2,
+      "format": "full",
+      "bytes": 1648,
+      "mode": "full",
+      "encode_ms": 0.09315099998730147,
+      "receive_ms": 0.8281929999611748,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 2,
+      "format": "json_delta",
+      "bytes": 547,
+      "mode": "delta",
+      "encode_ms": 0.26768499992613215,
+      "receive_ms": 1.135166999915782,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 2,
+      "format": "native_delta",
+      "bytes": 510,
+      "mode": "delta",
+      "encode_ms": 0.26950699998451455,
+      "receive_ms": 1.3105529999393184,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 3,
+      "format": "full",
+      "bytes": 1667,
+      "mode": "full",
+      "encode_ms": 0.09740800010149542,
+      "receive_ms": 0.8563049999565919,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 3,
+      "format": "json_delta",
+      "bytes": 566,
+      "mode": "delta",
+      "encode_ms": 0.2737139999453575,
+      "receive_ms": 1.0878650000449852,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 3,
+      "format": "native_delta",
+      "bytes": 529,
+      "mode": "delta",
+      "encode_ms": 0.2681150000398702,
+      "receive_ms": 1.125432999970144,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 4,
+      "format": "full",
+      "bytes": 1670,
+      "mode": "full",
+      "encode_ms": 0.09508300001925818,
+      "receive_ms": 0.8126690000835879,
+      "route": "denied"
+    },
+    {
+      "session": "delta-11",
+      "step": 4,
+      "format": "json_delta",
+      "bytes": 606,
+      "mode": "delta",
+      "encode_ms": 0.2838789999941582,
+      "receive_ms": 1.188298000101895,
+      "route": "denied"
+    },
+    {
+      "session": "delta-11",
+      "step": 4,
+      "format": "native_delta",
+      "bytes": 533,
+      "mode": "delta",
+      "encode_ms": 0.29521599992676784,
+      "receive_ms": 1.418736000005083,
+      "route": "denied"
+    },
+    {
+      "session": "delta-11",
+      "step": 5,
+      "format": "full",
+      "bytes": 1625,
+      "mode": "full",
+      "encode_ms": 0.09063799996056332,
+      "receive_ms": 0.8882829999947717,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 5,
+      "format": "json_delta",
+      "bytes": 601,
+      "mode": "delta",
+      "encode_ms": 0.31146100002388266,
+      "receive_ms": 1.1144160000640113,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 5,
+      "format": "native_delta",
+      "bytes": 528,
+      "mode": "delta",
+      "encode_ms": 0.36511200005406863,
+      "receive_ms": 1.224210999907882,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 6,
+      "format": "full",
+      "bytes": 1625,
+      "mode": "full",
+      "encode_ms": 0.09303999991061573,
+      "receive_ms": 0.9290259999943373,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 6,
+      "format": "json_delta",
+      "bytes": 507,
+      "mode": "delta",
+      "encode_ms": 0.3398850000166931,
+      "receive_ms": 1.0386010000047463,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 6,
+      "format": "native_delta",
+      "bytes": 472,
+      "mode": "delta",
+      "encode_ms": 0.25909200007845357,
+      "receive_ms": 1.0013149999394955,
+      "route": "hold"
+    },
+    {
+      "session": "delta-11",
+      "step": 7,
+      "format": "full",
+      "bytes": 896,
+      "mode": "full",
+      "encode_ms": 0.07465199996659067,
+      "receive_ms": 0.6931880000138335,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-11",
+      "step": 7,
+      "format": "json_delta",
+      "bytes": 703,
+      "mode": "delta",
+      "encode_ms": 0.1760060000606245,
+      "receive_ms": 0.9315800000422314,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-11",
+      "step": 7,
+      "format": "native_delta",
+      "bytes": 649,
+      "mode": "delta",
+      "encode_ms": 0.173873999983698,
+      "receive_ms": 0.8672320000187028,
+      "route": "advisory_parse"
+    },
+    {
+      "session": "delta-11",
+      "step": 8,
+      "format": "full",
+      "bytes": 1623,
+      "mode": "full",
+      "encode_ms": 0.08046100003866741,
+      "receive_ms": 0.7020730000704134,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-11",
+      "step": 8,
+      "format": "json_delta",
+      "bytes": 1430,
+      "mode": "delta",
+      "encode_ms": 0.24204600003940868,
+      "receive_ms": 1.0490970000773814,
+      "route": "review_ready"
+    },
+    {
+      "session": "delta-11",
+      "step": 8,
+      "format": "native_delta",
+      "bytes": 1376,
+      "mode": "delta",
+      "encode_ms": 0.26355800002875185,
+      "receive_ms": 0.862935999975889,
+      "route": "review_ready"
+    }
+  ]
+}

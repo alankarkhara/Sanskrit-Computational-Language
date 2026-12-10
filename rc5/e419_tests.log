@@ -1,0 +1,14 @@
+test_confirm_and_replay (rc5.test_e419_subordinate.Tests.test_confirm_and_replay) ... ok
+test_implicit_and_modifier (rc5.test_e419_subordinate.Tests.test_implicit_and_modifier) ... ok
+test_invalid (rc5.test_e419_subordinate.Tests.test_invalid) ... ok
+test_participle (rc5.test_e419_subordinate.Tests.test_participle) ... ok
+test_previous (rc5.test_e419_subordinate.Tests.test_previous) ... ok
+test_prior_evidence (rc5.test_e419_subordinate.Tests.test_prior_evidence) ... ok
+test_purpose (rc5.test_e419_subordinate.Tests.test_purpose) ... ok
+test_temporal_guard (rc5.test_e419_subordinate.Tests.test_temporal_guard) ... ok
+test_version_and_chain (rc5.test_e419_subordinate.Tests.test_version_and_chain) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.116s
+
+OK

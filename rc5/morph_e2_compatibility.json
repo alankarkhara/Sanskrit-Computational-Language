@@ -1,0 +1,20 @@
+{
+  "E12": {
+    "files": 831,
+    "differences": []
+  },
+  "RC4": {
+    "files": 753,
+    "differences": []
+  },
+  "development_tests": {
+    "passed": 36,
+    "failed": 0
+  },
+  "inherited_tests": "attempt timed out; no final result",
+  "e2_component_checks": {
+    "passed": 140,
+    "failed": 0
+  },
+  "model_trials": "not run"
+}

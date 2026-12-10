@@ -1,0 +1,5 @@
+{
+  "nouns": {"śiṣya":"a_m","patra":"a_n"},
+  "verbs": [{"predicate":"paśyati","dhātu":"dṛś","present_stem":"paśya","imperfect_stem":"apaśya","future_stem":"drakṣya"}],
+  "frames": {"paśyati":"paṭhati"}
+}
