@@ -55,6 +55,7 @@
 <figcaption>Arrows below review describe the protected route only. Neither hybrid nor ordinary fallback grants permission to execute.</figcaption>
 </figure>
 <p>SCL is a Sanskrit-inspired <strong>intermediary language</strong> for human-to-AI and AI-to-AI workflows. Pāṇinian analysis supplies bounded clause-level evidence about grammatical relationships. SCL extends those bindings across sentences and paragraphs to represent which version of an object is meant, how actions depend on each other, where a condition or deadline applies, and what still needs a human answer. A well-formed interpretation is not proof of intent or permission to act.</p>
+<p><a href="https://youtu.be/vzErgVZ9a30">Watch Episode 2: Inside RC5</a> for a walkthrough of the architecture diagram.</p>
 <h2 id="what-changed-since-rc4">What changed since RC4</h2>
 <ul>
 <li><strong>Three routes for input.</strong> A supported whole request enters full SCL review. Hybrid review keeps the original prose and adds only applicable local hypotheses. Ordinary fallback passes the original text without SCL annotations when no formal rules apply. Accepting valid Unicode prose does not mean formally interpreting unrestricted English, translating every language to Sanskrit, or verifying the fallback model’s answer.</li>
@@ -63,8 +64,10 @@
 <li><strong>Typed computation and local transactions.</strong> The mathematical runtime includes exact integer and rational arithmetic, vector and matrix operations, linear systems, Boolean operations, dependency graphs, branching and replay. Local transactions and their receipts use versioned objects and authority bound to the relevant state; effects are simulated, not external actions.</li>
 <li><strong>Communication and replay.</strong> Canonical transport, signed review records, independent permits and execution certificates make the separate stages auditable. Review or replay uses independently supplied trust inputs. The project does not establish production authentication or security.</li>
 </ul>
+<p><a href="https://youtu.be/sC98d9p4B-0">Watch Episode 4: When RC5 Cannot Read the Whole Request</a> to compare the Lab’s full, hybrid and ordinary-prose review paths.</p>
 <h3 id="worked-example-one-deadline-two-scopes">Worked example: one deadline, two scopes</h3>
 <p>Suppose Sita is to share a named note at 17:30 UTC, and Rama is to read it 45 minutes later only if the share succeeds. A cutoff of <strong>before 18:00 UTC</strong> could apply to sharing alone or to both steps. RC5’s display question names the two readings. If it applies to sharing alone, 18:15 is not ruled out for the read, but verified share success is still required. If it applies to both, the read conflicts with the deadline. The tool does not reschedule either action or silently turn “before” into “by.” If two notes have identical text, their registered IDs remain distinct. Resolving an ambiguity is a review result, not approval, a signature or execution.</p>
+<p><a href="https://youtu.be/PhS-rVCPFN8">Watch Episode 3: One Deadline, Two Meanings</a> to try the same scope question in the Lab with a different clock-time example.</p>
 <h2 id="twelve-architectural-subsystems">Twelve architectural subsystems</h2>
 <div class="table" role="region" aria-label="Scrollable research table" tabindex="0"><table>
 <thead>
@@ -192,6 +195,7 @@
 </table></div>
 <p>The outcome was <strong>correctly confirmed meaning after a distinguishing clarification</strong>, not a correct guess, authorization, action completion or token savings. The 30 frozen fictional cases covered deadline scope, conditional scope, the meaning of “send,” and document versions. They were repeated across three model interfaces, not 90 independent cases. Grok's remaining miss turned the strict threshold “before 11:00” into “by 11:00.” The comparison used a saved no-SCL run, a later assisted run, scripted clarifications and one blinded AI-assisted adjudicator. This design does not isolate the wording repair, independently confirm human intent, establish performance on unrestricted prose, or demonstrate actual model-token savings. Only six question wordings changed from the preceding assisted run.</p>
 <p><a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/experiments/ambiguity-resolution-30.md">Full method and graph</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/experiments/ambiguity-resolution-30.png">Graph image</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/experiments/ambiguity-resolution-30.csv">Case-level outcome CSV</a> · <a href="https://github.com/alankarkhara/Sanskrit-Computational-Language/blob/v1.0.0-rc.5/docs/rc5/RC5_COMPARATIVE_PROTOCOL.md">Comparative protocol</a></p>
+<p><a href="https://youtu.be/t5aaGKw5UaU">Watch Episode 5: What Can Another Agent Verify?</a> for an explanation of the 30-case comparison, its remaining miss, and the difference between verifying meaning and granting permission.</p>
 <h2 id="verification-and-how-to-reproduce-it">Verification and how to reproduce it</h2>
 <div class="table" role="region" aria-label="Scrollable research table" tabindex="0"><table>
 <thead>
