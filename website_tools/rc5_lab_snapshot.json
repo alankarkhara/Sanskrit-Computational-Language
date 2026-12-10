@@ -1,0 +1,252 @@
+{
+  "workflow": {
+    "entities": [
+      {
+        "id": "r",
+        "version": "1",
+        "lemma": "rāma",
+        "name": "Rama",
+        "kind": "person",
+        "pronoun": "he"
+      },
+      {
+        "id": "s",
+        "version": "1",
+        "lemma": "sītā",
+        "name": "Sita",
+        "kind": "person",
+        "pronoun": "she"
+      },
+      {
+        "id": "b",
+        "version": "1",
+        "lemma": "pustaka",
+        "name": "book",
+        "kind": "object",
+        "pronoun": "it"
+      },
+      {
+        "id": "student",
+        "version": "1",
+        "kind": "person",
+        "lemma": "śiṣya",
+        "name": "Student",
+        "pronoun": "he"
+      },
+      {
+        "id": "letter",
+        "version": "1",
+        "kind": "object",
+        "lemma": "patra",
+        "name": "Letter",
+        "pronoun": "it"
+      },
+      {
+        "id": "noteA",
+        "version": "1",
+        "lemma": "patra",
+        "name": "noteA",
+        "kind": "object",
+        "pronoun": "it"
+      },
+      {
+        "id": "noteB",
+        "version": "1",
+        "lemma": "patra",
+        "name": "noteB",
+        "kind": "object",
+        "pronoun": "it"
+      },
+      {
+        "id": "noteB",
+        "version": "2",
+        "lemma": "patra",
+        "name": "noteB",
+        "kind": "object",
+        "pronoun": "it"
+      }
+    ],
+    "predicates": {
+      "give": [
+        "actor",
+        "object",
+        "recipient"
+      ],
+      "read": [
+        "actor",
+        "object"
+      ],
+      "archive": [
+        "actor",
+        "object"
+      ],
+      "go": [
+        "actor"
+      ],
+      "compose": [
+        "actor",
+        "object"
+      ]
+    },
+    "facts": {},
+    "receipts": {},
+    "now": "2026-12-09T12:00:00Z",
+    "lexicon": {
+      "nouns": {
+        "śiṣya": "a_m",
+        "patra": "a_n"
+      },
+      "adjectives": [
+        "śubha"
+      ],
+      "verbs": [
+        {
+          "root": "rac",
+          "predicate": "compose",
+          "stems": {
+            "active": {
+              "present": "racaya",
+              "future": "racayiṣya"
+            }
+          },
+          "roles": {
+            "kartā": "prathamā",
+            "karma": "dvitīyā"
+          },
+          "nonfinite": {
+            "tumun": "racayi",
+            "ktvā": "racayi"
+          }
+        }
+      ]
+    },
+    "calendar_zone": null
+  },
+  "math": {
+    "entities": [
+      {
+        "id": "r",
+        "version": "1",
+        "lemma": "rāma",
+        "name": "Rama",
+        "kind": "person",
+        "pronoun": "he"
+      },
+      {
+        "id": "s",
+        "version": "1",
+        "lemma": "sītā",
+        "name": "Sita",
+        "kind": "person",
+        "pronoun": "she"
+      },
+      {
+        "id": "b",
+        "version": "1",
+        "lemma": "pustaka",
+        "name": "book",
+        "kind": "object",
+        "pronoun": "it"
+      },
+      {
+        "id": "student",
+        "version": "1",
+        "kind": "person",
+        "lemma": "śiṣya",
+        "name": "Student",
+        "pronoun": "he"
+      },
+      {
+        "id": "letter",
+        "version": "1",
+        "kind": "object",
+        "lemma": "patra",
+        "name": "Letter",
+        "pronoun": "it"
+      },
+      {
+        "id": "math",
+        "version": "1",
+        "kind": "object",
+        "lemma": "guṇana",
+        "name": "Computation task",
+        "pronoun": "it"
+      }
+    ],
+    "predicates": {
+      "give": [
+        "actor",
+        "object",
+        "recipient"
+      ],
+      "read": [
+        "actor",
+        "object"
+      ],
+      "archive": [
+        "actor",
+        "object"
+      ],
+      "go": [
+        "actor"
+      ],
+      "compose": [
+        "actor",
+        "object"
+      ],
+      "calculate": [
+        "actor",
+        "object"
+      ]
+    },
+    "deadlines": {},
+    "facts": {},
+    "receipts": {},
+    "now": "2026-12-09T12:00:00-08:00",
+    "metadata": {},
+    "lexicon": {
+      "nouns": {
+        "śiṣya": "a_m",
+        "patra": "a_n",
+        "guṇana": "a_n"
+      },
+      "adjectives": [
+        "śubha"
+      ],
+      "verbs": [
+        {
+          "root": "rac",
+          "predicate": "compose",
+          "stems": {
+            "active": {
+              "present": "racaya",
+              "future": "racayiṣya"
+            }
+          },
+          "roles": {
+            "kartā": "prathamā",
+            "karma": "dvitīyā"
+          },
+          "nonfinite": {
+            "tumun": "racayi",
+            "ktvā": "racayi"
+          }
+        },
+        {
+          "root": "gaṇ",
+          "predicate": "calculate",
+          "stems": {
+            "active": {
+              "present": "gaṇaya"
+            }
+          },
+          "roles": {
+            "kartā": "prathamā",
+            "karma": "dvitīyā"
+          },
+          "nonfinite": {}
+        }
+      ]
+    }
+  }
+}
