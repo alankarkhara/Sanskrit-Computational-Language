@@ -1,0 +1,159 @@
+[
+  {
+    "rule": "6.1.1",
+    "case": "kashika_1_1::sutra_1_1_20",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "praRidadAti"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "praRidadAti",
+        "before": [
+          "==== Dvitva (default) ===="
+        ],
+        "after": [
+          "pra",
+          "",
+          "ni",
+          "",
+          "dA",
+          "dA",
+          "",
+          "ti"
+        ]
+      }
+    ],
+    "outputs": [
+      "praRidadAti"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.2",
+    "case": "kashika_1_1::sutra_1_1_59",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "Awiwat"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "Awiwat",
+        "before": [
+          "try_dvirvacane_aci_run@[vidyut-prakriya/src/dvitva.rs:411] loop(*)=0, dhatu=Aw"
+        ],
+        "after": [
+          "A",
+          "wi",
+          "w",
+          "i",
+          "a",
+          "t"
+        ]
+      }
+    ],
+    "outputs": [
+      "Awiwat"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.3",
+    "case": "kashika_3_1::sutra_3_1_22_v1",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "prorRonUyate"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "prorRonUyate",
+        "before": [
+          "pra",
+          "",
+          "Ur",
+          "RU",
+          "nU",
+          "ya"
+        ],
+        "after": [
+          "pra",
+          "",
+          "Ur",
+          "RU",
+          "nU",
+          "ya"
+        ]
+      }
+    ],
+    "outputs": [
+      "prorRonUyate"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.211",
+    "case": "kashika_6_1::sutra_6_1_211",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "ta/va",
+      "te/"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "ta/va",
+        "before": [
+          "svara::run_at x=0 next=Some(1) y=Some(1)"
+        ],
+        "after": [
+          "ta/v",
+          "a\\"
+        ]
+      }
+    ],
+    "outputs": [
+      "ta/va",
+      "te/"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.203",
+    "case": "r_6_2_152",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "vedapuRya/"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "vedapuRya/",
+        "before": [
+          "svara::run_at x=0 next=Some(2) y=Some(2)"
+        ],
+        "after": [
+          "ve/da",
+          "",
+          "puRya/"
+        ]
+      }
+    ],
+    "outputs": [
+      "vedapuRya/"
+    ],
+    "suite": "historical-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  }
+]

@@ -1,0 +1,1087 @@
+[
+  {
+    "case": "solidification",
+    "gold": [
+      "SIna"
+    ],
+    "negative": true,
+    "outputs": [
+      "SIna"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.24",
+    "witnesses": [
+      {
+        "after": [
+          "SI",
+          "ta"
+        ],
+        "before": [
+          "SyE",
+          "ta"
+        ],
+        "surface": "SIna"
+      }
+    ]
+  },
+  {
+    "case": "contact quality",
+    "gold": [
+      "SIta"
+    ],
+    "negative": true,
+    "outputs": [
+      "SIta"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.24",
+    "witnesses": [
+      {
+        "after": [
+          "SI",
+          "ta"
+        ],
+        "before": [
+          "SyE",
+          "ta"
+        ],
+        "surface": "SIta"
+      }
+    ]
+  },
+  {
+    "case": "prati prefix",
+    "gold": [
+      "pratiSIna"
+    ],
+    "negative": true,
+    "outputs": [
+      "pratiSIna"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.25",
+    "witnesses": [
+      {
+        "after": [
+          "prati",
+          "",
+          "SI",
+          "ta"
+        ],
+        "before": [
+          "prati",
+          "",
+          "SyE",
+          "ta"
+        ],
+        "surface": "pratiSIna"
+      }
+    ]
+  },
+  {
+    "case": "aBi",
+    "gold": [
+      "aBiSIna"
+    ],
+    "negative": true,
+    "outputs": [
+      "aBiSIna",
+      "aBiSyAna"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.26",
+    "witnesses": [
+      {
+        "after": [
+          "aBi",
+          "",
+          "SI",
+          "ta"
+        ],
+        "before": [
+          "aBi",
+          "",
+          "SyE",
+          "ta"
+        ],
+        "surface": "aBiSIna"
+      }
+    ]
+  },
+  {
+    "case": "ava",
+    "gold": [
+      "avaSIna"
+    ],
+    "negative": true,
+    "outputs": [
+      "avaSIna",
+      "avaSyAna"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.26",
+    "witnesses": [
+      {
+        "after": [
+          "ava",
+          "",
+          "SI",
+          "ta"
+        ],
+        "before": [
+          "ava",
+          "",
+          "SyE",
+          "ta"
+        ],
+        "surface": "avaSIna"
+      }
+    ]
+  },
+  {
+    "case": "vfza",
+    "gold": [
+      "vf/zaH"
+    ],
+    "negative": null,
+    "outputs": [
+      "vf/zaH"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.203",
+    "witnesses": [
+      {
+        "after": [
+          "vf/za",
+          "s"
+        ],
+        "before": [
+          "svara::run_at x=0 next=Some(1) y=None"
+        ],
+        "surface": "vf/zaH"
+      }
+    ]
+  },
+  {
+    "case": "jana",
+    "gold": [
+      "ja/naH"
+    ],
+    "negative": null,
+    "outputs": [
+      "ja/naH"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.203",
+    "witnesses": [
+      {
+        "after": [
+          "ja/na",
+          "s"
+        ],
+        "before": [
+          "svara::run_at x=0 next=Some(1) y=None"
+        ],
+        "surface": "ja/naH"
+      }
+    ]
+  },
+  {
+    "case": "veda",
+    "gold": [
+      "ve/daH"
+    ],
+    "negative": null,
+    "outputs": [
+      "ve/daH"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.203",
+    "witnesses": [
+      {
+        "after": [
+          "ve/da",
+          "s"
+        ],
+        "before": [
+          "svara::run_at x=0 next=Some(1) y=None"
+        ],
+        "surface": "ve/daH"
+      }
+    ]
+  },
+  {
+    "case": "same school",
+    "gold": [
+      "satIrTya"
+    ],
+    "negative": null,
+    "outputs": [
+      "satIrTya"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.3.87",
+    "witnesses": [
+      {
+        "after": [
+          "satIrTa",
+          "ya"
+        ],
+        "before": [
+          "samAnatIrTa",
+          "ya"
+        ],
+        "surface": "satIrTya"
+      }
+    ]
+  },
+  {
+    "case": "shared womb",
+    "gold": [
+      "sodarya"
+    ],
+    "negative": null,
+    "outputs": [
+      "sodarya",
+      "samAnodarya"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.3.88",
+    "witnesses": [
+      {
+        "after": [
+          "sodara",
+          "ya"
+        ],
+        "before": [
+          "samAnodara",
+          "ya"
+        ],
+        "surface": "sodarya"
+      }
+    ]
+  },
+  {
+    "case": "arka",
+    "gold": [
+      "arkka"
+    ],
+    "negative": true,
+    "outputs": [
+      "arkka",
+      "arka"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.4.46",
+    "witnesses": [
+      {
+        "after": [
+          "arkka"
+        ],
+        "before": [
+          "arka"
+        ],
+        "surface": "arkka"
+      }
+    ]
+  },
+  {
+    "case": "brahmA",
+    "gold": [
+      "brahmmA"
+    ],
+    "negative": true,
+    "outputs": [
+      "brahmmA",
+      "brahmA"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.4.46",
+    "witnesses": [
+      {
+        "after": [
+          "brahmmA"
+        ],
+        "before": [
+          "brahmA"
+        ],
+        "surface": "brahmmA"
+      }
+    ]
+  },
+  {
+    "case": "agni",
+    "gold": [
+      "aggni"
+    ],
+    "negative": true,
+    "outputs": [
+      "aggni",
+      "agni"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.4.47",
+    "witnesses": [
+      {
+        "after": [
+          "aggni"
+        ],
+        "before": [
+          "agni"
+        ],
+        "surface": "aggni"
+      }
+    ]
+  },
+  {
+    "case": "karzati",
+    "gold": [
+      "karzati"
+    ],
+    "negative": true,
+    "outputs": [
+      "karzati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.4.49",
+    "witnesses": [
+      {
+        "after": [
+          "karzati"
+        ],
+        "before": [
+          "karzati"
+        ],
+        "surface": "karzati"
+      }
+    ]
+  },
+  {
+    "case": "indra",
+    "gold": [
+      "indra"
+    ],
+    "negative": true,
+    "outputs": [
+      "indra"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.4.50",
+    "witnesses": [
+      {
+        "after": [
+          "indra"
+        ],
+        "before": [
+          "indra"
+        ],
+        "surface": "indra"
+      }
+    ]
+  },
+  {
+    "case": "arka",
+    "gold": [
+      "arka"
+    ],
+    "negative": true,
+    "outputs": [
+      "arka"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.4.51",
+    "witnesses": [
+      {
+        "after": [
+          "arka"
+        ],
+        "before": [
+          "arka"
+        ],
+        "surface": "arka"
+      }
+    ]
+  },
+  {
+    "case": "dAtra",
+    "gold": [
+      "dAtra"
+    ],
+    "negative": true,
+    "outputs": [
+      "dAtra"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.4.52",
+    "witnesses": [
+      {
+        "after": [
+          "dAtra"
+        ],
+        "before": [
+          "dAtra"
+        ],
+        "surface": "dAtra"
+      }
+    ]
+  },
+  {
+    "case": "pac perfect",
+    "gold": [
+      "papAca"
+    ],
+    "negative": true,
+    "outputs": [
+      "pece",
+      "papAca"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.1",
+    "witnesses": [
+      {
+        "after": [
+          "pac",
+          "pac",
+          "a"
+        ],
+        "before": [
+          "try_dvirvacane_aci_run@[vidyut-prakriya/src/dvitva.rs:411] loop(*)=0, dhatu=pac"
+        ],
+        "surface": "papAca"
+      }
+    ]
+  },
+  {
+    "case": "awa~",
+    "gold": [
+      "awiwizati"
+    ],
+    "negative": null,
+    "outputs": [
+      "awiwizati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.2",
+    "witnesses": [
+      {
+        "after": [
+          "a",
+          "wi",
+          "w",
+          "i",
+          "sa"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "awiwizati"
+      }
+    ]
+  },
+  {
+    "case": "undI~",
+    "gold": [
+      "undidizati"
+    ],
+    "negative": null,
+    "outputs": [
+      "undidizati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.3",
+    "witnesses": [
+      {
+        "after": [
+          "un",
+          "di",
+          "d",
+          "i",
+          "sa"
+        ],
+        "before": [
+          "un",
+          "di",
+          "d",
+          "i",
+          "sa"
+        ],
+        "surface": "undidizati"
+      }
+    ]
+  },
+  {
+    "case": "arca~",
+    "gold": [
+      "arcicizati"
+    ],
+    "negative": null,
+    "outputs": [
+      "arcicizati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.3",
+    "witnesses": [
+      {
+        "after": [
+          "ar",
+          "ci",
+          "c",
+          "i",
+          "sa"
+        ],
+        "before": [
+          "ar",
+          "ci",
+          "c",
+          "i",
+          "sa"
+        ],
+        "surface": "arcicizati"
+      }
+    ]
+  },
+  {
+    "case": "bare hlAd nistha",
+    "gold": [
+      "prahlanna"
+    ],
+    "negative": null,
+    "outputs": [
+      "prahlanna"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.4.95",
+    "witnesses": [
+      {
+        "after": [
+          "pra",
+          "",
+          "hlad",
+          "ta"
+        ],
+        "before": [
+          "==== After dvitva ===="
+        ],
+        "surface": "prahlanna"
+      }
+    ]
+  },
+  {
+    "case": "bare hlAd ktavatu",
+    "gold": [
+      "prahlannavat"
+    ],
+    "negative": null,
+    "outputs": [
+      "prahlannavat"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.4.95",
+    "witnesses": [
+      {
+        "after": [
+          "pra",
+          "",
+          "hlad",
+          "tavat"
+        ],
+        "before": [
+          "==== After dvitva ===="
+        ],
+        "surface": "prahlannavat"
+      }
+    ]
+  },
+  {
+    "case": "solidification SyE + kta",
+    "gold": [
+      "SIna"
+    ],
+    "negative": true,
+    "outputs": [
+      "SIna"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.2.47",
+    "witnesses": [
+      {
+        "after": [
+          "SI",
+          "na"
+        ],
+        "before": [
+          "==== After dvitva ===="
+        ],
+        "surface": "SIna"
+      }
+    ]
+  },
+  {
+    "case": "pronoun genitive",
+    "gold": [
+      "ta/va"
+    ],
+    "negative": null,
+    "outputs": [
+      "te/",
+      "ta/va"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.1.211",
+    "witnesses": [
+      {
+        "after": [
+          "ta/v",
+          "a\\"
+        ],
+        "before": [
+          "svara::run_at x=0 next=Some(1) y=Some(1)"
+        ],
+        "surface": "ta/va"
+      }
+    ]
+  },
+  {
+    "case": "frequent action",
+    "gold": [
+      "pacatipacati"
+    ],
+    "negative": true,
+    "outputs": [
+      "pacatepacate",
+      "pacatipacati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.1",
+    "witnesses": [
+      {
+        "after": [
+          "pac",
+          "a",
+          "ti",
+          "pac",
+          "a",
+          "ti"
+        ],
+        "before": [
+          "pac",
+          "a",
+          "ti"
+        ],
+        "surface": "pacatipacati"
+      }
+    ]
+  },
+  {
+    "case": "frequent action",
+    "gold": [
+      "pacatipacati"
+    ],
+    "negative": true,
+    "outputs": [
+      "pacatepacate",
+      "pacatipacati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.2",
+    "witnesses": [
+      {
+        "after": [
+          "pac",
+          "a",
+          "ti",
+          "pac",
+          "a",
+          "ti"
+        ],
+        "before": [
+          "pac",
+          "a",
+          "ti",
+          "pac",
+          "a",
+          "ti"
+        ],
+        "surface": "pacatipacati"
+      }
+    ]
+  },
+  {
+    "case": "frequent action",
+    "gold": [
+      "pacatipacati"
+    ],
+    "negative": true,
+    "outputs": [
+      "pacatepacate",
+      "pacatipacati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.4",
+    "witnesses": [
+      {
+        "after": [
+          "pac",
+          "a",
+          "ti"
+        ],
+        "before": null,
+        "surface": "pacatipacati"
+      }
+    ]
+  },
+  {
+    "case": "second copy anudatta",
+    "gold": [
+      "pa/catipacati"
+    ],
+    "negative": null,
+    "outputs": [
+      "pacate/pacate",
+      "pa/catipacati"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.3",
+    "witnesses": [
+      {
+        "after": [
+          "pa/c",
+          "a\\",
+          "ti\\",
+          "pa\\c",
+          "a\\",
+          "ti\\"
+        ],
+        "before": [
+          "pa/c",
+          "a\\",
+          "ti\\",
+          "pa/c",
+          "a\\",
+          "ti\\"
+        ],
+        "surface": "pa/catipacati"
+      }
+    ]
+  },
+  {
+    "case": "distributive nominal",
+    "gold": [
+      "vfkzAnvfkzAn"
+    ],
+    "negative": true,
+    "outputs": [
+      "vfkzAnvfkzAn"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.4",
+    "witnesses": [
+      {
+        "after": [
+          "vfkzA",
+          "n"
+        ],
+        "before": null,
+        "surface": "vfkzAnvfkzAn"
+      }
+    ]
+  },
+  {
+    "case": "pari",
+    "gold": [
+      "paripari"
+    ],
+    "negative": true,
+    "outputs": [
+      "paripari",
+      "pari"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.5",
+    "witnesses": [
+      {
+        "after": [
+          "pari"
+        ],
+        "before": null,
+        "surface": "paripari"
+      }
+    ]
+  },
+  {
+    "case": "pra",
+    "gold": [
+      "prapra"
+    ],
+    "negative": true,
+    "outputs": [
+      "prapra"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.6",
+    "witnesses": [
+      {
+        "after": [
+          "pra"
+        ],
+        "before": null,
+        "surface": "prapra"
+      }
+    ]
+  },
+  {
+    "case": "upari",
+    "gold": [
+      "uparyupari"
+    ],
+    "negative": true,
+    "outputs": [
+      "uparyupari"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.7",
+    "witnesses": [
+      {
+        "after": [
+          "upari"
+        ],
+        "before": null,
+        "surface": "uparyupari"
+      }
+    ]
+  },
+  {
+    "case": "aDi",
+    "gold": [
+      "aDyaDi"
+    ],
+    "negative": true,
+    "outputs": [
+      "aDyaDi"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.7",
+    "witnesses": [
+      {
+        "after": [
+          "aDi"
+        ],
+        "before": null,
+        "surface": "aDyaDi"
+      }
+    ]
+  },
+  {
+    "case": "yaTA",
+    "gold": [
+      "yaTAyaTam"
+    ],
+    "negative": true,
+    "outputs": [
+      "yaTAyaTam"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "8.1.14",
+    "witnesses": [
+      {
+        "after": [
+          "yaTAyaTam"
+        ],
+        "before": null,
+        "surface": "yaTAyaTam"
+      }
+    ]
+  },
+  {
+    "rule": "6.1.1",
+    "case": "kashika_1_1::sutra_1_1_20",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "praRidadAti"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "praRidadAti",
+        "before": [
+          "==== Dvitva (default) ===="
+        ],
+        "after": [
+          "pra",
+          "",
+          "ni",
+          "",
+          "dA",
+          "dA",
+          "",
+          "ti"
+        ]
+      }
+    ],
+    "outputs": [
+      "praRidadAti"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.2",
+    "case": "kashika_1_1::sutra_1_1_59",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "Awiwat"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "Awiwat",
+        "before": [
+          "try_dvirvacane_aci_run@[vidyut-prakriya/src/dvitva.rs:411] loop(*)=0, dhatu=Aw"
+        ],
+        "after": [
+          "A",
+          "wi",
+          "w",
+          "i",
+          "a",
+          "t"
+        ]
+      }
+    ],
+    "outputs": [
+      "Awiwat"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.3",
+    "case": "kashika_3_1::sutra_3_1_22_v1",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "prorRonUyate"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "prorRonUyate",
+        "before": [
+          "pra",
+          "",
+          "Ur",
+          "RU",
+          "nU",
+          "ya"
+        ],
+        "after": [
+          "pra",
+          "",
+          "Ur",
+          "RU",
+          "nU",
+          "ya"
+        ]
+      }
+    ],
+    "outputs": [
+      "prorRonUyate"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.211",
+    "case": "kashika_6_1::sutra_6_1_211",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "ta/va",
+      "te/"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "ta/va",
+        "before": [
+          "svara::run_at x=0 next=Some(1) y=Some(1)"
+        ],
+        "after": [
+          "ta/v",
+          "a\\"
+        ]
+      }
+    ],
+    "outputs": [
+      "ta/va",
+      "te/"
+    ],
+    "suite": "forced-kashika-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  },
+  {
+    "rule": "6.1.203",
+    "case": "r_6_2_152",
+    "passed": true,
+    "negative": null,
+    "gold": [
+      "vedapuRya/"
+    ],
+    "required_term": null,
+    "witnesses": [
+      {
+        "surface": "vedapuRya/",
+        "before": [
+          "svara::run_at x=0 next=Some(2) y=Some(2)"
+        ],
+        "after": [
+          "ve/da",
+          "",
+          "puRya/"
+        ]
+      }
+    ],
+    "outputs": [
+      "vedapuRya/"
+    ],
+    "suite": "historical-audit.jsonl",
+    "evidence_class": "fresh exact historical derivation"
+  }
+]
