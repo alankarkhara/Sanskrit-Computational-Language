@@ -36,6 +36,10 @@ class NativeClauseDeriver:
                 if 'dhatu_pada' in r:req['dhatu_pada']=r['dhatu_pada']
             elif m=='krdanta':
                 req=dict(mode='krdanta',expression=f'(kft {self.root(r)} {atom(r["krt"])})')
+            elif m=='taddhita':
+                kind='nyAp' if r['stem_kind']=='nyap' else 'prAtipadika'
+                stem=f'(:{kind} {atom(self.slp(r["stem"],r.get("encoding","IAST")))})'
+                req=dict(mode=m,expression=f'(tadDita {stem} {atom(r["taddhita"])})')
             elif m in ('subanta','krdanta_subanta'):
                 if m=='subanta':
                     kind='nyAp' if r['stem_kind']=='nyap' else 'prAtipadika'

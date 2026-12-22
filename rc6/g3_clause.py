@@ -155,6 +155,35 @@ class Grammar:
                 branches.append(dict(rule_id=item['rule_id'],affix=affix,derivation=d,status=d['status'] if d else 'unresolved'))
         return dict(license=license,branches=branches,profile=self.profile,
                     exhaustive=False,realization_complete=bool(branches) and all(b['status']=='derived' for b in branches),authorized=False,executed=False)
+    def derive_typed_nominal(self, context, *, stem, stem_kind="basic", encoding="SLP1"):
+        """Typed nominal licenses, then optional unconditioned morphology.
+        Semantic validation and exhaustive analysis are explicitly outstanding.
+        No morphology query on missing/mismatched base or exclusions.
+        """
+        from rc6.panini_taddhita29 import derive
+        license=derive(**context)
+        branches=[]
+        try:base=self.d.slp(stem,encoding)
+        except (ValueError,TypeError,KeyError):base=None
+        for item in license['value'] or []:
+            effect=item['license']
+            for affix in effect.get('affixes',[]):
+                d=None
+                if (base is not None and context.get('stem')==base and context.get('construction')=='taddhita'
+                    and set(effect)=={'affixes'} and not any(affix in x['license'].get('exclude',[]) for x in license['value'])):
+                    d=self.d.derive(dict(mode='taddhita',stem=stem,stem_kind=stem_kind,taddhita=affix,encoding=encoding))
+                branches.append(dict(rule_id=item['rule_id'],affix=affix,derivation=d,status=d['status'] if d else 'unresolved'))
+        return dict(license=license,branches=branches,profile=self.profile,exhaustive=False,
+                    semantic_constraint_unverified=True,authorized=False,executed=False)
+    @staticmethod
+    def license_typed_recitation(operation, **facts):
+        from rc6 import panini_recitation29,panini_phonology29
+        fn={'duplication':panini_recitation29.duplicate,'accent':panini_recitation29.accent,
+            'pluta':panini_recitation29.pluta,'tripadi':panini_phonology29.derive}.get(operation)
+        if fn is None:
+            from rc6.panini_primitives import result
+            return result('unknown_recitation_operation',facts,None,[])
+        return fn(**facts)
     @staticmethod
     def license_typed_suffix_roles(**facts):
         from rc6.panini_clause28 import suffix_roles

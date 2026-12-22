@@ -1,0 +1,66 @@
+{
+  "1": {
+    "edition": 351,
+    "native_combined": 166,
+    "cert28_union": 344,
+    "cert29_new_typed": 0,
+    "union": 344,
+    "remaining": 7
+  },
+  "2": {
+    "edition": 268,
+    "native_combined": 101,
+    "cert28_union": 265,
+    "cert29_new_typed": 0,
+    "union": 265,
+    "remaining": 3
+  },
+  "3": {
+    "edition": 631,
+    "native_combined": 395,
+    "cert28_union": 560,
+    "cert29_new_typed": 0,
+    "union": 560,
+    "remaining": 71
+  },
+  "4": {
+    "edition": 635,
+    "native_combined": 340,
+    "cert28_union": 340,
+    "cert29_new_typed": 248,
+    "union": 588,
+    "remaining": 47
+  },
+  "5": {
+    "edition": 555,
+    "native_combined": 555,
+    "cert28_union": 555,
+    "cert29_new_typed": 0,
+    "union": 555,
+    "remaining": 0
+  },
+  "6": {
+    "edition": 736,
+    "native_combined": 505,
+    "cert28_union": 505,
+    "cert29_new_typed": 0,
+    "union": 505,
+    "remaining": 231
+  },
+  "7": {
+    "edition": 438,
+    "native_combined": 428,
+    "cert28_union": 438,
+    "cert29_new_typed": 0,
+    "union": 438,
+    "remaining": 0
+  },
+  "8": {
+    "edition": 369,
+    "native_combined": 180,
+    "cert28_union": 180,
+    "cert29_new_typed": 168,
+    "union": 348,
+    "remaining": 21
+  }
+}
