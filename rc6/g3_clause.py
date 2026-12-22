@@ -148,16 +148,25 @@ class Grammar:
             branches.append(dict(candidate=candidate,derivation=d,status=d['status'] if d else 'unresolved'))
         return dict(license=license,branches=branches,profile=self.profile,
                     exhaustive=False,realization_complete=bool(branches) and all(b['status']=='derived' for b in branches),authorized=False,executed=False)
+    def analyze_typed_license(self,domain,facts):
+        """Explicit native licensing when selected, otherwise CERT28–30 compatibility."""
+        if hasattr(self.d,'analyze_typed_license'):
+            return self.d.analyze_typed_license(domain,facts)
+        from rc6 import panini_taddhita29,panini_affix30,panini_clause28,panini_predicate28
+        from rc6.panini_primitives import result
+        fn={'nominal':panini_taddhita29.derive,'affix':panini_affix30.derive,
+            'nonfinite':panini_clause28.contextual_affixes,'predicate':panini_predicate28.nominalize}.get(domain)
+        return dict(fn(**facts) if fn else result('unsupported_license_domain',facts,None,[]),backend='compatibility')
     def derive_typed_nonfinite(self, context, *, root_id, sanadi=(), encoding="IAST"):
         """Only simple infinitives are sent to morphology. Contextually compounded
         suffixes or Vedic exceptions require a richer backend request."""
         from rc6.panini_clause28 import contextual_affixes
-        license=contextual_affixes(**context)
+        license=self.analyze_typed_license('nonfinite',context)
         branches=[]
         for item in license['value'] or []:
             for affix in item['license'].get('affixes',[]):
                 d=None
-                if item['rule_id'] in ('3.4.65','3.4.66') and affix=='tumun':
+                if item['rule_id'] in ('3.4.65','3.4.66') and affix=='tumun' and not license.get('blocking_pending'):
                     d=self.d.derive(dict(mode='krdanta',root_id=root_id,sanadi=list(sanadi),krt='tumun',encoding=encoding))
                 branches.append(dict(rule_id=item['rule_id'],affix=affix,derivation=d,status=d['status'] if d else 'unresolved'))
         return dict(license=license,branches=branches,profile=self.profile,
@@ -168,7 +177,7 @@ class Grammar:
         No morphology query on missing/mismatched base or exclusions.
         """
         from rc6.panini_taddhita29 import derive
-        license=derive(**context)
+        license=self.analyze_typed_license('nominal',context)
         branches=[]
         try:base=self.d.slp(stem,encoding)
         except (ValueError,TypeError,KeyError):base=None
@@ -177,7 +186,7 @@ class Grammar:
             for affix in effect.get('affixes',[]):
                 d=None
                 if (base is not None and context.get('stem')==base and context.get('construction')=='taddhita'
-                    and set(effect)=={'affixes'} and not any(affix in x['license'].get('exclude',[]) for x in license['value'])):
+                    and not license.get('blocking_pending') and set(effect)=={'affixes'} and not any(affix in x['license'].get('exclude',[]) for x in license['value'])):
                     d=self.d.derive(dict(mode='taddhita',stem=stem,stem_kind=stem_kind,taddhita=affix,encoding=encoding))
                 branches.append(dict(rule_id=item['rule_id'],affix=affix,derivation=d,status=d['status'] if d else 'unresolved'))
         return dict(license=license,branches=branches,profile=self.profile,exhaustive=False,
