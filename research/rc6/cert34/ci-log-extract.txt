@@ -1,0 +1,37 @@
+2026-12-22T21:30:43.4146019Z [36;1mfrom verify_rc5_public import inherited_tests[0m
+2026-12-22T21:30:43.4146484Z [36;1mprint(inherited_tests(Path(os.environ['RUNNER_TEMP']) / 'scl-rc6/inherited-source-regression.log'))[0m
+2026-12-22T21:30:45.6633874Z test_model_proposal_cannot_overwrite_and_replay (test_e210_e211.IntegratedWireTests.test_model_proposal_cannot_overwrite_and_replay) ... ok
+2026-12-22T21:30:49.4205283Z test_replay_and_missing_model_attempt (test_e246.E246Tests.test_replay_and_missing_model_attempt) ... ok
+2026-12-22T21:30:52.0311904Z test_replay (test_e412_events.Tests.test_replay) ... ok
+2026-12-22T21:30:52.1200347Z test_replay (test_e413_native.Tests.test_replay) ... ok
+2026-12-22T21:30:52.2075957Z test_replay (test_e414_quantified.Tests.test_replay) ... ok
+2026-12-22T21:30:52.2850271Z test_replay (test_e415_connectives.Tests.test_replay) ... ok
+2026-12-22T21:30:52.4726753Z test_replay (test_e416_discourse.Tests.test_replay) ... ok
+2026-12-22T21:30:52.6480276Z test_replay (test_e417_unified.Tests.test_replay) ... ok
+2026-12-22T21:30:52.6754136Z test_replay (test_e418_implicit.Tests.test_replay) ... ok
+2026-12-22T21:30:52.7946582Z test_confirm_and_replay (test_e419_subordinate.Tests.test_confirm_and_replay) ... ok
+2026-12-22T21:30:54.5543878Z test_replay (test_e427_authority.Tests.test_replay) ... ok
+2026-12-22T21:30:58.9305353Z test_inherited_failure_contexts (test_e48_selective.Selective.test_inherited_failure_contexts) ... ok
+2026-12-22T21:31:04.6708911Z Ran 419 tests in 20.080s
+2026-12-22T21:31:04.6709200Z OK
+2026-12-22T21:31:47.2895932Z test cert34_7_1_51 ... CERT34_WITNESS {"rule":"7.1.51","surface":"aSvasyati","terms":["aSvas","","ya"]}
+2026-12-22T21:31:47.2900439Z CERT34_WITNESS {"rule":"7.1.51","surface":"vfzasyati","terms":["vfzas","","ya"]}
+2026-12-22T21:31:47.2905340Z CERT34_WITNESS {"rule":"7.1.51","surface":"kzIrasyati","terms":["kzIras","","ya"]}
+2026-12-22T21:31:47.2909514Z CERT34_WITNESS {"rule":"7.1.51","surface":"lavaRasyati","terms":["lavaRas","","ya"]}
+2026-12-22T21:31:47.2918383Z test cert34_7_1_57 ... CERT34_WITNESS {"rule":"7.1.57","surface":"gonAm","terms":["go","nAm"]}
+2026-12-22T21:31:47.2923945Z test cert34_7_4_38 ... CERT34_WITNESS {"rule":"7.4.38","surface":"devAyati","terms":["devA","","ya"]}
+2026-12-22T21:31:47.2929736Z CERT34_WITNESS {"rule":"7.4.38","surface":"sumnAyati","terms":["sumnA","","ya"]}
+2026-12-22T21:31:47.2937523Z test cert34_7_4_39 ... CERT34_WITNESS {"rule":"7.4.39","surface":"kavyati","terms":["kav","","ya"]}
+2026-12-22T21:31:47.2942969Z CERT34_WITNESS {"rule":"7.4.39","surface":"aDvaryati","terms":["aDvar","","ya"]}
+2026-12-22T21:31:47.2949418Z CERT34_WITNESS {"rule":"7.4.39","surface":"pftayati","terms":["pftan","","ya"]}
+2026-12-22T21:31:47.2954995Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T21:31:47.3016990Z [36;1mpython -B -m rc6.native_audit33 rc6-native/target/debug/scl-cert-runner research/rc6/cert33/replay-inputs.json research/rc6/cert32/cert32-rule-ledger.csv "$RUNNER_TEMP/scl-rc6/cert33" --fresh-build-commit "$(git rev-parse HEAD)" | tee "$RUNNER_TEMP/scl-rc6/cert33/replay.log"[0m
+2026-12-22T21:31:50.2474193Z test_inherited_vowel_and_consonant (test_c4.C4Tests.test_inherited_vowel_and_consonant) ... ok
+2026-12-22T21:31:51.8523535Z test_replay_finite_pair_grid (test_c4.C4Tests.test_replay_finite_pair_grid) ... ok
+2026-12-22T21:31:52.1542305Z test_vedic_witness_replay (test_cert1.Cert1Tests.test_vedic_witness_replay) ... ok
+2026-12-22T21:31:55.0409077Z test_generated_index_and_replay (test_g3.G3Test.test_generated_index_and_replay) ... ok
+2026-12-22T21:31:55.5300467Z test_certificate_replay_and_tamper (test_panini_case.C2Tests.test_certificate_replay_and_tamper) ... ok
+2026-12-22T21:31:55.5660289Z Ran 265 tests in 6.340s
+2026-12-22T21:31:55.5663757Z OK
+2026-12-22T21:31:55.8938824Z test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T21:31:56.1401439Z test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s

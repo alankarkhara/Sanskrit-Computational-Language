@@ -1,0 +1,15 @@
+{
+  "parent_native": 2670,
+  "native_gain": [
+    "7.1.51",
+    "7.1.57",
+    "7.4.38",
+    "7.4.39"
+  ],
+  "native_combined": 2674,
+  "negative_only": 1,
+  "remaining": 1309,
+  "edition": 3983,
+  "full_normative_certified": false,
+  "native_ci_commit": "a4de64aba775ae0ba1ef16cb481aa95111ae24b4"
+}

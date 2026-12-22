@@ -1,0 +1,91 @@
+[
+  {
+    "rule": "7.1.51",
+    "surface": "aSvasyati",
+    "terms": [
+      "aSvas",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.1.51",
+    "surface": "vfzasyati",
+    "terms": [
+      "vfzas",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.1.51",
+    "surface": "kzIrasyati",
+    "terms": [
+      "kzIras",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.1.51",
+    "surface": "lavaRasyati",
+    "terms": [
+      "lavaRas",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.1.57",
+    "surface": "gonAm",
+    "terms": [
+      "go",
+      "nAm"
+    ]
+  },
+  {
+    "rule": "7.4.38",
+    "surface": "devAyati",
+    "terms": [
+      "devA",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.4.38",
+    "surface": "sumnAyati",
+    "terms": [
+      "sumnA",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.4.39",
+    "surface": "kavyati",
+    "terms": [
+      "kav",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.4.39",
+    "surface": "aDvaryati",
+    "terms": [
+      "aDvar",
+      "",
+      "ya"
+    ]
+  },
+  {
+    "rule": "7.4.39",
+    "surface": "pftayati",
+    "terms": [
+      "pftan",
+      "",
+      "ya"
+    ]
+  }
+]
