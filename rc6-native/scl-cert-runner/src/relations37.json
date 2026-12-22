@@ -1,0 +1,1889 @@
+[
+  {
+    "id": "1.4.24",
+    "domain": "karaka",
+    "requires": {
+      "relation": "separation_source",
+      "fixed_reference": true
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.24.htm"
+  },
+  {
+    "id": "1.4.25",
+    "domain": "karaka",
+    "requires": {
+      "relation": "fear_source",
+      "event": [
+        "fear",
+        "protect_from_danger"
+      ]
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.25.htm"
+  },
+  {
+    "id": "1.4.26",
+    "domain": "karaka",
+    "requires": {
+      "relation": "unbearable",
+      "root": "ji",
+      "prefix": "parA",
+      "event": "be_weary"
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.26.htm"
+  },
+  {
+    "id": "1.4.27",
+    "domain": "karaka",
+    "requires": {
+      "relation": "desired_object_prevented",
+      "event": "prevent"
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.27.htm"
+  },
+  {
+    "id": "1.4.28",
+    "domain": "karaka",
+    "requires": {
+      "relation": "avoided_observer",
+      "event": "conceal"
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.28.htm"
+  },
+  {
+    "id": "1.4.29",
+    "domain": "karaka",
+    "requires": {
+      "relation": "teacher",
+      "event": "formal_learning"
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.29.htm"
+  },
+  {
+    "id": "1.4.30",
+    "domain": "karaka",
+    "requires": {
+      "relation": "material_origin",
+      "root": "jan",
+      "event": "birth"
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.30.htm"
+  },
+  {
+    "id": "1.4.31",
+    "domain": "karaka",
+    "requires": {
+      "relation": "origin",
+      "root": "BU",
+      "event": "arise"
+    },
+    "results": [
+      "apadana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.31.htm"
+  },
+  {
+    "id": "1.4.32",
+    "domain": "karaka",
+    "requires": {
+      "relation": "intended_recipient",
+      "event": "transfer"
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.32.htm"
+  },
+  {
+    "id": "1.4.33",
+    "domain": "karaka",
+    "requires": {
+      "relation": "pleased_experiencer",
+      "event": "please"
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.33.htm"
+  },
+  {
+    "id": "1.4.34",
+    "domain": "karaka",
+    "requires": {
+      "relation": "intended_informee",
+      "root": [
+        "SlAG",
+        "hnu",
+        "sTA",
+        "Sap"
+      ]
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.34.htm"
+  },
+  {
+    "id": "1.4.35",
+    "domain": "karaka",
+    "requires": {
+      "relation": "creditor",
+      "root": "Df",
+      "event": "owe"
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.35.htm"
+  },
+  {
+    "id": "1.4.36",
+    "domain": "karaka",
+    "requires": {
+      "relation": "desired_object",
+      "root": "spfha"
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.36.htm"
+  },
+  {
+    "id": "1.4.37",
+    "domain": "karaka",
+    "requires": {
+      "relation": "anger_target",
+      "event": [
+        "anger",
+        "malice",
+        "envy",
+        "detraction"
+      ]
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.37.htm"
+  },
+  {
+    "id": "1.4.38",
+    "domain": "karaka",
+    "requires": {
+      "relation": "anger_target",
+      "root": [
+        "kruD",
+        "druh"
+      ],
+      "prefixed": true
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [
+      "1.4.37"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.38.htm"
+  },
+  {
+    "id": "1.4.39",
+    "domain": "karaka",
+    "requires": {
+      "relation": "fortune_subject",
+      "root": [
+        "rAD",
+        "Ikz"
+      ],
+      "event": "ask_fortune"
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.39.htm"
+  },
+  {
+    "id": "1.4.40",
+    "domain": "karaka",
+    "requires": {
+      "relation": "prior_agent",
+      "root": "Sru",
+      "prefix": [
+        "prati",
+        "A"
+      ],
+      "event": "promise"
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.40.htm"
+  },
+  {
+    "id": "1.4.41",
+    "domain": "karaka",
+    "requires": {
+      "relation": "prior_agent",
+      "root": "gF",
+      "prefix": [
+        "anu",
+        "prati"
+      ],
+      "event": "encourage"
+    },
+    "results": [
+      "sampradana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.41.htm"
+  },
+  {
+    "id": "1.4.42",
+    "domain": "karaka",
+    "requires": {
+      "relation": "principal_means"
+    },
+    "results": [
+      "karana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.42.htm"
+  },
+  {
+    "id": "1.4.43",
+    "domain": "karaka",
+    "requires": {
+      "relation": "principal_means",
+      "root": "div",
+      "event": "play"
+    },
+    "results": [
+      "karana",
+      "karman"
+    ],
+    "overrides": [
+      "1.4.42"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.43.htm"
+  },
+  {
+    "id": "1.4.44",
+    "domain": "karaka",
+    "requires": {
+      "relation": "principal_means",
+      "root": "krI",
+      "prefix": "pari",
+      "event": "hire"
+    },
+    "results": [
+      "karana",
+      "sampradana"
+    ],
+    "overrides": [
+      "1.4.42"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.44.htm"
+  },
+  {
+    "id": "1.4.45",
+    "domain": "karaka",
+    "requires": {
+      "relation": "substrate"
+    },
+    "results": [
+      "adhikarana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.45.htm"
+  },
+  {
+    "id": "1.4.46",
+    "domain": "karaka",
+    "requires": {
+      "relation": "substrate",
+      "root": [
+        "SIN",
+        "sTA",
+        "As"
+      ],
+      "prefix": "aDi"
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [
+      "1.4.45"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.46.htm"
+  },
+  {
+    "id": "1.4.47",
+    "domain": "karaka",
+    "requires": {
+      "relation": "substrate",
+      "root": "viS",
+      "prefix": "aBini"
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [
+      "1.4.45"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.47.htm"
+  },
+  {
+    "id": "1.4.48",
+    "domain": "karaka",
+    "requires": {
+      "relation": "substrate",
+      "root": "vas",
+      "prefix": [
+        "upa",
+        "anu",
+        "aDi",
+        "A"
+      ]
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [
+      "1.4.45"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.48.htm"
+  },
+  {
+    "id": "1.4.49",
+    "domain": "karaka",
+    "requires": {
+      "relation": "intended_patient"
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.49.htm"
+  },
+  {
+    "id": "1.4.50",
+    "domain": "karaka",
+    "requires": {
+      "relation": "unintended_patient",
+      "similarly_affected": true
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.50.htm"
+  },
+  {
+    "id": "1.4.51",
+    "domain": "karaka",
+    "requires": {
+      "relation": "secondary_patient",
+      "other_role_expressed": false
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.51.htm"
+  },
+  {
+    "id": "1.4.52",
+    "domain": "karaka",
+    "requires": {
+      "relation": "causee",
+      "causative": true,
+      "base_class": [
+        "motion",
+        "cognition",
+        "ingestion",
+        "speech_object",
+        "intransitive"
+      ]
+    },
+    "results": [
+      "karman"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.52.htm"
+  },
+  {
+    "id": "1.4.53",
+    "domain": "karaka",
+    "requires": {
+      "relation": "causee",
+      "causative": true,
+      "root": [
+        "hf",
+        "kf"
+      ],
+      "base_class": "other_transitive"
+    },
+    "results": [
+      "karta",
+      "karman"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.53.htm"
+  },
+  {
+    "id": "1.4.54",
+    "domain": "karaka",
+    "requires": {
+      "relation": "independent_agent"
+    },
+    "results": [
+      "karta"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.54.htm"
+  },
+  {
+    "id": "1.4.55",
+    "domain": "karaka",
+    "requires": {
+      "relation": "causer",
+      "causative": true
+    },
+    "results": [
+      "karta"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.55.htm"
+  },
+  {
+    "id": "1.4.84",
+    "domain": "particle",
+    "requires": {
+      "particle": "anu",
+      "sense": "sign"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.84.htm"
+  },
+  {
+    "id": "1.4.85",
+    "domain": "particle",
+    "requires": {
+      "particle": "anu",
+      "sense": "instrumental_relation"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.85.htm"
+  },
+  {
+    "id": "1.4.86",
+    "domain": "particle",
+    "requires": {
+      "particle": "anu",
+      "sense": "inferior"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.86.htm"
+  },
+  {
+    "id": "1.4.87",
+    "domain": "particle",
+    "requires": {
+      "particle": "upa",
+      "sense": [
+        "inferior",
+        "superior"
+      ]
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.87.htm"
+  },
+  {
+    "id": "1.4.88",
+    "domain": "particle",
+    "requires": {
+      "particle": [
+        "apa",
+        "pari"
+      ],
+      "sense": "exclusion"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.88.htm"
+  },
+  {
+    "id": "1.4.89",
+    "domain": "particle",
+    "requires": {
+      "particle": "A",
+      "sense": "limit"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.89.htm"
+  },
+  {
+    "id": "1.4.90",
+    "domain": "particle",
+    "requires": {
+      "particle": [
+        "prati",
+        "pari",
+        "anu"
+      ],
+      "sense": [
+        "sign",
+        "description",
+        "share",
+        "distributive"
+      ]
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.90.htm"
+  },
+  {
+    "id": "1.4.91",
+    "domain": "particle",
+    "requires": {
+      "particle": "aBi",
+      "sense": [
+        "sign",
+        "description",
+        "distributive"
+      ]
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.91.htm"
+  },
+  {
+    "id": "1.4.92",
+    "domain": "particle",
+    "requires": {
+      "particle": "prati",
+      "sense": [
+        "substitute",
+        "exchange"
+      ]
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.92.htm"
+  },
+  {
+    "id": "1.4.93",
+    "domain": "particle",
+    "requires": {
+      "particle": [
+        "aDi",
+        "pari"
+      ],
+      "sense": "expletive"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.93.htm"
+  },
+  {
+    "id": "1.4.94",
+    "domain": "particle",
+    "requires": {
+      "particle": "su",
+      "sense": "respect"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.94.htm"
+  },
+  {
+    "id": "1.4.95",
+    "domain": "particle",
+    "requires": {
+      "particle": "ati",
+      "sense": [
+        "respect",
+        "excess"
+      ]
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.95.htm"
+  },
+  {
+    "id": "1.4.96",
+    "domain": "particle",
+    "requires": {
+      "particle": "api",
+      "sense": [
+        "ellipsis",
+        "possibility",
+        "permission",
+        "censure",
+        "addition"
+      ]
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.96.htm"
+  },
+  {
+    "id": "1.4.97",
+    "domain": "particle",
+    "requires": {
+      "particle": "aDi",
+      "sense": "lordship"
+    },
+    "results": [
+      "karmapravacaniya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.97.htm"
+  },
+  {
+    "id": "1.4.98",
+    "domain": "particle",
+    "requires": {
+      "particle": "aDi",
+      "root": "kf",
+      "sense": "make"
+    },
+    "results": [
+      "karmapravacaniya",
+      "gati"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.98.htm"
+  },
+  {
+    "id": "2.3.2",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman"
+    },
+    "results": [
+      "Dvitiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.2.htm"
+  },
+  {
+    "id": "2.3.3",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "hu",
+      "register": "vedic"
+    },
+    "results": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.3.htm"
+  },
+  {
+    "id": "2.3.4",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "antarA",
+        "antareRa"
+      ]
+    },
+    "results": [
+      "Dvitiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.4.htm"
+  },
+  {
+    "id": "2.3.5",
+    "domain": "case",
+    "requires": {
+      "relation": "extent",
+      "measure": [
+        "time",
+        "distance"
+      ],
+      "continuous": true
+    },
+    "results": [
+      "Dvitiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.5.htm"
+  },
+  {
+    "id": "2.3.6",
+    "domain": "case",
+    "requires": {
+      "relation": "extent",
+      "measure": [
+        "time",
+        "distance"
+      ],
+      "continuous": true,
+      "completion": true
+    },
+    "results": [
+      "Trtiya"
+    ],
+    "overrides": [
+      "2.3.5"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.6.htm"
+  },
+  {
+    "id": "2.3.7",
+    "domain": "case",
+    "requires": {
+      "relation": "interval",
+      "measure": [
+        "time",
+        "distance"
+      ],
+      "between_events": true
+    },
+    "results": [
+      "Saptami",
+      "Panchami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.7.htm"
+  },
+  {
+    "id": "2.3.8",
+    "domain": "case",
+    "requires": {
+      "relation": "particle_government",
+      "particle_class": "karmapravacaniya"
+    },
+    "results": [
+      "Dvitiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.8.htm"
+  },
+  {
+    "id": "2.3.9",
+    "domain": "case",
+    "requires": {
+      "relation": "particle_government",
+      "particle_class": "karmapravacaniya",
+      "particle": "upa",
+      "sense": "superior"
+    },
+    "results": [
+      "Saptami"
+    ],
+    "overrides": [
+      "2.3.8"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.9.htm"
+  },
+  {
+    "id": "2.3.9",
+    "domain": "case",
+    "requires": {
+      "relation": "particle_government",
+      "particle_class": "karmapravacaniya",
+      "particle": "aDi",
+      "sense": "lordship"
+    },
+    "results": [
+      "Saptami"
+    ],
+    "overrides": [
+      "2.3.8"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.9.htm"
+  },
+  {
+    "id": "2.3.10",
+    "domain": "case",
+    "requires": {
+      "relation": "particle_government",
+      "particle_class": "karmapravacaniya",
+      "particle": [
+        "apa",
+        "A",
+        "pari"
+      ],
+      "sense": [
+        "exclusion",
+        "limit"
+      ]
+    },
+    "results": [
+      "Panchami"
+    ],
+    "overrides": [
+      "2.3.8"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.10.htm"
+  },
+  {
+    "id": "2.3.11",
+    "domain": "case",
+    "requires": {
+      "relation": "particle_government",
+      "particle_class": "karmapravacaniya",
+      "particle": "prati",
+      "sense": [
+        "substitute",
+        "exchange"
+      ]
+    },
+    "results": [
+      "Panchami"
+    ],
+    "overrides": [
+      "2.3.8"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.11.htm"
+  },
+  {
+    "id": "2.3.12",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "event": "physical_motion",
+      "route": false
+    },
+    "results": [
+      "Dvitiya",
+      "Caturthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.12.htm"
+  },
+  {
+    "id": "2.3.13",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "sampradana"
+    },
+    "results": [
+      "Caturthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.13.htm"
+  },
+  {
+    "id": "2.3.14",
+    "domain": "case",
+    "requires": {
+      "relation": "omitted_purpose_object",
+      "purpose_infinitive_omitted": true
+    },
+    "results": [
+      "Caturthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.14.htm"
+  },
+  {
+    "id": "2.3.15",
+    "domain": "case",
+    "requires": {
+      "relation": "purpose_action_noun",
+      "infinitival_meaning": true
+    },
+    "results": [
+      "Caturthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.15.htm"
+  },
+  {
+    "id": "2.3.16",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "namas",
+        "svasti",
+        "svAhA",
+        "svaDA",
+        "alam",
+        "vazaw"
+      ]
+    },
+    "results": [
+      "Caturthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.16.htm"
+  },
+  {
+    "id": "2.3.17",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "man",
+      "contempt": true,
+      "animate": false
+    },
+    "results": [
+      "Dvitiya",
+      "Caturthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.17.htm"
+  },
+  {
+    "id": "2.3.18",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": [
+        "karta",
+        "karana"
+      ]
+    },
+    "results": [
+      "Trtiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.18.htm"
+  },
+  {
+    "id": "2.3.19",
+    "domain": "case",
+    "requires": {
+      "relation": "accompaniment",
+      "governor": "saha",
+      "principal": false
+    },
+    "results": [
+      "Trtiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.19.htm"
+  },
+  {
+    "id": "2.3.20",
+    "domain": "case",
+    "requires": {
+      "relation": "impairment_limb",
+      "limb_defective": true
+    },
+    "results": [
+      "Trtiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.20.htm"
+  },
+  {
+    "id": "2.3.21",
+    "domain": "case",
+    "requires": {
+      "relation": "state_indicator",
+      "indicates_state": true
+    },
+    "results": [
+      "Trtiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.21.htm"
+  },
+  {
+    "id": "2.3.22",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "jYA",
+      "prefix": "sam"
+    },
+    "results": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.22.htm"
+  },
+  {
+    "id": "2.3.23",
+    "domain": "case",
+    "requires": {
+      "relation": "cause"
+    },
+    "results": [
+      "Trtiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.23.htm"
+  },
+  {
+    "id": "2.3.24",
+    "domain": "case",
+    "requires": {
+      "relation": "cause",
+      "debt": true,
+      "agent": false
+    },
+    "results": [
+      "Panchami"
+    ],
+    "overrides": [
+      "2.3.23"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.24.htm"
+  },
+  {
+    "id": "2.3.25",
+    "domain": "case",
+    "requires": {
+      "relation": "cause",
+      "quality": true,
+      "gender": [
+        "Pum",
+        "Napumsaka"
+      ]
+    },
+    "results": [
+      "Trtiya",
+      "Panchami"
+    ],
+    "overrides": [
+      "2.3.23"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.25.htm"
+  },
+  {
+    "id": "2.3.26",
+    "domain": "case",
+    "requires": {
+      "relation": "cause",
+      "governor": "hetu",
+      "pronoun": false
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.23"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.26.htm"
+  },
+  {
+    "id": "2.3.27",
+    "domain": "case",
+    "requires": {
+      "relation": "cause",
+      "governor": "hetu",
+      "pronoun": true
+    },
+    "results": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "overrides": [
+      "2.3.23",
+      "2.3.26"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.27.htm"
+  },
+  {
+    "id": "2.3.28",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "apadana"
+    },
+    "results": [
+      "Panchami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.28.htm"
+  },
+  {
+    "id": "2.3.29",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "anya",
+        "ArAt",
+        "itara",
+        "fte",
+        "pUrva",
+        "dakziRa",
+        "uttara",
+        "paScima"
+      ]
+    },
+    "results": [
+      "Panchami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.29.htm"
+  },
+  {
+    "id": "2.3.30",
+    "domain": "case",
+    "requires": {
+      "relation": "directional_government",
+      "governor_suffix": "atasuc"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.30.htm"
+  },
+  {
+    "id": "2.3.31",
+    "domain": "case",
+    "requires": {
+      "relation": "directional_government",
+      "governor_suffix": "enap"
+    },
+    "results": [
+      "Sasthi",
+      "Dvitiya"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.31.htm"
+  },
+  {
+    "id": "2.3.32",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "pfTak",
+        "vinA",
+        "nAnA"
+      ]
+    },
+    "results": [
+      "Dvitiya",
+      "Trtiya",
+      "Panchami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.32.htm"
+  },
+  {
+    "id": "2.3.33",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karana",
+      "lemma": [
+        "stoka",
+        "alpa",
+        "kfcCra",
+        "katipaya"
+      ],
+      "material": false
+    },
+    "results": [
+      "Trtiya",
+      "Panchami"
+    ],
+    "overrides": [
+      "2.3.18"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.33.htm"
+  },
+  {
+    "id": "2.3.34",
+    "domain": "case",
+    "requires": {
+      "relation": "distance_reference",
+      "governor": [
+        "dUra",
+        "antika"
+      ]
+    },
+    "results": [
+      "Panchami",
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.34.htm"
+  },
+  {
+    "id": "2.3.35",
+    "domain": "case",
+    "requires": {
+      "relation": "distance_expression",
+      "lemma": [
+        "dUra",
+        "antika"
+      ]
+    },
+    "results": [
+      "Dvitiya",
+      "Trtiya",
+      "Panchami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.35.htm"
+  },
+  {
+    "id": "2.3.36",
+    "domain": "case",
+    "requires": {
+      "relation": "distance_expression",
+      "lemma": [
+        "dUra",
+        "antika"
+      ]
+    },
+    "results": [
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.36.htm"
+  },
+  {
+    "id": "2.3.36",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "adhikarana"
+    },
+    "results": [
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.36.htm"
+  },
+  {
+    "id": "2.3.37",
+    "domain": "case",
+    "requires": {
+      "relation": "absolute_time",
+      "another_event": true
+    },
+    "results": [
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.37.htm"
+  },
+  {
+    "id": "2.3.38",
+    "domain": "case",
+    "requires": {
+      "relation": "absolute_time",
+      "another_event": true,
+      "disregard": true
+    },
+    "results": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.37"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.38.htm"
+  },
+  {
+    "id": "2.3.39",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "svAmin",
+        "ISvara",
+        "aDipati",
+        "dAyAda",
+        "sAkzin",
+        "pratiBU",
+        "prasUta"
+      ]
+    },
+    "results": [
+      "Sasthi",
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.39.htm"
+  },
+  {
+    "id": "2.3.40",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "Ayukta",
+        "kuSala"
+      ],
+      "dedicated": true
+    },
+    "results": [
+      "Sasthi",
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.40.htm"
+  },
+  {
+    "id": "2.3.41",
+    "domain": "case",
+    "requires": {
+      "relation": "selection",
+      "member_of_class": true
+    },
+    "results": [
+      "Sasthi",
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.41.htm"
+  },
+  {
+    "id": "2.3.42",
+    "domain": "case",
+    "requires": {
+      "relation": "selection",
+      "member_of_class": false,
+      "separate": true
+    },
+    "results": [
+      "Panchami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.42.htm"
+  },
+  {
+    "id": "2.3.43",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "sADu",
+        "nipuRa"
+      ],
+      "respect": true,
+      "prati_present": false
+    },
+    "results": [
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.43.htm"
+  },
+  {
+    "id": "2.3.44",
+    "domain": "case",
+    "requires": {
+      "relation": "governed",
+      "governor": [
+        "prasita",
+        "utsuka"
+      ]
+    },
+    "results": [
+      "Trtiya",
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.44.htm"
+  },
+  {
+    "id": "2.3.45",
+    "domain": "case",
+    "requires": {
+      "relation": "asterism_time",
+      "affix_elision": "lup"
+    },
+    "results": [
+      "Trtiya",
+      "Saptami"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.45.htm"
+  },
+  {
+    "id": "2.3.46",
+    "domain": "case",
+    "requires": {
+      "relation": "nominal_only"
+    },
+    "results": [
+      "Prathama"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.46.htm"
+  },
+  {
+    "id": "2.3.47",
+    "domain": "case",
+    "requires": {
+      "relation": "address"
+    },
+    "results": [
+      "Sambodhana"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.47.htm"
+  },
+  {
+    "id": "2.3.51",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karana",
+      "root": "jYA",
+      "event": "non_cognition"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.18"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.51.htm"
+  },
+  {
+    "id": "2.3.52",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "event": [
+        "remember",
+        "pity",
+        "rule_over"
+      ]
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.52.htm"
+  },
+  {
+    "id": "2.3.53",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "kf",
+      "event": "improve"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.53.htm"
+  },
+  {
+    "id": "2.3.54",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "event": "afflict",
+      "abstract_agent": true,
+      "root": "ruj"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.54.htm"
+  },
+  {
+    "id": "2.3.55",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "nAT",
+      "event": "bless"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.55.htm"
+  },
+  {
+    "id": "2.3.56",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": [
+        "jAs",
+        "nAw",
+        "krAT",
+        "piz"
+      ],
+      "event": "injure"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.56.htm"
+  },
+  {
+    "id": "2.3.57",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": [
+        "vyavahf",
+        "paR"
+      ],
+      "event": "stake"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.57.htm"
+  },
+  {
+    "id": "2.3.58",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "div",
+      "event": "stake"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.58.htm"
+  },
+  {
+    "id": "2.3.59",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "prefixed": true
+    },
+    "results": [
+      "Sasthi",
+      "Dvitiya"
+    ],
+    "overrides": [
+      "2.3.58",
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.59.htm"
+  },
+  {
+    "id": "2.3.60",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "register": "brahmana"
+    },
+    "results": [
+      "Dvitiya"
+    ],
+    "overrides": [
+      "2.3.58",
+      "2.3.59"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.60.htm"
+  },
+  {
+    "id": "2.3.61",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karman",
+      "governor": [
+        "prezya",
+        "brUhi"
+      ],
+      "offering": true,
+      "deity_recipient": true
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.2"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.61.htm"
+  },
+  {
+    "id": "2.3.63",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "karana",
+      "root": "yaj",
+      "register": "vedic"
+    },
+    "results": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "overrides": [
+      "2.3.18"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.63.htm"
+  },
+  {
+    "id": "2.3.64",
+    "domain": "case",
+    "requires": {
+      "relation": "verbal_role",
+      "role": "adhikarana",
+      "measure": "time",
+      "frequency_affix": "kftvasuc"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.36"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.64.htm"
+  },
+  {
+    "id": "2.3.65",
+    "domain": "case",
+    "requires": {
+      "relation": "krt_dependent",
+      "role": [
+        "karta",
+        "karman"
+      ],
+      "ordinary_krt": true
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.65.htm"
+  },
+  {
+    "id": "2.3.66",
+    "domain": "case",
+    "requires": {
+      "relation": "krt_dependent",
+      "role": "karman",
+      "both_agent_object": true,
+      "ordinary_krt": true
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [
+      "2.3.65"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.66.htm"
+  },
+  {
+    "id": "2.3.66",
+    "domain": "case",
+    "requires": {
+      "relation": "krt_dependent",
+      "role": "karta",
+      "both_agent_object": true,
+      "ordinary_krt": true
+    },
+    "results": [
+      "Trtiya"
+    ],
+    "overrides": [
+      "2.3.65"
+    ],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.66.htm"
+  },
+  {
+    "id": "2.3.67",
+    "domain": "case",
+    "requires": {
+      "relation": "krt_dependent",
+      "affix": "kta",
+      "present_sense": true,
+      "role": [
+        "karta",
+        "karman"
+      ]
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.67.htm"
+  },
+  {
+    "id": "2.3.68",
+    "domain": "case",
+    "requires": {
+      "relation": "krt_dependent",
+      "affix": "kta",
+      "locative_participle": true,
+      "role": "karta"
+    },
+    "results": [
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.68.htm"
+  },
+  {
+    "id": "2.3.71",
+    "domain": "case",
+    "requires": {
+      "relation": "krt_dependent",
+      "role": "karta",
+      "krtya": true
+    },
+    "results": [
+      "Trtiya",
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.71.htm"
+  },
+  {
+    "id": "2.3.72",
+    "domain": "case",
+    "requires": {
+      "relation": "comparison",
+      "governor": [
+        "tulya",
+        "sadfSa",
+        "sama"
+      ]
+    },
+    "results": [
+      "Trtiya",
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.72.htm"
+  },
+  {
+    "id": "2.3.73",
+    "domain": "case",
+    "requires": {
+      "relation": "blessing",
+      "governor": [
+        "Ayuzya",
+        "madra",
+        "Badra",
+        "kuSala",
+        "suKa",
+        "arTa",
+        "hita"
+      ]
+    },
+    "results": [
+      "Caturthi",
+      "Sasthi"
+    ],
+    "overrides": [],
+    "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.3.73.htm"
+  }
+]

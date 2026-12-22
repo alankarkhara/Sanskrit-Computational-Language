@@ -1,5 +1,6 @@
 // SCL CERT4 — explicit opt-in native grammar research adapter.
 // Derivation-only, no action execution or arbitrary program evaluation.
+mod relations37;
 use serde::Deserialize;
 use serde_json::{json, Value};
 use std::io::{self, Read, BufRead, Write};
@@ -17,6 +18,7 @@ struct Request {
     #[serde(default)] chandasi: bool,
     #[serde(default)] svaras: bool,
     scl_context: Option<String>,
+    frame: Option<Value>,
 }
 fn bounded(s: &Sexp, depth: usize, count: &mut usize) -> Result<(), String> {
     *count += 1;
@@ -44,6 +46,15 @@ fn variants(ps: Vec<Prakriya>) -> Result<Vec<Value>, String> {
     }).collect())
 }
 fn derive(q: &Request) -> Result<Vec<Value>, String> {
+    if q.mode == "typed_relation" {
+        if q.expression.is_some() || q.words.is_some() || q.dhatu_pada.is_some()
+            || q.scl_context.is_some() || q.chandasi || q.svaras {
+            return Err("closed typed relation request".into());
+        }
+        return relations37::derive(q.frame.as_ref().ok_or("explicit relation frame required")?);
+    }
+    if q.frame.is_some() {return Err("frame is exclusive to typed_relation".into());}
+
     let context = match q.scl_context.as_deref() {
         None => SclContext::Unspecified,
         Some("rgveda_verse_final") if q.chandasi && q.mode == "subanta" => SclContext::RgvedaVerseFinal,

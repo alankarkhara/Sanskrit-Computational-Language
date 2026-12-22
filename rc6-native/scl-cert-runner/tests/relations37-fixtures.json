@@ -1,0 +1,3075 @@
+[
+  {
+    "id": "1.4.24",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "separation_source",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "fixed_reference": true
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "separation_source",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "fixed_reference": true
+    }
+  },
+  {
+    "id": "1.4.25",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "fear_source",
+      "root": "pac",
+      "event": "fear",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "fear_source",
+      "root": "pac",
+      "event": "fear",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.26",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "unbearable",
+      "root": "ji",
+      "event": "be_weary",
+      "prefix": "parA",
+      "prefixed": false
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "unbearable",
+      "root": "ji",
+      "event": "be_weary",
+      "prefix": "parA",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.27",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "desired_object_prevented",
+      "root": "pac",
+      "event": "prevent",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "desired_object_prevented",
+      "root": "pac",
+      "event": "prevent",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.28",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "avoided_observer",
+      "root": "pac",
+      "event": "conceal",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "avoided_observer",
+      "root": "pac",
+      "event": "conceal",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.29",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "teacher",
+      "root": "pac",
+      "event": "formal_learning",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "teacher",
+      "root": "pac",
+      "event": "formal_learning",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.30",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "material_origin",
+      "root": "jan",
+      "event": "birth",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "material_origin",
+      "root": "jan",
+      "event": "birth",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.31",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "origin",
+      "root": "BU",
+      "event": "arise",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "apadana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "origin",
+      "root": "BU",
+      "event": "arise",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.32",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "intended_recipient",
+      "root": "pac",
+      "event": "transfer",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "intended_recipient",
+      "root": "pac",
+      "event": "transfer",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.33",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "pleased_experiencer",
+      "root": "pac",
+      "event": "please",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "pleased_experiencer",
+      "root": "pac",
+      "event": "please",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.34",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "intended_informee",
+      "root": "SlAG",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "intended_informee",
+      "root": "SlAG",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.35",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "creditor",
+      "root": "Df",
+      "event": "owe",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "creditor",
+      "root": "Df",
+      "event": "owe",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.36",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "desired_object",
+      "root": "spfha",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "desired_object",
+      "root": "spfha",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.37",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "anger_target",
+      "root": "kruD",
+      "event": "anger",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "anger_target",
+      "root": "kruD",
+      "event": "anger",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.38",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "anger_target",
+      "root": "kruD",
+      "event": "anger",
+      "prefix": "",
+      "prefixed": true
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "anger_target",
+      "root": "kruD",
+      "event": "anger",
+      "prefix": "",
+      "prefixed": true
+    }
+  },
+  {
+    "id": "1.4.39",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "fortune_subject",
+      "root": "rAD",
+      "event": "ask_fortune",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "fortune_subject",
+      "root": "rAD",
+      "event": "ask_fortune",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.40",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "prior_agent",
+      "root": "Sru",
+      "event": "promise",
+      "prefix": "prati",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "prior_agent",
+      "root": "Sru",
+      "event": "promise",
+      "prefix": "prati",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.41",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "prior_agent",
+      "root": "gF",
+      "event": "encourage",
+      "prefix": "anu",
+      "prefixed": false
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "prior_agent",
+      "root": "gF",
+      "event": "encourage",
+      "prefix": "anu",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.42",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "principal_means",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "karana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "principal_means",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.43",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "principal_means",
+      "root": "div",
+      "event": "play",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "karana",
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "principal_means",
+      "root": "div",
+      "event": "play",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.44",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "principal_means",
+      "root": "krI",
+      "event": "hire",
+      "prefix": "pari",
+      "prefixed": false
+    },
+    "expected": [
+      "karana",
+      "sampradana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "principal_means",
+      "root": "krI",
+      "event": "hire",
+      "prefix": "pari",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.45",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "substrate",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "adhikarana"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "substrate",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.46",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "substrate",
+      "root": "As",
+      "event": "cook",
+      "prefix": "aDi",
+      "prefixed": false
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "substrate",
+      "root": "As",
+      "event": "cook",
+      "prefix": "aDi",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.47",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "substrate",
+      "root": "viS",
+      "event": "cook",
+      "prefix": "aBini",
+      "prefixed": false
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "substrate",
+      "root": "viS",
+      "event": "cook",
+      "prefix": "aBini",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.48",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "substrate",
+      "root": "vas",
+      "event": "cook",
+      "prefix": "upa",
+      "prefixed": false
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "substrate",
+      "root": "vas",
+      "event": "cook",
+      "prefix": "upa",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.49",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "intended_patient",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "intended_patient",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.50",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "unintended_patient",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "similarly_affected": true
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "unintended_patient",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "similarly_affected": true
+    }
+  },
+  {
+    "id": "1.4.51",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "secondary_patient",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "other_role_expressed": false
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "secondary_patient",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "other_role_expressed": false
+    }
+  },
+  {
+    "id": "1.4.52",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "causee",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "causative": true,
+      "base_class": "motion"
+    },
+    "expected": [
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "causee",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "causative": true,
+      "base_class": "motion"
+    }
+  },
+  {
+    "id": "1.4.53",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "causee",
+      "root": "kf",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "causative": true,
+      "base_class": "other_transitive"
+    },
+    "expected": [
+      "karta",
+      "karman"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "causee",
+      "root": "kf",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "causative": true,
+      "base_class": "other_transitive"
+    }
+  },
+  {
+    "id": "1.4.54",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "independent_agent",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    },
+    "expected": [
+      "karta"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "independent_agent",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false
+    }
+  },
+  {
+    "id": "1.4.55",
+    "domain": "karaka",
+    "facts": {
+      "event_relation": true,
+      "relation": "causer",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "causative": true
+    },
+    "expected": [
+      "karta"
+    ],
+    "negative": {
+      "event_relation": false,
+      "relation": "causer",
+      "root": "pac",
+      "event": "cook",
+      "prefix": "",
+      "prefixed": false,
+      "causative": true
+    }
+  },
+  {
+    "id": "1.4.84",
+    "domain": "particle",
+    "facts": {
+      "particle": "anu",
+      "sense": "sign",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "anu",
+      "sense": "sign",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.85",
+    "domain": "particle",
+    "facts": {
+      "particle": "anu",
+      "sense": "instrumental_relation",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "anu",
+      "sense": "instrumental_relation",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.86",
+    "domain": "particle",
+    "facts": {
+      "particle": "anu",
+      "sense": "inferior",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "anu",
+      "sense": "inferior",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.87",
+    "domain": "particle",
+    "facts": {
+      "particle": "upa",
+      "sense": "superior",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "upa",
+      "sense": "superior",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.88",
+    "domain": "particle",
+    "facts": {
+      "particle": "apa",
+      "sense": "exclusion",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "apa",
+      "sense": "exclusion",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.89",
+    "domain": "particle",
+    "facts": {
+      "particle": "A",
+      "sense": "limit",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "A",
+      "sense": "limit",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.90",
+    "domain": "particle",
+    "facts": {
+      "particle": "prati",
+      "sense": "share",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "prati",
+      "sense": "share",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.91",
+    "domain": "particle",
+    "facts": {
+      "particle": "aBi",
+      "sense": "description",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "aBi",
+      "sense": "description",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.92",
+    "domain": "particle",
+    "facts": {
+      "particle": "prati",
+      "sense": "exchange",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "prati",
+      "sense": "exchange",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.93",
+    "domain": "particle",
+    "facts": {
+      "particle": "pari",
+      "sense": "expletive",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "pari",
+      "sense": "expletive",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.94",
+    "domain": "particle",
+    "facts": {
+      "particle": "su",
+      "sense": "respect",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "su",
+      "sense": "respect",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.95",
+    "domain": "particle",
+    "facts": {
+      "particle": "ati",
+      "sense": "excess",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "ati",
+      "sense": "excess",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.96",
+    "domain": "particle",
+    "facts": {
+      "particle": "api",
+      "sense": "permission",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "api",
+      "sense": "permission",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.97",
+    "domain": "particle",
+    "facts": {
+      "particle": "aDi",
+      "sense": "lordship",
+      "verb_prefix": false,
+      "root": "pac"
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "aDi",
+      "sense": "lordship",
+      "verb_prefix": true,
+      "root": "pac"
+    }
+  },
+  {
+    "id": "1.4.98",
+    "domain": "particle",
+    "facts": {
+      "particle": "aDi",
+      "sense": "make",
+      "verb_prefix": false,
+      "root": "kf"
+    },
+    "expected": [
+      "gati",
+      "karmapravacaniya"
+    ],
+    "negative": {
+      "particle": "aDi",
+      "sense": "make",
+      "verb_prefix": true,
+      "root": "kf"
+    }
+  },
+  {
+    "id": "2.3.2",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.3",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "hu",
+      "event": "cook",
+      "register": "vedic",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "hu",
+      "event": "cook",
+      "register": "vedic",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.4",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "antarA"
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "antarA"
+    }
+  },
+  {
+    "id": "2.3.5",
+    "domain": "case",
+    "facts": {
+      "relation": "extent",
+      "expressed": false,
+      "measure": "time",
+      "continuous": true,
+      "completion": false
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "measure": "time",
+      "continuous": true,
+      "completion": false
+    }
+  },
+  {
+    "id": "2.3.6",
+    "domain": "case",
+    "facts": {
+      "relation": "extent",
+      "expressed": false,
+      "measure": "time",
+      "continuous": true,
+      "completion": true
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "measure": "time",
+      "continuous": true,
+      "completion": true
+    }
+  },
+  {
+    "id": "2.3.7",
+    "domain": "case",
+    "facts": {
+      "relation": "interval",
+      "expressed": false,
+      "measure": "time",
+      "between_events": true
+    },
+    "expected": [
+      "Saptami",
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "measure": "time",
+      "between_events": true
+    }
+  },
+  {
+    "id": "2.3.8",
+    "domain": "case",
+    "facts": {
+      "relation": "particle_government",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "anu",
+      "sense": "sign"
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "anu",
+      "sense": "sign"
+    }
+  },
+  {
+    "id": "2.3.9",
+    "domain": "case",
+    "facts": {
+      "relation": "particle_government",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "upa",
+      "sense": "superior"
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "upa",
+      "sense": "superior"
+    }
+  },
+  {
+    "id": "2.3.10",
+    "domain": "case",
+    "facts": {
+      "relation": "particle_government",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "apa",
+      "sense": "exclusion"
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "apa",
+      "sense": "exclusion"
+    }
+  },
+  {
+    "id": "2.3.11",
+    "domain": "case",
+    "facts": {
+      "relation": "particle_government",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "prati",
+      "sense": "exchange"
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "particle_class": "karmapravacaniya",
+      "particle": "prati",
+      "sense": "exchange"
+    }
+  },
+  {
+    "id": "2.3.12",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "physical_motion",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Dvitiya",
+      "Caturthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "physical_motion",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.13",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "sampradana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "sampradana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.14",
+    "domain": "case",
+    "facts": {
+      "relation": "omitted_purpose_object",
+      "expressed": false,
+      "purpose_infinitive_omitted": true
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "purpose_infinitive_omitted": true
+    }
+  },
+  {
+    "id": "2.3.15",
+    "domain": "case",
+    "facts": {
+      "relation": "purpose_action_noun",
+      "expressed": false,
+      "infinitival_meaning": true
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "infinitival_meaning": true
+    }
+  },
+  {
+    "id": "2.3.16",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "namas"
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "namas"
+    }
+  },
+  {
+    "id": "2.3.17",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "man",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": true,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Dvitiya",
+      "Caturthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "man",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": true,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.18",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karta",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karta",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.19",
+    "domain": "case",
+    "facts": {
+      "relation": "accompaniment",
+      "expressed": false,
+      "governor": "saha",
+      "principal": false
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "saha",
+      "principal": false
+    }
+  },
+  {
+    "id": "2.3.20",
+    "domain": "case",
+    "facts": {
+      "relation": "impairment_limb",
+      "expressed": false,
+      "limb_defective": true
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "limb_defective": true
+    }
+  },
+  {
+    "id": "2.3.21",
+    "domain": "case",
+    "facts": {
+      "relation": "state_indicator",
+      "expressed": false,
+      "indicates_state": true
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "indicates_state": true
+    }
+  },
+  {
+    "id": "2.3.22",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "jYA",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "sam",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "jYA",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "sam",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.23",
+    "domain": "case",
+    "facts": {
+      "relation": "cause",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false
+    }
+  },
+  {
+    "id": "2.3.24",
+    "domain": "case",
+    "facts": {
+      "relation": "cause",
+      "expressed": false,
+      "debt": true,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "debt": true,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false
+    }
+  },
+  {
+    "id": "2.3.25",
+    "domain": "case",
+    "facts": {
+      "relation": "cause",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": true,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false
+    },
+    "expected": [
+      "Trtiya",
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": true,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false
+    }
+  },
+  {
+    "id": "2.3.26",
+    "domain": "case",
+    "facts": {
+      "relation": "cause",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "hetu",
+      "pronoun": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "hetu",
+      "pronoun": false
+    }
+  },
+  {
+    "id": "2.3.27",
+    "domain": "case",
+    "facts": {
+      "relation": "cause",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "hetu",
+      "pronoun": true
+    },
+    "expected": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "debt": false,
+      "agent": false,
+      "quality": false,
+      "gender": "Pum",
+      "governor": "hetu",
+      "pronoun": true
+    }
+  },
+  {
+    "id": "2.3.28",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "apadana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "apadana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.29",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "anya"
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "anya"
+    }
+  },
+  {
+    "id": "2.3.30",
+    "domain": "case",
+    "facts": {
+      "relation": "directional_government",
+      "expressed": false,
+      "governor_suffix": "atasuc"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor_suffix": "atasuc"
+    }
+  },
+  {
+    "id": "2.3.31",
+    "domain": "case",
+    "facts": {
+      "relation": "directional_government",
+      "expressed": false,
+      "governor_suffix": "enap"
+    },
+    "expected": [
+      "Sasthi",
+      "Dvitiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor_suffix": "enap"
+    }
+  },
+  {
+    "id": "2.3.32",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "vinA"
+    },
+    "expected": [
+      "Dvitiya",
+      "Trtiya",
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "vinA"
+    }
+  },
+  {
+    "id": "2.3.33",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "stoka",
+      "material": false,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Trtiya",
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "stoka",
+      "material": false,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.34",
+    "domain": "case",
+    "facts": {
+      "relation": "distance_reference",
+      "expressed": false,
+      "governor": "dUra"
+    },
+    "expected": [
+      "Panchami",
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "dUra"
+    }
+  },
+  {
+    "id": "2.3.35",
+    "domain": "case",
+    "facts": {
+      "relation": "distance_expression",
+      "expressed": false,
+      "lemma": "dUra"
+    },
+    "expected": [
+      "Dvitiya",
+      "Trtiya",
+      "Panchami",
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "lemma": "dUra"
+    }
+  },
+  {
+    "id": "2.3.36",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "adhikarana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "adhikarana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.37",
+    "domain": "case",
+    "facts": {
+      "relation": "absolute_time",
+      "expressed": false,
+      "another_event": true,
+      "disregard": false
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "another_event": true,
+      "disregard": false
+    }
+  },
+  {
+    "id": "2.3.38",
+    "domain": "case",
+    "facts": {
+      "relation": "absolute_time",
+      "expressed": false,
+      "another_event": true,
+      "disregard": true
+    },
+    "expected": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "another_event": true,
+      "disregard": true
+    }
+  },
+  {
+    "id": "2.3.39",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "svAmin"
+    },
+    "expected": [
+      "Sasthi",
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "svAmin"
+    }
+  },
+  {
+    "id": "2.3.40",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "kuSala",
+      "dedicated": true
+    },
+    "expected": [
+      "Sasthi",
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "kuSala",
+      "dedicated": true
+    }
+  },
+  {
+    "id": "2.3.41",
+    "domain": "case",
+    "facts": {
+      "relation": "selection",
+      "expressed": false,
+      "member_of_class": true,
+      "separate": false
+    },
+    "expected": [
+      "Sasthi",
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "member_of_class": true,
+      "separate": false
+    }
+  },
+  {
+    "id": "2.3.42",
+    "domain": "case",
+    "facts": {
+      "relation": "selection",
+      "expressed": false,
+      "member_of_class": false,
+      "separate": true
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "member_of_class": false,
+      "separate": true
+    }
+  },
+  {
+    "id": "2.3.43",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "sADu",
+      "respect": true,
+      "prati_present": false
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "sADu",
+      "respect": true,
+      "prati_present": false
+    }
+  },
+  {
+    "id": "2.3.44",
+    "domain": "case",
+    "facts": {
+      "relation": "governed",
+      "expressed": false,
+      "governor": "utsuka"
+    },
+    "expected": [
+      "Trtiya",
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "utsuka"
+    }
+  },
+  {
+    "id": "2.3.45",
+    "domain": "case",
+    "facts": {
+      "relation": "asterism_time",
+      "expressed": false,
+      "affix_elision": "lup"
+    },
+    "expected": [
+      "Trtiya",
+      "Saptami"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "affix_elision": "lup"
+    }
+  },
+  {
+    "id": "2.3.46",
+    "domain": "case",
+    "facts": {
+      "relation": "nominal_only",
+      "expressed": false
+    },
+    "expected": [
+      "Prathama"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false
+    }
+  },
+  {
+    "id": "2.3.47",
+    "domain": "case",
+    "facts": {
+      "relation": "address",
+      "expressed": false
+    },
+    "expected": [
+      "Sambodhana"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false
+    }
+  },
+  {
+    "id": "2.3.51",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karana",
+      "root": "jYA",
+      "event": "non_cognition",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karana",
+      "root": "jYA",
+      "event": "non_cognition",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.52",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "remember",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "remember",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.53",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "kf",
+      "event": "improve",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "kf",
+      "event": "improve",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.54",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "ruj",
+      "event": "afflict",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": true,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "ruj",
+      "event": "afflict",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": true,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.55",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "nAT",
+      "event": "bless",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "nAT",
+      "event": "bless",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.56",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "piz",
+      "event": "injure",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "piz",
+      "event": "injure",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.57",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "paR",
+      "event": "stake",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "paR",
+      "event": "stake",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.58",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.59",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": true,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi",
+      "Dvitiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": true,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.60",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "register": "brahmana",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "div",
+      "event": "stake",
+      "register": "brahmana",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.61",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "prezya",
+      "offering": true,
+      "deity_recipient": true,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "prezya",
+      "offering": true,
+      "deity_recipient": true,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.63",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "karana",
+      "root": "yaj",
+      "event": "cook",
+      "register": "vedic",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    },
+    "expected": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karana",
+      "root": "yaj",
+      "event": "cook",
+      "register": "vedic",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "none",
+      "frequency_affix": ""
+    }
+  },
+  {
+    "id": "2.3.64",
+    "domain": "case",
+    "facts": {
+      "relation": "verbal_role",
+      "expressed": false,
+      "role": "adhikarana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "time",
+      "frequency_affix": "kftvasuc"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "adhikarana",
+      "root": "pac",
+      "event": "cook",
+      "register": "classical",
+      "route": false,
+      "contempt": false,
+      "animate": false,
+      "prefix": "",
+      "lemma": "anna",
+      "material": true,
+      "abstract_agent": false,
+      "prefixed": false,
+      "governor": "",
+      "offering": false,
+      "deity_recipient": false,
+      "measure": "time",
+      "frequency_affix": "kftvasuc"
+    }
+  },
+  {
+    "id": "2.3.65",
+    "domain": "case",
+    "facts": {
+      "relation": "krt_dependent",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": true,
+      "both_agent_object": false,
+      "affix": "lyuw",
+      "present_sense": false,
+      "locative_participle": false,
+      "krtya": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": true,
+      "both_agent_object": false,
+      "affix": "lyuw",
+      "present_sense": false,
+      "locative_participle": false,
+      "krtya": false
+    }
+  },
+  {
+    "id": "2.3.66",
+    "domain": "case",
+    "facts": {
+      "relation": "krt_dependent",
+      "expressed": false,
+      "role": "karman",
+      "ordinary_krt": true,
+      "both_agent_object": true,
+      "affix": "lyuw",
+      "present_sense": false,
+      "locative_participle": false,
+      "krtya": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karman",
+      "ordinary_krt": true,
+      "both_agent_object": true,
+      "affix": "lyuw",
+      "present_sense": false,
+      "locative_participle": false,
+      "krtya": false
+    }
+  },
+  {
+    "id": "2.3.67",
+    "domain": "case",
+    "facts": {
+      "relation": "krt_dependent",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": false,
+      "both_agent_object": false,
+      "affix": "kta",
+      "present_sense": true,
+      "locative_participle": false,
+      "krtya": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": false,
+      "both_agent_object": false,
+      "affix": "kta",
+      "present_sense": true,
+      "locative_participle": false,
+      "krtya": false
+    }
+  },
+  {
+    "id": "2.3.68",
+    "domain": "case",
+    "facts": {
+      "relation": "krt_dependent",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": false,
+      "both_agent_object": false,
+      "affix": "kta",
+      "present_sense": false,
+      "locative_participle": true,
+      "krtya": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": false,
+      "both_agent_object": false,
+      "affix": "kta",
+      "present_sense": false,
+      "locative_participle": true,
+      "krtya": false
+    }
+  },
+  {
+    "id": "2.3.71",
+    "domain": "case",
+    "facts": {
+      "relation": "krt_dependent",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": false,
+      "both_agent_object": false,
+      "affix": "tavya",
+      "present_sense": false,
+      "locative_participle": false,
+      "krtya": true
+    },
+    "expected": [
+      "Trtiya",
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "role": "karta",
+      "ordinary_krt": false,
+      "both_agent_object": false,
+      "affix": "tavya",
+      "present_sense": false,
+      "locative_participle": false,
+      "krtya": true
+    }
+  },
+  {
+    "id": "2.3.72",
+    "domain": "case",
+    "facts": {
+      "relation": "comparison",
+      "expressed": false,
+      "governor": "tulya"
+    },
+    "expected": [
+      "Trtiya",
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "tulya"
+    }
+  },
+  {
+    "id": "2.3.73",
+    "domain": "case",
+    "facts": {
+      "relation": "blessing",
+      "expressed": false,
+      "governor": "hita"
+    },
+    "expected": [
+      "Caturthi",
+      "Sasthi"
+    ],
+    "negative": {
+      "relation": "outside_profile",
+      "expressed": false,
+      "governor": "hita"
+    }
+  }
+]

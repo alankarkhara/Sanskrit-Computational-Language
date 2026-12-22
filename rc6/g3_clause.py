@@ -91,13 +91,20 @@ class Grammar:
         """Opt-in exact native morphology; existing G2 path stays unchanged."""
         from rc6.native_clause_deriver import NativeClauseDeriver
         return cls(deriver=NativeClauseDeriver(binary),**profile)
+    def analyze_typed_relation(self,domain,facts):
+        """Explicit semantic premises only; use the selected grammar backend."""
+        if hasattr(self.d,'analyze_typed_relation'):
+            return self.d.analyze_typed_relation(domain,facts)
+        from rc6.panini_relations import derive
+        return dict(derive(domain,facts),backend='compatibility')
     def derive_typed_relation(self,role_facts,case_context,*,stem,stem_kind,gender,number,encoding="IAST"):
         """Compose explicit role/case premises with this grammar's morphology.
         Preserve every branch and report incomplete realizations explicitly.
         Does not infer semantic premises from input text or authorize actions.
         """
         from rc6.panini_relations import role_to_cases
-        out=role_to_cases(role_facts,case_context)
+        out=(self.d.role_to_cases(role_facts,case_context) if hasattr(self.d,'role_to_cases')
+             else role_to_cases(role_facts,case_context))
         for branch in out['branches']:
             branch['realizations']=[]
             for case in branch['case']['values']:

@@ -15,7 +15,7 @@ class NativeClauseDeriver:
         self.compat=Deriver()
         self.native=NativeBackend(binary)
         self.meta=self.compat.meta
-        self.profile_id='native-cert25:'+REV
+        self.profile_id='native-cert37:'+REV
     def slp(self,s,encoding):return self.compat.slp(s,encoding)
     def iast(self,s):return self.compat.iast(s)
     def root(self,r):
@@ -25,6 +25,21 @@ class NativeClauseDeriver:
         if d.prefixes:opts+=' (upasarga '+' '.join(map(atom,d.prefixes))+')'
         if d.sanadi:opts+=' (sanAdi '+' '.join(atom(str(x)) for x in d.sanadi)+')'
         return '(:DAtu ('+atom(d.aupadeshika)+' '+atom(str(d.gana))+')'+opts+')'
+    def analyze_typed_relation(self,domain,facts):
+        """Native, explicit-premise operation; never returns an invented surface."""
+        a=self.native.derive(dict(mode='typed_relation',frame=dict(domain=domain,facts=dict(facts))))
+        variants=a['variants']
+        if len(variants)!=1 or 'analysis' not in variants[0]:
+            return dict(domain=domain,status=a['status'],values=[],missing=[],trace=[],
+                        backend='native',authorized=False,executed=False,reason=a.get('reason'))
+        v=variants[0]
+        return dict(v['analysis'],trace=v['history'],backend='native',
+                    evidence_kind=v['evidence_kind'],authorized=False,executed=False)
+    def role_to_cases(self,facts,case_context):
+        roles=self.analyze_typed_relation('karaka',facts)
+        branches=[dict(role=role,case=self.analyze_typed_relation('case',
+                  dict(case_context,relation='verbal_role',role=role))) for role in roles['values']]
+        return dict(roles=roles,branches=branches,authorized=False,executed=False)
     def derive(self,r):
         try:
             self.compat.input(r) # validate closed fields, inventory and enums
