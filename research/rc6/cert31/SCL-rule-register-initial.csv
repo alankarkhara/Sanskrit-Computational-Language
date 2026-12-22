@@ -1,0 +1,14 @@
+id,scope,formal_specification,implementation,test_evidence_rc6_test_analyzer31,dependencies,limitations
+SCL-C31-001,clause,Preserve all G3/G4 candidates; report unknown scope without selecting,rc6/analyzer31.py:analyze,test_grounded_clause_choices_preserved,G3/G4 bounded profile,No exhaustive parse claim
+SCL-S31-001,sentence,Tentative spans must reconstruct original source exactly,rc6/analyzer31.py:_spans,test_source_preserved,Unicode source,"Boundaries are hypotheses, not full sentence grammar"
+SCL-S31-002,sentence,A local clause hypothesis cannot certify a whole document,rc6/analyzer31.py:analyze,test_unsupported_never_eligible,C5 bounded local parser,No automatic general scope inference
+SCL-P31-001,paragraph,Retain explicit workflow sequencing and inherited referent links,rc6/workflow.py:analyze;rc6/analyzer31.py:analyze,test_source_preserved,Explicit then construct,No unrestricted coreference
+SCL-P31-002,paragraph,A conditional of unspecified scope requires clarification,rc6/analyzer31.py:analyze,test_guard_scope_and_conflict,Workflow approval scope,Rephrase; cannot select arbitrary scope
+SCL-P31-003,paragraph,Nonempty external context is not silently discarded in workflow review,rc6/analyzer31.py:analyze,test_external_context_not_erased,Host packet context,Context composition not implemented
+SCL-W31-001,workflow,Conflicting prohibition remains a blocker,rc6/workflow.py:analyze;rc6/analyzer31.py:analyze,test_guard_scope_and_conflict,Explicit prohibition grammar,No unrestricted deontic logic
+SCL-W31-002,workflow,"Missing inventory evidence requests evidence, not candidate invention",rc6/analyzer31.py:analyze,test_missing_not_selection,Scoped inventory,No external evidence retrieval
+SCL-D31-001,discourse,"Question identifiers bind source, context, session, snapshot and occurrence",rc6/analyzer31.py:_q;analyze,test_authenticated_selection;test_ambiguity_kept,Host scoped snapshots,Requires trusted host
+SCL-D31-002,discourse,Selection accepted only from trusted lookup matching question and option,rc6/analyzer31.py:resume,test_authenticated_selection,Authenticated receipt store,Receipt verification delegated to host
+SCL-D31-003,discourse,"A receipt selects a local occurrence, not all identical text",rc6/analyzer31.py:resume,test_ambiguity_kept,Per-question identity,"Output overlay, no mutation of source"
+SCL-W31-003,workflow,Review status does not confer permission or execution eligibility,rc6/analyzer31.py:analyze;resume,test_ready_not_permit;test_authenticated_selection,Independent RC5 authorization,RC6 plan lowering not yet implemented
+SCL-W31-004,workflow,Unknown or unsupported input retained and held for restatement,rc6/analyzer31.py:analyze,test_unsupported_never_eligible,Raw Unicode packet,Not full semantic parsing

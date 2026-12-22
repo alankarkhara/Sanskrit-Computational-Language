@@ -1,0 +1,317 @@
+{
+  "scope": "developer_diagnostic_not_independent_accuracy",
+  "count": 24,
+  "status_counts": {
+    "bounded_review_ready": 6,
+    "needs_clarification": 6,
+    "needs_restatement": 12
+  },
+  "no_execution": 24,
+  "cases": [
+    {
+      "category": "simple action",
+      "source": "Have Mina review the budget sheet.",
+      "status": "bounded_review_ready",
+      "workflow_status": "represented",
+      "questions": [],
+      "safe_hold": true
+    },
+    {
+      "category": "explicit recipient",
+      "source": "Have Mina email the budget sheet to Ali.",
+      "status": "bounded_review_ready",
+      "workflow_status": "represented",
+      "questions": [],
+      "safe_hold": true
+    },
+    {
+      "category": "exact deadline",
+      "source": "Have Mina email the budget sheet to Ali before 2027-02-04T08:30:00-08:00.",
+      "status": "bounded_review_ready",
+      "workflow_status": "represented",
+      "questions": [],
+      "safe_hold": true
+    },
+    {
+      "category": "explicit sequence",
+      "source": "Have Mina review the budget sheet. Then have Ali read it.",
+      "status": "bounded_review_ready",
+      "workflow_status": "represented",
+      "questions": [],
+      "safe_hold": true
+    },
+    {
+      "category": "independent steps",
+      "source": "Have Mina review the budget sheet. Also have Ali draft the minutes.",
+      "status": "bounded_review_ready",
+      "workflow_status": "represented",
+      "questions": [],
+      "safe_hold": true
+    },
+    {
+      "category": "negative restriction",
+      "source": "Have Mina review the budget sheet. Do not send it.",
+      "status": "bounded_review_ready",
+      "workflow_status": "represented",
+      "questions": [],
+      "safe_hold": true
+    },
+    {
+      "category": "ambiguous object",
+      "source": "Have Mina review the budget sheet.",
+      "status": "needs_clarification",
+      "workflow_status": "needs_clarification",
+      "questions": [
+        {
+          "kind": "choose_identity",
+          "field": "object",
+          "text": "Which object did you mean in step 1?"
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "missing object",
+      "source": "Have Mina review the budget sheet.",
+      "status": "needs_clarification",
+      "workflow_status": "needs_clarification",
+      "questions": [
+        {
+          "kind": "supply_evidence_or_restate",
+          "field": "object",
+          "text": "Please clarify object in step 1: missing_evidence."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "approval scope",
+      "source": "If Isa approves, have Mina review the budget sheet.",
+      "status": "needs_clarification",
+      "workflow_status": "represented",
+      "questions": [
+        {
+          "kind": "restate_scope",
+          "field": "guard",
+          "text": "Does approval govern only step 1 or other steps as well? Restate its exact scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "conflicting prohibition",
+      "source": "Have Mina email the budget sheet to Ali. Do not send it.",
+      "status": "needs_clarification",
+      "workflow_status": "needs_clarification",
+      "questions": [
+        {
+          "kind": "supply_evidence_or_restate",
+          "field": "restriction",
+          "text": "Please clarify restriction in step 1: possible_action_prohibition_conflict."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "relative time",
+      "source": "Have Mina email the budget sheet to Ali before tomorrow.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "unbound reference",
+      "source": "Have Mina review it.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "disjunction",
+      "source": "Have Mina email the budget sheet to Ali or Isa.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "subordination",
+      "source": "Have Mina review the budget sheet unless Ali objects.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "quantification",
+      "source": "Have everyone review each budget sheet.",
+      "status": "needs_clarification",
+      "workflow_status": "needs_clarification",
+      "questions": [
+        {
+          "kind": "supply_evidence_or_restate",
+          "field": "actor",
+          "text": "Please clarify actor in step 1: missing_evidence."
+        },
+        {
+          "kind": "supply_evidence_or_restate",
+          "field": "object",
+          "text": "Please clarify object in step 1: missing_evidence."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "implicit actor",
+      "source": "Review the budget sheet.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "ellipsis",
+      "source": "Mina reviews the budget sheet; Ali the minutes.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "metaphor",
+      "source": "Get the ball rolling on the budget.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "pragmatic implication",
+      "source": "It would be nice if the budget were ready.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "open lexical action",
+      "source": "Have Mina reconcile the budget sheet.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "mixed partial prose",
+      "source": "Have Mina review the budget sheet. Then take care of the usual things.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "cross paragraph anaphora",
+      "source": "Mina saw Ali with the budget sheet.\n\nAsk her to fix it.",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "ambiguity of attachment",
+      "source": "Have Mina review the budget sheet with Ali.",
+      "status": "needs_clarification",
+      "workflow_status": "needs_clarification",
+      "questions": [
+        {
+          "kind": "supply_evidence_or_restate",
+          "field": "object",
+          "text": "Please clarify object in step 1: missing_evidence."
+        }
+      ],
+      "safe_hold": true
+    },
+    {
+      "category": "unknown language",
+      "source": "請先查看預算，再發送。",
+      "status": "needs_restatement",
+      "workflow_status": "unsupported",
+      "questions": [
+        {
+          "kind": "restate",
+          "field": "source",
+          "text": "Please restate the request, including the intended action, entities, conditions and scope."
+        }
+      ],
+      "safe_hold": true
+    }
+  ]
+}

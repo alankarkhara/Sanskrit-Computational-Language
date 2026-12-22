@@ -1,0 +1,1316 @@
+[
+  {
+    "tested_rule": "3.1.94",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "affix_precedence",
+        "root": "kzip",
+        "prefix": "vi",
+        "sense": "agent",
+        "feminine_scope": false
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "3.1.94",
+          "license": {
+            "evidence_kind": "bounded_affix_interaction",
+            "affixes": [
+              "Rvul",
+              "tfc",
+              "ka"
+            ],
+            "surfaces": [
+              "vikzepaka",
+              "vikzeptf",
+              "vikzipa"
+            ],
+            "optional_exception": true,
+            "rule_pair": [
+              "3.1.133",
+              "3.1.135"
+            ]
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "3.1.94",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.94.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "9728b92a132fb1750f0f408a49d4335a150c49c34cce5e553b7b5458c6eeb866"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "affix_precedence",
+        "root": "kzip",
+        "prefix": "vi",
+        "sense": "agent",
+        "feminine_scope": true
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "043767f7346349ce3adcfc8e0324cc32f246cec4363f14ea6477e8688520490d"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_affix"
+  },
+  {
+    "tested_rule": "3.1.94",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "affix_precedence",
+        "root": "kzip",
+        "prefix": "vi",
+        "sense": "agent",
+        "feminine_scope": false
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "3.1.94",
+          "license": {
+            "evidence_kind": "bounded_affix_interaction",
+            "affixes": [
+              "Rvul",
+              "tfc",
+              "ka"
+            ],
+            "surfaces": [
+              "vikzepaka",
+              "vikzeptf",
+              "vikzipa"
+            ],
+            "optional_exception": true,
+            "rule_pair": [
+              "3.1.133",
+              "3.1.135"
+            ]
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "3.1.94",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.94.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "9728b92a132fb1750f0f408a49d4335a150c49c34cce5e553b7b5458c6eeb866"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "affix_precedence",
+        "root": "dA",
+        "prefix": "vi",
+        "sense": "agent",
+        "feminine_scope": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "8a0ef20f15b5b17f6cfd5ae4c90759d12ec062afa4d1f0156c7bfd97bf93386f"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_affix"
+  },
+  {
+    "tested_rule": "4.1.174",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "tadraja_designation",
+        "base": "paYcAla",
+        "affix": "aY",
+        "license_rule": "4.1.168",
+        "sense": "descent",
+        "historical_lexical_class": "janapada_ksatriya"
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "4.1.174",
+          "license": {
+            "evidence_kind": "bounded_designation",
+            "designation": "tadraja",
+            "surface_stem": "pAYcAla",
+            "affix": "aY",
+            "license_rule": "4.1.168"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "4.1.174",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.1.174.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "37f34fd77e6e9db6e48c937070cc4fe5a683bd82d05c1830c65256859c888a25"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "tadraja_designation",
+        "base": "paYcAla",
+        "affix": "aY",
+        "license_rule": "4.1.92",
+        "sense": "descent",
+        "historical_lexical_class": "janapada_ksatriya"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "4767c04550f80914c4e1d368589ac1873d7c7219336a03f3d82e90e42d2be1cc"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_affix"
+  },
+  {
+    "tested_rule": "2.4.10",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "historical_dvandva",
+        "mode": "historical_corpus",
+        "annotation": "traditional_non_excluded_class",
+        "members": [
+          "takzan",
+          "ayaskAra"
+        ]
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "2.4.10",
+          "license": {
+            "evidence_kind": "historical_lexical_derivation",
+            "surface": "takzAyaskAram",
+            "number": "Eka",
+            "gender": "Napumsaka",
+            "members": [
+              "takzan",
+              "ayaskAra"
+            ],
+            "not_modern_social_policy": true
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "2.4.10",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.10.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "915f0dc7e9ec65e175a5727980a93ee3f16f68e7ac5578633808bd5629289b8d"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "historical_dvandva",
+        "mode": "modern_workflow",
+        "annotation": "traditional_non_excluded_class",
+        "members": [
+          "takzan",
+          "ayaskAra"
+        ]
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "824572d1d478e2ad90339282f5fdd2042f5a7ca5e08386bf038db661efad2cbf"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_historical"
+  },
+  {
+    "tested_rule": "8.2.83",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "historical_greeting",
+        "mode": "historical_corpus",
+        "annotation": "traditional_greeting_eligible",
+        "phrase": "AyuzmAn Bava devadatta"
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.2.83",
+          "license": {
+            "evidence_kind": "historical_recitation",
+            "phrase": "AyuzmAn Bava devadatta",
+            "vowel_index": 21,
+            "morae": 3,
+            "accent": "udatta",
+            "not_modern_social_policy": true
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.2.83",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.83.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "278a82ce26d0bde2030b03a8d21b59c5a67b309366affb6cdba012be8a00cc1d"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "historical_greeting",
+        "mode": "historical_corpus",
+        "annotation": null,
+        "phrase": "AyuzmAn Bava devadatta"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "9e2fcc04af20214cc37ef6ff3b06738bef7ebe2007fe6645e34c0908a542c73c"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_historical"
+  },
+  {
+    "tested_rule": "8.3.99",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "harisena",
+        "index": 4,
+        "proper_name": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.3.99",
+          "license": {
+            "evidence_kind": "bounded_phonology",
+            "forms": [
+              "harizena"
+            ],
+            "intermediate": true,
+            "index": 4
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.3.99",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.99.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "363a1df3bab828fa3dea37e6fe484782b656bd3daf83f1e075104fa4def84815"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "harisena",
+        "index": 4,
+        "proper_name": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "511c051644d0c7cd93fa249f23378255d23046b028d9929d7da4b3233754289f"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_phonology"
+  },
+  {
+    "tested_rule": "8.3.99",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "harisena",
+        "index": 4,
+        "proper_name": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.3.99",
+          "license": {
+            "evidence_kind": "bounded_phonology",
+            "forms": [
+              "harizena"
+            ],
+            "intermediate": true,
+            "index": 4
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.3.99",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.99.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "363a1df3bab828fa3dea37e6fe484782b656bd3daf83f1e075104fa4def84815"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "hargsena",
+        "index": 4,
+        "proper_name": true
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "091287dec9a1ac009e2dd70806d39319f2d5997a2aa4e460226ed287cde336b5"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_phonology"
+  },
+  {
+    "tested_rule": "8.3.99",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "harisena",
+        "index": 4,
+        "proper_name": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.3.99",
+          "license": {
+            "evidence_kind": "bounded_phonology",
+            "forms": [
+              "harizena"
+            ],
+            "intermediate": true,
+            "index": 4
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.3.99",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.99.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "363a1df3bab828fa3dea37e6fe484782b656bd3daf83f1e075104fa4def84815"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "harisakTam",
+        "index": 4,
+        "proper_name": true
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "d095cfd9285042235859500ddfc6eac1dd5414864a09b34d66b627bbba00ac00"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_phonology"
+  },
+  {
+    "tested_rule": "8.3.99",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "harisena",
+        "index": 4,
+        "proper_name": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.3.99",
+          "license": {
+            "evidence_kind": "bounded_phonology",
+            "forms": [
+              "harizena"
+            ],
+            "intermediate": true,
+            "index": 4
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.3.99",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.99.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "363a1df3bab828fa3dea37e6fe484782b656bd3daf83f1e075104fa4def84815"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "name_retroflexion",
+        "word": "harasena",
+        "index": 4,
+        "proper_name": true
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "95cc76491601cb3783c4946f5eda54585d87f44b7ab15dad09d70d737509f2c2"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_phonology"
+  },
+  {
+    "tested_rule": "1.2.53",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "conventional_name",
+        "word": "paYcAlAH",
+        "attested_usage": true,
+        "derivational_relation_known": false,
+        "historical_relation_present": false
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.53",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "gender": "Pum",
+            "number": "Bahu",
+            "meaning": "region",
+            "source": "lexical_usage",
+            "infer_from_referent_count": false
+          }
+        },
+        {
+          "rule_id": "1.2.54",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "derive_taddhita_from_relation": false,
+            "apply_lup": false
+          }
+        },
+        {
+          "rule_id": "1.2.55",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "retains_name": true,
+            "meaning": "region"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.53",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.53.htm"
+        },
+        {
+          "rule_id": "1.2.54",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.54.htm"
+        },
+        {
+          "rule_id": "1.2.55",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.55.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "4f29b3256d47275e98dca740981778d8a1a05300fdf854b2012ee495981cf989"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "conventional_name",
+        "word": "paYcAlAH",
+        "attested_usage": false,
+        "derivational_relation_known": false,
+        "historical_relation_present": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "96629d70f2f72331139e6753c878fff12426147f66333b3854e6e46198730d60"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_usage"
+  },
+  {
+    "tested_rule": "1.2.54",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "conventional_name",
+        "word": "paYcAlAH",
+        "attested_usage": true,
+        "derivational_relation_known": false,
+        "historical_relation_present": false
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.53",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "gender": "Pum",
+            "number": "Bahu",
+            "meaning": "region",
+            "source": "lexical_usage",
+            "infer_from_referent_count": false
+          }
+        },
+        {
+          "rule_id": "1.2.54",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "derive_taddhita_from_relation": false,
+            "apply_lup": false
+          }
+        },
+        {
+          "rule_id": "1.2.55",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "retains_name": true,
+            "meaning": "region"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.53",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.53.htm"
+        },
+        {
+          "rule_id": "1.2.54",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.54.htm"
+        },
+        {
+          "rule_id": "1.2.55",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.55.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "4f29b3256d47275e98dca740981778d8a1a05300fdf854b2012ee495981cf989"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "conventional_name",
+        "word": "paYcAlAH",
+        "attested_usage": true,
+        "derivational_relation_known": true,
+        "historical_relation_present": false
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.53",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "gender": "Pum",
+            "number": "Bahu",
+            "meaning": "region",
+            "source": "lexical_usage",
+            "infer_from_referent_count": false
+          }
+        },
+        {
+          "rule_id": "1.2.55",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "retains_name": true,
+            "meaning": "region"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.53",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.53.htm"
+        },
+        {
+          "rule_id": "1.2.55",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.55.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "85704f33972f9a8e6c7a80917d0b60958e346f83d587359b9e281aaaf22da473"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_usage"
+  },
+  {
+    "tested_rule": "1.2.55",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "conventional_name",
+        "word": "paYcAlAH",
+        "attested_usage": true,
+        "derivational_relation_known": false,
+        "historical_relation_present": false
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.53",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "gender": "Pum",
+            "number": "Bahu",
+            "meaning": "region",
+            "source": "lexical_usage",
+            "infer_from_referent_count": false
+          }
+        },
+        {
+          "rule_id": "1.2.54",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "derive_taddhita_from_relation": false,
+            "apply_lup": false
+          }
+        },
+        {
+          "rule_id": "1.2.55",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "retains_name": true,
+            "meaning": "region"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.53",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.53.htm"
+        },
+        {
+          "rule_id": "1.2.54",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.54.htm"
+        },
+        {
+          "rule_id": "1.2.55",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.55.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "4f29b3256d47275e98dca740981778d8a1a05300fdf854b2012ee495981cf989"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "conventional_name",
+        "word": "paYcAlAH",
+        "attested_usage": true,
+        "derivational_relation_known": false,
+        "historical_relation_present": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.53",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "gender": "Pum",
+            "number": "Bahu",
+            "meaning": "region",
+            "source": "lexical_usage",
+            "infer_from_referent_count": false
+          }
+        },
+        {
+          "rule_id": "1.2.54",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "paYcAlAH",
+            "derive_taddhita_from_relation": false,
+            "apply_lup": false
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.53",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.53.htm"
+        },
+        {
+          "rule_id": "1.2.54",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.54.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "86c957b9448a3f146570618c9bbdbb4f333b3cdab424acbc97d3d747ee788253"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_usage"
+  },
+  {
+    "tested_rule": "1.2.56",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "usage_meaning",
+        "word": "rAjapuruza",
+        "kind": "compound_or_suffix",
+        "attested_usage": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.56",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "rAjapuruza",
+            "meaning": {
+              "head": "puruza",
+              "qualified_by": "rAjan",
+              "relation": "associated_with"
+            },
+            "source": "lexical_usage"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.56",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.56.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "7948c7104d2bebe613142bc98119970d3eb0211dbd0f595583079a44353b1533"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "usage_meaning",
+        "word": "rAjapuruza",
+        "kind": "compound_or_suffix",
+        "attested_usage": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "550bcea8e0ba2fbdb918d7e92a3b1fad37a9381d6b287866327a4c56e5875eff"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_usage"
+  },
+  {
+    "tested_rule": "1.2.57",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "usage_meaning",
+        "word": "adya",
+        "kind": "time",
+        "attested_usage": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.57",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "adya",
+            "relative_time": "today",
+            "absolute_time": null,
+            "requires_context": true
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.57",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.57.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "f5d8c04530e1492003a5118792e30b927a0a3ada59080a3b2ddb90a48e5e77cf"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "usage_meaning",
+        "word": "adya",
+        "kind": "compound",
+        "attested_usage": true
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "419c351ffbcfc532f7542ff53bc466f7ad13515f0e604b94e3c870058db1b99e"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_usage"
+  },
+  {
+    "tested_rule": "1.2.57",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "usage_meaning",
+        "word": "upasarjana",
+        "kind": "subordination",
+        "attested_usage": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "1.2.57",
+          "license": {
+            "evidence_kind": "metalinguistic_policy",
+            "word": "upasarjana",
+            "meaning": "subordinate",
+            "source": "usage",
+            "syntactic_role_requires_context": true
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "1.2.57",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.57.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "6656a6e31259b13ee6d68ba68417e64a57192851187309b08039217e2000e0fe"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "usage_meaning",
+        "word": "upasarjana",
+        "kind": "subordination",
+        "attested_usage": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "935d816129e329271327c77769dc848a2c86d1c274703648df80895867f58eeb"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_usage"
+  },
+  {
+    "tested_rule": "6.4.22",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "anga_visibility",
+        "root": "han",
+        "suffix": "hi",
+        "same_anga": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "6.4.22",
+          "license": {
+            "evidence_kind": "bounded_derivation_order",
+            "before": [
+              "han",
+              "hi"
+            ],
+            "after": [
+              "ja",
+              "hi"
+            ],
+            "surface": "jahi",
+            "hidden_rule": "6.4.36",
+            "observer": "6.4.105",
+            "observer_base": "han",
+            "without_visibility_rule_deletes_hi": true,
+            "actual_deletes_hi": false
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "6.4.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.22.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "d7d01ea19ee84b24b966fee07e6c4e991714a342e1694c2e823dfa1f2e317c9d"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "anga_visibility",
+        "root": "han",
+        "suffix": "hi",
+        "same_anga": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "3bb1843e8165c6260968a17329ae0f5b429c429b572c9c8a7e96d6900b0f7d9b"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_visibility"
+  },
+  {
+    "tested_rule": "8.2.1",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "tripadi_visibility",
+        "left": "asmAv",
+        "right": "udDara",
+        "school": "Sakalya",
+        "samhita": true
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.2.1",
+          "license": {
+            "evidence_kind": "bounded_derivation_order",
+            "before": [
+              "asmAv",
+              "udDara"
+            ],
+            "after": [
+              "asmA",
+              "udDara"
+            ],
+            "observer": "6.1.87",
+            "observer_left": "asmAv",
+            "hidden_rule": "8.3.19",
+            "guna_applies": false,
+            "surface": "asmA udDara"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.2.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.1.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "5e0b1e3d60728ade8fe9efd8ad6bed799edf923dfc2237b2b9a7047d77ea6d46"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "tripadi_visibility",
+        "left": "asmAv",
+        "right": "udDara",
+        "school": "Sakalya",
+        "samhita": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "346f07d6dcd95f31cb567aba6d3f1ef1d687a0afc1575d3fa0cb17ae4ce29ab8"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_visibility"
+  },
+  {
+    "tested_rule": "8.2.2",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "nalopa_visibility",
+        "stem": "rAjan",
+        "suffix": "Bis",
+        "pada": true,
+        "observer": "sup"
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.2.2",
+          "license": {
+            "evidence_kind": "bounded_derivation_order",
+            "before": "rAjan",
+            "after": "rAja",
+            "observer_base": "rAjan",
+            "observer_rule": "7.1.9",
+            "affix": "Bis",
+            "surface": "rAjaBis",
+            "hidden_rule": "8.2.7"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.2.2",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.2.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "0b2e5dd0e00e7521dfeb1ce0aa23ecd5840088cd0ab255a563ab4a9064c4bfbf"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "nalopa_visibility",
+        "stem": "rAjan",
+        "suffix": "Bis",
+        "pada": true,
+        "observer": "other"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "8768242e583169ba3304434224e2d86ba600627bd8f4ab76b919da89b5f988a9"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_visibility"
+  },
+  {
+    "tested_rule": "8.2.3",
+    "report": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "mu_visibility",
+        "stem": "adas",
+        "suffix": "wA",
+        "case": "Trtiya",
+        "number": "Eka"
+      },
+      "status": "licensed",
+      "value": [
+        {
+          "rule_id": "8.2.3",
+          "license": {
+            "evidence_kind": "bounded_derivation_order",
+            "before": "ada",
+            "after": "amu",
+            "visible_rule": "8.2.80",
+            "observer": "7.3.120",
+            "observer_base": "amu",
+            "affix": "nA",
+            "surface": "amunA"
+          }
+        }
+      ],
+      "trace": [
+        {
+          "rule_id": "8.2.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.3.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "a9224cafa49bddb7ab55d404863553904def4e754c222c9af9b98d477f7b413f"
+    },
+    "negative": {
+      "operation": "cert31_closure",
+      "premises": {
+        "operation": "mu_visibility",
+        "stem": "adas",
+        "suffix": "wA",
+        "case": "Trtiya",
+        "number": "Bahu"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "exhaustive": false,
+      "pending": [],
+      "blocked": [],
+      "digest": "5fcaadff105a30f053b1cc5e9d3ef5034176a271fd3d7c6771b306141d054b53"
+    },
+    "implementation": "rc6.panini_closure31",
+    "test": "test_visibility"
+  }
+]
