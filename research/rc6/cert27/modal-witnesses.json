@@ -1,0 +1,2360 @@
+[
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "90272b84703ffa992989da3f60c068e1d8d132bb0e6bed317ecef65a05554c1d",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": true,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "b7748e5c8af72853f9f3c02a00074b7b2cbaacd97ca17bfc025680b17be8f01b",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": true,
+        "same_agent": false,
+        "sense": "ordinary_time",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.131",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.131.htm"
+        },
+        {
+          "rule_id": "3.3.135",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.135.htm"
+        }
+      ],
+      "value": [
+        "ordinary_non_anadyatana",
+        "present_time"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "37542fdb021d7b02d81ac1ce43cfc9bd19f8d018dc5ae677422969c78e9a5fce",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "hope",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.132",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.132.htm"
+        }
+      ],
+      "value": [
+        "ordinary",
+        "past_time",
+        "present_time"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "20dbd822d9551220f55995b871cc6067b8519e8256d024abeb073400391825d1",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": true,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "075f16869ab21027ecdf61fee60fa3bf89ca5fb09af6e9a637741c02e214ad25",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "hope",
+        "speed": true,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.133",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.133.htm"
+        }
+      ],
+      "value": [
+        "lfw"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "d1627f29fc3f46783771ae9b06f061309774a316738acff90885d0133c2c09d8",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": true,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "cd64453c56b6b075f8e439c4a8f5393ced61a46c8e2247e332d66747540cfb23",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": true,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "hope",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.134",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.134.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "a8e7dff00adda4134ba623fe1063fc743406e0cbdd8ad9e4d7c662d72eb1896a",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": true,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "15e76b30c165064ab6c439a97d8a6f20b383dd962298f9390cdc2c5f7e87e29a",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": true,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "ordinary_time",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.135",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.135.htm"
+        }
+      ],
+      "value": [
+        "exclude_anadyatana"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "da2e55aedf8d54d33289c40f0494543698cb5c95f08d20d7eecb082da3923865",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "near",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "ee4acbb52067b3cfcfa9c0f0175494432479b256599d010e3fd592a7abd8bb23",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "near",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "ordinary_time",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.136",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.136.htm"
+        }
+      ],
+      "value": [
+        "exclude_anadyatana"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ca928cc5abc2593ce682f391bb77072e3b7523f53fd740ab1d24fb3c229ef848",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "near",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "other_time_division"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "5e197a8e7cb7d0b5a3a8af2383ed88304308df7c8add7119c064dce61399c0ad",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "near",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "ordinary_time",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "other_time_division"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.137",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.137.htm"
+        }
+      ],
+      "value": [
+        "exclude_anadyatana"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "47b06c38c9f9537546675593a88f02acc16b8242afc440535c70369907d6db34",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "far",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "b3d09168bf00f3cc20fc90c96f8acfcf802d1b84706ce87f9fa11c38541881f2",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "far",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "ordinary_time",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.138",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.138.htm"
+        }
+      ],
+      "value": [
+        "exclude_anadyatana",
+        "ordinary"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "a19a538de1e6f86a06cd0167bb4db0876270030c986b586e5d95ccab3bc65f40",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": true,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": true,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "past",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4c0ca26311eda96033277e97506f4e406319f5d6bbcb4f9a16c52217d0940e67",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": true,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": true,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "counterfactual",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "past",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.140",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.140.htm"
+        }
+      ],
+      "value": [
+        "lfN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e46cc24feb1a550e86ca2235538a47df4c5e807a740875153f7743896eab2646",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "api",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3efbdc2a972088a73da6631a30c6fa89a6d3d4c04ce9a059f9bd3e6ac423bdc2",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "api",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "censure",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.142",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.142.htm"
+        }
+      ],
+      "value": [
+        "law"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "b5137ac16954087cdfdb308163b1a66fc9b18728aa973bd5dcaaee1f08b66320",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "kaTam",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "f6650789aacb1db57118578a0b3fad8db0f94f97e4d5407c0f17db5eb3efd021",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "kaTam",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "censure",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.143",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.143.htm"
+        }
+      ],
+      "value": [
+        "law",
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "513b50c7daa86c0f9768c813ba1454bfc6492867deb71d7726f0518f87759634",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "kim_form",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "f1d9c74c944d91866c6cfeb5d7ce02df1eb6eb19ac34698cfd68d442dcffe616",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "kim_form",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "censure",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.144",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.144.htm"
+        }
+      ],
+      "value": [
+        "lfw",
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "ea94428afdd4212dc5e4b0ded97632d6cc9d01c91708335901d58b6eb906f949",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "disbelief",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.145",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.145.htm"
+        }
+      ],
+      "value": [
+        "lfw",
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "4d762d9d7b36af66fa5af32908496ec9e82b88b81ffef4dc6782f765201607f1",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "kiMkila",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3d1bd16f18291019f3ea97cd0093ffb17d827754741f61abe0355897501dc3f3",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "kiMkila",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "intolerance",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.146",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.146.htm"
+        }
+      ],
+      "value": [
+        "lfw"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "243b3c33aa252686f771720200c19cfac96610204042d26e172c02c199c84195",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "jAtu",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "78a58e2eaed234eae6c636f72e1e52bc1a90fd2feceb8934ec444fdd3a67197c",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "jAtu",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "disbelief",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.147",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.147.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "cf34b2ae2a28d399795d8b583dd616402e1f1baa0eb04ab890eb7e0f20536b38",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yatra",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "c16a3038249ca4b7139fbfd6a04be52f9ccdcf7e20d5401f5ec527a4999aab3e",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yatra",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "disbelief",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.148",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.148.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "d70d443ab573c0993541f256baefaa1abacf4b53f20fa08c8e3cb28b596b2b0b",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yacca",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d769cc483e90edafd194f92c25a333139b4a3736f66aacc95b83ecc367634e98",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yacca",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "censure",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.149",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.149.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "cf34b2ae2a28d399795d8b583dd616402e1f1baa0eb04ab890eb7e0f20536b38",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yatra",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "fd137d3f724726e6c5acd7ca754b806e60b32a9150f59fd9eb619cdc9f48fd99",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yatra",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "wonder",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.150",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.150.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4066ec5739692dd4925659a51ba63a9477d6b69a098f91ef8d9e047cdb806946",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "wonder",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.151",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.151.htm"
+        }
+      ],
+      "value": [
+        "lfw"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e1acbc73ffe07e1013bea71d7ec6dfa967e161b9e1e41599fda131a4332d05a3",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "uta",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "051db217d3a9533250e7bd30dbcb33933863804eb2c244da8dbbc250862c9d8d",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "uta",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "certainty",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.152",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.152.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "81e37be6be8709abf8f6abbf6aa339a95a555ba769946a7ce99275072ce157a4",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "stated_wish",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.153",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.153.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "5ab252a882dbdd73fa2557cb1b3b58a3cebe778da5c0921190766f313c3c7326",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": true,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4bd450d4e733f4777d763ee84cc25efcff7bf344b52af89d015e4bc3964c760a",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": true,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "supposition",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.154",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.154.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "d56dfeafb0165df8ae72b10828ddb22fd957dae7ee5e9db908a6c69a7d81a6f7",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": true,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": true,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "796fc39d94e8edfc14899864530a63f5f143f144710d91c702c629b19faace71",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": true,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "supposition",
+        "speed": false,
+        "supposition_verb": true,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.155",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.155.htm"
+        }
+      ],
+      "value": [
+        "liN",
+        "ordinary"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "b8dbbf7b0e7782ae1f1b8e6aec3304bbbfcb2e1252db96d3d2b4f385fe3364d2",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "cause_effect",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.156",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.156.htm"
+        }
+      ],
+      "value": [
+        "liN",
+        "ordinary"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "b7b5047a543bc822c625337d841163843963ae82f10553a69d9777e7f215701b",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "wish_complement",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.157",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.157.htm"
+        }
+      ],
+      "value": [
+        "liN",
+        "low"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ef079323c4310c350be6870abfdc3a1164b531bc46247dd1bedcfae5ed118cfc",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": true,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d1e48f7e1c6b1e7f3a84ddb77631c3d8d719aff75cb76e6d64a055d3b2f0f29c",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": true,
+        "sense": "wish_complement",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.158",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.158.htm"
+        },
+        {
+          "rule_id": "3.3.159",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.159.htm"
+        }
+      ],
+      "value": [
+        "liN",
+        "tumun"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ef3e53432bf6716c0cc0355a0d6023628bf4ec2997b11ad9a128e1da2bc37023",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "present",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "416b120b6d7b4deb7803656e3fed2dde2ec3aeb8a33c6397e3837a845e7dd03a",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "wish_verb",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "present",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.160",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.160.htm"
+        }
+      ],
+      "value": [
+        "law",
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "725ea3cce8cff9e790990b662f1a5a0f0585ba84064572d0247017cff6a9d924",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "permission",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.163",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.163.htm"
+        }
+      ],
+      "value": [
+        "krtya",
+        "low"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "a270aaef139971717e2e7dc6b2b9c506fe5c321e4275b7c1b1e601ee87f3c239",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": true,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "9d3ae5a792d28327caa4cc75f69faf4b2088baa61ff9017c5ad68f21f9871a08",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": true,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "direction",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.163",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.163.htm"
+        },
+        {
+          "rule_id": "3.3.164",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.164.htm"
+        }
+      ],
+      "value": [
+        "krtya",
+        "liN",
+        "low"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "2cff48e2912534dcf3ac3c2f9e2ef3feffcadc8f207081173ade8a13a7590634",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": true,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "sma",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d1a138d2f808337ee44f8809ba4f10a1cf37780fdad205cb630ee1caac7ff333",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": true,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "sma",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "direction",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.165",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.165.htm"
+        }
+      ],
+      "value": [
+        "low"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ca83294e49d439a5fa4aa64dc35eaf4454c490bb03f094d8625b6d5d8b0b5fca",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "sma",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "9dfd6b2310c72eeb30f9e29c68519962ed4a47926db8a4853cc9138a0aafcb34",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "sma",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "respectful_request",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.166",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.166.htm"
+        }
+      ],
+      "value": [
+        "low"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "89e4cc8193240ccdd2ef385c0b16bc154a1c68fdfdefcc9dcf5da4247f045a7c",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "velA",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "cbd825193c4e586075f3992b654834c653bc318ce4384d29b1bdd5abe3cea46b",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "velA",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "time_to_act",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.167",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.167.htm"
+        }
+      ],
+      "value": [
+        "tumun"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "d549a27c425c60889925eb127db8dae024739f590a52d95d1c0223f61b59467a",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yad",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "63416eb044191c046b3dbfb031cb00598250cedded7b762e4f0819d8fad56d4e",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "yad",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "time_to_act",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.168",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.168.htm"
+        }
+      ],
+      "value": [
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "6bf73991bb552ab1b90c77ccf7141ca498e6d6500db1680b5492806342f418e5",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "worthiness",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.169",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.169.htm"
+        }
+      ],
+      "value": [
+        "krtya",
+        "liN",
+        "tfc"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "565a8221306644d9830c5c145c84ee1e388b15c689154eb082e24cbd23cb6506",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "indebtedness",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.170",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.170.htm"
+        },
+        {
+          "rule_id": "3.3.171",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.171.htm"
+        }
+      ],
+      "value": [
+        "Rini",
+        "krtya"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "26ea961248d23a47c3a6fe071bc5f8e9ef3baf18d10498f61538b65cd1facb3f",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3e120c1d32bd83ec2469b12b294974b63e2c391f1ce64bb311e5a8b3b0a1a2f7",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "none",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "ability",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.172",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.172.htm"
+        }
+      ],
+      "value": [
+        "krtya",
+        "liN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "469e821e34e6dfca484e8b233dd91cec3e34b668274f0834af7efa8a972f51ad",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "mA",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d6775f4a12b8a11637e21f6664ef9173d70d1de6cd96f1a75d8eded93edffd0d",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "mA",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "prohibition",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.175",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.175.htm"
+        }
+      ],
+      "value": [
+        "luN"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "335a7adbb50ae18ca864dac1d0df31fd89bdbb0987f32fbbacae11464bafa228",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "mA sma",
+        "proximity": false,
+        "same_agent": false,
+        "sense": null,
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "05398bc1abdae559fbe993142403a2db2dcd9a38e4151f2786f82f1ffc28fcca",
+      "executed": false,
+      "operation": "modality",
+      "premises": {
+        "action_failed": false,
+        "capacity": false,
+        "continuous": false,
+        "explicit_hope": false,
+        "later_muhurta": false,
+        "limit": "none",
+        "optative_basis": false,
+        "particle": "mA sma",
+        "proximity": false,
+        "same_agent": false,
+        "sense": "prohibition",
+        "speed": false,
+        "supposition_verb": false,
+        "time": "future",
+        "unit": "days"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "3.3.175",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.175.htm"
+        },
+        {
+          "rule_id": "3.3.176",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.3.176.htm"
+        }
+      ],
+      "value": [
+        "laN",
+        "luN"
+      ]
+    }
+  }
+]

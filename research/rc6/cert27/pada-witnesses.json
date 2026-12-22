@@ -1,0 +1,1945 @@
+[
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": true,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.14",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.14.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "46c8143ba859c8005fdc8b02b22e316a8e3224bd07551a9cd1c6b573d90b7714"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": true,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "f3f371993778667ad01b47ad226318a210b493bf8224824795a08d2a3e7ad3f4"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": true,
+        "reciprocal_word": false,
+        "motion": true,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "exclude_reciprocal_license"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.15",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.15.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "493a48d7dc802d98c5cf341e9d0bbc52f0c59925f6e71ac00a4eb9256ee928c3"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": true,
+        "reciprocal_word": false,
+        "motion": true,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "5ceb9fbcb18fd67c38d2b8567a6bcfa5d20f8c683f2f05f7fca4d1d46f94e42e"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": true,
+        "reciprocal_word": true,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "exclude_reciprocal_license"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.16",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.16.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "376f38a9d5a7dea1d4dc5ee9f14ee637bae8a174d65ee364f35eb37eefed584e"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": true,
+        "reciprocal_word": true,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "43139dd435665c05947bb7a037f355ad360e857e1b6e3049b2736125a5ee09b7"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "serve",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.32",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.32.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "994356a9b9b40a1684cf0a8a620637e311968bb30232efe2f70d08f4ea58afdd"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "serve",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "1f9bc8d12c04176e897c0d488f51e92f8223adb68c465bf5b7a1a6f86baccae3"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "vi",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.35",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.35.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "de572d433ffdeeb97a3d8fc2a4d7d45ace34abbb175d35a6bc44718b41655217"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "vi",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "7d867fdcba4818af7239dee6eb60c224ffeecc723c74b6bd669e5aad964bfd73"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "nI",
+        "prefix": "",
+        "sense": "pay_debt",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.36",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.36.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "d996f29dd6eb4a7b2f6883628b8603ca6a07bae42e9fb2fe2848b074aeb2892e"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "nI",
+        "prefix": "",
+        "sense": "pay_debt",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "355fc1bec7b7a7757650d1e11e02a479b20967ac238f237522b7a8755a3896f7"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "nI",
+        "prefix": "",
+        "sense": "nonphysical_object_resides_in_agent",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.37",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.37.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "e20999dffe941185e4807ee37eb6645f48ba7ecd220c6e14ca02a461484431b1"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "nI",
+        "prefix": "",
+        "sense": "nonphysical_object_resides_in_agent",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "a3472e3a3c12c1cc618a71c0c981648f5914d7398550f084882fc89197f17051"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kram",
+        "prefix": "",
+        "sense": "unhindered_progress",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.38",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.38.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "41cfb8fc939a100d083fecc120133c1fadd44caa4529059530629b9877dae0b4"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kram",
+        "prefix": "",
+        "sense": "unhindered_progress",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "9c6afd57c81b3bc8b8231ba6e30d4f89b5bcc278db762cfb1eb98b92273cf8f1"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "jYA",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.45",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.45.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "52395bc17e7cc46c5913918fa3ea3d390ee3ced95dd2023fa1ce945b9e9ea1df"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "jYA",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "f3cefb0e3d3c1b44f8201036304035df223522dfd6be32c1bab8cdae69e3f2b1"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "",
+        "sense": "joint_articulate_speech",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.48",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.48.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "7c7f0b263b620971a044065334660cb620c96a4f9d756954c121292faa72d9de"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "",
+        "sense": "joint_articulate_speech",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "e3bb736b648e18173ee711c2902278a10c5e25238e1623bf5797887f5f6c22fe"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "anu",
+        "sense": "joint_speech",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.49",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.49.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "99fd7ac87532425043359207af19253008841fc6d19efb9337774cc6605d72c1"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "anu",
+        "sense": "joint_speech",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "174b80c253269f730ce7c66ec21fe3eef5cad8c5698f06d21139f99e7594b44e"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "",
+        "sense": "cross_purpose_speech",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada",
+        "Parasmaipada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.50",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.50.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "f9e95a72fbb8cd1fd5d86eb79c55e2e3a07620cb867e99d47bcaf917981b7844"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "",
+        "sense": "cross_purpose_speech",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "b38f77bff1ee61dba3a0c087b3a1c6fc33c1894b6bf2926fe50ced1fba3d82e4"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": "Atmanepada",
+        "construction": "san",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.62",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.62.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "d1be5c5896d404aa6afb0c02fe9e7a7b92d2671d261a3998adca2d6a01e2d20f"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": "Atmanepada",
+        "construction": "san",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "ca39a4561cec052f6639e3cd04a48756b293184cd901fc19165bf0b9fdbd34ba"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": "Parasmaipada",
+        "construction": "am_kr",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Parasmaipada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.63",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.63.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "7b02002c1511f9a1c52a723f3f78e72b3de134398b819e7cc20811e70f6bb2bf"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": "Parasmaipada",
+        "construction": "am_kr",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "846334363aa8f65a27f70e1619050baa4d2805a929bb9274e83a803d4ad5e4d9"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "object_becomes_agent",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.67",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.67.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "850f357c4a3763b2dad1b9cc611c4fdf76e72a0ab685a78897b90a80d032e978"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "object_becomes_agent",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "c33243ad66dccfdde1d0f527953670ce296f3038b571a7046b949e0f7d3c8c98"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "gfD",
+        "prefix": "",
+        "sense": "deceive",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.69",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.69.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "fcf8856e90b1f9ed7cb243f6ba82c06dfc36cbe113d5c26dc7cb606f65c5f14d"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "gfD",
+        "prefix": "",
+        "sense": "deceive",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "31fdca65e1675bce2314ef312b433c92d16b1f22802e5753c8a9be3236b863ff"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "lI",
+        "prefix": "",
+        "sense": "honor",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.70",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.70.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "f14b586c5758d5e83fc364de054b2df45a01b17f69718321fb6dc8dd641855e4"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "lI",
+        "prefix": "",
+        "sense": "honor",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "68884c0f0ae21a1876bf33acd2163bc9b940cea5562ccbc47e82597359dc32bb"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "miTyA",
+        "sense": "repeated_wrong_pronunciation",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.71",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.71.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "ed15b7636e5ea5a75016594977242d17fb798c13ef5d9672aca63b8159cb4d38"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "miTyA",
+        "sense": "repeated_wrong_pronunciation",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "80c5c3c9097c64809b354e5c5a07394c7ae3733a065af210c91179cfcf16a1ec"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "apa",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": "agent",
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.73",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.73.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "3cad69c67463c09bc214d947be86d87755757fda7b64e6a92323b468efcbe4b7"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "apa",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": "agent",
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "a90085be7faaac00b6cda201fb7821debb88e90edcfb6245fe64c61b3640edee"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": "explicit_upapada_agent",
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Atmanepada",
+        "Parasmaipada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.77",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.77.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "ae6520aa5631cc4841eaaaca115d7d5ca5bd2357dcb7ca5408269ee7794818c5"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "kf",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": "explicit_upapada_agent",
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "57602907e4af581a0bd19515dd2cbf8aed1db4e5e301c0cd828e815be6e86bb1"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "ram",
+        "prefix": "upa",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": true,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Parasmaipada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.84",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.84.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "8591b911e77d46300e5ad118220cc81a071f9d8df5ad487c5e315ae3a8f13d0d"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "ram",
+        "prefix": "upa",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": true,
+        "causative": false,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "8a404e61a253cd6be11f59c8ff69b61a1b1b196bf31644fed923c2b0beaa87bd"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "gam",
+        "prefix": "",
+        "sense": "cause_swallow_or_move",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Parasmaipada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.87",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.87.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "98adaf16cf54fd0995465d5e8124ca3d4b57991cc45dd7e555846c8b3e292d33"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "gam",
+        "prefix": "",
+        "sense": "cause_swallow_or_move",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": null,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": null,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "5474f2321fe0a2cd5da81a779e2542691d2932348749ce864296eaf32505f2f7"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "has",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": true,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "Parasmaipada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.88",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.88.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "dba4428f8f682dfeac5ddba19e12234e9eb4afd3314f8cb70edb5a6364715cfc"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "has",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": true,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "067ed12e2d5200601b771a1f631019c39c44e4a09bcf78dda3e0a92d04c78b76"
+    }
+  },
+  {
+    "report": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": true,
+        "prayoga": "Kartari"
+      },
+      "status": "licensed",
+      "value": [
+        "exclude_intransitive_causative_parasmaipada"
+      ],
+      "trace": [
+        {
+          "rule_id": "1.3.89",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.89.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "e088385d5000a52524945ce5fbf048d322428e636348e46c0856b2ab9676d184"
+    },
+    "negative": {
+      "operation": "pada",
+      "premises": {
+        "root": "vad",
+        "prefix": "",
+        "sense": "",
+        "reciprocal": false,
+        "reciprocal_word": false,
+        "motion": false,
+        "injury": false,
+        "transitive": false,
+        "causative": true,
+        "base_pada": null,
+        "construction": "",
+        "benefit": null,
+        "conscious": true,
+        "prayoga": "Karmani"
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "0ed844d18413c3cb500eaee9615b34c5ef4831b068f8f3fa5a8c9ca487a4359f"
+    }
+  },
+  {
+    "report": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "aSva",
+        "affix": "kyac",
+        "corpus": "",
+        "sense": "sexual_desire",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "licensed",
+      "value": {
+        "intermediate_stem": "aSvas",
+        "pending_affix": "kyac"
+      },
+      "trace": [
+        {
+          "rule_id": "7.1.51",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.51.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "acf33eebb3ca0c666a516db75218ebfd918ab7384c06517914f05d0795369b78"
+    },
+    "negative": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "aSva",
+        "affix": "other",
+        "corpus": "",
+        "sense": "sexual_desire",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "f462997dd377ca8be05ed9d59e9563aa830d9d1019c07e3dd05d7ef14ad5e448"
+    }
+  },
+  {
+    "report": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "go",
+        "affix": "Am",
+        "corpus": "Rgveda",
+        "sense": "",
+        "prefix": "",
+        "negated": false,
+        "verse_final": true
+      },
+      "status": "licensed",
+      "value": {
+        "alternatives": [
+          "gonAm",
+          "gavAm"
+        ]
+      },
+      "trace": [
+        {
+          "rule_id": "7.1.57",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.57.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "6a5ae009dfd11f7dae981ce2ac31539f300aa4c04188459c9ff083d2d7397916"
+    },
+    "negative": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "go",
+        "affix": "other",
+        "corpus": "Rgveda",
+        "sense": "",
+        "prefix": "",
+        "negated": false,
+        "verse_final": true
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "42699ce56cae73e7fd2504505a04d59e62fc92d2b327e9cfd275d4971ee5baef"
+    }
+  },
+  {
+    "report": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "vft",
+        "affix": "Ric+kta",
+        "corpus": "",
+        "sense": "study",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "licensed",
+      "value": {
+        "attested_branch": "vftta",
+        "other_readings_unresolved": true
+      },
+      "trace": [
+        {
+          "rule_id": "7.2.26",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.26.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "d4ee7c4561bca6bcecc3d3163dd9469e16424c49311675db1de0a3737bf36a93"
+    },
+    "negative": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "vft",
+        "affix": "other",
+        "corpus": "",
+        "sense": "study",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "af0fdf54e78b17363c55ea001ccc31998f0073bdeb3d27d1797393c60f846bf1"
+    }
+  },
+  {
+    "report": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "hvf",
+        "affix": "kta+masculine_nominative_plural",
+        "corpus": "Vedic",
+        "sense": "",
+        "prefix": "pari",
+        "negated": true,
+        "verse_final": false
+      },
+      "status": "licensed",
+      "value": {
+        "attested_form": "aparihvftAH"
+      },
+      "trace": [
+        {
+          "rule_id": "7.2.32",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.32.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "e7a78edc61a6a567432dc00958221e9584bedcf3398ccac1acba2171b8fbfd35"
+    },
+    "negative": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "hvf",
+        "affix": "other",
+        "corpus": "Vedic",
+        "sense": "",
+        "prefix": "pari",
+        "negated": true,
+        "verse_final": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "d1e7aabcaf48eddb66873ca6e9367a1843d01d008f8a4b1c78e9b5b0dd32380f"
+    }
+  },
+  {
+    "report": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "yA",
+        "affix": "ka",
+        "corpus": "Vedic",
+        "sense": "",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "licensed",
+      "value": {
+        "intermediate_stem": "yA",
+        "block_i_substitution": true
+      },
+      "trace": [
+        {
+          "rule_id": "7.3.45",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.45.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "e369c5f3e0a6581a652534478c9e98dae2db395a3bf33dce940e8063d3d6345b"
+    },
+    "negative": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "yA",
+        "affix": "other",
+        "corpus": "Vedic",
+        "sense": "",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "1934d0ee76f368fb03d638bad97feebf26b95ea9870ac9e3f4a472982e99dd33"
+    }
+  },
+  {
+    "report": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "deva",
+        "affix": "kyac",
+        "corpus": "Kathaka_Yajus",
+        "sense": "",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "licensed",
+      "value": {
+        "intermediate_stem": "devA",
+        "pending_affix": "kyac"
+      },
+      "trace": [
+        {
+          "rule_id": "7.4.38",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.38.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "c81b5a08295b27e657aa533da8e8eed56c8e9558e2377c5730f8731d3bf2d6a5"
+    },
+    "negative": {
+      "operation": "bounded_morphology",
+      "premises": {
+        "stem": "deva",
+        "affix": "other",
+        "corpus": "Kathaka_Yajus",
+        "sense": "",
+        "prefix": "",
+        "negated": false,
+        "verse_final": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "d0371563eb6e89c756eca94dce74827378f127a7eb77c4169edc1280729699e8"
+    }
+  },
+  {
+    "report": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "vedic_school_members",
+        "dvandva": true,
+        "repeated": true,
+        "never_neuter": false,
+        "adjacent_study": false,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "licensed",
+      "value": [
+        "Eka"
+      ],
+      "trace": [
+        {
+          "rule_id": "2.4.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.3.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "59ba6ecbcaa0d6728fea7f21e59820b1f22f1916ae2e07d9d91caaa74cad1589"
+    },
+    "negative": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "vedic_school_members",
+        "dvandva": false,
+        "repeated": true,
+        "never_neuter": false,
+        "adjacent_study": false,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "7179b0fcc1013e66a8d696917be8ee7efde07edfc25e14fc08df79536e4b403c"
+    }
+  },
+  {
+    "report": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "adhvaryu_sacrifices",
+        "dvandva": true,
+        "repeated": false,
+        "never_neuter": true,
+        "adjacent_study": false,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "licensed",
+      "value": [
+        "Eka"
+      ],
+      "trace": [
+        {
+          "rule_id": "2.4.4",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.4.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "de4dc664cb14f894739cc80984636d4caaecb963f2b2555482507881aad4890e"
+    },
+    "negative": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "adhvaryu_sacrifices",
+        "dvandva": false,
+        "repeated": false,
+        "never_neuter": true,
+        "adjacent_study": false,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "b7d6d60d82be8337ec156232d008e41a6cdd93f82c7f83143a17e69f154cb806"
+    }
+  },
+  {
+    "report": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "text_names",
+        "dvandva": true,
+        "repeated": false,
+        "never_neuter": false,
+        "adjacent_study": true,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "licensed",
+      "value": [
+        "Eka"
+      ],
+      "trace": [
+        {
+          "rule_id": "2.4.5",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.5.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "e9db92f802cc5ccad9508e4b2d0fbdf7d83da8cda1d0cdc27e105d1816489e10"
+    },
+    "negative": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "text_names",
+        "dvandva": false,
+        "repeated": false,
+        "never_neuter": false,
+        "adjacent_study": true,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "e1fee465ec0b21cfc9e20078f9d72d59fc7722a39c26aba03c9313845bd4041e"
+    }
+  },
+  {
+    "report": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "nonliving_kinds",
+        "dvandva": true,
+        "repeated": false,
+        "never_neuter": false,
+        "adjacent_study": false,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "licensed",
+      "value": [
+        "Eka"
+      ],
+      "trace": [
+        {
+          "rule_id": "2.4.6",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.6.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "30a5eeddad1cb3c4e395b060fc7a7862c7248bc0c19e938ca7029f88fa391502"
+    },
+    "negative": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "nonliving_kinds",
+        "dvandva": false,
+        "repeated": false,
+        "never_neuter": false,
+        "adjacent_study": false,
+        "mixed_gender": false,
+        "village": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "8ab1444c04465f82bfacd465885c4099565e6ac13cc05c1b784d9c7090eaebf6"
+    }
+  },
+  {
+    "report": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "region_names",
+        "dvandva": true,
+        "repeated": false,
+        "never_neuter": false,
+        "adjacent_study": false,
+        "mixed_gender": true,
+        "village": false
+      },
+      "status": "licensed",
+      "value": [
+        "Eka"
+      ],
+      "trace": [
+        {
+          "rule_id": "2.4.7",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.7.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "73aafdd6b2b1eba96acae8ece32d1e8d542cdd0afa750d40c3f80495f981f6bd"
+    },
+    "negative": {
+      "operation": "collective_number",
+      "premises": {
+        "category": "region_names",
+        "dvandva": false,
+        "repeated": false,
+        "never_neuter": false,
+        "adjacent_study": false,
+        "mixed_gender": true,
+        "village": false
+      },
+      "status": "unsupported",
+      "value": null,
+      "trace": [],
+      "authorized": false,
+      "executed": false,
+      "digest": "fa5ea9e1bbf64837be652203efcd8d47c22b3dbbc77ade9db3e10d6fd55d8f7f"
+    }
+  },
+  {
+    "report": {
+      "operation": "homorganic",
+      "premises": {
+        "first": "a",
+        "second": "k",
+        "place_equal": true,
+        "effort_equal": true
+      },
+      "status": "licensed",
+      "value": false,
+      "trace": [
+        {
+          "rule_id": "1.1.10",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.10.htm"
+        }
+      ],
+      "authorized": false,
+      "executed": false,
+      "digest": "b44ced71e987bfaa3e0c35fd1004a2854c6d61fe51526a72255a7c90afa53bd8"
+    },
+    "kind": "exclusion"
+  }
+]

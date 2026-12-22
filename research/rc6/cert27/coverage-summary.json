@@ -1,0 +1,21 @@
+{
+  "edition": 3983,
+  "native_positive": 2669,
+  "native_negative": 1,
+  "native_combined": 2670,
+  "cert26_union": 2804,
+  "cert27_distinct_typed": 188,
+  "cert27_new_typed": 187,
+  "union": 2991,
+  "percent": 75.09415013808687,
+  "remaining": 992,
+  "milestones": {
+    "75": 0,
+    "80": 196,
+    "90": 594,
+    "100": 992
+  },
+  "native_remaining": 1313,
+  "strict_independent_normative_certification": "outstanding",
+  "release_gate": "HOLD"
+}

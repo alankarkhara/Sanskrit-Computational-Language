@@ -109,6 +109,33 @@ class Grammar:
             b['realizations'] and all(r['derivation']['status']=='derived' for r in b['realizations'])
             for b in out['branches'])
         return out
+    def derive_typed_modality(self,context,*,root_id,number,person,prayoga="Kartari",sanadi=(),encoding="IAST"):
+        """Keep all explicitly licensed alternatives; do not infer context from prose.
+        Only unmodified finite forms supported here. Other branches stay unresolved.
+        """
+        from rc6.panini_modality27 import derive
+        license=derive(**context)
+        branches=[]
+        finite={'law':'Lat','lfw':'Lrt','liN':'VidhiLin','low':'Lot','lfN':'Lrn'}
+        for candidate in license['value'] or []:
+            branch=dict(candidate=candidate,derivation=None,status='unresolved')
+            if candidate in finite:
+                req=dict(mode='tinanta',root_id=root_id,sanadi=list(sanadi),
+                         lakara=finite[candidate],prayoga=prayoga,purusha=person,vacana=number,encoding=encoding)
+                branch['derivation']=self.d.derive(req)
+                branch['status']=branch['derivation']['status']
+            branches.append(branch)
+        return dict(license=license,branches=branches,profile=self.profile,
+                    complete=bool(branches) and all(b['status']=='derived' for b in branches),
+                    authorized=False,executed=False)
+    @staticmethod
+    def license_typed_compound(frame,facts):
+        from rc6.panini_compounds27 import compound
+        return compound(frame,facts)
+    @staticmethod
+    def license_typed_pada(root,**facts):
+        from rc6.panini_pada27 import pada
+        return pada(root,**facts)
     def _add(self,index,req,analysis):
         r=self.d.derive(req);self.stats["requests"]+=1
         if r["status"] not in ("derived","no_derivation_returned"):

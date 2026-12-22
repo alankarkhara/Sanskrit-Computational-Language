@@ -1,0 +1,5401 @@
+[
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e08d946a51b910d249915ed45bc41bdb4d5afdd755f4fa35902265a1289fdea9",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 5,
+        "connected": false,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "ordinary",
+        "particle": "bahis",
+        "right_class": "noun"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "feeb631582c60185c880156fd254db714a9fe762faf8266952c5d46a126e493e",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 5,
+        "connected": true,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "ordinary",
+        "particle": "bahis",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.12",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.12.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.5",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.5.htm"
+        }
+      ],
+      "value": [
+        "avyayibhava",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "fec1dc32d39188b21459b13991539376c2472a49bcbd48099d106b87e9eef875",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": false,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "length_along",
+        "particle": "anu",
+        "right_class": "noun"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "ae710ef0e6d051229801c30bcdbae3457a4afa074a85ceac0a5c6b992cd178ac",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": true,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "length_along",
+        "particle": "anu",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.16",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.16.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.5",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.5.htm"
+        }
+      ],
+      "value": [
+        "avyayibhava",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "6909393e1a1d77dc1e1435f3a1ab3d9b7c772fbbc32405eb7b66b51f4ed4db8d",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": false,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "ordinary",
+        "particle": "maDye",
+        "right_class": "noun"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d48ef0b3e7a25714aff82a400b5c1378bf2ed056a9444575de2ee5cc921969df",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "ordinary",
+        "particle": "maDye",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.18",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.18.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.5",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.5.htm"
+        }
+      ],
+      "value": [
+        "avyayibhava",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "1460193145071ee52faf8327383527d2f73993106a8cf45df83879533c99a70d",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": false,
+        "frame": "adverbial",
+        "left_class": "numeral",
+        "meaning": "ordinary",
+        "particle": "none",
+        "right_class": "river_name"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "15803d1129d8c89ff60b02b9969466939c5963f503452a0e5e041be089d619b8",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": true,
+        "frame": "adverbial",
+        "left_class": "numeral",
+        "meaning": "ordinary",
+        "particle": "none",
+        "right_class": "river_name"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.20",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.20.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.5",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.5.htm"
+        }
+      ],
+      "value": [
+        "avyayibhava",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "f839b257a75435821c5bdd43b1d4bc1fc5c0f35b6b41ff9925bca27899de1942",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": false,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "external_proper_name",
+        "particle": "none",
+        "right_class": "river_name"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "760f630e830845324118b00f3fb27097c5cfc7eff9bc24f1fa1384d58c3b9875",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": true,
+        "frame": "adverbial",
+        "left_class": "noun",
+        "meaning": "external_proper_name",
+        "particle": "none",
+        "right_class": "river_name"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.21",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.21.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.5",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.5.htm"
+        }
+      ],
+      "value": [
+        "avyayibhava",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "8c5c3da3a91830fb979a4b32120b894a451f6db144e70a099bb5f2b65b11c526",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 2,
+        "connected": false,
+        "frame": "case_link",
+        "left_class": "time",
+        "meaning": "continuous_duration",
+        "right_affix": "none"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "0a29be711d751098e45cd3d7cc12e9c2eac82bcd3163999405c6fece9d1c9b54",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 2,
+        "connected": true,
+        "frame": "case_link",
+        "left_class": "time",
+        "meaning": "continuous_duration",
+        "right_affix": "none"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.29",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.29.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "fbd0392af3fa06a91b9bfc6405edd9e04e092e9067cb349b32d923c8db2ebc74",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": false,
+        "frame": "case_link",
+        "left_class": "noun",
+        "meaning": "ingredient_mixed_with_food",
+        "right_affix": "none"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "ee809e2b9d34b0e941a60de9c096d6b0e09539415d50a96cdb008370c6e9a50e",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": true,
+        "frame": "case_link",
+        "left_class": "noun",
+        "meaning": "ingredient_mixed_with_food",
+        "right_affix": "none"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.35",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.35.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "904b83f4edac881d527daf3ef87da55db7f16af501ff44c2511e8ed98907403e",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 7,
+        "connected": false,
+        "frame": "case_link",
+        "left_class": "noun",
+        "meaning": "debt",
+        "right_affix": "krtya"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "08fdeba83eac671f39f0bc853d0d3623229ba353e62c6d865a6308fa8e2911aa",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 7,
+        "connected": true,
+        "frame": "case_link",
+        "left_class": "noun",
+        "meaning": "debt",
+        "right_affix": "krtya"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.43",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.43.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "4a7b68bf8f4c34c004bc6251cb6bbdc8ce6747580bb78afffa3d98c641fc067d",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 7,
+        "connected": false,
+        "frame": "case_link",
+        "left_class": "day_night_part",
+        "meaning": "ordinary",
+        "right_affix": "kta"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "092c9df245fd1fe0b4bda001cab736c54407f18c013c77f2fa0782faee7b616e",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 7,
+        "connected": true,
+        "frame": "case_link",
+        "left_class": "day_night_part",
+        "meaning": "ordinary",
+        "right_affix": "kta"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.45",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.45.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "c6a9b3b70620ec2c9ce2f4ab32188e589155c7b1db096d94f8584c04f0e75a68",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 7,
+        "connected": false,
+        "frame": "case_link",
+        "left_class": "noun",
+        "meaning": "contempt",
+        "right_affix": "kta"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "cd638f7913ded29e00a25c64e08ceb36ab05955b29ede90c4fd1f8bc06ae5d17",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 7,
+        "connected": true,
+        "frame": "case_link",
+        "left_class": "noun",
+        "meaning": "contempt",
+        "right_affix": "kta"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.47",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.47.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "5dca0f239442619b7d0da8cbc5d7740d27aaf495ca990c3c06bea3ce764d4991",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "direction",
+        "left_negated": false,
+        "meaning": "proper_name",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "8c562cd9d891174cf9918cbcf9784721a6ec80b25dd29661b206ed1ffda1f486",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "direction",
+        "left_negated": false,
+        "meaning": "proper_name",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.50",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.50.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "d676d3ae08edda09e36a5112fd09f8094193fb7074369cd3b4b03d6514e79efa",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "condemned",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "condemning_word",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d0fc59999d9d2a1d4db6986eb6e8e7d23300695b1ab5e945bfbfb1dfa392d98c",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "condemned",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "condemning_word",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.53",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.53.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "afa50773fb1086c73b9cf63ee71a1ab491f97fe7e38d0738320bb4da2fe26213",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "comparison_standard",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "common_property",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "caaea6032adf3bd2e221eaa49738056c1be8856fe8194cf79d9c67d7c30e2e82",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "comparison_standard",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "common_property",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.55",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.55.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "a792b34221841269104cb2beb37aca44cfcefaede67c4b32a65dbc97d24455bf",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": false,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "compared_entity",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "vyAGra",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "9e58557bd152e364a018d9c5465af161ae9dba01eb554866c460f90833a2b6ac",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": false,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "compared_entity",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "vyAGra",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.56",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.56.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "4a2d92b4ea8f9dbb4393590032db73438d976496bcbd966828bb40efece0ee5e",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "praTama",
+        "left_affix": "none",
+        "left_class": "noun",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "24f429d8c5051941cbb084530a7c0b738fdba50f7c419733f9087e2f5acc91b0",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "praTama",
+        "left_affix": "none",
+        "left_class": "noun",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.58",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.58.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "273b9c5dde6ca07f805a4004a3bf9c38609028d3381641b138df4f3a890eff32",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "SreRI",
+        "left_affix": "none",
+        "left_class": "noun",
+        "left_negated": false,
+        "meaning": "made_into_group",
+        "right": "kfta",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "b77dd659df7e66769c1e8f2d840eedacfca33b160cb7cdeeff34fd9870f05b1b",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "SreRI",
+        "left_affix": "none",
+        "left_class": "noun",
+        "left_negated": false,
+        "meaning": "made_into_group",
+        "right": "kfta",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.59",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.59.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "abf3d3db41bf0cf8a3cee940d6f656bc73150db3ec3f68ff8fe9e5b53ac4ade7",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "kta",
+        "left_class": "noun",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "kta",
+        "right_class": "noun",
+        "right_negated": true
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4456809d06d24a1f236f4f4696003cec738a493643ca3223d9e4f67b6108d348",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "kta",
+        "left_class": "noun",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "kta",
+        "right_class": "noun",
+        "right_negated": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.60",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.60.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "0dc3f000c766cbf355607c098c34985d44df62b38a76b4ac22447f53e44160d0",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "class_noun",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "commendatory",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "6a7f0d3f2f3e0f66d7480593e62c91f4c6f4872574733f10a64dc9dfcb3e25e2",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "class_noun",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "commendatory",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.66",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.66.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "7a836be39821553efe0d6d1327d8712fff8857d0a3924000b410522cbdd4dd2d",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "color",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "color",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "53dded78c331d0ffb8ce5c54737ec757d29d9523c75470249b0d89e7e55bb6e7",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "color",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "color",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.69",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.69.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "fbe2ec09038d51ea814b002ba6fb10f2e348ca71e060231d41808117d86c0bc5",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "quadruped",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "garBiRI",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "ca0f19856d1617a29db2f03ab2afaf4021072d8861b6554b5dd9a2fc9cfc64cd",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "quadruped",
+        "left_negated": false,
+        "meaning": "ordinary",
+        "right": "garBiRI",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.71",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.71.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "1158f65abca68c1d9d1d8e9afdd346af9d5b700e61f6bd0d6d4c8c087a6adb47",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": false,
+        "frame": "part_whole",
+        "left": "arDa",
+        "left_gender": "Napumsaka"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4f8f2e20fe783461ffddb8f4a456e3355f75c59e333d4f8393bbbc0bb37b74df",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": true,
+        "frame": "part_whole",
+        "left": "arDa",
+        "left_gender": "Napumsaka"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.2",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.2.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "7244f7bd161154374a0a0c73d35ff609423bb5d0e2c4d5941beab9e8409e2b2b",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": false,
+        "frame": "part_whole",
+        "left": "tftIya",
+        "left_gender": "Pum"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "a1396cbf2167f4cde9c1f8f1810f2e171a8fa833397d4b4131a4b0f44822ee75",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": true,
+        "frame": "part_whole",
+        "left": "tftIya",
+        "left_gender": "Pum"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.3.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "529471f30c49fd31357f76556ffdbc8558ede6556cd2f51b8b80f7fd2c46c68a",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 2,
+        "connected": false,
+        "frame": "part_whole",
+        "left": "prApta",
+        "left_gender": "Pum"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "704ac700b58823d7d5790e935bc5c95a42d6c8212ab05f4cf6df2aaff51d66e7",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 2,
+        "connected": true,
+        "frame": "part_whole",
+        "left": "prApta",
+        "left_gender": "Pum"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.4",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.4.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "5a6b316c371d11ebab1f60246022c5c39ba6898fb731fc3f096ed70437184486",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "connected": false,
+        "frame": "measure",
+        "left_class": "time",
+        "meaning": "measured_by_time"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "99455155928eea0eadf6d5ab7c6b28725a9ee4c97efeff57307a540e0c69b077",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "connected": true,
+        "frame": "measure",
+        "left_class": "time",
+        "meaning": "measured_by_time"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.5",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.5.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "c6976f2f3ad0cf6907b061478dc336e60d95b27885448d3daf015b750b95c0e4",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": false,
+        "frame": "genitive",
+        "meaning": "game",
+        "right_affix": "aka",
+        "right_class": "noun"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "571ea8690906b15a7b27645aea22a000dfa49de8b07e3ba593d790d50db310ea",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "game",
+        "right_affix": "aka",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.17",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.17.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "b1ed61c8b29e7c55dd1cf656a6d00358fcd9127586f37aa106d3b40820594f60",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 2,
+        "connected": false,
+        "frame": "upapada",
+        "right_affix": "Ramul",
+        "right_class": "indeclinable"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "a8843fe2324bd0467f7b6dac8b227e7fcde49f545c89167e07ed92f8b8fc96d9",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 2,
+        "connected": true,
+        "frame": "upapada",
+        "right_affix": "Ramul",
+        "right_class": "indeclinable"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.20",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.20.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ffcc7469f804b793a6053a848b8d002bac03c3465065888bb5812c213a9222d7",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": false,
+        "frame": "upapada",
+        "right_affix": "Ramul",
+        "right_class": "indeclinable"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "891e199b53c2f0201beb5e1683b01eee0ab99da686200be765efa7a5190cec95",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": true,
+        "frame": "upapada",
+        "right_affix": "Ramul",
+        "right_class": "indeclinable"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.21",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.21.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "9bba769334f4055ee981ce5faf75ab85e77f2b8282871d43a5257cfc3b0b90ca",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": false,
+        "frame": "upapada",
+        "right_affix": "ktvA",
+        "right_class": "indeclinable"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "f85534f22060b6157ead1cb596f29d4eeeabf39dcafe9efdd8723c3ed7e29175",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": true,
+        "frame": "upapada",
+        "right_affix": "ktvA",
+        "right_class": "indeclinable"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.22.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "9dce53dfba723584bfcf0af235fcdbe8e5a7c1c58faa1449565884f20e35edcb",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": false,
+        "frame": "external",
+        "identical": false,
+        "left_class": "near",
+        "meaning": "approximate_count",
+        "right_class": "numeral"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "6bc67d01eb028dcfca4c99657d92918025874aedf144860d3e8fda63728f1ca9",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": true,
+        "frame": "external",
+        "identical": false,
+        "left_class": "near",
+        "meaning": "approximate_count",
+        "right_class": "numeral"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.23",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.23.htm"
+        },
+        {
+          "rule_id": "2.2.25",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.25.htm"
+        }
+      ],
+      "value": [
+        "bahuvrihi",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "53f87084715c15ee476dd37ae145ebf758bd21b6ea81303df3a40bf886f92619",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": false,
+        "frame": "external",
+        "identical": false,
+        "left_class": "direction",
+        "meaning": "intermediate_direction",
+        "right_class": "direction"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "bdddd679962bb97d3c390ad008dd8c14b64126d34a9b1193682d53fa38bb5528",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 1,
+        "connected": true,
+        "frame": "external",
+        "identical": false,
+        "left_class": "direction",
+        "meaning": "intermediate_direction",
+        "right_class": "direction"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.23",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.23.htm"
+        },
+        {
+          "rule_id": "2.2.26",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.26.htm"
+        }
+      ],
+      "value": [
+        "bahuvrihi",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "c9316786a27be14dec7750ac871828d1e55706b694eb38dd130252ba8190cf4d",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": false,
+        "frame": "external",
+        "identical": true,
+        "left_class": "noun",
+        "meaning": "reciprocal_action",
+        "right_class": "noun"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3035d8f67e582c7b165e72f0b36b2284556c0b81a13f3038866316a05172f505",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 3,
+        "connected": true,
+        "frame": "external",
+        "identical": true,
+        "left_class": "noun",
+        "meaning": "reciprocal_action",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.23",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.23.htm"
+        },
+        {
+          "rule_id": "2.2.27",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.27.htm"
+        }
+      ],
+      "value": [
+        "bahuvrihi",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "57e5c8b2aefe57d6141fe2af24254d30ab6c24a1428a79e6f93c16095fccdc71",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.8.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    },
+    "report": {
+      "authorized": false,
+      "digest": "cabb3ad19a67fb50b2de38b8c7d897710f3f3d7537882491471f4903b33346ab",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "selection_from_group",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.10",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.10.htm"
+        }
+      ],
+      "value": [
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "57e5c8b2aefe57d6141fe2af24254d30ab6c24a1428a79e6f93c16095fccdc71",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.8.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    },
+    "report": {
+      "authorized": false,
+      "digest": "92d419c49774ce79f3c48e5139511a25e4d8c3e43e283f03f84e0a89ba967895",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "ordinal"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.11.htm"
+        }
+      ],
+      "value": [
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "57e5c8b2aefe57d6141fe2af24254d30ab6c24a1428a79e6f93c16095fccdc71",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.8.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    },
+    "report": {
+      "authorized": false,
+      "digest": "a75c4ebf03ddf68c3200fdbb9346b27d3482e9cd7bfc0ed292b1b0006aa79c3e",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "respect",
+        "right_affix": "kta",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.12",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.12.htm"
+        }
+      ],
+      "value": [
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "57e5c8b2aefe57d6141fe2af24254d30ab6c24a1428a79e6f93c16095fccdc71",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.8.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    },
+    "report": {
+      "authorized": false,
+      "digest": "af1ae4072341e6c9565869e9750a722cbc2b0cfe462b2ab814cae71c22add1ad",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "place",
+        "right_affix": "kta",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.13",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.13.htm"
+        }
+      ],
+      "value": [
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "57e5c8b2aefe57d6141fe2af24254d30ab6c24a1428a79e6f93c16095fccdc71",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.8.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    },
+    "report": {
+      "authorized": false,
+      "digest": "dd26f7e5113756c3c04621ee89224d2c150900a4724e260384135199de19c555",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "object_under_2_3_66",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.14",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.14.htm"
+        }
+      ],
+      "value": [
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "57e5c8b2aefe57d6141fe2af24254d30ab6c24a1428a79e6f93c16095fccdc71",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.8.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    },
+    "report": {
+      "authorized": false,
+      "digest": "27e3e69f43ae23b99553bc2cbad738f9c34561f4ab0f1ce4640636cd090bbab8",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "genitive_agent",
+        "right_affix": "aka",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.15",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.15.htm"
+        }
+      ],
+      "value": [
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "57e5c8b2aefe57d6141fe2af24254d30ab6c24a1428a79e6f93c16095fccdc71",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "ordinary",
+        "right_affix": "none",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.2.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.8.htm"
+        }
+      ],
+      "value": [
+        "tatpurusha",
+        "uncompounded"
+      ]
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4a73122df5f9bd5bc210ffce1ba9e1de30861e10b2a15f6628572fc8d5d8a998",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "case": 6,
+        "connected": true,
+        "frame": "genitive",
+        "meaning": "agent_derivative",
+        "right_affix": "tfc",
+        "right_class": "noun"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.16",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.16.htm"
+        }
+      ],
+      "value": [
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "aaad6a0ad043ec2ebe06bacc274f2ef0b8b517c865322a9bd2506db7a722bdb7",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": false,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "numeral",
+        "left_negated": false,
+        "meaning": "collection",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "05ef725125a563e3cf05be5f10ff72914172ec40c3c56fdbe2a616698adf2bfd",
+      "executed": false,
+      "operation": "compound",
+      "premises": {
+        "common_property_explicit": true,
+        "connected": true,
+        "frame": "same_reference",
+        "left": "nara",
+        "left_affix": "none",
+        "left_class": "numeral",
+        "left_negated": false,
+        "meaning": "collection",
+        "right": "nara",
+        "right_affix": "none",
+        "right_class": "noun",
+        "right_negated": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.1.1",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.1.htm"
+        },
+        {
+          "rule_id": "2.1.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.11.htm"
+        },
+        {
+          "rule_id": "2.1.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.22.htm"
+        },
+        {
+          "rule_id": "2.1.23",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.23.htm"
+        },
+        {
+          "rule_id": "2.1.3",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.3.htm"
+        },
+        {
+          "rule_id": "2.1.52",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.52.htm"
+        }
+      ],
+      "value": [
+        "dvigu_tatpurusha",
+        "uncompounded"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "270298244f5c0a99dcbf90f5f365b3bb13b0b82167798e9224165bb853aa95f9",
+      "executed": false,
+      "operation": "genitive_target",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "390ba88436c0edf78ff46721e09f6ddb2ae2cca8f23b4586d043db6382449995",
+      "executed": false,
+      "operation": "genitive_target",
+      "premises": {
+        "case": 6,
+        "explicit_relation": false,
+        "term": "ik"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.49",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.49.htm"
+        }
+      ],
+      "value": {
+        "substitute_for": "ik"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "5696e615007076f1956fab6dac709827e815799ceb14c71da64dfef60270cf25",
+      "executed": false,
+      "operation": "first_of_following",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "84498ed769a6bb0790d2b9d1fa122152708651f0a73d30d13e3335fb5ea2861a",
+      "executed": false,
+      "operation": "first_of_following",
+      "premises": {
+        "following": "kta",
+        "replacement": "t"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.54",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.54.htm"
+        }
+      ],
+      "value": "tta"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "a2bc3978982e3ca23e3291817d2679dca6b0ca41758e9981cd033d1828c5083d",
+      "executed": false,
+      "operation": "context_target",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "596995460d9a931040fddb76304e1d0dcc1679fb363ebd60b94930cfc86658b6",
+      "executed": false,
+      "operation": "context_target",
+      "premises": {
+        "case": 7,
+        "index": 1,
+        "words": [
+          "i",
+          "a"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.66",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.66.htm"
+        }
+      ],
+      "value": {
+        "index": 0,
+        "target": "i"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "a2bc3978982e3ca23e3291817d2679dca6b0ca41758e9981cd033d1828c5083d",
+      "executed": false,
+      "operation": "context_target",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "88465ec8b5357796908c440a66d9e4c03d08521bb8f1089a90dbc374f198976c",
+      "executed": false,
+      "operation": "context_target",
+      "premises": {
+        "case": 5,
+        "index": 0,
+        "words": [
+          "i",
+          "a"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.67",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.67.htm"
+        }
+      ],
+      "value": {
+        "index": 1,
+        "target": "a"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "5f37134eac7bf8660c5baefcbff1db925ec8fc596eb0e8a0202cb7977c0e281e",
+      "executed": false,
+      "operation": "substitution_inheritance",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "c7fd1002d389bf62617b5b76e2d132533afb5b3df9bfe48547a70e4a10152f0c",
+      "executed": false,
+      "operation": "substitution_inheritance",
+      "premises": {
+        "exception": false,
+        "original_features": [
+          "pada"
+        ],
+        "phoneme_specific": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.56",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.56.htm"
+        }
+      ],
+      "value": [
+        "pada"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "4937ff7407b9b2cf9e0b96f0add18cb5b709a2274e920b3435638cb079a6f8b0",
+      "executed": false,
+      "operation": "affix_inheritance",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "15748554c6f33b4432cf1ecb9c0556ff6ce6331df19b3609a814cd161718bc01",
+      "executed": false,
+      "operation": "affix_inheritance",
+      "premises": {
+        "anga_operation": true,
+        "elision": "lopa",
+        "features": [
+          "sup"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.62",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.62.htm"
+        }
+      ],
+      "value": [
+        "sup"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "4937ff7407b9b2cf9e0b96f0add18cb5b709a2274e920b3435638cb079a6f8b0",
+      "executed": false,
+      "operation": "affix_inheritance",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "71bbee9eb4d1c78f6baa355e5972c05c4ab83ca384fb60bbb079bb37f14147bd",
+      "executed": false,
+      "operation": "affix_inheritance",
+      "premises": {
+        "anga_operation": true,
+        "elision": "luk",
+        "features": [
+          "sup"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.63",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.63.htm"
+        }
+      ],
+      "value": []
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "36ea1d6e6aef8923806b6e889dd22f9c1a57e40da9000e8b714c4563703dcda4",
+      "executed": false,
+      "operation": "literal_or_designation",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "fd2e1bef0399795c6ff3b5d9ead659fb057bd39b70f0ac62283f51c57afbc888",
+      "executed": false,
+      "operation": "literal_or_designation",
+      "premises": {
+        "technical_designation": false,
+        "word": "go"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.68",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.68.htm"
+        }
+      ],
+      "value": "go"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e299ba4b1b208ab188c96fc317320fd23abd0321943fff53ff5100d2860dfdd3",
+      "executed": false,
+      "operation": "ending_scope",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "93e1891238e2c00697f02d069d291d36c3eec9bf65d574cf0b2b8ac092f62d11",
+      "executed": false,
+      "operation": "ending_scope",
+      "premises": {
+        "ending": "datta",
+        "word": "devadatta"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.72",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.72.htm"
+        }
+      ],
+      "value": true
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "84d30b62408cf0bf395d1241d3d9903051b8d0b67c26eeb13ed30b4c05c6b293",
+      "executed": false,
+      "operation": "ordered_correspondence",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d2ee62ab1b84e59e4dbe6ccaa7d2d5b6105b1a6f82a722a29f1c4268456a1d29",
+      "executed": false,
+      "operation": "ordered_correspondence",
+      "premises": {
+        "left": [
+          "i",
+          "u"
+        ],
+        "right": [
+          "y",
+          "v"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.3.10",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.10.htm"
+        }
+      ],
+      "value": [
+        [
+          "i",
+          "y"
+        ],
+        [
+          "u",
+          "v"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "b0ea1092905fbbbf2b7df84b007006a44e9b89935248ce598008b6a066498f8d",
+      "executed": false,
+      "operation": "conflict",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "43d3d0588eeb78ace3b30539ae1edb60a892c4258f4f9e4267c5cd532d1389a2",
+      "executed": false,
+      "operation": "conflict",
+      "premises": {
+        "equal_strength": true,
+        "other_priority": false,
+        "rule_a": "1.2.1",
+        "rule_b": "1.2.2",
+        "simultaneous": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.4.2",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.2.htm"
+        }
+      ],
+      "value": "1.2.2"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ce601690299ecd5247ffd0b9a794c01a1c9da5e0981324ea3f25206093bdc8fa",
+      "executed": false,
+      "operation": "upasarjana",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "f0af62a8484de0dfe7df9efbccd747fb094ea0a1839c89e27de71a94eed86ec3",
+      "executed": false,
+      "operation": "upasarjana",
+      "premises": {
+        "case_in_rule": 1,
+        "compound": true,
+        "fixed_case": false,
+        "order_only": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.43",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.43.htm"
+        }
+      ],
+      "value": {
+        "first_position_licensed": true,
+        "upasarjana": true
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ce601690299ecd5247ffd0b9a794c01a1c9da5e0981324ea3f25206093bdc8fa",
+      "executed": false,
+      "operation": "upasarjana",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "37c6a8e9df87fd602b60c7e9be48a8c64d10c5798f128003721b9c52a077b48d",
+      "executed": false,
+      "operation": "upasarjana",
+      "premises": {
+        "case_in_rule": 6,
+        "compound": true,
+        "fixed_case": true,
+        "order_only": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.44",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.44.htm"
+        }
+      ],
+      "value": {
+        "first_position_licensed": false,
+        "upasarjana": true
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "cea8a3fb7299848b9f18a2c324f367ab41861c3ed770fbb1a1b608d703473f5d",
+      "executed": false,
+      "operation": "feminine_luk",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "de83e91fbc12c4b8ddf8c78eef682bb1be74e69aa56449e05bb55fc1a9fec09c",
+      "executed": false,
+      "operation": "feminine_luk",
+      "premises": {
+        "base": "kumArI",
+        "feminine_affix": "I",
+        "subordinate": true,
+        "taddhita_elision": "luk"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.49",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.49.htm"
+        }
+      ],
+      "value": "kumAr"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "cea8a3fb7299848b9f18a2c324f367ab41861c3ed770fbb1a1b608d703473f5d",
+      "executed": false,
+      "operation": "feminine_luk",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3b963433cd0728395b25e707017adcd9fe1ce4bebd5bec7e7860109f1958cee6",
+      "executed": false,
+      "operation": "feminine_luk",
+      "premises": {
+        "base": "goRI",
+        "feminine_affix": "I",
+        "subordinate": true,
+        "taddhita_elision": "luk"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.50",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.50.htm"
+        }
+      ],
+      "value": "goRi"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "b78e7bb86db9f8e632de515f00344234ef8a5675f7953bfbfb6faec6d6255f5c",
+      "executed": false,
+      "operation": "vowel_duration_scope",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "2faa75252a7d10902a6f3abd48f7cb693711011f7a0fa920ca69c29969754fc5",
+      "executed": false,
+      "operation": "vowel_duration_scope",
+      "premises": {
+        "form": "a",
+        "tapar": true,
+        "vowel": "a"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.70",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.70.htm"
+        }
+      ],
+      "value": true
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "1177838754e93e90f6b14371451fa6a419014bfb157faf819556ba5ad59ae910",
+      "executed": false,
+      "operation": "vrddha_eastern",
+      "premises": {},
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4ea06db64421d375ffb31123c7fe376faf766e6586780468bd688b39f9277d7a",
+      "executed": false,
+      "operation": "vrddha_eastern",
+      "premises": {
+        "eastern_school": true,
+        "place_name": true,
+        "stem": "oqa"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.1.75",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.75.htm"
+        }
+      ],
+      "value": "vrddha"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "d8db2b6505f6d7c04fd5d80e8125375c232cc185226d10980bb04bcde9537552",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": false,
+        "contour": "high",
+        "following": null,
+        "morae": 0,
+        "preceding": null,
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "bb2cad2a7715b4482d283b806b3bfeebdbd00e2a20283e9e3f6a3b0920396b3b",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": false,
+        "contour": "high",
+        "following": null,
+        "morae": 1,
+        "preceding": null,
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.29",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.29.htm"
+        }
+      ],
+      "value": "udatta"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "79af3f0bb274f946a48fe4791528120fa7af4c95cbc0e9e0ddd6ba7f9e91af6a",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": false,
+        "contour": "low",
+        "following": null,
+        "morae": 0,
+        "preceding": null,
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "23aa35e76f6592f14ef928dd4f7dca91b87e9a2d781dbeb960b9b087bf54a719",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": false,
+        "contour": "low",
+        "following": null,
+        "morae": 1,
+        "preceding": null,
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.30",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.30.htm"
+        }
+      ],
+      "value": "anudatta"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ae27f83fa8eac1c0aa1bab095f1a6edb5b5a7f36b279b4a62fcf88ec2a636ecc",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": false,
+        "contour": "high_then_low",
+        "following": null,
+        "morae": 0,
+        "preceding": null,
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "415af0aa952d106f9cbdcc35cc4b070841e1ca4f03be038d2b9715cff43d0627",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": false,
+        "contour": "high_then_low",
+        "following": null,
+        "morae": 2,
+        "preceding": null,
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.31",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.31.htm"
+        },
+        {
+          "rule_id": "1.2.32",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.32.htm"
+        }
+      ],
+      "value": {
+        "initial_high_morae": 0.5,
+        "label": "svarita"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "cdf3c91141163beb36b1ba6795346128844217be5d9d71b8d11e93ac167e9e27",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": true,
+        "contour": "anudatta",
+        "following": "anudatta",
+        "morae": 0,
+        "preceding": "svarita",
+        "vedic": true
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d531a0047cb98be48c8c6c5e2435165526c91650067055c78f077ce115ded2cb",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": true,
+        "contour": "anudatta",
+        "following": "anudatta",
+        "morae": 1,
+        "preceding": "svarita",
+        "vedic": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.39",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.39.htm"
+        }
+      ],
+      "value": "ekasruti"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ad95c69b71e60fc627cf12c86eb85d4c57735ddb67787c4e416a94d38d0d47cf",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": true,
+        "contour": "anudatta",
+        "following": "udatta",
+        "morae": 0,
+        "preceding": null,
+        "vedic": true
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "c9b1e64f3fce0a8807dc5b4cc043e2e028f9488ada19328cac9c70f3a7ed36f3",
+      "executed": false,
+      "operation": "accent",
+      "premises": {
+        "continuous": true,
+        "contour": "anudatta",
+        "following": "udatta",
+        "morae": 1,
+        "preceding": null,
+        "vedic": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.40",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.40.htm"
+        }
+      ],
+      "value": "sannatara"
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "6ee49c487c7b59d04e30611b32bb17d9e4dc61e95990b143c64fe411896366bb",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": true,
+        "excluded": false,
+        "original_accent": "unknown",
+        "setting": "address",
+        "utterance": "deva",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d113893235edd7671460fb0ddde51c675e3b77e633d0ea52eaa47d2a86852eb3",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": true,
+        "excluded": false,
+        "original_accent": "udatta",
+        "setting": "address",
+        "utterance": "deva",
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.33",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.33.htm"
+        }
+      ],
+      "value": [
+        "ekasruti"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "d1fc0a2edf0a4dc6ec22f39a723b9cbcccdd6bcfd2f9ae49b783736e85e5c1e3",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "unknown",
+        "setting": "sacrifice",
+        "utterance": "agni",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "da351c513fdb391ed791beb9e8c7fc4d0e65789d379ad75ff0fabdfac995edbd",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "udatta",
+        "setting": "sacrifice",
+        "utterance": "agni",
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.34",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.34.htm"
+        }
+      ],
+      "value": [
+        "ekasruti"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "574562e68dc1df63f5000175f7364f99d6a7d90c40330dcad69b324f9c98fcdd",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "unknown",
+        "setting": "sacrifice",
+        "utterance": "vazaw",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "6cabd555bde2e98d8148f937b8f1804299cc08424b502a1f938622e352fdbb93",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "udatta",
+        "setting": "sacrifice",
+        "utterance": "vazaw",
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.35",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.35.htm"
+        }
+      ],
+      "value": [
+        "ekasruti",
+        "higher"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e7ba70ea761bdf7087e708883a4e88a3258acbfbf33e0b1e8540329ca40cdaa7",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "unknown",
+        "setting": "ordinary_vedic",
+        "utterance": "agni",
+        "vedic": true
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "725fc36a34add53ebb63d98b5ac9cb96c27304c508b3aa2966ae1dff5bf078f2",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "udatta",
+        "setting": "ordinary_vedic",
+        "utterance": "agni",
+        "vedic": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.36",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.36.htm"
+        }
+      ],
+      "value": [
+        "ekasruti",
+        "udatta"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "7e8dddd7b4274f4196abbea8c725ade4c70a6ba8ba79251675624dcc28f579cb",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "unknown",
+        "setting": "subrahmanya",
+        "utterance": "indra",
+        "vedic": true
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "14a8385ba78c163b2bdc9e6c7473a1d1c0600b2c59644eaab734c6e253ac36f9",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "svarita",
+        "setting": "subrahmanya",
+        "utterance": "indra",
+        "vedic": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.37",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.37.htm"
+        }
+      ],
+      "value": [
+        "udatta"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e8b9c5b609ecc7e08d4390dee3e0e7c448b2f362a02c57ffa333bf3b875f7b38",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "unknown",
+        "setting": "subrahmanya",
+        "utterance": "deva",
+        "vedic": true
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "7c1b4277bf95d6ce9348112c1f3d20e554db133836ea9e4f9337043aa3ddeef1",
+      "executed": false,
+      "operation": "recitation",
+      "premises": {
+        "distant": false,
+        "excluded": false,
+        "original_accent": "svarita",
+        "setting": "subrahmanya",
+        "utterance": "deva",
+        "vedic": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.38",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.38.htm"
+        }
+      ],
+      "value": [
+        "anudatta"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "aee0375de8f56d59469848ced0cf5f8550b6ad4551442c217674d173db8e07d0",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "putra",
+          "rAjan"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "8c42e680a3b8e7b50dc782208d9af6e769e67f2d3eaf5fe9fba3fddea94e27c0",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": false,
+        "ghi": null,
+        "kind": "tatpurusha",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": 1,
+        "words": [
+          "putra",
+          "rAjan"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.30",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.30.htm"
+        }
+      ],
+      "value": [
+        [
+          "rAjan",
+          "putra"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "713c74555e42fcbb9d33b5607f4c674902ebf74c5e2f1b9ee8f473f64e022648",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "danta",
+          "rAjan"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3a1ae058ca9551b74998587f89eca9f351bd37ef77f9b30282fb77571ae5ac8f",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": "rAjadanta",
+        "ghi": null,
+        "kind": "tatpurusha",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "danta",
+          "rAjan"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.31",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.31.htm"
+        }
+      ],
+      "value": [
+        [
+          "rAjan",
+          "danta"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "ee472f63d5c1bb32a6a1fa2b5f5f9fcf6d1b610cdcd48b86a9e813023a4fbc37",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "hari",
+          "rAma"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3f343fb9af2821e6164ea8bdc6354fcf05d4c1b681408b5f86c20140517ca24d",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": 0,
+        "kind": "dvandva",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "hari",
+          "rAma"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.32",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.32.htm"
+        }
+      ],
+      "value": [
+        [
+          "hari",
+          "rAma"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "50a887e7b20fe8ea5e8c9b3a47d879d34e27aeb91267a5376177278380303e69",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "rAma",
+          "indra"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "e8a7f42b024a8315a8a141732ea6f2dfc41ce955d4f640e2ee1f8f43437d85d7",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": "neither",
+        "kind": "dvandva",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "rAma",
+          "indra"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.33",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.33.htm"
+        }
+      ],
+      "value": [
+        [
+          "indra",
+          "rAma"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "28559f045e638e15f2a5acace2c6b57762aa6b7d98779148f0af019ed79ee4da",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "rAma",
+          "go"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "becba79a2c908735555d429a9b016ad6f7c5d9083c8244ceffb9dd642f9b2a18",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": "neither",
+        "kind": "dvandva",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "rAma",
+          "go"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.34",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.34.htm"
+        }
+      ],
+      "value": [
+        [
+          "go",
+          "rAma"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e77bbfa2ae5e3c330afac2efef59394ff3555e460caad188e76bd72390c3f2a7",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "putra",
+          "mahA"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "3dc4c64620ab639ef8a9e6aafbcbbd1f5ea9f6888da441ccfc969cb28a294aef",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": 1,
+        "exception": null,
+        "ghi": null,
+        "kind": "bahuvrihi",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "putra",
+          "mahA"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.35",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.35.htm"
+        }
+      ],
+      "value": [
+        [
+          "mahA",
+          "putra"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "b6eb8dffecec10bc7d5bf6444d82bc91991f36ce596dc63c8c24c5016175a77a",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "agni",
+          "Ahita"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "02305d1ca1ef67bf5ce384b46c77efafbd0bbdcdcf7ccc4f64ada80eeee6b466",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "bahuvrihi",
+        "locative": null,
+        "nistha": 1,
+        "upasarjana": null,
+        "words": [
+          "agni",
+          "Ahita"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.36",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.36.htm"
+        }
+      ],
+      "value": [
+        [
+          "Ahita",
+          "agni"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "b6eb8dffecec10bc7d5bf6444d82bc91991f36ce596dc63c8c24c5016175a77a",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "agni",
+          "Ahita"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "244973c25b8d8adf9033cc3ab21b73e99ef5d41dc9445334be85bc739b1e62ca",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": "AhitAgni",
+        "ghi": null,
+        "kind": "bahuvrihi",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "agni",
+          "Ahita"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.37",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.37.htm"
+        }
+      ],
+      "value": [
+        [
+          "agni",
+          "Ahita"
+        ],
+        [
+          "Ahita",
+          "agni"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "8e797e069fbc5e1d7fd4dc9474a86b8efa9054e8ccab255b4e62c7a25edd2d7d",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "other",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "kaqAra",
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "38a248192108899f7727f8a4b96bd532454a4521372731f68fad59e7c0a43c2f",
+      "executed": false,
+      "operation": "compound_order",
+      "premises": {
+        "adjective": null,
+        "exception": null,
+        "ghi": null,
+        "kind": "karmadharaya",
+        "locative": null,
+        "nistha": null,
+        "upasarjana": null,
+        "words": [
+          "kaqAra",
+          "nara"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.2.38",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.2.38.htm"
+        }
+      ],
+      "value": [
+        [
+          "kaqAra",
+          "nara"
+        ],
+        [
+          "nara",
+          "kaqAra"
+        ]
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "701b75ce92905e469b5a3b3d879a2ffb1871da029b95e579ba3718d5912a8dda",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": null,
+        "kind": "other",
+        "register": null,
+        "second": "grAma",
+        "second_gender": "Pum",
+        "sense": null
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "f32e998b4a9e4b6e57bbacc5be4ba3d681c9e10f9d0d16aed9152f38f2961617",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": null,
+        "kind": "avyayibhava",
+        "register": null,
+        "second": "grAma",
+        "second_gender": "Pum",
+        "sense": null
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.18",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.18.htm"
+        }
+      ],
+      "value": [
+        "Napumsaka"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "1f6a64e29a14418208dd186624a62caf1bed85d53c793ea451e394129f900de0",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": null,
+        "kind": "other",
+        "register": null,
+        "second": "upajYA",
+        "second_gender": "Stri",
+        "sense": null
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "a9b5816d3fcece7e0e79ec10bf81d8cbcbcfd08ef01310b4bdfebe2f221e4c1d",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": null,
+        "kind": "tatpurusha",
+        "register": null,
+        "second": "upajYA",
+        "second_gender": "Stri",
+        "sense": "first_initiator"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.19",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.19.htm"
+        },
+        {
+          "rule_id": "2.4.21",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.21.htm"
+        }
+      ],
+      "value": [
+        "Napumsaka"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "3678a2746afc29fdbcf2abf9ad66c79662b924307328f4c73242ff7fc86ec194",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": null,
+        "kind": "other",
+        "register": null,
+        "second": "CAyA",
+        "second_gender": "Stri",
+        "sense": null
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d6f46136cbc07136e400d66e364e226d1b3cae775c94f4a9b884e121e6da2101",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": null,
+        "kind": "tatpurusha",
+        "register": null,
+        "second": "CAyA",
+        "second_gender": "Stri",
+        "sense": "mass_of_shade"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.19",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.19.htm"
+        },
+        {
+          "rule_id": "2.4.22",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.22.htm"
+        }
+      ],
+      "value": [
+        "Napumsaka"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "83dd9f23586d598e6ec0dff2983f1f130bb475c23e83d3a291c8e05b38de1ed5",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": null,
+        "kind": "other",
+        "register": null,
+        "second": "putra",
+        "second_gender": "Pum",
+        "sense": null
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "1002ebed03a596958390ea9191eb65a5343686f6209701f9d9ccde5dfcae5b31",
+      "executed": false,
+      "operation": "compound_gender",
+      "premises": {
+        "exception": false,
+        "kind": "tatpurusha",
+        "register": null,
+        "second": "putra",
+        "second_gender": "Pum",
+        "sense": null
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.26",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.26.htm"
+        }
+      ],
+      "value": [
+        "Pum"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "33cdbec2f00ca942430911c790d366c463a195abc22101d85aa7b6812942f456",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "body_parts",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "pARi",
+          "pAda"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.2",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.2.htm"
+        }
+      ],
+      "value": [
+        "Eka"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "40898aae129a5d8f5afdedde800c5b9427545225957406e0ad543407c811b246",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "small_creatures",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "maSaka",
+          "makzikA"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.8",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.8.htm"
+        }
+      ],
+      "value": [
+        "Eka"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "b32c9497b4b60d228d27e6bccafee815da6ab8ca561ee32b6b08b2500c5f5002",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "permanent_enemies",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "sarpa",
+          "nakula"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.9",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.9.htm"
+        }
+      ],
+      "value": [
+        "Eka"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "7416c5e61fdbd9b7f93a47470951185cee973d71899ab1a8c50a57f4d7dc45a4",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "domestic_animals",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "go",
+          "aSva"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.11.htm"
+        }
+      ],
+      "value": [
+        "Eka"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "43a2b30f4870d17ce94b63abbe6f6c8da99bd1b50088419a7bf235cb80a57c90",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "trees",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "plakza",
+          "nyagroDa"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.12",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.12.htm"
+        }
+      ],
+      "value": [
+        "Eka",
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "a0fc3dc976e7478284f395621475dbca064ec8cd5ed0b22df1d42b3b4ec12148",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": true,
+        "substance": false,
+        "words": [
+          "SIta",
+          "uzRa"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.13",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.13.htm"
+        }
+      ],
+      "value": [
+        "Eka",
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "20db7ab67d5f3afd1057b9137d4413f4578883db5ec476c1e4009a993513de8f",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "condiments",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "daDi",
+          "payas"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.14",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.14.htm"
+        }
+      ],
+      "value": [
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d86605494c65db4d76c0eb51920814b04c9350ad7f206d4447b6dc1a09863a7a",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "domestic_animals",
+        "exact_count": true,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "go",
+          "aSva"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.15",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.15.htm"
+        }
+      ],
+      "value": [
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "18b577ec09cbf0fcedb8a0f2b24e630aa9bec0573b4fcec2ea920495cf3de38d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": false,
+        "category": "other",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "nara"
+        ]
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "bb93c23a5f1266a90dc45ed8461fbcb36421d121fc3d3edb3da2f8cf1d03745d",
+      "executed": false,
+      "operation": "collective_number",
+      "premises": {
+        "approximate": true,
+        "category": "domestic_animals",
+        "exact_count": false,
+        "opposed": false,
+        "substance": true,
+        "words": [
+          "go",
+          "aSva"
+        ]
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "2.4.16",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.16.htm"
+        }
+      ],
+      "value": [
+        "Eka",
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "bf637500cd32926cb52bd4c658ac831c8db34074606852126c360b244433015c",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 0,
+        "generic": false,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "go",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "deb3543026d090ae51a80a200803785ea12a8131cf196c9b393f8aa309adc017",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 1,
+        "generic": true,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "go",
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.58",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.58.htm"
+        }
+      ],
+      "value": [
+        "Eka",
+        "Bahu"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "713fb95fb754094e2512332c3381ad325ceacd88bde11a435220f987afe4dccb",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 0,
+        "generic": false,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "asmad",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "37948863dacf928ac9c5f87374a4d10ffbb23840c0ee215fee8f086024c79458",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 2,
+        "generic": false,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "asmad",
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.59",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.59.htm"
+        }
+      ],
+      "value": [
+        "Dvi",
+        "Bahu"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "bfe0ac1a526c1a8e8fb4a6b38f21be23f49f21fb8aeb3c73f9ac88a740e8e7fb",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 0,
+        "generic": false,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "PalgunI",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "d2ba3f4b1ac2d80af67e1d9b1d5c6f6e7043b3c35eb6b7e9404fba91408a28d4",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 2,
+        "generic": false,
+        "nakshatra": true,
+        "pair": null,
+        "stem": "PalgunI",
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.60",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.60.htm"
+        }
+      ],
+      "value": [
+        "Dvi",
+        "Bahu"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "7c4944645b0ba0e6e5c3da141db253637032d1d429171270908d689584670443",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 0,
+        "generic": false,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "punarvasu",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4091aa8011a77f378faed5f21d8036530a184995766b9f0c5a3f15bb09b0d142",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 2,
+        "generic": false,
+        "nakshatra": true,
+        "pair": null,
+        "stem": "punarvasu",
+        "vedic": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.61",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.61.htm"
+        }
+      ],
+      "value": [
+        "Eka",
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "0470f0c76f6237fe9dcaf2a478b898fdc15bf8cc108184ee80969349f8d1fa1b",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 0,
+        "generic": false,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "viSAKA",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "b79b343e8a6e60b3206d4b1b934b134dd04eb3c8447a241be4cc8fc2ae4b72d3",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 2,
+        "generic": false,
+        "nakshatra": true,
+        "pair": null,
+        "stem": "viSAKA",
+        "vedic": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.62",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.62.htm"
+        }
+      ],
+      "value": [
+        "Eka",
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "8af44b53fbd95ad1ad8e8da4773f30f629f62c9d7b2b63d94a3b066726dc739a",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 0,
+        "generic": false,
+        "nakshatra": false,
+        "pair": null,
+        "stem": "tizya",
+        "vedic": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "aad1454a8ddb537692c6bac2d37b49dfb8bde1cd3e096adff5eceeb18f8b8ab5",
+      "executed": false,
+      "operation": "number",
+      "premises": {
+        "count": 3,
+        "generic": false,
+        "nakshatra": true,
+        "pair": [
+          "tizya",
+          "punarvasu"
+        ],
+        "stem": "tizya",
+        "vedic": false
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.63",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.63.htm"
+        }
+      ],
+      "value": [
+        "Dvi"
+      ]
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "fcebe203f2732d08239db9d062af910f60a234ac81da372f99957fc6ae78d125",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "rAma",
+            "Pum"
+          ],
+          [
+            "rAma",
+            "Pum"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "a078d9ccc87e2494974f8269d6a53832d369129292c658d498b2f4448cb1b53e",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "rAma",
+            "Pum"
+          ],
+          [
+            "rAma",
+            "Pum"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.64",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.64.htm"
+        }
+      ],
+      "value": {
+        "gender": "Pum",
+        "number": "Dvi",
+        "stem": "rAma"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "df691480f1a4c55c02a886cd99e5fef70f2ea93ceae532e280b1a3c6d4a30404",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "gArgya",
+            "elder"
+          ],
+          [
+            "gArgyAyaRa",
+            "junior"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "eba212ae2d4fb390c80619039992d5fa649155e5062395f3a7f0efeb71968f77",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": true,
+        "members": [
+          [
+            "gArgya",
+            "elder"
+          ],
+          [
+            "gArgyAyaRa",
+            "junior"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.65",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.65.htm"
+        }
+      ],
+      "value": {
+        "number": "Dvi",
+        "stem": "gArgya"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "3a3bef5bbb422f077ec0312ad29234bacd5a76e6916ef47ed0a0abfda92b4a5f",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "haMsa",
+            "Pum"
+          ],
+          [
+            "haMsI",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "2e9008a69e6b23ad93f3cbfaa078997a9b32535c47db310911c2c64f78c1d0b9",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "haMsa",
+            "Pum"
+          ],
+          [
+            "haMsI",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": true,
+        "same_case": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.67",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.67.htm"
+        }
+      ],
+      "value": {
+        "gender": "Pum",
+        "number": "Dvi",
+        "stem": "haMsa"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e79333a0303d1f109416eb6773831377533a5b6420f4d698b35afbe69ae55416",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "BrAtf",
+            "Pum"
+          ],
+          [
+            "svasf",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "99b23db8fddfaabdc51abd95add85a55cecdeb78e484d392865601852331e20a",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "BrAtf",
+            "Pum"
+          ],
+          [
+            "svasf",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.68",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.68.htm"
+        }
+      ],
+      "value": {
+        "gender": "Pum",
+        "number": "Dvi",
+        "stem": "BrAtf"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "e5df6effdb9e041a6d4cc5f72f75100a7cab212b744e1f70b7c4acf575b6e57c",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "pitf",
+            "Pum"
+          ],
+          [
+            "mAtf",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "370bbafcd7466bfc022e8c4b8a06ef90518ada1e5313750153f6e50ca353a8e2",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "pitf",
+            "Pum"
+          ],
+          [
+            "mAtf",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.70",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.70.htm"
+        }
+      ],
+      "value": {
+        "gender": "Pum",
+        "number": "Dvi",
+        "stem": "pitf"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "1e83af5e06df622e9558a71a30ed211bcd86e282bd1bc8a04e5dcfb4b4fad877",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "SvaSura",
+            "Pum"
+          ],
+          [
+            "SvaSrU",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": false
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "bdd95fb792cfef5c747114060fc3395199656916d0aa79d132795daa68c227ef",
+      "executed": false,
+      "operation": "retention",
+      "premises": {
+        "descent_only": false,
+        "members": [
+          [
+            "SvaSura",
+            "Pum"
+          ],
+          [
+            "SvaSrU",
+            "Stri"
+          ]
+        ],
+        "only_gender_diff": false,
+        "same_case": true
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.71",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.71.htm"
+        }
+      ],
+      "value": {
+        "gender": "Pum",
+        "number": "Dvi",
+        "stem": "SvaSura"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "4ce4eaa413592cab6513e45912cab295e441c5f5ae6a5c0f27620b1bbc91619b",
+      "executed": false,
+      "operation": "concord",
+      "premises": {
+        "adjective": false,
+        "denotes_class": false,
+        "elision": "luk",
+        "gender": "Pum",
+        "number": "Bahu",
+        "stem": "aNga"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "4a0f108f3dd8673fcc4d8087d68a57df7659ff77bd2e54df43174166c78260fb",
+      "executed": false,
+      "operation": "concord",
+      "premises": {
+        "adjective": false,
+        "denotes_class": false,
+        "elision": "lup",
+        "gender": "Pum",
+        "number": "Bahu",
+        "stem": "aNga"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.51",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.51.htm"
+        }
+      ],
+      "value": {
+        "gender": "Pum",
+        "number": "Bahu"
+      }
+    }
+  },
+  {
+    "negative": {
+      "authorized": false,
+      "digest": "4ce4eaa413592cab6513e45912cab295e441c5f5ae6a5c0f27620b1bbc91619b",
+      "executed": false,
+      "operation": "concord",
+      "premises": {
+        "adjective": false,
+        "denotes_class": false,
+        "elision": "luk",
+        "gender": "Pum",
+        "number": "Bahu",
+        "stem": "aNga"
+      },
+      "status": "unsupported",
+      "trace": [],
+      "value": null
+    },
+    "report": {
+      "authorized": false,
+      "digest": "fdd947abe3bb3dc3d10ee877c2f335f8b848069fcda962f03c7d12719d6d6c12",
+      "executed": false,
+      "operation": "concord",
+      "premises": {
+        "adjective": true,
+        "denotes_class": false,
+        "elision": "lup",
+        "gender": "Pum",
+        "number": "Bahu",
+        "stem": "aNga"
+      },
+      "status": "licensed",
+      "trace": [
+        {
+          "rule_id": "1.2.51",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.51.htm"
+        },
+        {
+          "rule_id": "1.2.52",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.52.htm"
+        }
+      ],
+      "value": {
+        "gender": "Pum",
+        "number": "Bahu"
+      }
+    }
+  }
+]
