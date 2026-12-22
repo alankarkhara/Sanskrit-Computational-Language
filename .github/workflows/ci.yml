@@ -1,16 +1,23 @@
-name: SCL RC5 public source verification
+name: SCL RC5 release and RC6 development verification
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
+defaults:
+  run:
+    shell: bash
 jobs:
   verify:
-    runs-on: ubuntu-24.04 # setup-python provides the pinned 3.13.5 x64 build for this runner
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
       PYTHONTZPATH: ''
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Development is not the immutable RC5 release. Verify the published
+          # commit separately on RC6 development runs; elsewhere verify HEAD.
+          ref: ${{ (startsWith(github.ref, 'refs/heads/development/rc6-') || (github.event_name == 'pull_request' && startsWith(github.base_ref, 'development/rc6-'))) && '9a10bd0844e95ae1fa00c59686cae86beea49b69' || github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13.5'
@@ -21,3 +28,81 @@ jobs:
         with:
           name: scl-rc5-public-source-verification
           path: ${{ runner.temp }}/scl-rc5
+
+  rc6-development:
+    if: ${{ startsWith(github.ref, 'refs/heads/development/rc6-') || (github.event_name == 'pull_request' && startsWith(github.base_ref, 'development/rc6-')) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONTZPATH: ''
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install -r requirements-rc5.txt vidyut==0.4.0
+      - name: Check candidate source integrity and historical compatibility
+        run: |
+          python -B - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          import verify_rc5 as gate
+          import verify_rc5_public as public
+          # The three guarded-confirmation development changes already exist
+          # in CERT24. Check their exact reviewed blobs rather than weakening
+          # the original RC5 release manifest or accepting arbitrary drift.
+          candidate = {
+              'rc5/e446_lab.py': '6d69aa33fc1c3e989427eee2d3982a1835bf3db9',
+              'rc5/e446_trial.py': '227bf7795bad09ee48358c6e1e038df0b2c9e1bd',
+              'rc5/runtime.py': '62d70878ea1558c0ac447dbecc1cc23601c970c5',
+          }
+          root = gate.ROOT
+          files = json.loads((root / gate.MANIFEST).read_text())['files']
+          assert candidate.keys() <= files.keys()
+          for name, expected in files.items():
+              path = (root / name).resolve()
+              if not path.is_relative_to(root) or not path.is_file():
+                  raise ValueError('missing or invalid candidate path: ' + name)
+              if name == '.github/workflows/ci.yml':
+                  # This development-only CI configuration is tested by the
+                  # two jobs; the original workflow is checked in verify.
+                  continue
+              if name in candidate:
+                  got = subprocess.check_output(['git', 'hash-object', name], cwd=root, text=True).strip()
+                  if got != candidate[name]:
+                      raise ValueError('unreviewed candidate change: ' + name)
+              elif gate.sha(path) != expected:
+                  raise ValueError('unexpected RC5 manifest drift: ' + name)
+          print('RC5 rule counts:', gate.validate_counts())
+          print('Historical integrity:', public.verify_historical())
+          print('Public source policy:', public.enforce_public_policy())
+          PY
+      - name: Test RC5 compatibility and RC6 candidate
+        run: |
+          mkdir -p "$RUNNER_TEMP/scl-rc6"
+          python -B tools/rc5_quickstart.py > "$RUNNER_TEMP/scl-rc6/quickstart.json"
+          python -B -m unittest discover -s rc5 -p 'test_*.py' -v 2>&1 | tee "$RUNNER_TEMP/scl-rc6/rc5-regression.log"
+          python -B - <<'PY'
+          import os
+          from pathlib import Path
+          from verify_rc5_public import inherited_tests
+          print(inherited_tests(Path(os.environ['RUNNER_TEMP']) / 'scl-rc6/inherited-source-regression.log'))
+          PY
+      - name: Build native RC6 research engine
+        working-directory: rc6-native
+        run: cargo build --locked -p scl-cert-runner --bins
+      - name: Run RC6 Python regression with native backend
+        env:
+          SCL_NATIVE_BINARY: ${{ github.workspace }}/rc6-native/target/debug/scl-cert-runner
+        run: |
+          python -B -m unittest discover -s rc6 -p 'test*.py' -v 2>&1 | tee "$RUNNER_TEMP/scl-rc6/rc6-regression.log"
+      - name: Run current CERT24 native tests
+        working-directory: rc6-native
+        run: |
+          cargo test --locked -p scl-cert-runner --test cert24 -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert24.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scl-rc6-development-verification
+          path: ${{ runner.temp }}/scl-rc6
