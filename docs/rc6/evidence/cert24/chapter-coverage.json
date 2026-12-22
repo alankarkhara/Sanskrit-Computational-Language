@@ -1,0 +1,58 @@
+{
+  "1": {
+    "edition": 351,
+    "positive": 166,
+    "negative": 0,
+    "combined": 166,
+    "remaining": 185
+  },
+  "2": {
+    "edition": 268,
+    "positive": 101,
+    "negative": 0,
+    "combined": 101,
+    "remaining": 167
+  },
+  "3": {
+    "edition": 631,
+    "positive": 395,
+    "negative": 0,
+    "combined": 395,
+    "remaining": 236
+  },
+  "4": {
+    "edition": 635,
+    "positive": 340,
+    "negative": 0,
+    "combined": 340,
+    "remaining": 295
+  },
+  "5": {
+    "edition": 555,
+    "positive": 554,
+    "negative": 1,
+    "combined": 555,
+    "remaining": 0
+  },
+  "6": {
+    "edition": 736,
+    "positive": 505,
+    "negative": 0,
+    "combined": 505,
+    "remaining": 231
+  },
+  "7": {
+    "edition": 438,
+    "positive": 417,
+    "negative": 0,
+    "combined": 417,
+    "remaining": 21
+  },
+  "8": {
+    "edition": 369,
+    "positive": 180,
+    "negative": 0,
+    "combined": 180,
+    "remaining": 189
+  }
+}

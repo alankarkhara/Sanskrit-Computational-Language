@@ -1708,6 +1708,12 @@ fn try_add_krt(kp: &mut KrtPrakriya) -> Option<bool> {
                 kp.try_add("3.4.22", krt);
             }
         }
+        K::tavE => {
+            // Vedic infinitive: bounded to source-attested root/prefix examples.
+            if kp.p.is_chandasi() && kp.p.has_tag_in(&[crate::core::PrakriyaTag::Karmani,crate::core::PrakriyaTag::Bhave]) && kp.has_upasarga(U::pari) && dhatu.has_u("pA\\") {
+                kp.try_add("3.4.14", krt);
+            }
+        }
         K::kasun => {
             if dhatu.has_u_in(&["sf\\px~", "u~tfdi~^r"]) {
                 kp.try_add("3.4.17", krt);

@@ -334,7 +334,10 @@ fn strengthen_member(p:&mut Prakriya,i_anga:usize,offset:usize,code:&'static str
             let pos=start+t.text[start..].find(al::is_ac)?;
             let v=al::to_vrddhi(t.get(pos)?)?;
             if optional {p.optional_run_at(code,i,|t|t.set_at(pos,v));}
-            else {p.run_at(code,i,|t|t.set_at(pos,v));}
+            else {p.run_at(code,i,|t|{
+                t.set_at(pos,v);
+                if matches!(code,"7.3.12"|"7.3.13") {t.add_tag(T::FlagDirectionalUttarapadaVrddhi);}
+            });}
             return Some(());
         }
         start-=t.len();

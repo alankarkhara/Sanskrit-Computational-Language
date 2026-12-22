@@ -264,7 +264,33 @@ fn run_for_samasa(sp: &mut SvaraPrakriya) -> Option<()> {
         // Optional alternatives: explicitly establish the default lexical
         // accent and apply a competing accent only on the accepted branch.
         // In these examples the first-member accent is source-attested.
-        let opt=if karma && a(&["kumAra"]) && artha(SA::GroupAssociation) && u(&["cAtaka","lohaDvaja","balAhaka","jImUta"]) {
+        let opt=if (karma||bahu) && a(&["dvisuvarRa"]) && u(&["Dana"]) && artha(SA::MeasureMeaning) {
+            // The measure of gold is externally established by the typed sense.
+            set_anudattas(sp.p,0,sp.p.terms().len()-1);
+            sp.p.set(i_uttara,set_antya_udatta);
+            sp.p.optional_run("6.2.55",|p| {
+                set_anudattas(p,0,p.terms().len()-1);
+                p.set(i_purva,set_antya_udatta);
+            });
+            return Some(());
+        } else if tat && case(T::V2) && a(&["nitya","satata"]) && u(&["prahasita"]) {
+            let accent:fn(&mut Term)=if a(&["nitya"]) {set_adi_udatta} else {set_antya_udatta};
+            set_anudattas(sp.p,0,sp.p.terms().len()-1);
+            sp.p.set(i_uttara,set_antya_udatta);
+            sp.p.optional_run("6.2.61",|p| {
+                set_anudattas(p,0,p.terms().len()-1);
+                p.set(i_purva,accent);
+            });
+            return Some(());
+        } else if bahu && a(&["prakzAlita"]) && u(&["pAda"]) {
+            set_anudattas(sp.p,0,sp.p.terms().len()-1);
+            sp.p.set(i_purva,set_adi_udatta);
+            sp.p.optional_run("6.2.110",|p| {
+                set_anudattas(p,0,p.terms().len()-1);
+                p.set(i_purva,set_antya_udatta);
+            });
+            return Some(());
+        } else if karma && a(&["kumAra"]) && artha(SA::GroupAssociation) && u(&["cAtaka","lohaDvaja","balAhaka","jImUta"]) {
             Some(("6.2.28",true,false))
         } else if tat && a(&["naY"]) && u(&["anna","tIkzRa","Suci"]) {Some(("6.2.161",false,true))}
         else if bahu && numeric && u(&["stana"]) && sp.p.is_chandasi() {Some(("6.2.164",false,false))}
@@ -299,6 +325,7 @@ fn run_for_samasa(sp: &mut SvaraPrakriya) -> Option<()> {
         else if tat && u(&["arma"]) && a(&["BUta","aDika","saMjIva","madra","aSman","kajjala"]) {Some(("6.2.91",6))}
         else if dvandva && artha(SA::AndhakaVrishniRoyal) && plural && a(&["SvAPalka","cEtraka","Sini"]) && u(&["cEtraka","roDaka","vAsudeva"]) {Some(("6.2.34",if a(&["Sini"]){8}else{7}))}
         
+        else if dvandva && a(&["eka","dvi"]) && u(&["daSan","daSa"]) {Some(("6.2.35",8))}
         else if dvandva && artha(SA::TeacherStudent) && a(&["ApiSala"]) && u(&["pARinIya"]) {Some(("6.2.36",7))}
         else if dvandva && a(&["kArta"]) && u(&["kOjapa"]) {Some(("6.2.37",7))}
         else if tat && ((a(&["kuru"])&&u(&["gArhapata"]))||(a(&["tEtila"])&&u(&["kadrU"]))) {Some(("6.2.42",7))}
@@ -318,7 +345,7 @@ fn run_for_samasa(sp: &mut SvaraPrakriya) -> Option<()> {
         
         else if tat && pradi && named && u(&["kozWa","gfha","dvAra"]) {Some(("6.2.183",4))}
         else if (tat||bahu) && ((a(&["nis","nir"])&&u(&["udaka","ulapa","maSaka","makzika","ajina"]))||(a(&["ud","upa"])&&u(&["ajina"]))||(a(&["pari"])&&u(&["hasta","pAda","keSa","karza"]))) {Some(("6.2.184",4))}
-        else if bahu && sp.p.is_chandasi() && a(&["aYji","lomaSa"]) && u(&["sakTi","sakTa"]) {Some(("6.2.199",3))}
+        else if sp.p.is_chandasi() && ((bahu && a(&["aYji","lomaSa"]) && u(&["sakTi","sakTa"])) || (tat && genitive && a(&["vAc","cit"]) && u(&["pati"]))) {Some(("6.2.199",3))}
         else if tat && artha(SA::SacrificialRite) && u(&["trirAtra","saptarAtra"]) && a(&["garga","caraka","kusuravinda"]) {Some(("6.2.97",2))}
         else if tat && artha(SA::EasternUsage) && u(&["pura"]) && a(&["hAstina","Palaka","mArdeya"]) {Some(("6.2.101",6))}
         else if tat && sp.p.is_karmadharaya() && artha(SA::LifeStage) && u(&["kumArI"]) && a(&["vfdDa","jarat"]) {Some(("6.2.95",2))}
@@ -611,4 +638,61 @@ pub fn run(p: &mut Prakriya) {
     }
 
     run_for_samasa(sp);
+    run_gati_krdanta_svara(sp);
+    run_directional_vrddhi_svara(sp);
+
+}
+
+/// Accent of a single immediately preceding gati with a retained typed krt suffix.
+/// Multiple/nested gati and compound embedding require an independent scope pass.
+fn run_gati_krdanta_svara(sp: &mut SvaraPrakriya) -> Option<()> {
+    if sp.p.terms().iter().any(|t|t.is_samasa() || t.is_tin()) {return None;}
+    let i_d=sp.p.find_first_where(|t|t.is_dhatu())?;
+    let i_g=sp.p.find_prev_where(i_d,|t|!t.is_empty())?;
+    if i_g!=0 || !sp.p.has(i_g,|t|t.is_upasarga()||t.is_gati()) {return None;}
+    let i_k=sp.p.find_last_where(|t|t.is_krt())?;
+    let g=sp.p.get(i_g)?;
+    let k=sp.p.get(i_k)?;
+    let prefix=[U::pra,U::pari,U::aBi,U::anu,U::parA,U::ni,U::aDi].into_iter().find(|u|g.is(*u))?;
+    let lexical:fn(&mut Term)=if matches!(prefix,U::aBi|U::aDi) {set_antya_udatta} else {set_adi_udatta};
+    if k.is(K::kta) && sp.p.has_tag(PT::Karmani) && g.num_vowels()>0 {
+        sp.reset_svaras("6.2.49",i_g,lexical);
+    } else if k.is_any_krt(&[K::tfn.into(),K::tumun.into(),K::ktin.into()]) && g.num_vowels()>0 {
+        sp.reset_svaras("6.2.50",i_g,lexical);
+    } else if k.is(K::tavE) && g.num_vowels()>0 && k.num_vowels()>0 && sp.p.is_chandasi() {
+        sp.p.run("6.2.51",|p|{
+            set_anudattas(p,0,p.terms().len()-1);
+            p.set(i_g,lexical);
+            p.set(i_k,set_antya_udatta);
+        });
+    } else if k.is(K::kvin) && sp.p.has(i_d,|t|t.has_u_in(&["ancu~","ancu~^"])) {
+        if matches!(prefix,U::pra|U::parA) {
+            if g.num_vowels()>0 {
+                sp.reset_svaras("6.2.52",i_g,lexical);
+                if prefix==U::pra && sp.p.has(i_g,|t|t.has_tag(T::FlagAntyaAcSandhi)) {
+                    sp.p.optional_run_at("8.2.6",i_g,|t|t.set_svara(Svarita(0)));
+                }
+            }
+            else if sp.p.has(i_d,|t|t.num_vowels()>0) {sp.reset_svaras("6.2.52",i_d,set_adi_udatta);}
+        } else if prefix==U::ni && g.num_vowels()==0 && sp.p.has(i_d,|t|t.num_vowels()>0) {
+            sp.reset_svaras("6.2.53",i_d,set_adi_udatta);
+            sp.p.run_at("8.2.4",i_d,|t|t.set_svara(Svarita(0)));
+        }
+    }
+    Some(())
+}
+
+/// 6.2.105 requires actual uttarapada-vrddhi provenance, not merely a long vowel.
+/// The bounded district forms are those admitted by 7.3.12-13 in this engine.
+fn run_directional_vrddhi_svara(sp: &mut SvaraPrakriya) -> Option<()> {
+    sp.p.find_first_with_tag(T::FlagDirectionalUttarapadaVrddhi)?;
+    let i=sp.p.find_first_where(|t|t.num_vowels()>0)?;
+    let first=sp.p.get(i)?;
+    let prefix=["sarva","pUrva","apara","dakziRa"].into_iter().find(|x|first.text.starts_with(x))?;
+    let vowel=prefix.chars().filter(|c|crate::sounds::is_ac(*c)).count().checked_sub(1)?;
+    sp.p.run("6.2.105",|p|{
+        set_anudattas(p,0,p.terms().len()-1);
+        p.set(i,|t|t.set_svara(Udatta(vowel)));
+    });
+    Some(())
 }

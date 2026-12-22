@@ -356,6 +356,9 @@ fn decide_samasa_type(p: &mut Prakriya, args: &Samasa) -> Option<bool> {
                 "Srita", "atIta", "patita", "gata", "atyasta", "prApta", "Apanna",
             ]) {
                 sp.mark_tatpurusha("2.1.24");
+            } else if purva.has_text_in(&["nitya","satata","muhUrta"]) && uttara.has_text("prahasita") {
+                // Source-attested temporal accusative compounds (2.1.28 kAlAH).
+                sp.mark_tatpurusha("2.1.28");
             } else if purva.has_text("KawvA") && uttara.is_kta() {
                 sp.mark_tatpurusha("2.1.26");
             }

@@ -1,0 +1,27 @@
+{
+  "edition_rules": 3983,
+  "prior_positive": 2645,
+  "new_positive": 13,
+  "positive_derivation_evidence": 2658,
+  "negative_rule_additional": 1,
+  "combined_distinct_rule_evidence": 2659,
+  "combined_percent": 66.76,
+  "remaining": 1324,
+  "milestones": {
+    "70": 130,
+    "80": 528,
+    "90": 926,
+    "100": 1324
+  },
+  "pada_6_2": {
+    "edition": 199,
+    "combined": 199
+  },
+  "strict_normative_independent_certification": 0,
+  "release_gate": "HOLD",
+  "cert24_tests_passed": 22,
+  "prior_enabled_tests_passed": 532,
+  "supplemental_passed": 1320,
+  "kashika_passed": 2149,
+  "kashika_failed": 62
+}

@@ -1,0 +1,348 @@
+{
+  "2.1.28": {
+    "previous": [
+      "nitya",
+      "am",
+      "prahasita"
+    ],
+    "result": [
+      "nitya",
+      "am",
+      "prahasita"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.61\")"
+      }
+    ],
+    "rule_id": "2.1.28",
+    "step_index": 6,
+    "surface": "ni/tyaprahasita",
+    "test": "r_6_2_61",
+    "suite": "cert24",
+    "expected": [
+      "ni/tyaprahasita",
+      "nityaprahasita/"
+    ],
+    "actual": [
+      "ni/tyaprahasita",
+      "nityaprahasita/"
+    ]
+  },
+  "3.4.14": {
+    "previous": [
+      "== End: Prepare Dhatu  =="
+    ],
+    "result": [
+      "pari",
+      "",
+      "pA",
+      "tavE"
+    ],
+    "rule_choices": [],
+    "rule_id": "3.4.14",
+    "step_index": 8,
+    "surface": "pa/ripAtavE/",
+    "test": "r_6_2_51",
+    "suite": "cert24",
+    "expected": [
+      "pa/ripAtavE/"
+    ],
+    "actual": [
+      "pa/ripAtavE/"
+    ]
+  },
+  "6.2.105": {
+    "previous": [
+      "sa/rvapAYcAl",
+      "a\\ka\\"
+    ],
+    "result": [
+      "sarva/pAYcAl",
+      "a\\ka\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.105",
+    "step_index": 24,
+    "surface": "sarva/pAYcAlaka",
+    "test": "r_6_2_105",
+    "suite": "cert24",
+    "expected": [
+      "sarva/pAYcAlaka"
+    ],
+    "actual": [
+      "sarva/pAYcAlaka"
+    ]
+  },
+  "6.2.110": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "prakzAlita/",
+      "",
+      "pA\\da\\"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.110\")"
+      }
+    ],
+    "rule_id": "6.2.110",
+    "step_index": 27,
+    "surface": "prakzAlita/pAda",
+    "test": "r_6_2_110",
+    "suite": "cert24",
+    "expected": [
+      "pra/kzAlitapAda",
+      "prakzAlita/pAda"
+    ],
+    "actual": [
+      "pra/kzAlitapAda",
+      "prakzAlita/pAda"
+    ]
+  },
+  "6.2.199": {
+    "previous": [
+      "vA/c",
+      "",
+      "pati/"
+    ],
+    "result": [
+      "vA\\c",
+      "",
+      "pa/ti"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.199",
+    "step_index": 27,
+    "surface": "vAkpa/ti",
+    "test": "r_6_2_199",
+    "suite": "cert24",
+    "expected": [
+      "vAkpa/ti"
+    ],
+    "actual": [
+      "vAkpa/ti"
+    ]
+  },
+  "6.2.35": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "dvA/",
+      "",
+      "da\\Sa\\n"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.35",
+    "step_index": 32,
+    "surface": "dvA/daSan",
+    "test": "r_6_2_35",
+    "suite": "cert24",
+    "expected": [
+      "dvA/daSan"
+    ],
+    "actual": [
+      "dvA/daSan"
+    ]
+  },
+  "6.2.49": {
+    "previous": [
+      "pra\\",
+      "",
+      "kf\\",
+      "ta/"
+    ],
+    "result": [
+      "pra/",
+      "",
+      "kf\\",
+      "ta\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.49",
+    "step_index": 48,
+    "surface": "pra/kfta",
+    "test": "r_6_2_49",
+    "suite": "cert24",
+    "expected": [
+      "pra/kfta"
+    ],
+    "actual": [
+      "pra/kfta"
+    ]
+  },
+  "6.2.50": {
+    "previous": [
+      "pra/",
+      "",
+      "ka\\r",
+      "tu\\m"
+    ],
+    "result": [
+      "pra/",
+      "",
+      "ka\\r",
+      "tu\\m"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.50",
+    "step_index": 49,
+    "surface": "pra/kartum",
+    "test": "r_6_2_50",
+    "suite": "cert24",
+    "expected": [
+      "pra/kartum"
+    ],
+    "actual": [
+      "pra/kartum"
+    ]
+  },
+  "6.2.51": {
+    "previous": [
+      "pa\\ri\\",
+      "",
+      "pA\\",
+      "ta/vE"
+    ],
+    "result": [
+      "pa/ri",
+      "",
+      "pA\\",
+      "tavE/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.51",
+    "step_index": 41,
+    "surface": "pa/ripAtavE/",
+    "test": "r_6_2_51",
+    "suite": "cert24",
+    "expected": [
+      "pa/ripAtavE/"
+    ],
+    "actual": [
+      "pa/ripAtavE/"
+    ]
+  },
+  "6.2.52": {
+    "previous": [
+      "prA/",
+      "",
+      "c",
+      ""
+    ],
+    "result": [
+      "prA/",
+      "",
+      "c",
+      ""
+    ],
+    "rule_choices": [
+      {
+        "decision": "Decline",
+        "rule": "Ashtadhyayi(\"8.2.6\")"
+      }
+    ],
+    "rule_id": "6.2.52",
+    "step_index": 45,
+    "surface": "prA/c",
+    "test": "r_6_2_52",
+    "suite": "cert24",
+    "expected": [
+      "prA/c",
+      "prA^c"
+    ],
+    "actual": [
+      "prA/c",
+      "prA^c"
+    ]
+  },
+  "6.2.53": {
+    "previous": [
+      "ny",
+      "",
+      "a/c",
+      ""
+    ],
+    "result": [
+      "ny",
+      "",
+      "a/c",
+      ""
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.53",
+    "step_index": 44,
+    "surface": "nya^c",
+    "test": "r_6_2_53",
+    "suite": "cert24",
+    "expected": [
+      "nya^c"
+    ],
+    "actual": [
+      "nya^c"
+    ]
+  },
+  "6.2.55": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "dvisuvarRa/",
+      "",
+      "Da\\na\\"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.55\")"
+      }
+    ],
+    "rule_id": "6.2.55",
+    "step_index": 26,
+    "surface": "dvisuvarRa/Dana",
+    "test": "r_6_2_55",
+    "suite": "cert24",
+    "expected": [
+      "dvisuvarRa/Dana",
+      "dvisuvarRaDana/"
+    ],
+    "actual": [
+      "dvisuvarRa/Dana",
+      "dvisuvarRaDana/"
+    ]
+  },
+  "6.2.61": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "ni/tya",
+      "",
+      "pra\\ha\\si\\ta\\"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.61\")"
+      }
+    ],
+    "rule_id": "6.2.61",
+    "step_index": 25,
+    "surface": "ni/tyaprahasita",
+    "test": "r_6_2_61",
+    "suite": "cert24",
+    "expected": [
+      "ni/tyaprahasita",
+      "nityaprahasita/"
+    ],
+    "actual": [
+      "ni/tyaprahasita",
+      "nityaprahasita/"
+    ]
+  }
+}

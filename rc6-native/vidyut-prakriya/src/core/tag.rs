@@ -368,6 +368,8 @@ pub enum Tag {
     /// Set on a term that holds both members of a compound that took 7.3.19. 8.4.2 does not
     /// cross the two members (dOrBAgineya).
     FlagDvipadaVrddhi,
+    /// Acquired uttarapada vrddhi under 7.3.12 or 7.3.13.
+    FlagDirectionalUttarapadaVrddhi,
     /// Designation of suffixes introduced by 5.3.112–118.
     Tadraja,
     /// Affix forming a component of a compound (5.4.68).
@@ -544,7 +546,7 @@ impl Tag {
             | Ru
             | FlagApatyaRequested
             | FlagInan
-            | FlagDvipadaVrddhi => return None,
+            | FlagDvipadaVrddhi | FlagDirectionalUttarapadaVrddhi => return None,
         })
     }
 
