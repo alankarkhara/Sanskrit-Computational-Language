@@ -128,10 +128,10 @@ jobs:
           set -euo pipefail
           for n in $(seq 6 23); do
             echo "CERT36_HISTORICAL cert$n"
-            cargo test --locked -p scl-cert-runner --test "cert$n" --quiet -- --test-threads=1
+            SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/historical-audit.jsonl" cargo test --locked -p scl-cert-runner --test "cert$n" --quiet -- --test-threads=1
           done 2>&1 | tee "$RUNNER_TEMP/scl-rc6/historical-native.log"
-          cargo test --locked -p scl-cert-runner --test supplemental --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/supplemental-native.log"
-          cargo test --locked -p scl-cert-runner --test kashika --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/kashika-enabled.log"
+          SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/supplemental-audit.jsonl" cargo test --locked -p scl-cert-runner --test supplemental --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/supplemental-native.log"
+          SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/kashika-enabled-audit.jsonl" cargo test --locked -p scl-cert-runner --test kashika --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/kashika-enabled.log"
       - name: Diagnostic forced Kashika and Vedic suites (known outstanding failures)
         if: always()
         working-directory: rc6-native
@@ -139,10 +139,14 @@ jobs:
           set +e
           set -o pipefail
           for suite in kashika vedic; do
-            timeout 420 cargo test --locked -p scl-cert-runner --test "$suite" --quiet -- --include-ignored --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/forced-$suite.log"
+            SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/forced-$suite-audit.jsonl" timeout 420 cargo test --locked -p scl-cert-runner --test "$suite" --quiet -- --include-ignored --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/forced-$suite.log"
             echo "CERT36_FORCED_STATUS $suite ${PIPESTATUS[0]}"
           done
           exit 0
+      - name: Extract exact historical native evidence for remaining IDs
+        if: always()
+        run: |
+          python -B research/rc6/cert36/audit_summary36.py research/rc6/cert36/native-pending-baseline.json "$RUNNER_TEMP/scl-rc6/"*-audit.jsonl | tee "$RUNNER_TEMP/scl-rc6/cert36-audit-summary.log"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

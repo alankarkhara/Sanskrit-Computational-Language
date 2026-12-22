@@ -174,8 +174,8 @@ fn run_at(sp: &mut SvaraPrakriya, i_x: usize) -> Option<SvaraState> {
         sp.mark_adi_udatta("6.1.203", i_x);
     } else if x.has_u_in(&["yuzmad", "asmad"]) {
         // ṅas (genitive singular) may already have lost its surface vowel.
-        if sp.p.terms()[i_x+1..].iter().any(|t|t.is(Sup::Nas))
-            && x.has_text_in(&["tava","mama"]) {
+        if sp.p.terms()[i_x+1..].iter().any(|t|t.is(Sup::Nas) ||
+            (t.is_sup() && t.has_tag(T::V6) && t.has_tag(T::Ekavacana))) {
             // ta/va, ma/ma
             sp.mark_adi_udatta("6.1.211", i_x);
         } else if y.is(Sup::Ne) {

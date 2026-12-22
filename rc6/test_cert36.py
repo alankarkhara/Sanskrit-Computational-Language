@@ -35,7 +35,7 @@ class Cert36NativeSentence(unittest.TestCase):
         self.assertEqual(r['status'],'unsupported_request')
     def test_typed_repeated_action(self):
         r = self.native.derive(dict(mode='vakya',scl_context='frequent_action',
-            expression=r'(vAkya (:tiN (:DAtu (qupa\\ca~^z BvAdi)) (Lat kartari praTama eka)) (:sup (:prAtipadika odana) puM dvitIyA eka))'))
+            expression='(vAkya (:tiN (:DAtu (BU BvAdi)) (Lat kartari praTama eka)) (:sup (:prAtipadika odana) puM dvitIyA eka))'))
         self.assertEqual(r['status'],'derived')
         self.assertTrue(any(s['canonical_rule_id']=='8.1.4' for v in r['variants'] for s in v['history']))
         self.assertIs(r['authorized'],False)
