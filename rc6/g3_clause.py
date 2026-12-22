@@ -70,6 +70,7 @@ class Grammar:
         for root,sanadi,sense,required,optional in self.verbs:
             if not isinstance(sense,str) or not sense or len(set(required+optional))!=len(required+optional) or set(required+optional)-set(SORTS) or "karta" in required+optional:raise ValueError("invalid frame")
         self.profile=fingerprint([SCHEMA,self.d.meta["commit"],self.nouns,self.verbs,LAKARAS,MAX_TOKENS,MAX_SEARCH,MAX_CANDIDATES])
+        if hasattr(self.d,'profile_id'): self.profile=fingerprint([self.profile,self.d.profile_id])
         self.nom=defaultdict(dict); self.pred=defaultdict(dict); self.failures=[]; self.stats=defaultdict(int); self.rule_ids=set()
         for stem,g,kind,sort,cat,person in self.nouns:
             for c,n in product(CASES,NUMBERS):
@@ -85,6 +86,29 @@ class Grammar:
             for g,n in product(("Pum","Stri","Napumsaka"),NUMBERS):
                 req=dict(mode="krdanta_subanta",root_id=root,sanadi=list(sanadi),krt="ktavatu",linga=g,vibhakti="Prathama",vacana=n)
                 self._add(self.pred,req,dict(frame=frame,voice="Kartari",number=n,person="Prathama",lakara=None,gender=g,category="predicative_ktavatu"))
+    @classmethod
+    def with_native(cls,binary,**profile):
+        """Opt-in exact native morphology; existing G2 path stays unchanged."""
+        from rc6.native_clause_deriver import NativeClauseDeriver
+        return cls(deriver=NativeClauseDeriver(binary),**profile)
+    def derive_typed_relation(self,role_facts,case_context,*,stem,stem_kind,gender,number,encoding="IAST"):
+        """Compose explicit role/case premises with this grammar's morphology.
+        Preserve every branch and report incomplete realizations explicitly.
+        Does not infer semantic premises from input text or authorize actions.
+        """
+        from rc6.panini_relations import role_to_cases
+        out=role_to_cases(role_facts,case_context)
+        for branch in out['branches']:
+            branch['realizations']=[]
+            for case in branch['case']['values']:
+                req=dict(mode='subanta',stem=stem,stem_kind=stem_kind,linga=gender,
+                         vibhakti=case,vacana=number,encoding=encoding)
+                branch['realizations'].append(dict(case=case,derivation=self.d.derive(req)))
+        out['profile']=self.profile
+        out['complete']=bool(out['branches']) and all(
+            b['realizations'] and all(r['derivation']['status']=='derived' for r in b['realizations'])
+            for b in out['branches'])
+        return out
     def _add(self,index,req,analysis):
         r=self.d.derive(req);self.stats["requests"]+=1
         if r["status"] not in ("derived","no_derivation_returned"):
