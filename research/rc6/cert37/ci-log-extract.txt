@@ -1,0 +1,119 @@
+2026-12-22T22:31:16.5515784Z Ran 419 tests in 20.193s
+2026-12-22T22:31:16.5516249Z OK
+2026-12-22T22:31:51.7360526Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:31:52.2429845Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:31:52.7018490Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:31:53.3273850Z test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+2026-12-22T22:31:59.7216836Z test_g3_routes_native_roles_and_cases (test_cert37.Cert37.test_g3_routes_native_roles_and_cases) ... ok
+2026-12-22T22:31:59.9505738Z test_native_python_profile_parity (test_cert37.Cert37.test_native_python_profile_parity) ... ok
+2026-12-22T22:32:01.9486365Z Ran 274 tests in 6.698s
+2026-12-22T22:32:01.9489381Z OK
+2026-12-22T22:32:02.2844487Z test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:02.5346599Z test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:02.5483654Z CERT36_HISTORICAL cert6
+2026-12-22T22:32:02.7473098Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+2026-12-22T22:32:02.7496270Z CERT36_HISTORICAL cert7
+2026-12-22T22:32:02.9976497Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:02.9998493Z CERT36_HISTORICAL cert8
+2026-12-22T22:32:03.1975523Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+2026-12-22T22:32:03.2000176Z CERT36_HISTORICAL cert9
+2026-12-22T22:32:03.4089515Z test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:03.4111998Z CERT36_HISTORICAL cert10
+2026-12-22T22:32:03.6445137Z test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:32:03.6473347Z CERT36_HISTORICAL cert11
+2026-12-22T22:32:03.8939617Z test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:32:03.8963234Z CERT36_HISTORICAL cert12
+2026-12-22T22:32:04.1411460Z test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:04.1434815Z CERT36_HISTORICAL cert13
+2026-12-22T22:32:04.3871203Z test result: ok. 45 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:32:04.3895821Z CERT36_HISTORICAL cert14
+2026-12-22T22:32:04.6230600Z test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:04.6255088Z CERT36_HISTORICAL cert15
+2026-12-22T22:32:04.8809387Z test result: ok. 58 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:32:04.8832418Z CERT36_HISTORICAL cert16
+2026-12-22T22:32:05.1190068Z test result: ok. 22 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:05.1209782Z CERT36_HISTORICAL cert17
+2026-12-22T22:32:05.3558567Z test result: ok. 25 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:05.3587132Z CERT36_HISTORICAL cert18
+2026-12-22T22:32:05.5786107Z test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:05.5808745Z CERT36_HISTORICAL cert19
+2026-12-22T22:32:05.8024281Z test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:32:05.8045931Z CERT36_HISTORICAL cert20
+2026-12-22T22:32:06.0111230Z test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T22:32:06.0132399Z CERT36_HISTORICAL cert21
+2026-12-22T22:32:06.2691610Z test result: ok. 53 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:32:06.2713404Z CERT36_HISTORICAL cert22
+2026-12-22T22:32:06.5697291Z test result: ok. 88 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-12-22T22:32:06.5721157Z CERT36_HISTORICAL cert23
+2026-12-22T22:32:06.8191262Z test result: ok. 43 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-22T22:32:11.2504223Z test result: ok. 1320 passed; 0 failed; 37 ignored; 0 measured; 0 filtered out; finished in 2.13s
+2026-12-22T22:32:17.2747629Z test result: ok. 2133 passed; 0 failed; 78 ignored; 0 measured; 0 filtered out; finished in 2.84s
+2026-12-22T22:32:17.5681404Z kashika_1_3::sutra_1_3_89 --- FAILED
+2026-12-22T22:32:17.5686775Z kashika_1_3::sutra_1_3_89_v1 --- FAILED
+2026-12-22T22:32:17.6071022Z kashika_1_4::sutra_1_4_61 --- FAILED
+2026-12-22T22:32:17.6084058Z kashika_1_4::sutra_1_4_63 --- FAILED
+2026-12-22T22:32:17.6186363Z kashika_1_4::sutra_1_4_74 --- FAILED
+2026-12-22T22:32:17.6485796Z kashika_2_1::sutra_2_1_6 --- FAILED
+2026-12-22T22:32:17.6508592Z kashika_2_1::sutra_2_1_64 --- FAILED
+2026-12-22T22:32:17.6711294Z kashika_2_4::sutra_2_4_35 --- FAILED
+2026-12-22T22:32:17.6746936Z kashika_2_4::sutra_2_4_37_v1 --- FAILED
+2026-12-22T22:32:17.6897190Z kashika_2_4::sutra_2_4_47 --- FAILED
+2026-12-22T22:32:17.6996502Z kashika_2_4::sutra_2_4_54 --- FAILED
+2026-12-22T22:32:17.7072591Z kashika_2_4::sutra_2_4_74 --- FAILED
+2026-12-22T22:32:17.9284706Z kashika_3_2::sutra_3_2_130 --- FAILED
+2026-12-22T22:32:17.9846212Z kashika_3_2::sutra_3_2_27 --- FAILED
+2026-12-22T22:32:18.0484768Z kashika_3_2::sutra_3_2_76 --- FAILED
+2026-12-22T22:32:18.0807739Z kashika_3_3::sutra_3_3_126 --- FAILED
+2026-12-22T22:32:18.2196778Z kashika_3_4::sutra_3_4_96 --- FAILED
+2026-12-22T22:32:18.3217843Z kashika_4_2::sutra_4_2_114 --- FAILED
+2026-12-22T22:32:18.3225934Z kashika_4_2::sutra_4_2_115 --- FAILED
+2026-12-22T22:32:18.3525882Z kashika_4_2::sutra_4_2_87 --- FAILED
+2026-12-22T22:32:18.3531648Z kashika_4_2::sutra_4_2_92 --- FAILED
+2026-12-22T22:32:18.3579383Z kashika_4_3::sutra_4_3_108 --- FAILED
+2026-12-22T22:32:18.3583763Z kashika_4_3::sutra_4_3_110 --- FAILED
+2026-12-22T22:32:18.3700916Z kashika_4_3::sutra_4_3_15 --- FAILED
+2026-12-22T22:32:18.3897618Z kashika_4_3::sutra_4_3_8 --- FAILED
+2026-12-22T22:32:18.4606955Z kashika_5_1::sutra_5_1_13 --- FAILED
+2026-12-22T22:32:18.4800920Z kashika_5_1::sutra_5_1_5 --- FAILED
+2026-12-22T22:32:18.4989466Z kashika_5_2::sutra_5_2_1 --- FAILED
+2026-12-22T22:32:18.5194524Z kashika_5_2::sutra_5_2_32 --- FAILED
+2026-12-22T22:32:18.5291486Z kashika_5_2::sutra_5_2_44 --- FAILED
+2026-12-22T22:32:18.5933020Z kashika_5_4::sutra_5_4_134 --- FAILED
+2026-12-22T22:32:18.6041864Z kashika_5_4::sutra_5_4_19 --- FAILED
+2026-12-22T22:32:18.6139930Z kashika_5_4::sutra_5_4_43 --- FAILED
+2026-12-22T22:32:18.6446488Z kashika_6_1::sutra_6_1_109 --- FAILED
+2026-12-22T22:32:18.6912679Z kashika_6_1::sutra_6_1_162 --- FAILED
+2026-12-22T22:32:18.7987608Z kashika_6_2::sutra_6_2_179 --- FAILED
+2026-12-22T22:32:18.7991071Z kashika_6_2::sutra_6_2_180 --- FAILED
+2026-12-22T22:32:18.8550232Z kashika_6_3::sutra_6_3_68 --- FAILED
+2026-12-22T22:32:18.8919194Z kashika_6_4::sutra_6_4_11 --- FAILED
+2026-12-22T22:32:18.9465645Z kashika_6_4::sutra_6_4_130 --- FAILED
+2026-12-22T22:32:18.9692635Z kashika_6_4::sutra_6_4_147 --- FAILED
+2026-12-22T22:32:18.9694924Z kashika_6_4::sutra_6_4_149 --- FAILED
+2026-12-22T22:32:19.0744054Z kashika_6_4::sutra_6_4_62 --- FAILED
+2026-12-22T22:32:19.1217923Z kashika_6_4::sutra_6_4_83 --- FAILED
+2026-12-22T22:32:19.1488704Z kashika_6_4::sutra_6_4_97 --- FAILED
+2026-12-22T22:32:19.4189253Z kashika_7_2::sutra_7_2_53 --- FAILED
+2026-12-22T22:32:19.4887646Z kashika_7_2::sutra_7_2_78 --- FAILED
+2026-12-22T22:32:19.5464665Z kashika_7_3::sutra_7_3_2 --- FAILED
+2026-12-22T22:32:19.9254747Z kashika_8_2::sutra_8_2_29 --- FAILED
+2026-12-22T22:32:19.9303354Z kashika_8_2::sutra_8_2_33 --- FAILED
+2026-12-22T22:32:19.9340846Z kashika_8_2::sutra_8_2_36 --- FAILED
+2026-12-22T22:32:19.9341096Z kashika_8_2::sutra_8_2_37 --- FAILED
+2026-12-22T22:32:19.9372088Z kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw --- FAILED
+2026-12-22T22:32:19.9586930Z kashika_8_2::sutra_8_2_46 --- FAILED
+2026-12-22T22:32:19.9589303Z kashika_8_2::sutra_8_2_47 --- FAILED
+2026-12-22T22:32:19.9673374Z kashika_8_2::sutra_8_2_58 --- FAILED
+2026-12-22T22:32:19.9675871Z kashika_8_2::sutra_8_2_59 --- FAILED
+2026-12-22T22:32:19.9678169Z kashika_8_2::sutra_8_2_60 --- FAILED
+2026-12-22T22:32:19.9733783Z kashika_8_2::sutra_8_2_66 --- FAILED
+2026-12-22T22:32:19.9979420Z kashika_8_3::sutra_8_3_101 --- FAILED
+2026-12-22T22:32:20.0444312Z kashika_8_3::sutra_8_3_6 --- FAILED
+2026-12-22T22:32:20.2226723Z kashika_8_4::sutra_8_4_63 --- FAILED
+2026-12-22T22:32:20.2663731Z test result: FAILED. 2149 passed; 62 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.89s
+2026-12-22T22:32:20.2663981Z CERT36_FORCED_STATUS kashika 101
+2026-12-22T22:32:20.2869732Z error: couldn't read `scl-cert-runner/tests/vedic/../data/rv_let_aorist_corpus.tsv`: No such file or directory (os error 2)
+2026-12-22T22:32:20.2879320Z error: couldn't read `scl-cert-runner/tests/vedic/../data/rv_let_corpus.tsv`: No such file or directory (os error 2)
+2026-12-22T22:32:20.3586099Z error: couldn't read `scl-cert-runner/tests/vedic/../data/rv_let_perfect_corpus.tsv`: No such file or directory (os error 2)
+2026-12-22T22:32:20.4452755Z CERT36_FORCED_STATUS vedic 101
+2026-12-22T22:32:20.6177332Z CERT36_AUDIT_SUMMARY {"comparisons": 27927, "exact": 27865, "pending_ids_witnessed": 5}

@@ -1,0 +1,2885 @@
+[
+  {
+    "rule": "1.4.24",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "fixed_reference": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "separation_source",
+      "root": "pac"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.24"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.25",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "fear",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "fear_source",
+      "root": "pac"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.25"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.26",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "be_weary",
+      "event_relation": true,
+      "prefix": "parA",
+      "prefixed": false,
+      "relation": "unbearable",
+      "root": "ji"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.26"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.27",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "prevent",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "desired_object_prevented",
+      "root": "pac"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.27"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.28",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "conceal",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "avoided_observer",
+      "root": "pac"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.28"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.29",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "formal_learning",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "teacher",
+      "root": "pac"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.29"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.30",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "birth",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "material_origin",
+      "root": "jan"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.30"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.31",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "arise",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "origin",
+      "root": "BU"
+    },
+    "expected": [
+      "apadana"
+    ],
+    "actual": [
+      "apadana"
+    ],
+    "positive_ids": [
+      "1.4.31"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.32",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "transfer",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "intended_recipient",
+      "root": "pac"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.32"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.33",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "please",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "pleased_experiencer",
+      "root": "pac"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.33"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.34",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "intended_informee",
+      "root": "SlAG"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.34"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.35",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "owe",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "creditor",
+      "root": "Df"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.35"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.36",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "desired_object",
+      "root": "spfha"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.36"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.37",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "anger",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "anger_target",
+      "root": "kruD"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.37"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.38",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "anger",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": true,
+      "relation": "anger_target",
+      "root": "kruD"
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.38"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.39",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "ask_fortune",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "fortune_subject",
+      "root": "rAD"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.39"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.40",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "promise",
+      "event_relation": true,
+      "prefix": "prati",
+      "prefixed": false,
+      "relation": "prior_agent",
+      "root": "Sru"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.40"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.41",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "encourage",
+      "event_relation": true,
+      "prefix": "anu",
+      "prefixed": false,
+      "relation": "prior_agent",
+      "root": "gF"
+    },
+    "expected": [
+      "sampradana"
+    ],
+    "actual": [
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.41"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.42",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "principal_means",
+      "root": "pac"
+    },
+    "expected": [
+      "karana"
+    ],
+    "actual": [
+      "karana"
+    ],
+    "positive_ids": [
+      "1.4.42"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.43",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "play",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "principal_means",
+      "root": "div"
+    },
+    "expected": [
+      "karana",
+      "karman"
+    ],
+    "actual": [
+      "karana",
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.43"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.44",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "hire",
+      "event_relation": true,
+      "prefix": "pari",
+      "prefixed": false,
+      "relation": "principal_means",
+      "root": "krI"
+    },
+    "expected": [
+      "karana",
+      "sampradana"
+    ],
+    "actual": [
+      "karana",
+      "sampradana"
+    ],
+    "positive_ids": [
+      "1.4.44"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.45",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "substrate",
+      "root": "pac"
+    },
+    "expected": [
+      "adhikarana"
+    ],
+    "actual": [
+      "adhikarana"
+    ],
+    "positive_ids": [
+      "1.4.45"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.46",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "aDi",
+      "prefixed": false,
+      "relation": "substrate",
+      "root": "As"
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.46"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.47",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "aBini",
+      "prefixed": false,
+      "relation": "substrate",
+      "root": "viS"
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.47"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.48",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "upa",
+      "prefixed": false,
+      "relation": "substrate",
+      "root": "vas"
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.48"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.49",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "intended_patient",
+      "root": "pac"
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.49"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.50",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "unintended_patient",
+      "root": "pac",
+      "similarly_affected": true
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.50"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.51",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "other_role_expressed": false,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "secondary_patient",
+      "root": "pac"
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.51"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.52",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "base_class": "motion",
+      "causative": true,
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "causee",
+      "root": "pac"
+    },
+    "expected": [
+      "karman"
+    ],
+    "actual": [
+      "karman"
+    ],
+    "positive_ids": [
+      "1.4.52"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.53",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "base_class": "other_transitive",
+      "causative": true,
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "causee",
+      "root": "kf"
+    },
+    "expected": [
+      "karman",
+      "karta"
+    ],
+    "actual": [
+      "karman",
+      "karta"
+    ],
+    "positive_ids": [
+      "1.4.53"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.54",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "independent_agent",
+      "root": "pac"
+    },
+    "expected": [
+      "karta"
+    ],
+    "actual": [
+      "karta"
+    ],
+    "positive_ids": [
+      "1.4.54"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.55",
+    "passed": true,
+    "domain": "karaka",
+    "request": {
+      "causative": true,
+      "event": "cook",
+      "event_relation": true,
+      "prefix": "",
+      "prefixed": false,
+      "relation": "causer",
+      "root": "pac"
+    },
+    "expected": [
+      "karta"
+    ],
+    "actual": [
+      "karta"
+    ],
+    "positive_ids": [
+      "1.4.55"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.84",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "anu",
+      "root": "pac",
+      "sense": "sign",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.84",
+      "1.4.90"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.85",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "anu",
+      "root": "pac",
+      "sense": "instrumental_relation",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.85"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.86",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "anu",
+      "root": "pac",
+      "sense": "inferior",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.86"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.87",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "upa",
+      "root": "pac",
+      "sense": "superior",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.87"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.88",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "apa",
+      "root": "pac",
+      "sense": "exclusion",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.88"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.89",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "A",
+      "root": "pac",
+      "sense": "limit",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.89"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.90",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "prati",
+      "root": "pac",
+      "sense": "share",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.90"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.91",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "aBi",
+      "root": "pac",
+      "sense": "description",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.91"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.92",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "prati",
+      "root": "pac",
+      "sense": "exchange",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.92"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.93",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "pari",
+      "root": "pac",
+      "sense": "expletive",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.93"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.94",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "su",
+      "root": "pac",
+      "sense": "respect",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.94"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.95",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "ati",
+      "root": "pac",
+      "sense": "excess",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.95"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.96",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "api",
+      "root": "pac",
+      "sense": "permission",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.96"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.97",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "aDi",
+      "root": "pac",
+      "sense": "lordship",
+      "verb_prefix": false
+    },
+    "expected": [
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.97"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "1.4.98",
+    "passed": true,
+    "domain": "particle",
+    "request": {
+      "particle": "aDi",
+      "root": "kf",
+      "sense": "make",
+      "verb_prefix": false
+    },
+    "expected": [
+      "gati",
+      "karmapravacaniya"
+    ],
+    "actual": [
+      "gati",
+      "karmapravacaniya"
+    ],
+    "positive_ids": [
+      "1.4.98"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.2",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "actual": [
+      "Dvitiya"
+    ],
+    "positive_ids": [
+      "2.3.2"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.3",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "vedic",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "hu",
+      "route": false
+    },
+    "expected": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "actual": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.3"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.4",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "antarA",
+      "relation": "governed"
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "actual": [
+      "Dvitiya"
+    ],
+    "positive_ids": [
+      "2.3.4"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.5",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "completion": false,
+      "continuous": true,
+      "expressed": false,
+      "measure": "time",
+      "relation": "extent"
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "actual": [
+      "Dvitiya"
+    ],
+    "positive_ids": [
+      "2.3.5"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.6",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "completion": true,
+      "continuous": true,
+      "expressed": false,
+      "measure": "time",
+      "relation": "extent"
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "actual": [
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.6"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.7",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "between_events": true,
+      "expressed": false,
+      "measure": "time",
+      "relation": "interval"
+    },
+    "expected": [
+      "Panchami",
+      "Saptami"
+    ],
+    "actual": [
+      "Panchami",
+      "Saptami"
+    ],
+    "positive_ids": [
+      "2.3.7"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.8",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "particle": "anu",
+      "particle_class": "karmapravacaniya",
+      "relation": "particle_government",
+      "sense": "sign"
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "actual": [
+      "Dvitiya"
+    ],
+    "positive_ids": [
+      "2.3.8"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.9",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "particle": "upa",
+      "particle_class": "karmapravacaniya",
+      "relation": "particle_government",
+      "sense": "superior"
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "actual": [
+      "Saptami"
+    ],
+    "positive_ids": [
+      "2.3.9"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.10",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "particle": "apa",
+      "particle_class": "karmapravacaniya",
+      "relation": "particle_government",
+      "sense": "exclusion"
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "actual": [
+      "Panchami"
+    ],
+    "positive_ids": [
+      "2.3.10"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.11",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "particle": "prati",
+      "particle_class": "karmapravacaniya",
+      "relation": "particle_government",
+      "sense": "exchange"
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "actual": [
+      "Panchami"
+    ],
+    "positive_ids": [
+      "2.3.11"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.12",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "physical_motion",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Caturthi",
+      "Dvitiya"
+    ],
+    "actual": [
+      "Caturthi",
+      "Dvitiya"
+    ],
+    "positive_ids": [
+      "2.3.12"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.13",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "sampradana",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "actual": [
+      "Caturthi"
+    ],
+    "positive_ids": [
+      "2.3.13"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.14",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "purpose_infinitive_omitted": true,
+      "relation": "omitted_purpose_object"
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "actual": [
+      "Caturthi"
+    ],
+    "positive_ids": [
+      "2.3.14"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.15",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "infinitival_meaning": true,
+      "relation": "purpose_action_noun"
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "actual": [
+      "Caturthi"
+    ],
+    "positive_ids": [
+      "2.3.15"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.16",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "namas",
+      "relation": "governed"
+    },
+    "expected": [
+      "Caturthi"
+    ],
+    "actual": [
+      "Caturthi"
+    ],
+    "positive_ids": [
+      "2.3.16"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.17",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": true,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "man",
+      "route": false
+    },
+    "expected": [
+      "Caturthi",
+      "Dvitiya"
+    ],
+    "actual": [
+      "Caturthi",
+      "Dvitiya"
+    ],
+    "positive_ids": [
+      "2.3.17"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.18",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karta",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "actual": [
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.18"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.19",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "saha",
+      "principal": false,
+      "relation": "accompaniment"
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "actual": [
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.19"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.20",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "limb_defective": true,
+      "relation": "impairment_limb"
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "actual": [
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.20"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.21",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "indicates_state": true,
+      "relation": "state_indicator"
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "actual": [
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.21"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.22",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "sam",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "jYA",
+      "route": false
+    },
+    "expected": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "actual": [
+      "Dvitiya",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.22"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.23",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "agent": false,
+      "debt": false,
+      "expressed": false,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false,
+      "quality": false,
+      "relation": "cause"
+    },
+    "expected": [
+      "Trtiya"
+    ],
+    "actual": [
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.23"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.24",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "agent": false,
+      "debt": true,
+      "expressed": false,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false,
+      "quality": false,
+      "relation": "cause"
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "actual": [
+      "Panchami"
+    ],
+    "positive_ids": [
+      "2.3.24"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.25",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "agent": false,
+      "debt": false,
+      "expressed": false,
+      "gender": "Pum",
+      "governor": "",
+      "pronoun": false,
+      "quality": true,
+      "relation": "cause"
+    },
+    "expected": [
+      "Panchami",
+      "Trtiya"
+    ],
+    "actual": [
+      "Panchami",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.25"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.26",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "agent": false,
+      "debt": false,
+      "expressed": false,
+      "gender": "Pum",
+      "governor": "hetu",
+      "pronoun": false,
+      "quality": false,
+      "relation": "cause"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.26"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.27",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "agent": false,
+      "debt": false,
+      "expressed": false,
+      "gender": "Pum",
+      "governor": "hetu",
+      "pronoun": true,
+      "quality": false,
+      "relation": "cause"
+    },
+    "expected": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "actual": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.27"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.28",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "apadana",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "actual": [
+      "Panchami"
+    ],
+    "positive_ids": [
+      "2.3.28"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.29",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "anya",
+      "relation": "governed"
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "actual": [
+      "Panchami"
+    ],
+    "positive_ids": [
+      "2.3.29"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.30",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor_suffix": "atasuc",
+      "relation": "directional_government"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.30"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.31",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor_suffix": "enap",
+      "relation": "directional_government"
+    },
+    "expected": [
+      "Dvitiya",
+      "Sasthi"
+    ],
+    "actual": [
+      "Dvitiya",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.31"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.32",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "vinA",
+      "relation": "governed"
+    },
+    "expected": [
+      "Dvitiya",
+      "Panchami",
+      "Trtiya"
+    ],
+    "actual": [
+      "Dvitiya",
+      "Panchami",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.32"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.33",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "stoka",
+      "material": false,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karana",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Panchami",
+      "Trtiya"
+    ],
+    "actual": [
+      "Panchami",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.33"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.34",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "dUra",
+      "relation": "distance_reference"
+    },
+    "expected": [
+      "Panchami",
+      "Sasthi"
+    ],
+    "actual": [
+      "Panchami",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.34"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.35",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "lemma": "dUra",
+      "relation": "distance_expression"
+    },
+    "expected": [
+      "Dvitiya",
+      "Panchami",
+      "Saptami",
+      "Trtiya"
+    ],
+    "actual": [
+      "Dvitiya",
+      "Panchami",
+      "Saptami",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.35",
+      "2.3.36"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.36",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "adhikarana",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "actual": [
+      "Saptami"
+    ],
+    "positive_ids": [
+      "2.3.36"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.37",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "another_event": true,
+      "disregard": false,
+      "expressed": false,
+      "relation": "absolute_time"
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "actual": [
+      "Saptami"
+    ],
+    "positive_ids": [
+      "2.3.37"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.38",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "another_event": true,
+      "disregard": true,
+      "expressed": false,
+      "relation": "absolute_time"
+    },
+    "expected": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "actual": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.38"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.39",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "svAmin",
+      "relation": "governed"
+    },
+    "expected": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "actual": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.39"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.40",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "dedicated": true,
+      "expressed": false,
+      "governor": "kuSala",
+      "relation": "governed"
+    },
+    "expected": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "actual": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.40"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.41",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "member_of_class": true,
+      "relation": "selection",
+      "separate": false
+    },
+    "expected": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "actual": [
+      "Saptami",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.41"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.42",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "member_of_class": false,
+      "relation": "selection",
+      "separate": true
+    },
+    "expected": [
+      "Panchami"
+    ],
+    "actual": [
+      "Panchami"
+    ],
+    "positive_ids": [
+      "2.3.42"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.43",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "sADu",
+      "prati_present": false,
+      "relation": "governed",
+      "respect": true
+    },
+    "expected": [
+      "Saptami"
+    ],
+    "actual": [
+      "Saptami"
+    ],
+    "positive_ids": [
+      "2.3.43"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.44",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "utsuka",
+      "relation": "governed"
+    },
+    "expected": [
+      "Saptami",
+      "Trtiya"
+    ],
+    "actual": [
+      "Saptami",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.44"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.45",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "affix_elision": "lup",
+      "expressed": false,
+      "relation": "asterism_time"
+    },
+    "expected": [
+      "Saptami",
+      "Trtiya"
+    ],
+    "actual": [
+      "Saptami",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.45"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.46",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "relation": "nominal_only"
+    },
+    "expected": [
+      "Prathama"
+    ],
+    "actual": [
+      "Prathama"
+    ],
+    "positive_ids": [
+      "2.3.46"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.47",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "relation": "address"
+    },
+    "expected": [
+      "Sambodhana"
+    ],
+    "actual": [
+      "Sambodhana"
+    ],
+    "positive_ids": [
+      "2.3.47"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.51",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "non_cognition",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karana",
+      "root": "jYA",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.51"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.52",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "remember",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.52"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.53",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "improve",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "kf",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.53"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.54",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": true,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "afflict",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "ruj",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.54"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.55",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "bless",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "nAT",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.55"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.56",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "injure",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "piz",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.56"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.57",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "stake",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "paR",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.57"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.58",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "stake",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "div",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.58"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.59",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "stake",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": true,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "div",
+      "route": false
+    },
+    "expected": [
+      "Dvitiya",
+      "Sasthi"
+    ],
+    "actual": [
+      "Dvitiya",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.59"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.60",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "stake",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "brahmana",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "div",
+      "route": false
+    },
+    "expected": [
+      "Dvitiya"
+    ],
+    "actual": [
+      "Dvitiya"
+    ],
+    "positive_ids": [
+      "2.3.60"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.61",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": true,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "prezya",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": true,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "karman",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.61"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.63",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "none",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "vedic",
+      "relation": "verbal_role",
+      "role": "karana",
+      "root": "yaj",
+      "route": false
+    },
+    "expected": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "actual": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.63"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.64",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "abstract_agent": false,
+      "animate": false,
+      "contempt": false,
+      "deity_recipient": false,
+      "event": "cook",
+      "expressed": false,
+      "frequency_affix": "kftvasuc",
+      "governor": "",
+      "lemma": "anna",
+      "material": true,
+      "measure": "time",
+      "offering": false,
+      "prefix": "",
+      "prefixed": false,
+      "register": "classical",
+      "relation": "verbal_role",
+      "role": "adhikarana",
+      "root": "pac",
+      "route": false
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.64"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.65",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "affix": "lyuw",
+      "both_agent_object": false,
+      "expressed": false,
+      "krtya": false,
+      "locative_participle": false,
+      "ordinary_krt": true,
+      "present_sense": false,
+      "relation": "krt_dependent",
+      "role": "karta"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.65"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.66",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "affix": "lyuw",
+      "both_agent_object": true,
+      "expressed": false,
+      "krtya": false,
+      "locative_participle": false,
+      "ordinary_krt": true,
+      "present_sense": false,
+      "relation": "krt_dependent",
+      "role": "karman"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.66"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.67",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "affix": "kta",
+      "both_agent_object": false,
+      "expressed": false,
+      "krtya": false,
+      "locative_participle": false,
+      "ordinary_krt": false,
+      "present_sense": true,
+      "relation": "krt_dependent",
+      "role": "karta"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.67"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.68",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "affix": "kta",
+      "both_agent_object": false,
+      "expressed": false,
+      "krtya": false,
+      "locative_participle": true,
+      "ordinary_krt": false,
+      "present_sense": false,
+      "relation": "krt_dependent",
+      "role": "karta"
+    },
+    "expected": [
+      "Sasthi"
+    ],
+    "actual": [
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.68"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.71",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "affix": "tavya",
+      "both_agent_object": false,
+      "expressed": false,
+      "krtya": true,
+      "locative_participle": false,
+      "ordinary_krt": false,
+      "present_sense": false,
+      "relation": "krt_dependent",
+      "role": "karta"
+    },
+    "expected": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "actual": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.71"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.72",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "tulya",
+      "relation": "comparison"
+    },
+    "expected": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "actual": [
+      "Sasthi",
+      "Trtiya"
+    ],
+    "positive_ids": [
+      "2.3.72"
+    ],
+    "negative_ids": []
+  },
+  {
+    "rule": "2.3.73",
+    "passed": true,
+    "domain": "case",
+    "request": {
+      "expressed": false,
+      "governor": "hita",
+      "relation": "blessing"
+    },
+    "expected": [
+      "Caturthi",
+      "Sasthi"
+    ],
+    "actual": [
+      "Caturthi",
+      "Sasthi"
+    ],
+    "positive_ids": [
+      "2.3.73"
+    ],
+    "negative_ids": []
+  }
+]

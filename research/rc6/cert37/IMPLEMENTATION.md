@@ -45,3 +45,14 @@ against the CERT36 ledger. This is **combined native operation evidence**,
 NOT complete prakriya coverage or strict independent normative certification.
 Neither native nor compatibility route can infer explicit semantic facts
 from unrestricted language; no workflow authorization is granted.
+
+## Profile generation and audit
+`generate_profile.py` reproduces the exact compiled specification and fixtures
+from the inherited CERT26 modules (SHA-256 of `rc6/panini_relations.py`:
+`7d442decbccaa0f3506c293d647d6f8c6e7d1615a1d2354b3d4bf05c5c0b5c83`;
+`rc6/test_cert26.py`:
+`afdf26c38bf4483d78e2e765b8d4610bb024720ae5294a5bef43043629064870`).
+`verify_ledger.py` checks the fixed expected fixtures against actual CI probe
+records and counts only unique rule IDs absent from the previous ledger.
+The checked-in witness index summarizes the actual CI traces; full records
+and complete cumulative ledger are retained in the private checkpoint.
