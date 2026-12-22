@@ -1470,7 +1470,7 @@ pub(crate) fn derive_vakya_pada_forms(
 
 /// Derives a vakya from padas that have already been derived (see `derive_vakya_pada_forms`).
 pub(crate) fn derive_vakya(mut prakriya: Prakriya, padas: &[VakyaPada]) -> Result<Prakriya> {
-    for pada in padas {
+    fn append(prakriya: &mut Prakriya, pada: &VakyaPada) {
         let start = prakriya.terms().len();
         prakriya.extend(&pada.terms);
         if pada.prakriya.is_some() {
@@ -1485,9 +1485,89 @@ pub(crate) fn derive_vakya(mut prakriya: Prakriya, padas: &[VakyaPada]) -> Resul
         }
     }
 
+    use crate::SclContext as C;
+    // Context is explicitly supplied; never infer it from lexical repetition or syntax.
+    let context = prakriya.config.scl_context;
+    let scoped = matches!(context, C::FrequentAction | C::ExhaustiveDistribution
+        | C::Exclusion | C::VedicMeterFill | C::Proximity | C::RespectiveAllocation);
+    if scoped {
+        let first = match padas.first() { Some(x) => x, None => return Err(Error::Abort(vec![])) };
+        let text: String = first.terms.iter().map(|t| t.text.as_str()).collect();
+        let typed = first.prakriya.is_some();
+        let particle = first.terms.len() == 1 && first.terms[0].has_tag(Tag::Nipata);
+        let rule = match context {
+            C::FrequentAction if typed && first.terms.iter().any(|t|t.is_tin()) => "8.1.4",
+            C::ExhaustiveDistribution if typed && first.terms.iter().any(|t|t.is_sup())
+                && !first.terms.iter().any(|t|t.is_tin()) => "8.1.4",
+            C::Exclusion if particle && text == "pari" => "8.1.5",
+            C::VedicMeterFill if prakriya.is_chandasi() && particle
+                && ["pra","sam","upa","ud","ut"].contains(&text.as_str()) => "8.1.6",
+            C::Proximity if particle && ["upari","aDi","aDas"].contains(&text.as_str()) => "8.1.7",
+            C::RespectiveAllocation if particle && text == "yaTA" => "8.1.14",
+            _ => return Err(Error::Abort(vec![])),
+        };
+        append(&mut prakriya, first);
+        if rule == "8.1.14" {
+            // The prescribed neuter indeclinable is lexical, not a generic repetition.
+            prakriya.run_at(rule, 0, |t| t.set_text("yaTAyaTam"));
+        } else {
+            let n = prakriya.terms().len();
+            let select = |p: &mut Prakriya| for t in p.terms_mut() {t.add_tag(Tag::FlagRepetitionSelected);};
+            // The Kashika's non-compound pari option is retained.
+            let selected = if rule == "8.1.5" { prakriya.optional_run(rule, select) }
+                else { prakriya.run(rule, select) };
+            if selected {
+                prakriya.run("8.1.1", |p| append(p, first));
+                prakriya.run("8.1.2", |p| for t in &mut p.terms_mut()[n..] {t.add_tag(Tag::Amredita);});
+                if prakriya.use_svaras() {
+                    prakriya.run("8.1.3", |p| for t in &mut p.terms_mut()[n..] {
+                        t.set_svara(crate::core::term::Svara::Anudatta);
+                    });
+                }
+            }
+        }
+        for pada in &padas[1..] {append(&mut prakriya, pada);}
+    } else {
+        for pada in padas {append(&mut prakriya, pada);}
+    }
+
     let p = &mut prakriya;
     p.stage = Stage::Vakya;
     run_vakya_rules(p);
+    if matches!(context, C::RecitationGemination | C::SakatayanaRecitation | C::SakalyaRecitation | C::LongVowelRecitation) {
+        if padas.len() != 1 || padas[0].prakriya.is_some() || p.terms().len() != 1 {
+            return Err(Error::Abort(vec![]));
+        }
+        let text = p.get(0).ok_or(Error::Abort(vec![]))?.text.clone();
+        let a = text.as_bytes();
+        let vowel = |c:u8| b"aAiIuUfFxXeEoO".contains(&c);
+        let consonant = |c:u8| b"kKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzsh".contains(&c);
+        // Bounded stable unaspirated sounds only; aspirated doubling needs 8.4.53.
+        let stable = |c:u8| b"kgcjwqtdpbNRYnmyvlSzs".contains(&c);
+        let candidate = (1..a.len()).find_map(|i| {
+            if !stable(a[i]) {return None;}
+            if i >= 2 && vowel(a[i-2]) && b"rh".contains(&a[i-1]) {
+                Some((i,"8.4.46",i-2))
+            } else if vowel(a[i-1]) && i+1 < a.len() && consonant(a[i+1]) {
+                Some((i,"8.4.47",i-1))
+            } else {None}
+        });
+        if let Some((i,rule,v)) = candidate {
+            let cluster = a[v+1..].iter().take_while(|&&c|consonant(c)).count();
+            let block = if b"Szs".contains(&a[i]) && i+1<a.len() && vowel(a[i+1]) {
+                Some("8.4.49")
+            } else if context == C::SakatayanaRecitation && cluster >= 3 {Some("8.4.50")}
+              else if context == C::SakalyaRecitation {Some("8.4.51")}
+              else if context == C::LongVowelRecitation && b"AIUFXeEoO".contains(&a[v]) {Some("8.4.52")}
+              else {None};
+            if let Some(r)=block {
+                // Actual prohibition of a detected, otherwise applicable candidate.
+                p.step(r);
+            } else if context==C::RecitationGemination {
+                p.optional_run_at(rule,0,|t|t.text.insert(i,a[i] as char));
+            } else {return Err(Error::Abort(vec![]));}
+        } else {return Err(Error::Abort(vec![]));}
+    }
 
     Ok(prakriya)
 }

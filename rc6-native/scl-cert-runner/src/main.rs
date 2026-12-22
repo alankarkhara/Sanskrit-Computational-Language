@@ -66,9 +66,43 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         Some("crossing_by_boat") if q.mode == "taddhita" => SclContext::CrossingByBoat,
         Some("ploughing") if q.mode == "taddhita" => SclContext::Ploughing,
         Some("tomorrow") if q.mode == "taddhita" => SclContext::Tomorrow,
+        Some("frequent_action") if q.mode == "vakya" => SclContext::FrequentAction,
+        Some("exhaustive_distribution") if q.mode == "vakya" => SclContext::ExhaustiveDistribution,
+        Some("exclusion") if q.mode == "vakya" => SclContext::Exclusion,
+        Some("vedic_meter_fill") if q.mode == "vakya" && q.chandasi => SclContext::VedicMeterFill,
+        Some("proximity") if q.mode == "vakya" => SclContext::Proximity,
+        Some("respective_allocation") if q.mode == "vakya" => SclContext::RespectiveAllocation,
+        Some("recitation_gemination") if q.mode == "vakya" => SclContext::RecitationGemination,
+        Some("sakatayana_recitation") if q.mode == "vakya" => SclContext::SakatayanaRecitation,
+        Some("sakalya_recitation") if q.mode == "vakya" => SclContext::SakalyaRecitation,
+        Some("long_vowel_recitation") if q.mode == "vakya" => SclContext::LongVowelRecitation,
         _ => return Err("unsupported or incompatible explicit scl_context".into()),
     };
     let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).scl_context(context).build();
+    // Explicit first-particle or recitation requests use validated SLP1 words,
+    // never an inferred morphological or semantic context.
+    if q.mode=="vakya" && q.words.is_some() {
+        use SclContext as C;
+        if q.expression.is_some() || q.dhatu_pada.is_some() {return Err("closed vakya words request".into());}
+        let words=q.words.as_ref().unwrap();
+        if words.is_empty() || words.len()>12 || words.iter().any(|w|w.is_empty()||w.len()>80||!w.bytes().all(|b|b.is_ascii_alphabetic()||b==b'\'')){
+            return Err("bounded SLP1 words required".into());
+        }
+        let (particle, allowed): (bool,&[&str]) = match context {
+            C::Exclusion=>(true,&["8.1.5"]), C::VedicMeterFill=>(true,&["8.1.6"]),
+            C::Proximity=>(true,&["8.1.7"]), C::RespectiveAllocation=>(true,&["8.1.14"]),
+            C::RecitationGemination=>(false,&["8.4.46","8.4.47","8.4.49"]),
+            C::SakatayanaRecitation=>(false,&["8.4.50"]), C::SakalyaRecitation=>(false,&["8.4.51"]),
+            C::LongVowelRecitation=>(false,&["8.4.52"]),
+            _=>return Err("explicit particle or recitation context required".into())
+        };
+        let padas:Vec<_>=words.iter().enumerate().map(|(i,w)|if i==0 && particle {Pada::nipata(w)}else{Pada::from_text(w)}).collect();
+        let ps=v.derive_vakyas(&padas);
+        if !ps.iter().any(|p|p.history().iter().any(|s|allowed.contains(&s.rule().code()))) {
+            return Err("explicit context not established by native derivation".into());
+        }
+        return variants(ps);
+    }
     if q.mode=="sandhi" {
         if q.expression.is_some()||q.dhatu_pada.is_some(){return Err("closed sandhi request".into());}
         let words=q.words.as_ref().ok_or("words required")?;
@@ -147,11 +181,26 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         SclContext::CrossingByBoat => Some("4.4.91"),
         SclContext::Ploughing => Some("4.4.97"),
         SclContext::Tomorrow => Some("4.3.15"),
+        SclContext::FrequentAction => Some("8.1.4"),
+        SclContext::ExhaustiveDistribution => Some("8.1.4"),
+        SclContext::Exclusion => Some("8.1.5"),
+        SclContext::VedicMeterFill => Some("8.1.6"),
+        SclContext::Proximity => Some("8.1.7"),
+        SclContext::RespectiveAllocation => Some("8.1.14"),
+        SclContext::RecitationGemination => None,
+        SclContext::SakatayanaRecitation => Some("8.4.50"),
+        SclContext::SakalyaRecitation => Some("8.4.51"),
+        SclContext::LongVowelRecitation => Some("8.4.52"),
+
     };
     if let Some(rule) = required_rule {
         if !ps.iter().any(|p| p.history().iter().any(|s| s.rule().code() == rule)) {
             return Err("explicit context not established by a supported native derivation; clarify scope".into());
         }
+    }
+    if context == SclContext::RecitationGemination &&
+        !ps.iter().any(|p|p.history().iter().any(|s|matches!(s.rule().code(),"8.4.46"|"8.4.47"|"8.4.49"))) {
+        return Err("no applicable explicit gemination scope".into());
     }
     variants(ps)
 }

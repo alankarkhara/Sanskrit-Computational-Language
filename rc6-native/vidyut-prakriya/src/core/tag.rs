@@ -54,6 +54,10 @@ pub enum Tag {
     Sarvanamasthana,
     Nipata,
     Nistha,
+    /// The second member of a word-repetition pair (8.1.2).
+    Amredita,
+    /// Internal indication that an explicitly scoped whole word is selected for repetition.
+    FlagRepetitionSelected,
     Krtya,
 
     // TODO: can remove this group by using Morph instead.
@@ -401,6 +405,8 @@ impl Tag {
             Sarvanamasthana => "sarvanAmasTAna",
             Nipata => "nipAta",
             Nistha => "nizWA",
+            Amredita => "Amreqita",
+            FlagRepetitionSelected => return None,
             Krtya => "kftya",
             Tin => "tiN",
             Sup => "sup",

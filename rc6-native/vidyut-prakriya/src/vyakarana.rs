@@ -59,6 +59,26 @@ pub enum SclContext {
     Ploughing,
     /// Explicit tomorrow-related derivative (4.3.15).
     Tomorrow,
+    /// First explicitly typed finite verb denotes repeated action.
+    FrequentAction,
+    /// First explicitly typed nominal denotes exhaustive distribution.
+    ExhaustiveDistribution,
+    /// First independent pari denotes exclusion, not compounding.
+    Exclusion,
+    /// First particle is repeated to fill a Vedic metrical foot.
+    VedicMeterFill,
+    /// First positional particle denotes proximity, not simple ordering.
+    Proximity,
+    /// First independent yathA denotes respective allocation.
+    RespectiveAllocation,
+    /// Explicit phonetic recitation with optional consonant gemination.
+    RecitationGemination,
+    /// Explicit school-specific suppression of gemination in clusters of three.
+    SakatayanaRecitation,
+    /// Explicit Shakalya suppression of gemination.
+    SakalyaRecitation,
+    /// Explicit school-specific suppression following a long vowel.
+    LongVowelRecitation,
 }
 
 /// An interface to the Ashtadhyayi and its related works.

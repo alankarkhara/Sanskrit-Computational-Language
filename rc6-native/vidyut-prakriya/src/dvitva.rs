@@ -132,6 +132,9 @@ fn try_dvitva(rule: Rule, p: &mut Prakriya, i_dhatu: usize) -> Option<()> {
         }
 
         let (start, end) = find_abhyasa_span(&p_text)?;
+        let skipped_ndr = p_text.as_bytes().windows(2).take(start).any(|w|
+            NDR.contains(w[0] as char) && HAL.contains(w[1] as char)
+                && !(w[0] == b'r' && w[1] == b'y'));
         // Whether the copy starts in a pratyaya (the `sa` of I + sa), and not in the dhatu or
         // in an Agama (the `pe` of A + p + e, from `pu~k`).
         let copies_pratyaya = pratyaya_spans.iter().any(|span| span.contains(&start));
@@ -173,6 +176,8 @@ fn try_dvitva(rule: Rule, p: &mut Prakriya, i_dhatu: usize) -> Option<()> {
             if dhatu.has_u("UrRuY") && dhatu.has_adi('R') {
                 dhatu.set_adi("n");
             }
+            p.step("6.1.2");
+            if skipped_ndr {p.step("6.1.3");}
             p.step(rule);
 
             p.add_tag_at("6.1.4", i_abhyasa, T::Abhyasa);
@@ -184,6 +189,8 @@ fn try_dvitva(rule: Rule, p: &mut Prakriya, i_dhatu: usize) -> Option<()> {
             // Case 1b2: abhyasa after dhatu (i sa --> i sa sa)
             p.set(i_dhatu, |t| t.set_text(&p_text[0..start]));
             p.insert_after(i_dhatu, abhyasa);
+            p.step("6.1.2");
+            if skipped_ndr {p.step("6.1.3");}
             p.step(rule);
 
             p.add_tag_at("6.1.4", i_dhatu + 1, T::Abhyasa);
@@ -239,7 +246,9 @@ fn try_dvitva(rule: Rule, p: &mut Prakriya, i_dhatu: usize) -> Option<()> {
         } else {
             i_dhatu
         };
+        let ekac = dhatu.is_ekac();
         p.insert(i_abhyasa, abhyasa);
+        if ekac {p.step("6.1.1");}
         p.step(rule);
 
         let i_dhatu = i_dhatu + 1;
@@ -265,7 +274,9 @@ fn try_dvitva(rule: Rule, p: &mut Prakriya, i_dhatu: usize) -> Option<()> {
         let mut third = Term::make_text(&dhatu.sthanivat()[1..]);
 
         // 6.1.3 na ndrAH saMyogAdayaH
+        let mut skipped_ndr = false;
         while third.is_samyogadi() && NDR.contains(third.adi()?) {
+            skipped_ndr = true;
             third.set_adi("");
         }
         third.add_tags(&[T::Dhatu]);
@@ -278,6 +289,8 @@ fn try_dvitva(rule: Rule, p: &mut Prakriya, i_dhatu: usize) -> Option<()> {
 
         p.insert_after(i_dhatu, abhyasa);
         p.insert_after(i_dhatu + 1, third);
+        p.step("6.1.2");
+        if skipped_ndr {p.step("6.1.3");}
         p.step(rule);
         p.add_tag_at("6.1.4", i_dhatu + 1, T::Abhyasa);
 

@@ -1497,6 +1497,12 @@ pub fn run_final(p: &mut Prakriya, i: usize) -> Option<()> {
     // here.
     try_kr_rule(p, i);
 
+    // 6.4.95 applies to the bare hlAd root before niṣṭhā, not just the Ric path.
+    if p.has(i, |t| t.has_u("hlAdI~\\") && t.has_text("hlAd"))
+        && p.pratyaya(i+1).is_some_and(|n| n.last().has_tag(T::Nistha) && !n.first().is_ni_pratyaya())
+    {
+        p.run_at("6.4.95", i, op::upadha_hrasva);
+    }
     let n = p.pratyaya(i + 1)?;
     // A term inside a finished base (`paYcan + maw + qaw` as a samasa member) has already had its
     // `Ti` removed before the qit pratyaya of that base. Doing it again would cut `paYc` to `p`.
