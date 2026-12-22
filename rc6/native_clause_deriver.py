@@ -34,6 +34,8 @@ class NativeClauseDeriver:
                 expr=f'(tiN {self.root(r)} ({r["lakara"]} {voice} {r["purusha"]} {r["vacana"]}))'
                 req=dict(mode=m,expression=expr)
                 if 'dhatu_pada' in r:req['dhatu_pada']=r['dhatu_pada']
+            elif m=='krdanta':
+                req=dict(mode='krdanta',expression=f'(kft {self.root(r)} {atom(r["krt"])})')
             elif m in ('subanta','krdanta_subanta'):
                 if m=='subanta':
                     kind='nyAp' if r['stem_kind']=='nyap' else 'prAtipadika'

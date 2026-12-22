@@ -128,6 +128,37 @@ class Grammar:
         return dict(license=license,branches=branches,profile=self.profile,
                     complete=bool(branches) and all(b['status']=='derived' for b in branches),
                     authorized=False,executed=False)
+    def derive_typed_temporal(self, context, *, root_id, number, person, prayoga="Kartari", sanadi=(), encoding="IAST"):
+        """Realize explicitly licensed finite forms; ordinary tense branches remain open."""
+        from rc6.panini_predicate28 import temporal
+        license=temporal(**context)
+        finite={'law':'Lat','lfw':'Lrt','liw':'Lit','laN':'Lan','luN':'Lun','liN':'VidhiLin'}
+        branches=[]
+        for candidate in license['value'] or []:
+            d=None
+            if candidate in finite:
+                d=self.d.derive(dict(mode='tinanta',root_id=root_id,sanadi=list(sanadi),lakara=finite[candidate],prayoga=prayoga,purusha=person,vacana=number,encoding=encoding))
+            branches.append(dict(candidate=candidate,derivation=d,status=d['status'] if d else 'unresolved'))
+        return dict(license=license,branches=branches,profile=self.profile,
+                    exhaustive=False,realization_complete=bool(branches) and all(b['status']=='derived' for b in branches),authorized=False,executed=False)
+    def derive_typed_nonfinite(self, context, *, root_id, sanadi=(), encoding="IAST"):
+        """Only simple infinitives are sent to morphology. Contextually compounded
+        suffixes or Vedic exceptions require a richer backend request."""
+        from rc6.panini_clause28 import contextual_affixes
+        license=contextual_affixes(**context)
+        branches=[]
+        for item in license['value'] or []:
+            for affix in item['license'].get('affixes',[]):
+                d=None
+                if item['rule_id'] in ('3.4.65','3.4.66') and affix=='tumun':
+                    d=self.d.derive(dict(mode='krdanta',root_id=root_id,sanadi=list(sanadi),krt='tumun',encoding=encoding))
+                branches.append(dict(rule_id=item['rule_id'],affix=affix,derivation=d,status=d['status'] if d else 'unresolved'))
+        return dict(license=license,branches=branches,profile=self.profile,
+                    exhaustive=False,realization_complete=bool(branches) and all(b['status']=='derived' for b in branches),authorized=False,executed=False)
+    @staticmethod
+    def license_typed_suffix_roles(**facts):
+        from rc6.panini_clause28 import suffix_roles
+        return suffix_roles(**facts)
     @staticmethod
     def license_typed_compound(frame,facts):
         from rc6.panini_compounds27 import compound
