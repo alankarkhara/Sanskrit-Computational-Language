@@ -1,0 +1,125 @@
+// SCL CERT4 — explicit opt-in native grammar research adapter.
+// Derivation-only, no action execution or arbitrary program evaluation.
+use serde::Deserialize;
+use serde_json::{json, Value};
+use std::io::{self, Read, BufRead, Write};
+use vidyut_prakriya::{Dhatupatha, Prakriya, Rule, Vyakarana};
+use vidyut_prakriya::args::{Artha, DhatuPada, Pada, Linga, Subanta};
+use vidyut_prakriya::vyakarana_lisp_wrap::{parse, parse_vibhakti, parse_vacana, LispEvaluator, Sexp};
+const REV: &str = "13beec79245b566eb5c10b2eca572945c4f3de92";
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct Request {
+    mode: String,
+    expression: Option<String>,
+    words: Option<Vec<String>>,
+    dhatu_pada: Option<String>,
+    #[serde(default)] chandasi: bool,
+    #[serde(default)] svaras: bool,
+}
+fn bounded(s: &Sexp, depth: usize, count: &mut usize) -> Result<(), String> {
+    *count += 1;
+    if depth > 12 || *count > 160 {return Err("expression complexity limit".into());}
+    match s {
+        Sexp::List(items) => {
+            if items.len()>12 {return Err("list limit".into());}
+            for item in items {bounded(item,depth+1,count)?;}
+        }
+        Sexp::Atom(a) => {
+            if a.len()>100 || a=="*" {return Err("wildcard or atom limit".into());}
+        }
+    }
+    Ok(())
+}
+fn variants(ps: Vec<Prakriya>) -> Result<Vec<Value>, String> {
+    if ps.len()>512 {return Err("variant limit exceeded (no truncation)".into());}
+    Ok(ps.iter().map(|p| {
+        let steps:Vec<_>=p.history().iter().map(|s|json!({
+            "source":match s.rule(){Rule::Ashtadhyayi(_)=>"Ashtadhyayi".to_string(),other=>format!("{:?}",other).split('(').next().unwrap_or("Other").to_string()},
+            "code":s.rule().code(),"result_slp1":s.result().iter().map(|t|t.text()).collect::<Vec<_>>()
+        })).collect();
+        let choices:Vec<_>=p.rule_choices().iter().map(|c|json!({"rule":format!("{:?}",c.rule()),"decision":format!("{:?}",c.decision())})).collect();
+        json!({"surface_slp1":p.text(),"history":steps,"rule_choices":choices,"artha":p.artha().map(|a|format!("{:?}",a))})
+    }).collect())
+}
+fn derive(q: &Request) -> Result<Vec<Value>, String> {
+    let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).build();
+    if q.mode=="sandhi" {
+        if q.expression.is_some()||q.dhatu_pada.is_some(){return Err("closed sandhi request".into());}
+        let words=q.words.as_ref().ok_or("words required")?;
+        if words.len()!=2 || words.iter().any(|w|w.is_empty()||w.len()>80||!w.bytes().all(|b|b.is_ascii_alphabetic()||b==b'\'')){return Err("two explicit SLP1 tokens required".into());}
+        return variants(v.derive_vakyas(&words.iter().map(Pada::from_text).collect::<Vec<_>>()));
+    }
+    if q.words.is_some()||q.mode!="tinanta"&&q.dhatu_pada.is_some(){return Err("incompatible request fields".into());}
+    let expr=q.expression.as_ref().ok_or("expression required")?;
+    if expr.len()>2048 {return Err("expression length limit".into());}
+    let mut balance=0;
+    for b in expr.bytes(){if b==b'(' {balance+=1;if balance>12{return Err("nesting limit".into());}} else if b==b')'{balance-=1;if balance<0{return Err("unbalanced".into());}}}
+    if balance!=0{return Err("unbalanced".into());}
+    let sexp=parse(expr)?;
+    bounded(&sexp,0,&mut 0)?;
+    let head=sexp.as_list()?.first().ok_or("head required")?.as_atom()?;
+    // Empty lexicon: explicit supplied upadesha is preserved (no best-guess correction).
+    let patha=Dhatupatha::from_text("").map_err(|e|format!("{e:?}"))?;
+    let ev=LispEvaluator::new(&v,&patha);
+    let mut ps=Vec::new();
+    match (q.mode.as_str(),head) {
+        ("tinanta","tiN")=>{
+            let pada=match q.dhatu_pada.as_deref(){Some("Parasmaipada")=>Some(DhatuPada::Parasmaipada),Some("Atmanepada")=>Some(DhatuPada::Atmanepada),None=>None,_=>return Err("invalid pada".into())};
+            let args=ev.eval_tinanta(&sexp,pada)?;
+            for a in args {ps.extend(v.derive_tinantas(&a));}
+        }
+        ("subanta","sup")=>{
+            let items=sexp.as_list()?;
+            if items.len()==5 {
+                // Unlike the Lisp convenience evaluator, the underlying Rust
+                // Subanta API admits explicit declined slots for avyaya
+                // (1.1.38 etc.). Preserve the source-requested slots.
+                let l=items[2].as_atom()?;
+                let linga=Linga::iter().find(|x| x.as_str()==l || format!("{:?}",x).eq_ignore_ascii_case(l)).ok_or("invalid linga")?;
+                let vi=parse_vibhakti(items[3].as_atom()?)?;
+                let va=parse_vacana(items[4].as_atom()?)?;
+                for base in ev.eval_pratipadika(&items[1])? {ps.extend(v.derive_subantas(&Subanta::new(base,linga,vi,va)));}
+            } else {for a in ev.eval_sup(&sexp,false)? {ps.extend(v.derive_subantas(&a));}}
+        }
+        ("krdanta","kft")=>{
+            for a in ev.eval_krdanta(&sexp)? {
+                let artha=a.artha();
+                ps.extend(v.derive_krdantas(&a).into_iter().filter(|p| match artha{Some(x)=>p.artha()==Some(Artha::Krt(x)),None=>true}));
+            }
+        }
+        ("taddhita","tadDita")=>{
+            for a in ev.eval_taddhitanta(&sexp)? {
+                let artha=a.artha();
+                ps.extend(v.derive_taddhitantas(&a).into_iter().filter(|p| match artha{Some(x)=>matches!(p.artha(),Some(Artha::Taddhita(y)) if x.is_type_of(y)),None=>true}));
+            }
+        }
+        ("samasa","samAsa")=>{for a in ev.eval_samasa(&sexp)? {ps.extend(v.derive_samasas(&a));}}
+        ("stri","strI")=>{for a in ev.eval_stri(&sexp)? {ps.extend(v.derive_stryantas(a));}}
+        ("vakya","vAkya")=>{for a in ev.eval_vakya(&sexp)? {ps.extend(v.derive_vakyas(&a));}}
+        _=>return Err("unsupported mode or head mismatch".into())
+    }
+    variants(ps)
+}
+fn response(input: &str) -> Value {
+    let report= if input.len()<=16384 {match serde_json::from_str::<Request>(input){
+            Ok(q)=>match std::panic::catch_unwind(||derive(&q)){
+                Ok(Ok(v))=>json!({"status":if v.is_empty(){"no_derivation_returned"}else{"derived"},"variants":v}),
+                Ok(Err(e))=>json!({"status":"unsupported_request","reason":e,"variants":[]}),
+                Err(_)=>json!({"status":"backend_error","variants":[]}),
+            },
+            Err(e)=>json!({"status":"unsupported_request","reason":e.to_string(),"variants":[]})
+        }} else {json!({"status":"unsupported_request","reason":"input limit","variants":[]})};
+    json!({"schema":"scl.rc6.native-derivation/1","source_revision":REV,"authorized":false,"executed":false,"report":report})
+}
+fn main(){
+    if std::env::args().nth(1).as_deref()==Some("--jsonl"){
+        let stdin=io::stdin();let mut out=io::stdout().lock();
+        for line in stdin.lock().lines(){
+            match line {Ok(s)=>{writeln!(out,"{}",response(&s)).expect("write"); out.flush().expect("flush");},Err(_)=>break}
+        }
+    } else {
+        let mut input=String::new();
+        if io::stdin().take(16385).read_to_string(&mut input).is_ok(){println!("{}",response(&input));}
+    }
+}

@@ -1,0 +1,41 @@
+{
+  "repository": "https://github.com/ambuda-org/vidyut",
+  "commit": "13beec79245b566eb5c10b2eca572945c4f3de92",
+  "files": {
+    "sutrapatha.tsv": {
+      "git_blob_sha": "c343720a6b8b9bd2a1ce0b0a89ca405a07b8aaa5",
+      "upstream_path": "vidyut-prakriya/data/sutrapatha.tsv",
+      "source_url": "https://github.com/ambuda-org/vidyut/blob/13beec79245b566eb5c10b2eca572945c4f3de92/vidyut-prakriya/data/sutrapatha.tsv"
+    },
+    "dhatupatha.tsv": {
+      "git_blob_sha": "ac74fcdde33e69f393859a38f571bccfb77234a5",
+      "upstream_path": "vidyut-prakriya/data/dhatupatha.tsv",
+      "source_url": "https://github.com/ambuda-org/vidyut/blob/13beec79245b566eb5c10b2eca572945c4f3de92/vidyut-prakriya/data/dhatupatha.tsv"
+    },
+    "dhatupatha-ganasutras.tsv": {
+      "git_blob_sha": "facc90546f68c827d36e72be66a0b37233a987e2",
+      "upstream_path": "vidyut-prakriya/data/dhatupatha-ganasutras.tsv",
+      "source_url": "https://github.com/ambuda-org/vidyut/blob/13beec79245b566eb5c10b2eca572945c4f3de92/vidyut-prakriya/data/dhatupatha-ganasutras.tsv"
+    },
+    "unadipatha.tsv": {
+      "git_blob_sha": "92056144bc685d60663f82f70c950d8e4f775894",
+      "upstream_path": "vidyut-prakriya/data/unadipatha.tsv",
+      "source_url": "https://github.com/ambuda-org/vidyut/blob/13beec79245b566eb5c10b2eca572945c4f3de92/vidyut-prakriya/data/unadipatha.tsv"
+    },
+    "linganushasanam.tsv": {
+      "git_blob_sha": "45b6f447573167cb57a6f6aedb323b7ef3485207",
+      "upstream_path": "vidyut-prakriya/data/linganushasanam.tsv",
+      "source_url": "https://github.com/ambuda-org/vidyut/blob/13beec79245b566eb5c10b2eca572945c4f3de92/vidyut-prakriya/data/linganushasanam.tsv"
+    },
+    "phit-sutras.tsv": {
+      "git_blob_sha": "aa3b1b021950c68daeb9c617265392f42823c326",
+      "upstream_path": "vidyut-prakriya/data/phit-sutras.tsv",
+      "source_url": "https://github.com/ambuda-org/vidyut/blob/13beec79245b566eb5c10b2eca572945c4f3de92/vidyut-prakriya/data/phit-sutras.tsv"
+    },
+    "README.md": {
+      "git_blob_sha": "ca28a9614da87811b05f9baab009b5db7e8c05bb",
+      "upstream_path": "vidyut-prakriya/data/README.md",
+      "source_url": "https://github.com/ambuda-org/vidyut/blob/13beec79245b566eb5c10b2eca572945c4f3de92/vidyut-prakriya/data/README.md"
+    }
+  }
+}

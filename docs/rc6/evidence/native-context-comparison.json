@@ -1,0 +1,524 @@
+[
+  {
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika deva) Pum Trtiya Bahu)",
+      "chandasi": true
+    },
+    "expected": [
+      "devEH",
+      "deveBiH"
+    ],
+    "actual": [
+      "devEH",
+      "deveBiH"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika deva) Pum Trtiya Bahu)",
+      "chandasi": false
+    },
+    "expected": [
+      "devEH"
+    ],
+    "actual": [
+      "devEH"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika itara) Napumsaka Prathama Eka)",
+      "chandasi": true
+    },
+    "expected": [
+      "itaram"
+    ],
+    "actual": [
+      "itaram"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika itara) Napumsaka Prathama Eka)",
+      "chandasi": false
+    },
+    "expected": [
+      "itarad",
+      "itarat"
+    ],
+    "actual": [
+      "itarad",
+      "itarat"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qudA\\Y Juhotyadi) (vyatyAsa)) ktvA)",
+      "chandasi": true
+    },
+    "expected": [
+      "dattvA",
+      "dattvAya"
+    ],
+    "actual": [
+      "dattvA",
+      "dattvAya"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qudA\\Y Juhotyadi) (vyatyAsa)) ktvA)",
+      "chandasi": false
+    },
+    "expected": [
+      "dattvA"
+    ],
+    "actual": [
+      "dattvA"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (o~hA\\k Juhotyadi) (vyatyAsa)) ktvA)",
+      "chandasi": true
+    },
+    "expected": [
+      "hitvA",
+      "hAtvA"
+    ],
+    "actual": [
+      "hAtvA",
+      "hitvA"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (o~hA\\k Juhotyadi) (vyatyAsa)) ktvA)",
+      "chandasi": false
+    },
+    "expected": [
+      "hitvA"
+    ],
+    "actual": [
+      "hitvA"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (svana~ Bhvadi) (vyatyAsa)) kta (arTa mind))",
+      "chandasi": false
+    },
+    "expected": [
+      "svAnta"
+    ],
+    "actual": [
+      "svAnta"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (Dvana~ Bhvadi) (vyatyAsa)) kta (arTa darkness))",
+      "chandasi": false
+    },
+    "expected": [
+      "DvAnta"
+    ],
+    "actual": [
+      "DvAnta"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (vfha~ Bhvadi) (vyatyAsa) (upasarga pari)) kta (arTa chief))",
+      "chandasi": false
+    },
+    "expected": [
+      "parivfQa"
+    ],
+    "actual": [
+      "parivfQa"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (hvf\\ Bhvadi) (vyatyAsa)) kta (arTa soma))",
+      "chandasi": true
+    },
+    "expected": [
+      "hvarita"
+    ],
+    "actual": [
+      "hvarita"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika yava) Pum Sasthi Eka) (:sup (:prAtipadika pAla) Pum Prathama Eka))",
+      "svaras": true
+    },
+    "expected": [
+      "ya/vapAla"
+    ],
+    "actual": [
+      "ya/vapAla"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika mAlA) Pum Sasthi Eka) (:sup (:prAtipadika prasTa) Pum Prathama Eka))",
+      "svaras": true
+    },
+    "expected": [
+      "mA/lAprasTa"
+    ],
+    "actual": [
+      "mA/lAprasTa"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika lalAwa) Pum Sasthi Eka) (:sup (:prAtipadika pura) Pum Prathama Eka) (arTa eastern-usage))",
+      "svaras": true
+    },
+    "expected": [
+      "lalAwa/pura"
+    ],
+    "actual": [
+      "lalAwa/pura"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika guqa) Pum Sasthi Eka) (:sup (:prAtipadika udaka) Pum Prathama Eka) (arTa mixed-substance))",
+      "svaras": true
+    },
+    "expected": [
+      "guqo/daka",
+      "guqo^daka"
+    ],
+    "actual": [
+      "guqo/daka",
+      "guqo^daka"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika darBa) Pum Sasthi Eka) (:sup (:prAtipadika kuRqa) Pum Prathama Eka) (arTa forest-meaning))",
+      "svaras": true
+    },
+    "expected": [
+      "darBaku/Rqa"
+    ],
+    "actual": [
+      "darBaku/Rqa"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika yava) Pum Sasthi Eka) (:sup (:prAtipadika pAla) Pum Prathama Eka))",
+      "svaras": false
+    },
+    "expected": [
+      "yavapAla"
+    ],
+    "actual": [
+      "yavapAla"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika go) Pum Sasthi Eka) (:sup (:prAtipadika lavaRa) Pum Prathama Eka) (arTa measure-meaning))",
+      "svaras": true
+    },
+    "expected": [
+      "go/lavaRa"
+    ],
+    "actual": [
+      "go/lavaRa"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika vidyA) Pum Sasthi Eka) (:sup (:prAtipadika dAyAda) Pum Prathama Eka) (arTa inheritance-share))",
+      "svaras": true
+    },
+    "expected": [
+      "vidyA/dAyAda"
+    ],
+    "actual": [
+      "vidyA/dAyAda"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika Buvana) Pum Sasthi Eka) (:sup (:prAtipadika pati) Pum Prathama Eka) (arTa sovereignty))",
+      "svaras": true
+    },
+    "expected": [
+      "Bu/vanapati",
+      "Buvanapati/"
+    ],
+    "actual": [
+      "Bu/vanapati",
+      "Buvanapati/"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika BU) Pum Sasthi Eka) (:sup (:prAtipadika pati) Pum Prathama Eka) (arTa sovereignty))",
+      "svaras": true
+    },
+    "expected": [
+      "BUpati/"
+    ],
+    "actual": [
+      "BUpati/"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika tantu) Pum Sasthi Eka) (:sup (:prAtipadika vAya) Pum Prathama Eka) (arTa craftsperson))",
+      "svaras": true
+    },
+    "expected": [
+      "ta/ntuvAya"
+    ],
+    "actual": [
+      "ta/ntuvAya"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika go) Pum Sasthi Eka) (:sup (:prAtipadika lavaRa) Pum Prathama Eka) (arTa measure-meaning))",
+      "svaras": false
+    },
+    "expected": [
+      "golavaRa"
+    ],
+    "actual": [
+      "golavaRa"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika BUta) Pum Sasthi Eka) (:sup (:prAtipadika arma) Pum Prathama Eka))",
+      "svaras": true
+    },
+    "expected": [
+      "BUtArma/"
+    ],
+    "actual": [
+      "BUtArma/"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika kuru) Pum Sasthi Eka) (:sup (:prAtipadika gArhapata) Pum Prathama Eka))",
+      "svaras": true
+    },
+    "expected": [
+      "kuru/gArhapata"
+    ],
+    "actual": [
+      "kuru/gArhapata"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika SacI) Pum Sasthi Eka) (:sup (:prAtipadika pati) Pum Prathama Eka))",
+      "svaras": true
+    },
+    "expected": [
+      "SacI/pa/ti"
+    ],
+    "actual": [
+      "SacI/pa/ti"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika BUta) Pum Sasthi Eka) (:sup (:prAtipadika arma) Pum Prathama Eka))",
+      "svaras": false
+    },
+    "expected": [
+      "BUtArma"
+    ],
+    "actual": [
+      "BUtArma"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika dAsI) Pum Sasthi Eka) (:sup (:prAtipadika saBA) Stri Prathama Eka) (arTa assembly-not-building))",
+      "svaras": true
+    },
+    "expected": [
+      "dAsI/saBa"
+    ],
+    "actual": [
+      "dAsI/saBa"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  },
+  {
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika sOSamika) Pum Sasthi Eka) (:sup (:prAtipadika kanTA) Stri Prathama Eka) (arTa ushinara-settlement))",
+      "svaras": true
+    },
+    "expected": [
+      "sOSamikaka/nTa"
+    ],
+    "actual": [
+      "sOSamikaka/nTa"
+    ],
+    "exact": true,
+    "status": "derived",
+    "authorized": false,
+    "executed": false
+  }
+]

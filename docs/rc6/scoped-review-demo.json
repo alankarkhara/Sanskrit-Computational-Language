@@ -1,0 +1,14 @@
+{
+  "source":"Only if Isa approves both steps, have Mina review the budget sheet and then have Ali update the minutes now. Do not share the budget sheet.",
+  "session":"fictional-case",
+  "snapshot":"fictional-snapshot",
+  "people":[
+    {"key":"isa","label":"Isa","aliases":["Isa"],"provenance":"directory:isa"},
+    {"key":"mina","label":"Mina","aliases":["Mina"],"provenance":"directory:mina"},
+    {"key":"ali","label":"Ali","aliases":["Ali"],"provenance":"directory:ali"}
+  ],
+  "catalog":[
+    {"key":"budget","label":"Budget sheet","aliases":["budget sheet"],"provenance":"folder:budget"},
+    {"key":"minutes","label":"Minutes","aliases":["minutes"],"provenance":"folder:minutes"}
+  ]
+}

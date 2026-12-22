@@ -1,0 +1,20 @@
+{
+  "edition_rules": 3983,
+  "positive_derivation_evidence": 2645,
+  "negative_rule_additional": 1,
+  "combined_distinct_rule_evidence": 2646,
+  "combined_percent": 66.43,
+  "pada_5_4": {
+    "denominator": 160,
+    "derivation_evidence": 159,
+    "negative_added": 1,
+    "combined": 160
+  },
+  "chapter_5": {
+    "denominator": 555,
+    "derivation_evidence": 554,
+    "negative_added": 1,
+    "combined": 555
+  },
+  "strict_normative_independent_certification": 0
+}

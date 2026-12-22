@@ -1,0 +1,713 @@
+{
+  "revision": "13beec79245b566eb5c10b2eca572945c4f3de92",
+  "files": [
+    {
+      "path": "vidyut-lipi/Cargo.toml",
+      "sha": "56c3b8a095b5b8ece47026b5580de746110356a5",
+      "size": 778,
+      "verified": true
+    },
+    {
+      "path": "vidyut-akshara/Cargo.toml",
+      "sha": "9b06718ec17dd5fe6aafacdc782f9a9376abe5a0",
+      "size": 389,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/bin/lipi.rs",
+      "sha": "c89a26f1e4495f3e050be4ec70d942ec0755a199",
+      "size": 2016,
+      "verified": true
+    },
+    {
+      "path": "Cargo.lock",
+      "sha": "4f6b874149470929972466c066f5a5e02080beb1",
+      "size": 60169,
+      "verified": true
+    },
+    {
+      "path": "vidyut-akshara/src/lib.rs",
+      "sha": "6baa1e64f8a54d44089bc0415c5c266ee622ba36",
+      "size": 1720,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/detect.rs",
+      "sha": "02962dab6f220db955eaea0f1822f3f7cb749d7e",
+      "size": 15799,
+      "verified": true
+    },
+    {
+      "path": "Cargo.toml",
+      "sha": "8d4605ef85989f87c04f22511dfe13f017c8ff3f",
+      "size": 1177,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/autogen_schemes.rs",
+      "sha": "5906ee3205b65fc58a0ba30d69618a4a561abd9e",
+      "size": 112218,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/reshape.rs",
+      "sha": "37b9d13031084e2a16632c2ab467d68dfb2167ee",
+      "size": 40596,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/errors.rs",
+      "sha": "9b7d84697bbf6ceee5fa6870eda3e57d9c362374",
+      "size": 552,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/transliterate.rs",
+      "sha": "6d0630e19435323dfeaa7ca75ac8b6df9a785b9d",
+      "size": 10266,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/mapping.rs",
+      "sha": "4f883141997e00b1be119bbe4ba30d7f6284b1c2",
+      "size": 18819,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/scheme.rs",
+      "sha": "19e307e3b16f631f21c640a97f0b313debe9475a",
+      "size": 27282,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/lipika.rs",
+      "sha": "5767bc80a456c7db4fe636760f01645b3ff54614",
+      "size": 5413,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/lib.rs",
+      "sha": "af18b2f7ccd4ff78a0e2bc4214f577295529228a",
+      "size": 390,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/numerals.rs",
+      "sha": "17098c3c749d9963cb86b15d8c44b6f38a99971b",
+      "size": 12023,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/ac_sandhi.rs",
+      "sha": "48f6a934f9eee941ef05c8fa54541e3ae0e53f1e",
+      "size": 20236,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/wasm.rs",
+      "sha": "69f043af1655ccac9b1b44a659fe11162e03e5e7",
+      "size": 974,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/angasya/abhyasasya.rs",
+      "sha": "718d1bbbb65e5b80d6cb0ef59f900a8552d14461",
+      "size": 20667,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/Cargo.toml",
+      "sha": "e1ba1553ab004ddde529979b679183256addd07d",
+      "size": 1379,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/src/unicode_norm.rs",
+      "sha": "b480da813c32614760f6d9a53384e5228e1e4410",
+      "size": 14413,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/angasya.rs",
+      "sha": "d54c24bd2184a22e56324616c35291cec5294f1f",
+      "size": 73288,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/angasya/guna_vrddhi.rs",
+      "sha": "ccc73d69ed43c281c8d0b430355250f918a24a5d",
+      "size": 29375,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/angasya/asiddhavat.rs",
+      "sha": "778ac0fe15fc5c1f797b5fb18d8fc2c5c4c786e0",
+      "size": 61816,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/dhatu.rs",
+      "sha": "8191e61caa34c476a6ccd823973bf43a3938a0ed",
+      "size": 29223,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/internal.rs",
+      "sha": "b38e3038aa4aa3dcdb331377e03b7d711eaf73dc",
+      "size": 15931,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/macros.rs",
+      "sha": "85aa1fc9487d7b940c1c817351f0e738665c57f4",
+      "size": 1825,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/angasya/subanta.rs",
+      "sha": "f7901b7ddd7ba411b926938ca8cc5d58450d913c",
+      "size": 38547,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/ardhadhatuka.rs",
+      "sha": "6e67ab834856445c7918597117c50200b3a5ee54",
+      "size": 16041,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/anubandha.rs",
+      "sha": "31e6535705124715b4fd6dd3fe61df0676461853",
+      "size": 6217,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args.rs",
+      "sha": "0b7878ef46239f20eabb9bd804384ce5dfbbb758",
+      "size": 1664,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/krt.rs",
+      "sha": "e650d602cfc8a8babb38bd37675626d837d39d81",
+      "size": 24473,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/slp1_string.rs",
+      "sha": "12745e5d0669bbd046ecb713782c607250db4c2b",
+      "size": 6223,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/tin.rs",
+      "sha": "ea1851c7781af259f1431f6da495949050ed1bf3",
+      "size": 14404,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/unadi.rs",
+      "sha": "e17d640d1d4ac61cb9b91735bd6dfc04f48d71b7",
+      "size": 15727,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/pada.rs",
+      "sha": "3cf7653f2084a81ac39df4baa7f8227ab19dc93c",
+      "size": 1361,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/pratipadika.rs",
+      "sha": "e0b0b827262dfdc41b94940c7fca68e66334b6c4",
+      "size": 6940,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/taddhita.rs",
+      "sha": "52706ef9f70a2aa6752e05ef89fe7be6c581c644",
+      "size": 39573,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/samasa.rs",
+      "sha": "e268c361c8bf05f9e2ab827dad2328dbcaf2d700",
+      "size": 7295,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/args/sup.rs",
+      "sha": "d8d2ce26e584dbd1eb6b6d7f0d64244b49c37cc6",
+      "size": 8555,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/caching.rs",
+      "sha": "fc6fa7656a832bce450401b4fdeb9dd100dbe82d",
+      "size": 3205,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/errors.rs",
+      "sha": "83df9da2f16380158924612a3a7284f75ad5b030",
+      "size": 2318,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/atmanepada.rs",
+      "sha": "0902f05f266425c483b32d5691fdaf7d398bc829",
+      "size": 16148,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/atidesha.rs",
+      "sha": "1d4b3eca793cb270902821f59302ed266c753156",
+      "size": 9615,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/iterators.rs",
+      "sha": "07f54a579706b5298de1a8c5ffec06551090ac3f",
+      "size": 718,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/char_view.rs",
+      "sha": "cdd8facc00d8633e75cbaa29cc574b5027554f7b",
+      "size": 7472,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core.rs",
+      "sha": "3830a643ff252be649609d407aa0460a43980f5b",
+      "size": 514,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/ashtadhyayi.rs",
+      "sha": "8e981181756064cea022b1b239349774dab8f1dc",
+      "size": 52102,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/operators.rs",
+      "sha": "208921003daf735d52c76e6e432f0ca39c3a43f7",
+      "size": 11980,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/dhatu_gana.rs",
+      "sha": "5ef992c8ad51b5918f6281500249194d9ed57ad6",
+      "size": 8779,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/term.rs",
+      "sha": "b784b0b05591d629daf38569923b72e47175dc67",
+      "size": 40617,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/prakriya_stack.rs",
+      "sha": "df8ce40be8d35766a02c6c2aac4bf5db40446f09",
+      "size": 5442,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/term_view.rs",
+      "sha": "00d3c468676dbbd59fbeb6a7b447f8159dc288c6",
+      "size": 8577,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/tag.rs",
+      "sha": "e45be9dc012bc933a016fe6f5ac3e037f55d7539",
+      "size": 20345,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/dhatu_karya.rs",
+      "sha": "f6e5c9e5dac9aaee49c21a2dc2d526c61f41e60a",
+      "size": 16147,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/core/prakriya.rs",
+      "sha": "6a9d6fb7369cc7635b012383862d8b7bdc85c2e5",
+      "size": 56601,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/dhatupatha.rs",
+      "sha": "2c319074bfacff932f7253eef9d1c1e212eba9d5",
+      "size": 13789,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/dvitva.rs",
+      "sha": "e627240077258d629c7e10c78ad9df97c0b60b0b",
+      "size": 16438,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/it_agama.rs",
+      "sha": "6f868636a5d79fc03f2d9bc87ffd75e79032374b",
+      "size": 29524,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/it_samjna.rs",
+      "sha": "39ae90be3c9fbb8b337d37bbb6d3d9b4ca1c0e6e",
+      "size": 18454,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/krt/basic.rs",
+      "sha": "1bd1829d4545bba8e7ce8a45c9662d8607cc4d56",
+      "size": 77825,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/krt.rs",
+      "sha": "efcf396a86d904b6933568c1a689506c5ed89cae",
+      "size": 46,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/krt/unadipatha.rs",
+      "sha": "e0810b391e91d8f28ea55506b11aab76c83afa82",
+      "size": 139868,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/ganapatha.rs",
+      "sha": "0536b5f5cee3ce586aceebe5e9ef9b7ef6c8f245",
+      "size": 180379,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/lib.rs",
+      "sha": "2de100b400e701b1aaba60cf0c8a0535644dd7f5",
+      "size": 1441,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/pada_8_1.rs",
+      "sha": "95ff77ac06421e2c668f33599cc295f659b352c7",
+      "size": 3608,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/phit_sutraani.rs",
+      "sha": "f2f44018b1df7b8b904c16d0627619b4978a6c92",
+      "size": 567,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/la_karya.rs",
+      "sha": "a5e2aaed2019b5bb392d029ad50ec56b9faedd4e",
+      "size": 1392,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/misc.rs",
+      "sha": "7c565dd4ece8729be09b2d08b49d9022d8c2c45d",
+      "size": 1456,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/morph.rs",
+      "sha": "f574e0b9a5bcad741b6e7d307dadc10956610dbd",
+      "size": 315,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/krt/utils.rs",
+      "sha": "4142623de9484a09f41372b622bfb9477a99b5b7",
+      "size": 12480,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/linganushasanam.rs",
+      "sha": "96184b316787a29ae6e0882e86ac07eb7014674f",
+      "size": 17298,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/samprasarana.rs",
+      "sha": "56459b8c11de949bf868c8d46a3de973d033a086",
+      "size": 9078,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/stritva.rs",
+      "sha": "2c37d91fe59fff285d8556bfd630364a676fc6b7",
+      "size": 15126,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/samjna.rs",
+      "sha": "1da6b1d4f591fc4dbc72bc6f6228e616ffc662b8",
+      "size": 23895,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/stem_gana.rs",
+      "sha": "62c6ab243f9c89728dc320147dd07be146d9101f",
+      "size": 1095,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/sounds.rs",
+      "sha": "bf4e81068e19041461f1612eb7250c2f59f00855",
+      "size": 18982,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/samasa.rs",
+      "sha": "4dfbfb07b199f23c03f79e6981db3786f0a8642a",
+      "size": 24594,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/sanadi.rs",
+      "sha": "8a200e134b31bb574108364f73c36caf531a81b5",
+      "size": 16509,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/pratipadika_karya.rs",
+      "sha": "888b2e04095a9946dea395f33edc8ffcb7b6a77e",
+      "size": 4468,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/panchami_prakarana.rs",
+      "sha": "f85d81cf1a43c4c995d318dc123077582358053c",
+      "size": 7263,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita.rs",
+      "sha": "14b8349d11c98e37e4015b68e23eff8bb16ee498",
+      "size": 6876,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/nan_snan_adhikara_prakarana.rs",
+      "sha": "30e49a7cbde99a0e62fe91e12ea0f6eebfd6884e",
+      "size": 4919,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/gana.rs",
+      "sha": "139597f9cb07c5d48bed18984ec4747f4b4f3438",
+      "size": 2,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/svara.rs",
+      "sha": "6b759c5d9b33288ffc98f6ffd62ca49296693177",
+      "size": 8989,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/pragdishiya.rs",
+      "sha": "da9a8f1fb9145fabe58b62ceca8e3d92829b8dbf",
+      "size": 2947,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/sup_karya.rs",
+      "sha": "fbc90f182b0d6aa723a45013c28f323762507488",
+      "size": 640,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/matvartha_prakarana.rs",
+      "sha": "317e28baa359241b78402633e63dddc5292f5463",
+      "size": 9787,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/pragvatiya.rs",
+      "sha": "fd9ca3d6bf30d453d50492f0dfac194e447e1d87",
+      "size": 9127,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/svarthika_prakarana.rs",
+      "sha": "638372047b79f68240f8083fa36dd4a874d42ed8",
+      "size": 10828,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/prakkritiya.rs",
+      "sha": "365e283d5581cd7fba876f404c3d262d7812e62f",
+      "size": 3019,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/pragiviya.rs",
+      "sha": "b64a2f39e0ee50df2699888b42376fd5e9c0263c",
+      "size": 6188,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/pragvahatiya.rs",
+      "sha": "0eee06e3931f4508a58c7d437a0b26be3e83cbc1",
+      "size": 11422,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/pragdivyatiya.rs",
+      "sha": "72383662880377fddf1547f8b12831e46ce3363e",
+      "size": 39596,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/samasanta_prakarana.rs",
+      "sha": "bf7152b91a5197f27f4055d0cd6aefc5490dcb34",
+      "size": 11917,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/pragghitiya.rs",
+      "sha": "407cdc61d4e0e5e9162765f6de0438544c921b42",
+      "size": 5546,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/taddhita/utils.rs",
+      "sha": "2916613f3a23a137490b90620e2bceac27e2dc12",
+      "size": 7773,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/uttarapade.rs",
+      "sha": "cf83d0d32cb6f9391c56f6e8e6fc4950e35faaf0",
+      "size": 25280,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/tripadi/pada_8_4.rs",
+      "sha": "a30213578a94d2fb2fe43aa1fe00cc80cc455f77",
+      "size": 29649,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/vigraha.rs",
+      "sha": "7ae5e53197e51f15b3d3e3072ec585071c81b8a2",
+      "size": 22289,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/tripadi.rs",
+      "sha": "daa381fb00b1da1e49cbab5c428f0693edf7863e",
+      "size": 2572,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/tripadi/pada_8_2.rs",
+      "sha": "93d2d1836e74063952c68e69cbc0391e7656ec67",
+      "size": 38755,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/tripadi/pada_8_3.rs",
+      "sha": "4b5263e87bd43a4a0ce9c6f53b07f9d9e4eb1902",
+      "size": 39562,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/tin_pratyaya.rs",
+      "sha": "daa9eabcdc643f42c68df357dde1a9f37b787f09",
+      "size": 19435,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/vyakarana_lisp_codec.rs",
+      "sha": "a97c4ce9821d8cba87e16e1c5d2f680a8e6a02f0",
+      "size": 27609,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/test_utils/Cargo.toml",
+      "sha": "90ffe0b01c03f623720f9c2487780ebcdf9cc84c",
+      "size": 154,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/vyakarana_lisp_vocab.rs",
+      "sha": "c383eba0895ec4618c5b9805855632e0cd75bc15",
+      "size": 17046,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/vyakarana_lisp_artha.rs",
+      "sha": "b358f64f233d88d21698c85d4f39748d3750d8c0",
+      "size": 10315,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/wasm.rs",
+      "sha": "8ad6325b7001b20a3df9d229affad3eef768c0aa",
+      "size": 36498,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/vikarana.rs",
+      "sha": "925031f6779793163303c96d11b2e5194e795244",
+      "size": 23161,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/vyakarana.rs",
+      "sha": "9a47add1b359716e7a3df559221ec7516683a267",
+      "size": 26928,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/src/vyakarana_lisp_wrap.rs",
+      "sha": "83e69b1871709f6b3409705438ae36636aa56f94",
+      "size": 324416,
+      "verified": true
+    },
+    {
+      "path": "README.md",
+      "sha": "b26db80abd9d05903a83e4c32ea6321d7e3858ff",
+      "size": 10537,
+      "verified": true
+    },
+    {
+      "path": "vidyut-lipi/README.md",
+      "sha": "d79b00874100440afebb2ea228ac808569297466",
+      "size": 6286,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/README.md",
+      "sha": "600df0a4a5e63585e084acf5d76975038efa58ba",
+      "size": 8634,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/data/dhatupatha.tsv",
+      "sha": "ac74fcdde33e69f393859a38f571bccfb77234a5",
+      "size": 55022,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/data/sutrapatha.tsv",
+      "sha": "c343720a6b8b9bd2a1ce0b0a89ca405a07b8aaa5",
+      "size": 112838,
+      "verified": true
+    },
+    {
+      "path": "vidyut-prakriya/data/varttikas.tsv",
+      "sha": "71c31c282bd80d8ae9fb7b294ffe60d097f8c3e1",
+      "size": 5559,
+      "verified": true
+    }
+  ]
+}

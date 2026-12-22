@@ -1,0 +1,35 @@
+sutra_id,classification,bounded_scope,code,test,full_sutra_certification
+1.3.3,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/foundations.py:58,tests/test_foundations_054.py,not_claimed
+1.3.9,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:84,tests/test_verbal_058.py,not_claimed
+1.4.14,c2_direct_designation_operation,attested final sup/tiṅ category licenses pada designation,rc6/panini_definitions.py,rc6/test_panini_case.py:test_definition_pada,not_claimed
+1.4.21,c2_direct_designation_operation,ordinary explicitly counted plural (three or more),rc6/panini_definitions.py,rc6/test_panini_case.py:test_definition_vacana,not_claimed
+1.4.22,c2_direct_designation_operation,ordinary explicitly counted dual or singular,rc6/panini_definitions.py,rc6/test_panini_case.py:test_definition_vacana,not_claimed
+2.3.2,c2_direct_case_operation,unexpressed karman: accusative,rc6/panini_case.py,rc6/test_panini_case.py:test_six_unexpressed_karakas;test_closed_premise_grid,not_claimed
+2.3.12,c2_direct_case_operation,"unexpressed physical motion goal, not route: accusative or dative",rc6/panini_case.py,rc6/test_panini_case.py:test_motion_exception_keeps_both_cases;test_motion_route_exclusion;test_morphology_composition,not_claimed
+2.3.13,c2_direct_case_operation,unexpressed sampradana: dative,rc6/panini_case.py,rc6/test_panini_case.py:test_six_unexpressed_karakas;test_sanskrit_send_retains_lexical_and_reference_ambiguity,not_claimed
+2.3.18,c2_direct_case_operation,unexpressed karta or karana: instrumental,rc6/panini_case.py,rc6/test_panini_case.py:test_six_unexpressed_karakas;test_active_passive_read_preserve_same_projection,not_claimed
+2.3.28,c2_direct_case_operation,unexpressed apadana: ablative,rc6/panini_case.py,rc6/test_panini_case.py:test_six_unexpressed_karakas;test_closed_premise_grid,not_claimed
+2.3.36,c2_direct_case_operation,unexpressed adhikarana: locative (only location branch),rc6/panini_case.py,rc6/test_panini_case.py:test_six_unexpressed_karakas;test_closed_premise_grid,not_claimed
+2.3.37,c5_direct_case_operation,locative temporal background; explicit premises,rc6/panini_c5.py,rc6/test_c5.py:test_special_case_truth_table;test_locative_absolute,not_claimed
+2.3.46,c2_direct_case_operation,nominative when only nominal content is conveyed in admitted expressed-role subcase,rc6/panini_case.py,rc6/test_panini_case.py:test_bounded_nominative;test_active_passive_read_preserve_same_projection,not_claimed
+2.3.50,c5_direct_case_operation,residual nominal genitive; explicit premises,rc6/panini_c5.py,rc6/test_c5.py:test_special_case_truth_table;test_genitive_evidence,not_claimed
+3.1.68,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:89,tests/test_verbal_058.py,not_claimed
+3.2.123,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:80,tests/test_verbal_058.py,not_claimed
+3.4.78,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:82,tests/test_verbal_058.py,not_claimed
+6.1.73,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:95,tests/test_verbal_058.py,not_claimed
+6.1.77,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/sandhi_rc4.py:19,tests/test_sandhi_rc4.py,not_claimed
+6.1.78,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:93,tests/test_verbal_058.py,not_claimed
+6.1.87,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/sandhi_rc4.py:21,tests/test_sandhi_rc4.py,not_claimed
+6.1.88,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/sandhi_rc4.py:22,tests/test_sandhi_rc4.py,not_claimed
+6.1.97,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:103,tests/test_verbal_058.py,not_claimed
+6.1.101,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/sandhi_rc4.py:20,tests/test_sandhi_rc4.py,not_claimed
+6.1.114,c4_direct_surface_or_net_operation,ordinary admitted aḥ nominal before voiced consonant,rc6/sandhi_c4.py,rc6/test_c4.py:test_multi_boundary_spaced,not_claimed
+7.1.3,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:86,tests/test_verbal_058.py,not_claimed
+7.3.77,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:95,tests/test_verbal_058.py,not_claimed
+7.3.84,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:92,tests/test_verbal_058.py,not_claimed
+7.3.101,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:100,tests/test_verbal_058.py,not_claimed
+8.2.39,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/consonant_boundary_rc4.py:15,tests/test_compound_nonfinite_rc4.py,not_claimed
+8.2.66,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:108,tests/test_verbal_058.py,not_claimed
+8.3.15,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/verbal_059.py:110,tests/test_verbal_058.py,not_claimed
+8.3.23,c4_direct_surface_or_net_operation,final m before consonant,rc6/sandhi_c4.py,rc6/test_c4.py:test_multi_boundary_spaced,not_claimed
+8.4.40,rc5_bounded_direct_operation,"Directly emitted derivation step / boundary operation, not full traditional coverage.",grammar/consonant_boundary_rc4.py:29,tests/test_compound_nonfinite_rc4.py,not_claimed

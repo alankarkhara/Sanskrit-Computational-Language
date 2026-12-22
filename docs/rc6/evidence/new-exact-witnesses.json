@@ -1,0 +1,1231 @@
+{
+  "2.4.20": {
+    "previous": [
+      "sOSamika",
+      "Nas",
+      "kanTA"
+    ],
+    "result": [
+      "sOSamika",
+      "Nas",
+      "kanTA"
+    ],
+    "rule_choices": [],
+    "rule_id": "2.4.20",
+    "step_index": 7,
+    "surface": "sOSamikaka/nTa",
+    "test": "r_6_2_124",
+    "expected": [
+      "sOSamikaka/nTa"
+    ],
+    "actual": [
+      "sOSamikaka/nTa"
+    ],
+    "suite": "cert23"
+  },
+  "2.4.23": {
+    "previous": [
+      "ISvara",
+      "Nas",
+      "saBA"
+    ],
+    "result": [
+      "ISvara",
+      "Nas",
+      "saBA"
+    ],
+    "rule_choices": [],
+    "rule_id": "2.4.23",
+    "step_index": 6,
+    "surface": "ISvara/saBa",
+    "test": "r_2_4_23",
+    "expected": [
+      "ISvara/saBa"
+    ],
+    "actual": [
+      "ISvara/saBa"
+    ],
+    "suite": "cert23"
+  },
+  "2.4.24": {
+    "previous": [
+      "dAsI",
+      "Nas",
+      "saBA"
+    ],
+    "result": [
+      "dAsI",
+      "Nas",
+      "saBA"
+    ],
+    "rule_choices": [],
+    "rule_id": "2.4.24",
+    "step_index": 7,
+    "surface": "dAsI/saBa",
+    "test": "r_6_2_98",
+    "expected": [
+      "dAsI/saBa"
+    ],
+    "actual": [
+      "dAsI/saBa"
+    ],
+    "suite": "cert23"
+  },
+  "2.4.25": {
+    "previous": [
+      "brAhmaRa",
+      "Nas",
+      "SAlA"
+    ],
+    "result": [
+      "brAhmaRa",
+      "Nas",
+      "SAlA"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"2.4.25\")"
+      }
+    ],
+    "rule_id": "2.4.25",
+    "step_index": 8,
+    "surface": "brAhmaRaSA/la",
+    "test": "r_6_2_123",
+    "expected": [
+      "brAhmaRaSA/la",
+      "brAhmaRaSAlA/"
+    ],
+    "actual": [
+      "brAhmaRaSA/la",
+      "brAhmaRaSAlA/"
+    ],
+    "suite": "cert23"
+  },
+  "6.1.223": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "brA\\hma\\Ra\\",
+      "",
+      "SAlA/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Decline",
+        "rule": "Ashtadhyayi(\"2.4.25\")"
+      }
+    ],
+    "rule_id": "6.1.223",
+    "step_index": 27,
+    "surface": "brAhmaRaSAlA/",
+    "test": "r_6_2_123",
+    "expected": [
+      "brAhmaRaSA/la",
+      "brAhmaRaSAlA/"
+    ],
+    "actual": [
+      "brAhmaRaSA/la",
+      "brAhmaRaSAlA/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.12": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "prA/cya",
+      "",
+      "sa\\pta\\Sa\\ma\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.12",
+    "step_index": 27,
+    "surface": "prA/cyasaptaSama",
+    "test": "r_6_2_12",
+    "expected": [
+      "prA/cyasaptaSama"
+    ],
+    "actual": [
+      "prA/cyasaptaSama"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.123": {
+    "previous": [
+      "brAhmaRa/",
+      "",
+      "SAla/"
+    ],
+    "result": [
+      "brA\\hma\\Ra\\",
+      "",
+      "SA/la"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"2.4.25\")"
+      }
+    ],
+    "rule_id": "6.2.123",
+    "step_index": 30,
+    "surface": "brAhmaRaSA/la",
+    "test": "r_6_2_123",
+    "expected": [
+      "brAhmaRaSA/la",
+      "brAhmaRaSAlA/"
+    ],
+    "actual": [
+      "brAhmaRaSA/la",
+      "brAhmaRaSAlA/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.124": {
+    "previous": [
+      "sOSamika/",
+      "",
+      "kanTa/"
+    ],
+    "result": [
+      "sO\\Sa\\mi\\ka\\",
+      "",
+      "ka/nTa"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.124",
+    "step_index": 29,
+    "surface": "sOSamikaka/nTa",
+    "test": "r_6_2_124",
+    "expected": [
+      "sOSamikaka/nTa"
+    ],
+    "actual": [
+      "sOSamikaka/nTa"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.125": {
+    "previous": [
+      "cihaRa/",
+      "",
+      "kanTa/"
+    ],
+    "result": [
+      "ci/haRa",
+      "",
+      "ka\\nTa\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.125",
+    "step_index": 28,
+    "surface": "ci/haRakanTa",
+    "test": "r_6_2_125",
+    "expected": [
+      "ci/haRakanTa"
+    ],
+    "actual": [
+      "ci/haRakanTa"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.139": {
+    "previous": [
+      "pra/",
+      "",
+      "kAraka/"
+    ],
+    "result": [
+      "pra\\",
+      "",
+      "kA/raka"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.139",
+    "step_index": 27,
+    "surface": "prakA/raka",
+    "test": "r_6_2_139",
+    "expected": [
+      "prakA/raka"
+    ],
+    "actual": [
+      "prakA/raka"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.14": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "BikzA/",
+      "",
+      "mA\\tra\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.14",
+    "step_index": 26,
+    "surface": "BikzA/mAtra",
+    "test": "r_6_2_14",
+    "expected": [
+      "BikzA/mAtra"
+    ],
+    "actual": [
+      "BikzA/mAtra"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.140": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "SacI/",
+      "",
+      "pa/ti"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.140",
+    "step_index": 25,
+    "surface": "SacI/pa/ti",
+    "test": "r_6_2_140",
+    "expected": [
+      "SacI/pa/ti"
+    ],
+    "actual": [
+      "SacI/pa/ti"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.141": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "i/ndrA",
+      "",
+      "so/ma"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.141",
+    "step_index": 27,
+    "surface": "i/ndrAso/ma",
+    "test": "r_6_2_141",
+    "expected": [
+      "i/ndrAso/ma"
+    ],
+    "actual": [
+      "i/ndrAso/ma"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.142": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "i\\ndrA\\",
+      "",
+      "vAyu/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.142",
+    "step_index": 28,
+    "surface": "indrAvAyu/",
+    "test": "r_6_2_142",
+    "expected": [
+      "indrAvAyu/"
+    ],
+    "actual": [
+      "indrAvAyu/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.144": {
+    "previous": [
+      "pra/",
+      "",
+      "kzaya/"
+    ],
+    "result": [
+      "pra\\",
+      "",
+      "kzaya/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.144",
+    "step_index": 26,
+    "surface": "prakzaya/",
+    "test": "r_6_2_144",
+    "expected": [
+      "prakzaya/"
+    ],
+    "actual": [
+      "prakzaya/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.147": {
+    "previous": [
+      "pra/",
+      "",
+      "vfdDa/"
+    ],
+    "result": [
+      "pra\\",
+      "",
+      "vfdDa/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.147",
+    "step_index": 26,
+    "surface": "pravfdDa/",
+    "test": "r_6_2_147",
+    "expected": [
+      "pravfdDa/"
+    ],
+    "actual": [
+      "pravfdDa/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.155": {
+    "previous": [
+      "a/",
+      "",
+      "vatsIya/"
+    ],
+    "result": [
+      "a\\",
+      "",
+      "vatsIya/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.155",
+    "step_index": 29,
+    "surface": "avatsIya/",
+    "test": "r_6_2_155",
+    "expected": [
+      "avatsIya/"
+    ],
+    "actual": [
+      "avatsIya/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.156": {
+    "previous": [
+      "a/",
+      "",
+      "dantya/"
+    ],
+    "result": [
+      "a\\",
+      "",
+      "dantya/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.156",
+    "step_index": 29,
+    "surface": "adantya/",
+    "test": "r_6_2_156",
+    "expected": [
+      "adantya/"
+    ],
+    "actual": [
+      "adantya/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.161": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "a\\",
+      "",
+      "tIkzRa/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.161\")"
+      }
+    ],
+    "rule_id": "6.2.161",
+    "step_index": 28,
+    "surface": "atIkzRa/",
+    "test": "r_6_2_161",
+    "expected": [
+      "a/tIkzRa",
+      "atIkzRa/"
+    ],
+    "actual": [
+      "a/tIkzRa",
+      "atIkzRa/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.162": {
+    "previous": [
+      "ida/m",
+      "",
+      "praTama/"
+    ],
+    "result": [
+      "i\\da\\m",
+      "",
+      "praTama/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Decline",
+        "rule": "Ashtadhyayi(\"5.4.154\")"
+      },
+      {
+        "decision": "Decline",
+        "rule": "Ashtadhyayi(\"8.4.59\")"
+      }
+    ],
+    "rule_id": "6.2.162",
+    "step_index": 29,
+    "surface": "idampraTama/",
+    "test": "r_6_2_162",
+    "expected": [
+      "idampraTama/",
+      "idampraTama/ka"
+    ],
+    "actual": [
+      "idampraTama/",
+      "idampraTama/ka"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.163": {
+    "previous": [
+      "dvi/",
+      "",
+      "stana/"
+    ],
+    "result": [
+      "dvi\\",
+      "",
+      "stana/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.163",
+    "step_index": 31,
+    "surface": "dvistana/",
+    "test": "r_6_2_163",
+    "expected": [
+      "dvistana/"
+    ],
+    "actual": [
+      "dvistana/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.164": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "dvi\\",
+      "",
+      "stana/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.164\")"
+      }
+    ],
+    "rule_id": "6.2.164",
+    "step_index": 30,
+    "surface": "dvistana/",
+    "test": "r_6_2_164",
+    "expected": [
+      "dvi/stana",
+      "dvistana/"
+    ],
+    "actual": [
+      "dvi/stana",
+      "dvistana/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.166": {
+    "previous": [
+      "vastrA/",
+      "",
+      "ntara/"
+    ],
+    "result": [
+      "va\\strA\\",
+      "",
+      "ntara/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Decline",
+        "rule": "Ashtadhyayi(\"5.4.154\")"
+      }
+    ],
+    "rule_id": "6.2.166",
+    "step_index": 29,
+    "surface": "vastrAntara/",
+    "test": "r_6_2_166",
+    "expected": [
+      "vastrAntara/",
+      "vastrAntara/ka"
+    ],
+    "actual": [
+      "vastrAntara/",
+      "vastrAntara/ka"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.168": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "go/",
+      "",
+      "mu\\Ka\\"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Decline",
+        "rule": "Ashtadhyayi(\"5.4.154\")"
+      }
+    ],
+    "rule_id": "6.2.168",
+    "step_index": 26,
+    "surface": "go/muKa",
+    "test": "r_6_2_168",
+    "expected": [
+      "go/muKa",
+      "go/muKaka"
+    ],
+    "actual": [
+      "go/muKa",
+      "go/muKaka"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.169": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "si\\Mha\\",
+      "",
+      "muKa/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Decline",
+        "rule": "Ashtadhyayi(\"5.4.154\")"
+      },
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.169\")"
+      }
+    ],
+    "rule_id": "6.2.169",
+    "step_index": 25,
+    "surface": "siMhamuKa/",
+    "test": "r_6_2_169",
+    "expected": [
+      "si/MhamuKa",
+      "si/MhamuKaka",
+      "siMhamuKa/",
+      "siMhamuKa/ka"
+    ],
+    "actual": [
+      "si/MhamuKa",
+      "si/MhamuKaka",
+      "siMhamuKa/",
+      "siMhamuKa/ka"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.170": {
+    "previous": [
+      "surA/",
+      "",
+      "pIta/"
+    ],
+    "result": [
+      "su\\rA\\",
+      "",
+      "pIta/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.170",
+    "step_index": 27,
+    "surface": "surApIta/",
+    "test": "r_6_2_170",
+    "expected": [
+      "surApIta/"
+    ],
+    "actual": [
+      "surApIta/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.171": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "mA\\sa\\",
+      "",
+      "jAta/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.171\")"
+      }
+    ],
+    "rule_id": "6.2.171",
+    "step_index": 28,
+    "surface": "mAsajAta/",
+    "test": "r_6_2_171",
+    "expected": [
+      "mA/sajAta",
+      "mAsajAta/"
+    ],
+    "actual": [
+      "mA/sajAta",
+      "mAsajAta/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.173": {
+    "previous": [
+      "su/",
+      "",
+      "kumArI",
+      "ka\\"
+    ],
+    "result": [
+      "su\\",
+      "",
+      "kumArI/",
+      "ka\\"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"5.4.154\")"
+      }
+    ],
+    "rule_id": "6.2.173",
+    "step_index": 36,
+    "surface": "sukumArI/ka",
+    "test": "r_6_2_173",
+    "expected": [
+      "sukumArI/",
+      "sukumArI/ka"
+    ],
+    "actual": [
+      "sukumArI/",
+      "sukumArI/ka"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.174": {
+    "previous": [
+      "svara::run_at x=3 next=None y=None"
+    ],
+    "result": [
+      "su\\",
+      "",
+      "ya/va",
+      "ka\\"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"5.4.154\")"
+      }
+    ],
+    "rule_id": "6.2.174",
+    "step_index": 34,
+    "surface": "suya/vaka",
+    "test": "r_6_2_174",
+    "expected": [
+      "suya/vaka",
+      "suyava/"
+    ],
+    "actual": [
+      "suya/vaka",
+      "suyava/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.181": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "ny",
+      "",
+      "a/nta"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.181",
+    "step_index": 24,
+    "surface": "nya^nta",
+    "test": "r_6_2_181",
+    "expected": [
+      "nya^nta"
+    ],
+    "actual": [
+      "nya^nta"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.183": {
+    "previous": [
+      "pra/",
+      "",
+      "gfha/"
+    ],
+    "result": [
+      "pra\\",
+      "",
+      "gfha/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.183",
+    "step_index": 26,
+    "surface": "pragfha/",
+    "test": "r_6_2_183",
+    "expected": [
+      "pragfha/"
+    ],
+    "actual": [
+      "pragfha/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.184": {
+    "previous": [
+      "ni/r",
+      "",
+      "udaka/"
+    ],
+    "result": [
+      "ni\\r",
+      "",
+      "udaka/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.184",
+    "step_index": 26,
+    "surface": "nirudaka/",
+    "test": "r_6_2_184",
+    "expected": [
+      "nirudaka/"
+    ],
+    "actual": [
+      "nirudaka/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.196": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "u\\d",
+      "",
+      "pucCa/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.196\")"
+      }
+    ],
+    "rule_id": "6.2.196",
+    "step_index": 25,
+    "surface": "utpucCa/",
+    "test": "r_6_2_196",
+    "expected": [
+      "u/tpucCa",
+      "utpucCa/"
+    ],
+    "actual": [
+      "u/tpucCa",
+      "utpucCa/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.197": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "dvi\\",
+      "",
+      "pA/d"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.197\")"
+      }
+    ],
+    "rule_id": "6.2.197",
+    "step_index": 31,
+    "surface": "dvipA/d",
+    "test": "r_6_2_197",
+    "expected": [
+      "dvi/pAd",
+      "dvipA/d"
+    ],
+    "actual": [
+      "dvi/pAd",
+      "dvipA/d"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.198": {
+    "previous": [
+      "gO\\ra\\",
+      "",
+      "sa\\kT",
+      "a/"
+    ],
+    "result": [
+      "gO\\ra\\",
+      "",
+      "sa\\kT",
+      "a/"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.198\")"
+      }
+    ],
+    "rule_id": "6.2.198",
+    "step_index": 37,
+    "surface": "gOrasakTa/",
+    "test": "r_6_2_198",
+    "expected": [
+      "gO/rasakTa",
+      "gOrasakTa/"
+    ],
+    "actual": [
+      "gO/rasakTa",
+      "gOrasakTa/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.21": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "ga/mana",
+      "",
+      "ne\\dI\\ya\\s"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.21",
+    "step_index": 26,
+    "surface": "ga/mananedIyas",
+    "test": "r_6_2_21",
+    "expected": [
+      "ga/mananedIyas"
+    ],
+    "actual": [
+      "ga/mananedIyas"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.22": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "AQya/",
+      "",
+      "pU\\rva\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.22",
+    "step_index": 28,
+    "surface": "AQya/pUrva",
+    "test": "r_6_2_22",
+    "expected": [
+      "AQya/pUrva"
+    ],
+    "actual": [
+      "AQya/pUrva"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.28": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "ku/mAra",
+      "",
+      "cA\\ta\\ka\\"
+    ],
+    "rule_choices": [
+      {
+        "decision": "Accept",
+        "rule": "Ashtadhyayi(\"6.2.28\")"
+      }
+    ],
+    "rule_id": "6.2.28",
+    "step_index": 27,
+    "surface": "ku/mAracAtaka",
+    "test": "r_6_2_28",
+    "expected": [
+      "ku/mAracAtaka",
+      "kumAra/cAtaka"
+    ],
+    "actual": [
+      "ku/mAracAtaka",
+      "kumAra/cAtaka"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.34": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "Si/ni",
+      "",
+      "vA\\su\\de\\va\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.34",
+    "step_index": 27,
+    "surface": "Si/nivAsudeva",
+    "test": "r_6_2_34",
+    "expected": [
+      "Si/nivAsudeva"
+    ],
+    "actual": [
+      "Si/nivAsudeva"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.36": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "ApiSala/",
+      "",
+      "pA\\Ri\\nI\\ya\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.36",
+    "step_index": 27,
+    "surface": "ApiSala/pARinIya",
+    "test": "r_6_2_36",
+    "expected": [
+      "ApiSala/pARinIya"
+    ],
+    "actual": [
+      "ApiSala/pARinIya"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.37": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "kArta/",
+      "",
+      "kO\\ja\\pa\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.37",
+    "step_index": 27,
+    "surface": "kArta/kOjapa",
+    "test": "r_6_2_37",
+    "expected": [
+      "kArta/kOjapa"
+    ],
+    "actual": [
+      "kArta/kOjapa"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.42": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "kuru/",
+      "",
+      "gA\\rha\\pa\\ta\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.42",
+    "step_index": 27,
+    "surface": "kuru/gArhapata",
+    "test": "r_6_2_42",
+    "expected": [
+      "kuru/gArhapata"
+    ],
+    "actual": [
+      "kuru/gArhapata"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.43": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "yU/pa",
+      "",
+      "dA\\ru\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.43",
+    "step_index": 26,
+    "surface": "yU/padAru",
+    "test": "r_6_2_43",
+    "expected": [
+      "yU/padAru"
+    ],
+    "actual": [
+      "yU/padAru"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.47": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "grA/ma",
+      "",
+      "ga\\ta\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.47",
+    "step_index": 26,
+    "surface": "grA/magata",
+    "test": "r_6_2_47",
+    "expected": [
+      "grA/magata"
+    ],
+    "actual": [
+      "grA/magata"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.48": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "vajra/",
+      "",
+      "ha\\ta\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.48",
+    "step_index": 25,
+    "surface": "vajra/hata",
+    "test": "r_6_2_48",
+    "expected": [
+      "vajra/hata"
+    ],
+    "actual": [
+      "vajra/hata"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.91": {
+    "previous": [
+      "No match."
+    ],
+    "result": [
+      "BU\\tA\\",
+      "",
+      "rma/"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.91",
+    "step_index": 26,
+    "surface": "BUtArma/",
+    "test": "r_6_2_91",
+    "expected": [
+      "BUtArma/"
+    ],
+    "actual": [
+      "BUtArma/"
+    ],
+    "suite": "cert23"
+  },
+  "6.2.98": {
+    "previous": [
+      "ISvara/",
+      "",
+      "saBa/"
+    ],
+    "result": [
+      "ISvara/",
+      "",
+      "sa\\Ba\\"
+    ],
+    "rule_choices": [],
+    "rule_id": "6.2.98",
+    "step_index": 28,
+    "surface": "ISvara/saBa",
+    "test": "r_2_4_23",
+    "expected": [
+      "ISvara/saBa"
+    ],
+    "actual": [
+      "ISvara/saBa"
+    ],
+    "suite": "cert23"
+  },
+  "8.2.4": {
+    "previous": [
+      "ny",
+      "",
+      "a/nta"
+    ],
+    "result": [
+      "ny",
+      "",
+      "a^nta"
+    ],
+    "rule_choices": [],
+    "rule_id": "8.2.4",
+    "step_index": 25,
+    "surface": "nya^nta",
+    "test": "r_6_2_181",
+    "expected": [
+      "nya^nta"
+    ],
+    "actual": [
+      "nya^nta"
+    ],
+    "suite": "cert23"
+  }
+}

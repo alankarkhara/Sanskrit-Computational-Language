@@ -1,0 +1,12 @@
+{
+  "rule_id": "5.4.5",
+  "kind": "negative_execution_trace",
+  "unit_assertions": [
+    "5.4.5 sAmi blocked=true trace=[\"5.4.5\"]",
+    "5.4.5 arDa blocked=true trace=[\"5.4.5\"]",
+    "5.4.5 nema blocked=true trace=[\"5.4.5\"]",
+    "5.4.5 su blocked=false trace=[\"    \", \"5.4.4\", \"1.3.3\", \"1.3.9\"]"
+  ],
+  "end_to_end_negative_exact": true,
+  "scope": "explicit AnatyantaGati, kta base and three half-denoting prefixes; Svarthe generality not asserted"
+}

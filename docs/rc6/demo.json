@@ -1,0 +1,9 @@
+{
+  "source": "Use the packet from Tuesday for the reviewer handoff.",
+  "session": "demo",
+  "snapshot": "fictional-thread-at-arrival",
+  "catalog": [
+    {"key": "file-1", "label": "Clean public draft", "aliases": ["packet"], "weekday": "Tuesday", "provenance": "demo:thread-attachment-1"},
+    {"key": "file-2", "label": "Annotated internal draft", "aliases": ["packet"], "weekday": "Tuesday", "provenance": "demo:thread-attachment-2"}
+  ]
+}

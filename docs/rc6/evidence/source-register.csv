@@ -1,0 +1,49 @@
+rule,source,suite,test,expected,actual,scope_kind
+2.4.20,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.20.htm,cert23,r_6_2_124,"[""sOSamikaka/nTa""]","[""sOSamikaka/nTa""]",bounded_derivation
+2.4.23,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.23.htm,cert23,r_2_4_23,"[""ISvara/saBa""]","[""ISvara/saBa""]",bounded_derivation
+2.4.24,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.24.htm,cert23,r_6_2_98,"[""dAsI/saBa""]","[""dAsI/saBa""]",bounded_derivation
+2.4.25,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.25.htm,cert23,r_6_2_123,"[""brAhmaRaSA/la"", ""brAhmaRaSAlA/""]","[""brAhmaRaSA/la"", ""brAhmaRaSAlA/""]",bounded_derivation
+6.1.223,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.223.htm,cert23,r_6_2_123,"[""brAhmaRaSA/la"", ""brAhmaRaSAlA/""]","[""brAhmaRaSA/la"", ""brAhmaRaSAlA/""]",bounded_derivation
+6.2.12,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.12.htm,cert23,r_6_2_12,"[""prA/cyasaptaSama""]","[""prA/cyasaptaSama""]",bounded_derivation
+6.2.123,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.123.htm,cert23,r_6_2_123,"[""brAhmaRaSA/la"", ""brAhmaRaSAlA/""]","[""brAhmaRaSA/la"", ""brAhmaRaSAlA/""]",bounded_derivation
+6.2.124,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.124.htm,cert23,r_6_2_124,"[""sOSamikaka/nTa""]","[""sOSamikaka/nTa""]",bounded_derivation
+6.2.125,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.125.htm,cert23,r_6_2_125,"[""ci/haRakanTa""]","[""ci/haRakanTa""]",bounded_derivation
+6.2.139,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.139.htm,cert23,r_6_2_139,"[""prakA/raka""]","[""prakA/raka""]",bounded_derivation
+6.2.14,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.14.htm,cert23,r_6_2_14,"[""BikzA/mAtra""]","[""BikzA/mAtra""]",bounded_derivation
+6.2.140,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.140.htm,cert23,r_6_2_140,"[""SacI/pa/ti""]","[""SacI/pa/ti""]",bounded_derivation
+6.2.141,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.141.htm,cert23,r_6_2_141,"[""i/ndrAso/ma""]","[""i/ndrAso/ma""]",bounded_derivation
+6.2.142,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.142.htm,cert23,r_6_2_142,"[""indrAvAyu/""]","[""indrAvAyu/""]",bounded_derivation
+6.2.144,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.144.htm,cert23,r_6_2_144,"[""prakzaya/""]","[""prakzaya/""]",bounded_derivation
+6.2.147,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.147.htm,cert23,r_6_2_147,"[""pravfdDa/""]","[""pravfdDa/""]",bounded_derivation
+6.2.155,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.155.htm,cert23,r_6_2_155,"[""avatsIya/""]","[""avatsIya/""]",bounded_derivation
+6.2.156,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.156.htm,cert23,r_6_2_156,"[""adantya/""]","[""adantya/""]",bounded_derivation
+6.2.161,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.161.htm,cert23,r_6_2_161,"[""a/tIkzRa"", ""atIkzRa/""]","[""a/tIkzRa"", ""atIkzRa/""]",bounded_derivation
+6.2.162,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.162.htm,cert23,r_6_2_162,"[""idampraTama/"", ""idampraTama/ka""]","[""idampraTama/"", ""idampraTama/ka""]",bounded_derivation
+6.2.163,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.163.htm,cert23,r_6_2_163,"[""dvistana/""]","[""dvistana/""]",bounded_derivation
+6.2.164,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.164.htm,cert23,r_6_2_164,"[""dvi/stana"", ""dvistana/""]","[""dvi/stana"", ""dvistana/""]",bounded_derivation
+6.2.166,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.166.htm,cert23,r_6_2_166,"[""vastrAntara/"", ""vastrAntara/ka""]","[""vastrAntara/"", ""vastrAntara/ka""]",bounded_derivation
+6.2.168,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.168.htm,cert23,r_6_2_168,"[""go/muKa"", ""go/muKaka""]","[""go/muKa"", ""go/muKaka""]",bounded_derivation
+6.2.169,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.169.htm,cert23,r_6_2_169,"[""si/MhamuKa"", ""si/MhamuKaka"", ""siMhamuKa/"", ""siMhamuKa/ka""]","[""si/MhamuKa"", ""si/MhamuKaka"", ""siMhamuKa/"", ""siMhamuKa/ka""]",bounded_derivation
+6.2.170,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.170.htm,cert23,r_6_2_170,"[""surApIta/""]","[""surApIta/""]",bounded_derivation
+6.2.171,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.171.htm,cert23,r_6_2_171,"[""mA/sajAta"", ""mAsajAta/""]","[""mA/sajAta"", ""mAsajAta/""]",bounded_derivation
+6.2.173,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.173.htm,cert23,r_6_2_173,"[""sukumArI/"", ""sukumArI/ka""]","[""sukumArI/"", ""sukumArI/ka""]",bounded_derivation
+6.2.174,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.174.htm,cert23,r_6_2_174,"[""suya/vaka"", ""suyava/""]","[""suya/vaka"", ""suyava/""]",bounded_derivation
+6.2.181,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.181.htm,cert23,r_6_2_181,"[""nya^nta""]","[""nya^nta""]",bounded_derivation
+6.2.183,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.183.htm,cert23,r_6_2_183,"[""pragfha/""]","[""pragfha/""]",bounded_derivation
+6.2.184,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.184.htm,cert23,r_6_2_184,"[""nirudaka/""]","[""nirudaka/""]",bounded_derivation
+6.2.196,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.196.htm,cert23,r_6_2_196,"[""u/tpucCa"", ""utpucCa/""]","[""u/tpucCa"", ""utpucCa/""]",bounded_derivation
+6.2.197,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.197.htm,cert23,r_6_2_197,"[""dvi/pAd"", ""dvipA/d""]","[""dvi/pAd"", ""dvipA/d""]",bounded_derivation
+6.2.198,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.198.htm,cert23,r_6_2_198,"[""gO/rasakTa"", ""gOrasakTa/""]","[""gO/rasakTa"", ""gOrasakTa/""]",bounded_derivation
+6.2.21,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.21.htm,cert23,r_6_2_21,"[""ga/mananedIyas""]","[""ga/mananedIyas""]",bounded_derivation
+6.2.22,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.22.htm,cert23,r_6_2_22,"[""AQya/pUrva""]","[""AQya/pUrva""]",bounded_derivation
+6.2.28,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.28.htm,cert23,r_6_2_28,"[""ku/mAracAtaka"", ""kumAra/cAtaka""]","[""ku/mAracAtaka"", ""kumAra/cAtaka""]",bounded_derivation
+6.2.34,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.34.htm,cert23,r_6_2_34,"[""Si/nivAsudeva""]","[""Si/nivAsudeva""]",bounded_derivation
+6.2.36,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.36.htm,cert23,r_6_2_36,"[""ApiSala/pARinIya""]","[""ApiSala/pARinIya""]",bounded_derivation
+6.2.37,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.37.htm,cert23,r_6_2_37,"[""kArta/kOjapa""]","[""kArta/kOjapa""]",bounded_derivation
+6.2.42,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.42.htm,cert23,r_6_2_42,"[""kuru/gArhapata""]","[""kuru/gArhapata""]",bounded_derivation
+6.2.43,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.43.htm,cert23,r_6_2_43,"[""yU/padAru""]","[""yU/padAru""]",bounded_derivation
+6.2.47,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.47.htm,cert23,r_6_2_47,"[""grA/magata""]","[""grA/magata""]",bounded_derivation
+6.2.48,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.48.htm,cert23,r_6_2_48,"[""vajra/hata""]","[""vajra/hata""]",bounded_derivation
+6.2.91,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.91.htm,cert23,r_6_2_91,"[""BUtArma/""]","[""BUtArma/""]",bounded_derivation
+6.2.98,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.98.htm,cert23,r_2_4_23,"[""ISvara/saBa""]","[""ISvara/saBa""]",bounded_derivation
+8.2.4,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.4.htm,cert23,r_6_2_181,"[""nya^nta""]","[""nya^nta""]",bounded_derivation

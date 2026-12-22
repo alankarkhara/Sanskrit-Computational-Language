@@ -1,0 +1,18 @@
+{
+  "edition_rules": 3983,
+  "prior_evidence": 2597,
+  "new_exact": 48,
+  "net_gain": 48,
+  "cumulative_executable_evidence": 2645,
+  "coverage_percent": 66.41,
+  "remaining": 1338,
+  "additional_to_70_percent": 144,
+  "kashika_passed": 2149,
+  "kashika_failed": 62,
+  "kashika_newly_resolved": 0,
+  "supplemental_enabled_passed": 1320,
+  "cert23_tests_passed": 43,
+  "strict_normative_certified": 0,
+  "release_gate": "HOLD",
+  "git_commit_push_performed": false
+}

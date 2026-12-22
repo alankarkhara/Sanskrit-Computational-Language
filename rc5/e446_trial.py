@@ -54,3 +54,53 @@ def trial(case,arm,mode,backend,token_budget=16000,question_budget=2,ask=None):
     except Exception as exc:out['error']=type(exc).__name__+': '+str(exc)
     out['calls']=m.calls;out['model_tokens']=m.totals();out['model_calls']=len(m.calls)
     return out
+
+
+def guarded_trial(case, arm, backend, token_budget=16000, question_budget=2,
+                  ask=None, *, records=(), anchor=None, controller_pub=None):
+    """Human-to-agent guard evaluation; preserve the archival advisory trial.
+
+    The no-SCL arm remains unchanged. In the guarded arm, an application's
+    controller (not the model callback) supplies structured confirmations
+    before invoking this function again. Hybrid/ordinary prose can still get
+    advice but it cannot become the confirmed interpretation.
+    """
+    if arm not in ARMS or type(token_budget) is not int or token_budget < 1 or type(question_budget) is not int or not 0 <= question_budget <= 16:
+        raise ValueError('trial contract')
+    if arm == 'no_scl':
+        if records or anchor is not None or controller_pub is not None:
+            raise ValueError('native confirmation is not a no-SCL input')
+        return trial(case, arm, 'human_to_agent', backend, token_budget, question_budget, ask)
+
+    from rc5.runtime import interpret_guarded_prose
+    meter = Meter(backend, token_budget)
+    questions, answers = [], []
+
+    def advisory(source, context, islands):
+        # Match the old advisory payload for non-native routes.
+        ann = annotations({'mode': 'hybrid_scl', 'local_hypotheses': islands}) if islands else None
+        while True:
+            value = raw.parse(meter.call(raw.prompt(source, context, answers=answers, annotations=ann)))
+            if not value['questions'] or len(questions) >= question_budget or ask is None:
+                return value
+            q = next((x for x in value['questions'] if x not in questions), None)
+            if q is None:
+                return value
+            questions.append(q)
+            available, answer = ask(q)
+            if not available:
+                return value
+            answers.append(dict(question=q,answer=answer))
+
+    r = interpret_guarded_prose(case['packet'], advisory, session=case['id'],
+                                records=records, anchor=anchor, controller_pub=controller_pub,
+                                public_context=case.get('public_context'))
+    out = dict(id=case['id'], arm=arm, mode='human_to_agent', route=r['report']['mode'],
+               status=r['status'], question=r['question'], candidate=r['candidate'],
+               protected=r['report'], advisory=r['advisory'], questions=questions, answers=answers,
+               model_revision=getattr(backend,'revision',None), fixture_backend=bool(getattr(backend,'fixture',False)),
+               calls=meter.calls, model_calls=len(meter.calls), model_tokens=meter.totals(),
+               authorized=False, executed=False)
+    if 'error' in r:
+        out['error']=r['error']
+    return out

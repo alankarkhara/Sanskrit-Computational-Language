@@ -1,0 +1,19 @@
+{
+  "reference_rows": 119,
+  "classifications": {
+    "bounded_direct_operation": 20,
+    "bounded_grammatical_constraint_profile": 8,
+    "bounded_review_witness": 34,
+    "context_dependency_or_exclusion": 11,
+    "definition_and_local_frame_witness": 6,
+    "joint_bounded_operation_attribution": 4,
+    "structured_premise_recognizer": 36
+  },
+  "scholarly_validation": {
+    "pending": 119
+  },
+  "edition_ids": 3951,
+  "shared_ids": 119,
+  "missing_from_register": 3832,
+  "register_ids_not_in_edition": []
+}

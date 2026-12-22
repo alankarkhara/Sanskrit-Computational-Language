@@ -1,0 +1,42 @@
+{
+  "1": {
+    "edition": 351,
+    "cumulative_executable_evidence": 166,
+    "remaining": 185
+  },
+  "2": {
+    "edition": 268,
+    "cumulative_executable_evidence": 100,
+    "remaining": 168
+  },
+  "3": {
+    "edition": 631,
+    "cumulative_executable_evidence": 394,
+    "remaining": 237
+  },
+  "4": {
+    "edition": 635,
+    "cumulative_executable_evidence": 340,
+    "remaining": 295
+  },
+  "5": {
+    "edition": 555,
+    "cumulative_executable_evidence": 554,
+    "remaining": 1
+  },
+  "6": {
+    "edition": 736,
+    "cumulative_executable_evidence": 494,
+    "remaining": 242
+  },
+  "7": {
+    "edition": 438,
+    "cumulative_executable_evidence": 417,
+    "remaining": 21
+  },
+  "8": {
+    "edition": 369,
+    "cumulative_executable_evidence": 180,
+    "remaining": 189
+  }
+}

@@ -1,0 +1,17 @@
+[workspace]
+resolver="2"
+members=["vidyut-akshara","vidyut-lipi","vidyut-prakriya","vidyut-prakriya/test_utils","scl-cert-runner"]
+
+[workspace.dependencies]
+clap = "4.1.4"
+log = "0.4.22"
+rayon = "1.6.1"
+env_logger = "0.11.6"
+rmp-serde = "1.3.0"
+rustc-hash = "2.1.0"
+serde = "1.0.217"
+
+[profile.release]
+# Enable debug symbols so that we can profile release code.
+debug = true
+incremental = true

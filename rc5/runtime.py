@@ -17,3 +17,8 @@ __all__ += ['analyze_prose','interpret_prose','handoff_prose','receive_prose','e
 
 from rc5.e446_hybrid import resume as resume_prose, confirm as confirm_prose
 __all__ += ["resume_prose", "confirm_prose"]
+
+# Optional application controller: native confirmation is authoritative for
+# meaning only; ordinary and mixed prose remain explicitly advisory.
+from rc5.guarded_prose import interpret_guarded_prose
+__all__ += ["interpret_guarded_prose"]
