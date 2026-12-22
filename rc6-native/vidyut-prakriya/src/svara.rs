@@ -168,10 +168,14 @@ fn run_at(sp: &mut SvaraPrakriya, i_x: usize) -> Option<SvaraState> {
     } else if x.has_u_in(&["paTin", "maTin"]) && next.is_sarvanamasthana() {
         // pa/nTA
         sp.mark_adi_udatta("6.1.199", i_x);
-    } else if x.has_text_in(gana::VRSHADI) {
+    } else if x.has_text_in(gana::VRSHADI)
+        || (x.is_pratipadika() && gana::VRSHADI.items().iter().any(|entry|
+             entry.strip_suffix('H').is_some_and(|stem|x.has_text(stem)))) {
         sp.mark_adi_udatta("6.1.203", i_x);
     } else if x.has_u_in(&["yuzmad", "asmad"]) {
-        if y.is(Sup::Nasi) {
+        // ṅas (genitive singular) may already have lost its surface vowel.
+        if sp.p.terms()[i_x+1..].iter().any(|t|t.is(Sup::Nas))
+            && x.has_text_in(&["tava","mama"]) {
             // ta/va, ma/ma
             sp.mark_adi_udatta("6.1.211", i_x);
         } else if y.is(Sup::Ne) {

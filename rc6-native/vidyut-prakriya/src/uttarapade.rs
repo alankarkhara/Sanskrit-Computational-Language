@@ -486,7 +486,7 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
             p.run_at("6.3.87", i_purva, |t| t.set_text("sa"));
         } else if uttara.has_text("udara") && p.has(i_uttara + 1, |t| t.is(D::yat)) {
             // sodarya, samAnodarya
-            p.run_at("6.3.88", i_purva, |t| t.set_text("sa"));
+            p.optional_run_at("6.3.88", i_purva, |t| t.set_text("sa"));
         } else if is_drk_drsha_vatu() {
             // sadfS, sadfSa
             p.run_at("6.3.89", i_purva, |t| t.set_text("sa"));

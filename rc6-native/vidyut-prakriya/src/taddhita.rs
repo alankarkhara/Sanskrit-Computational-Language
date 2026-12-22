@@ -62,6 +62,14 @@ pub fn run(prakriya: &mut Prakriya, taddhita: Taddhita) -> bool {
             tp.try_add("4.4.91", Taddhita::yat);
         } else if ctx == Ploughing && base.has_text("hala") {
             tp.try_add("4.4.97", Taddhita::yat);
+        } else if ctx == SameSchool && base.has_text("samAnatIrTa") {
+            if tp.try_add("4.4.107",Taddhita::yat) {
+                tp.p.run_at("6.3.87",i,|t|t.set_text("satIrTa"));
+            }
+        } else if ctx == SameWomb && base.has_text("samAnodara") {
+            if tp.try_add("4.4.108",Taddhita::yat) {
+                tp.p.optional_run_at("6.3.88",i,|t|t.set_text("sodara"));
+            }
         } else if ctx == Tomorrow && base.has_text("Svas") {
             tp.try_add_with("4.3.15", Taddhita::WaY, |p| p.set(i, |t| t.text += "t"));
         }

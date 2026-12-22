@@ -209,6 +209,18 @@ pub fn run_for_dhatu_after_atidesha(p: &mut Prakriya, is_sani_or_cani: bool) -> 
     {
         // prastIta
         set_text("6.1.23", p, "sti");
+    } else if dhatu.has_u("SyE\\N") && n.has_tag(T::Nistha) {
+        use crate::SclContext as C;
+        let ctx=p.config.scl_context;
+        if matches!(ctx,C::ShyaiSolidification|C::ShyaiContact|C::ShyaiNonContact) {
+            if p.has_prev_non_empty(i,|t|t.is(U::prati)) {
+                set_text("6.1.25",p,"SI");
+            } else if p.has_prev_non_empty(i,|t|t.is(U::aBi)||t.is(U::ava)) {
+                optional_set_text("6.1.26",p,"SI");
+            } else if matches!(ctx,C::ShyaiSolidification|C::ShyaiContact) {
+                set_text("6.1.24",p,"SI");
+            }
+        }
     } else if dhatu.is_u(Au::opyAyI) && n.has_tag(T::Nistha) {
         let code = "6.1.28";
         if i == 0 {

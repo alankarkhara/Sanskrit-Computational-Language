@@ -48,7 +48,9 @@ fn plain<F:FnOnce()->Vec<Prakriya>>(rule:&str,label:&str,gold:&[&str],pos:F){
     let a=krdanta(&["pra"],&d("hlAdI~\\",Bhvadi),K::ktavatu);
     plain("6.4.95","bare hlAd ktavatu",&["prahlannavat"],||v.derive_krdantas(&a));
     let a=krdanta(&[],&d("SyE\\N",Bhvadi),K::kta);
-    plain("8.2.47","optional SyE + kta",&["SIna"],||v.derive_krdantas(&a));
+    probe("8.2.47","solidification SyE + kta",&["SIna"],None,
+        ||engine(C::ShyaiSolidification,false).derive_krdantas(&a),
+        Some(||engine(C::ShyaiContact,false).derive_krdantas(&a)));
     let acc=Vyakarana::builder().use_svaras(true).build();
     let a=Subanta::new(Pratipadika::basic("yuzmad".try_into().unwrap()),Pum,Sasthi,Eka);
     plain("6.1.211","pronoun genitive",&["ta/va"],||acc.derive_subantas(&a));
@@ -66,13 +68,13 @@ fn plain<F:FnOnce()->Vec<Prakriya>>(rule:&str,label:&str,gold:&[&str],pos:F){
     for p in &ps {
         for (i,h) in p.history().iter().enumerate() {
             if h.rule()==vidyut_prakriya::Rule::Ashtadhyayi("8.1.3") &&
-                p.text().replace("/","").replace("^","")=="pacatipacati" &&
+                p.text()=="pa/catipacati" &&
                 h.result().iter().skip(h.result().len()/2).any(|t|t.text().contains('\\')) {
                 good.push(serde_json::json!({"surface":p.text(),"before":p.history()[i-1].result().iter().map(|t|t.text()).collect::<Vec<_>>(),"after":h.result().iter().map(|t|t.text()).collect::<Vec<_>>() }));
             }
         }
     }
-    let gold:Vec<_>=good.iter().filter_map(|w|w["surface"].as_str()).collect();
+    let gold=["pa/catipacati"];
     // The fixed lexical string and actual accent markers were checked above.
     println!("CERT36_PROBE {}",serde_json::json!({"rule":"8.1.3","case":"second copy anudatta","passed":!good.is_empty(),"negative":null,"gold":gold,"required_term":null,"witnesses":good,"outputs":ps.iter().map(|p|p.text()).collect::<Vec<_>>() }));
     let a=[Pada::from(Subanta::new(Pratipadika::basic("vfkza".try_into().unwrap()),Pum,Dvitiya,Bahu))];
@@ -108,4 +110,31 @@ fn plain<F:FnOnce()->Vec<Prakriya>>(rule:&str,label:&str,gold:&[&str],pos:F){
     assert!(ps.iter().any(|p|p.text()=="arka")); // optionality, no unique invented reading
     assert!(engine(C::SakatayanaRecitation,false).derive_vakyas(&[Pada::from_text("arka")]).is_empty());
     assert!(engine(C::LongVowelRecitation,false).derive_vakyas(&[Pada::from_text("arka")]).is_empty());
+}
+
+
+#[test] fn cert36_context_dependencies(){
+    let v=Vyakarana::new();
+    let a=krdanta(&[],&d("SyE\\N",Bhvadi),K::kta);
+    probe("6.1.24","solidification",&["SIna"],None,
+        ||engine(C::ShyaiSolidification,false).derive_krdantas(&a),Some(||v.derive_krdantas(&a)));
+    probe("6.1.24","contact quality",&["SIta"],None,
+        ||engine(C::ShyaiContact,false).derive_krdantas(&a),Some(||v.derive_krdantas(&a)));
+    let a=krdanta(&["prati"],&d("SyE\\N",Bhvadi),K::kta);
+    probe("6.1.25","prati prefix",&["pratiSIna"],None,
+        ||engine(C::ShyaiNonContact,false).derive_krdantas(&a),Some(||v.derive_krdantas(&a)));
+    for (prefix,gold) in [("aBi","aBiSIna"),("ava","avaSIna")] {
+        let a=krdanta(&[prefix],&d("SyE\\N",Bhvadi),K::kta);
+        probe("6.1.26",prefix,&[gold],None,||engine(C::ShyaiNonContact,false).derive_krdantas(&a),
+              Some(||v.derive_krdantas(&a)));
+    }
+    let acc=Vyakarana::builder().use_svaras(true).build();
+    for (stem,gold) in [("vfza","vf/zaH"),("jana","ja/naH"),("veda","ve/daH")] {
+        let a=Subanta::new(Pratipadika::basic(stem.try_into().unwrap()),Pum,Prathama,Eka);
+        plain("6.1.203",stem,&[gold],||acc.derive_subantas(&a));
+    }
+    let a=taddhitanta("samAnatIrTa",D::yat);
+    plain("6.3.87","same school",&["satIrTya"],||engine(C::SameSchool,false).derive_taddhitantas(&a));
+    let a=taddhitanta("samAnodara",D::yat);
+    plain("6.3.88","shared womb",&["sodarya"],||engine(C::SameWomb,false).derive_taddhitantas(&a));
 }

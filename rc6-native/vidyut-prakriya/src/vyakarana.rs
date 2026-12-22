@@ -79,6 +79,16 @@ pub enum SclContext {
     SakalyaRecitation,
     /// Explicit school-specific suppression following a long vowel.
     LongVowelRecitation,
+    /// Explicit śyai solidification sense.
+    ShyaiSolidification,
+    /// Explicit śyai contact quality (coldness), excluding non-contact n-substitution.
+    ShyaiContact,
+    /// Explicit non-contact śyai sense for the cited prefixed cases.
+    ShyaiNonContact,
+    /// Resident at the same school or tīrtha.
+    SameSchool,
+    /// Shared womb (bounded samānodara derivative).
+    SameWomb,
 }
 
 /// An interface to the Ashtadhyayi and its related works.

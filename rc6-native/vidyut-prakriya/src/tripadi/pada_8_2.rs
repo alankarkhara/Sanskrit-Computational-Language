@@ -739,8 +739,13 @@ fn run_rules_for_nistha_t_at(p: &mut Prakriya, i_d: usize) -> Option<()> {
         // kzIRa
         to_n("8.2.46", p);
     } else if dhatu.has_u("SyE\\N") {
-        // SIna, SIta
-        optional_to_n("8.2.47", p);
+        use crate::SclContext as C;
+        match p.config.scl_context {
+            C::ShyaiContact if dhatu.has_text("SI") => { /* retain -ta for contact */ }
+            C::ShyaiSolidification | C::ShyaiNonContact if dhatu.has_text("SI") =>
+                {to_n("8.2.47",p);}
+            _=>optional_to_n("8.2.47",p),
+        }
     } else if dhatu.has_u("ancu~") {
         optional_to_n("8.2.48", p);
     } else if dhatu.has_text("dyU") {

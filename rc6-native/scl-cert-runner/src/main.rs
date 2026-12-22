@@ -76,6 +76,11 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         Some("sakatayana_recitation") if q.mode == "vakya" => SclContext::SakatayanaRecitation,
         Some("sakalya_recitation") if q.mode == "vakya" => SclContext::SakalyaRecitation,
         Some("long_vowel_recitation") if q.mode == "vakya" => SclContext::LongVowelRecitation,
+        Some("shyai_solidification") if q.mode=="krdanta" => SclContext::ShyaiSolidification,
+        Some("shyai_contact") if q.mode=="krdanta" => SclContext::ShyaiContact,
+        Some("shyai_non_contact") if q.mode=="krdanta" => SclContext::ShyaiNonContact,
+        Some("same_school") if q.mode=="taddhita" => SclContext::SameSchool,
+        Some("same_womb") if q.mode=="taddhita" => SclContext::SameWomb,
         _ => return Err("unsupported or incompatible explicit scl_context".into()),
     };
     let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).scl_context(context).build();
@@ -181,6 +186,9 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         SclContext::CrossingByBoat => Some("4.4.91"),
         SclContext::Ploughing => Some("4.4.97"),
         SclContext::Tomorrow => Some("4.3.15"),
+        SclContext::ShyaiSolidification | SclContext::ShyaiContact | SclContext::ShyaiNonContact => None,
+        SclContext::SameSchool => Some("6.3.87"),
+        SclContext::SameWomb => Some("6.3.88"),
         SclContext::FrequentAction => Some("8.1.4"),
         SclContext::ExhaustiveDistribution => Some("8.1.4"),
         SclContext::Exclusion => Some("8.1.5"),
@@ -197,6 +205,10 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         if !ps.iter().any(|p| p.history().iter().any(|s| s.rule().code() == rule)) {
             return Err("explicit context not established by a supported native derivation; clarify scope".into());
         }
+    }
+    if matches!(context,SclContext::ShyaiSolidification | SclContext::ShyaiContact | SclContext::ShyaiNonContact)
+        && !ps.iter().any(|p|p.history().iter().any(|s|matches!(s.rule().code(),"6.1.24"|"6.1.25"|"6.1.26"))) {
+        return Err("no applicable explicit śyai context".into());
     }
     if context == SclContext::RecitationGemination &&
         !ps.iter().any(|p|p.history().iter().any(|s|matches!(s.rule().code(),"8.4.46"|"8.4.47"|"8.4.49"))) {
