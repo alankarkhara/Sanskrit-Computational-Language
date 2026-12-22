@@ -92,6 +92,11 @@ jobs:
       - name: Build native RC6 research engine
         working-directory: rc6-native
         run: cargo build --locked -p scl-cert-runner --bins
+      - name: Replay CERT33 source fixtures on freshly built native engine
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/scl-rc6/cert33"
+          python -B -m rc6.native_audit33 rc6-native/target/debug/scl-cert-runner research/rc6/cert33/replay-inputs.json research/rc6/cert32/cert32-rule-ledger.csv "$RUNNER_TEMP/scl-rc6/cert33" --fresh-build-commit "$(git rev-parse HEAD)" | tee "$RUNNER_TEMP/scl-rc6/cert33/replay.log"
       - name: Run RC6 Python regression with native backend
         env:
           SCL_NATIVE_BINARY: ${{ github.workspace }}/rc6-native/target/debug/scl-cert-runner
@@ -107,3 +112,4 @@ jobs:
         with:
           name: scl-rc6-development-verification
           path: ${{ runner.temp }}/scl-rc6
+

@@ -1,0 +1,1403 @@
+# RC6 Python code reference
+
+Generated from Python AST; signatures are inventory, not a stability promise. See RC6_ARCHITECTURE for semantic contracts and evidence levels. Tests are listed separately by module.
+
+## `rc6/__init__.py`
+
+
+## `rc6/__main__.py`
+
+Offline JSON review entry point. Does not accept confirmation receipts.
+
+Internal dependencies: `rc6.review`
+
+
+## `rc6/accent_translate33.py`
+
+Translate literal tester-method accent fixtures absent from the old inventory.
+
+Only reviewed get_tester()/OnceLock patterns enabling svaras are accepted.
+No assumption that an unaccented surface proves an accent rule.
+
+Internal dependencies: `rc6.bridge_translate33`, `rc6.kashika_cert`
+
+- `translate(source, previous)` (line 12)
+- `main()` (line 41)
+
+## `rc6/analyzer31.py`
+
+Opt-in four-layer review coordinator; never an unrestricted-language oracle.
+
+Source and evidence survive review. Only host-authenticated receipts can select
+a candidate, and no review is an execution permit.
+
+Internal dependencies: `rc5.runtime`, `rc6.clause`, `rc6.clause_c5`, `rc6.g4_ground`, `rc6.review`, `rc6.workflow`
+
+- `_spans(text)` (line 19)
+  - Tentative boundaries with exactly reconstructable offsets, no completeness claim.
+- `_q(binding, kind, field, text, options=(), step=None)` (line 28)
+- `analyze(packet, documents=(), people=(), *, session, snapshot, grammar=None, catalog=None, encoding='IAST', participants=None, antecedents=None, vocabulary=None)` (line 32)
+- `resume(packet, documents=(), people=(), *, session, snapshot, receipts=(), trusted_lookup, **kw)` (line 114)
+  - Replay exact analysis and accept identity selections only from host lookup.
+
+## `rc6/audit_analyzer31.py`
+
+Developer-designed diagnostic inventory (not the original 40 or independent evaluation).
+
+Internal dependencies: `rc6.analyzer31`, `rc6.review`, `rc6.workflow`
+
+- `main()` (line 36)
+
+## `rc6/bridge_translate32.py`
+
+Conservative extension of the inherited literal fixture translator.
+Adds exact scoped imports and explicit raw Pada::from_text pairs only.
+No dropping required surface constraints or inferred semantic values.
+
+Internal dependencies: `rc6.kashika_cert`, `rc6.kashika_cert3`
+
+- `atom(x)` (line 11)
+- `root(r)` (line 14)
+- `stem(r)` (line 20)
+- `expr(r, nested=False)` (line 23)
+- `request(r)` (line 32)
+- `krt(xs, filename)` (line 36)
+- `exp(a)` (line 41)
+- `extra(name, args, env, file)` (line 42)
+- `translate(source, old)` (line 76)
+
+## `rc6/bridge_translate33.py`
+
+Typed source-fixture translation, CERT33.
+
+No arbitrary Rust execution, expected-form substitution, or constraint dropping.
+Only immutable literal bindings, recognized constructors and audited helper
+signatures are accepted. Ignored upstream tests are a separate forced stratum.
+
+Internal dependencies: `rc6.bridge_translate32`, `rc6.kashika_cert`, `rc6.kashika_cert3`
+
+- Class `Translator` (line 16)
+  - One function's immutable bindings and explicitly imported affix names.
+  - `Translator.__init__(self, file, env, krt_names=(), krt_glob=False)` (line 18)
+  - `Translator.resolve(self, xs, depth=0)` (line 22)
+    - Dereference literal names only; reject cycles and depth overflow.
+  - `Translator.e(self, xs)` (line 31)
+  - `Translator.krt(self, xs)` (line 34)
+  - `Translator.taddhita(self, xs)` (line 44)
+  - `Translator.root(self, xs, prefixes=(), sanadi=(), depth=0)` (line 50)
+    - Preserve nominal-root sanadi choice and literal root antargana.
+  - `Translator.sup(self, x, case='Prathama', num='Eka', gender='Pum', depth=0)` (line 95)
+  - `Translator.compound(self, n, a, depth=0)` (line 98)
+    - Translate exact Samasa constructor types and member inflections.
+  - `Translator.stem(self, xs, depth=0)` (line 117)
+    - Encode nested morphology; never erase required text constraints.
+  - `Translator.request(self, n, a)` (line 135)
+    - Return (closed native request, expected set); no backend access.
+- `key(r)` (line 190)
+- `translate(source, previous, include_ignored=False)` (line 193)
+  - Only source rows previously untranslated; ignored rows stay labelled.
+- `main()` (line 234)
+
+## `rc6/c3_catalog.py`
+
+Cumulative source-linked census; trace participation is not full implementation.
+
+Internal dependencies: `rc6.morphology_c3`, `rc6.panini_catalog`
+
+- `build()` (line 5)
+- `summary(rows)` (line 19)
+
+## `rc6/c3_cli.py`
+
+Offline RC6-C3 morphological and clause review entrypoint.
+
+Internal dependencies: `rc6.clause`, `rc6.clause_c3`, `rc6.morphology_c3`
+
+- `main()` (line 7)
+
+## `rc6/c4_catalog.py`
+
+Cumulative edition register; separate reused profiles from new local operations.
+
+Internal dependencies: `rc6.c3_catalog`
+
+- `build()` (line 22)
+- `summary(rows)` (line 30)
+
+## `rc6/c4_cli.py`
+
+JSON stdin review of a connected clause, compound, or segmentation.
+
+Internal dependencies: `rc6.clause`, `rc6.clause_c4`, `rc6.sandhi_c4`
+
+- `main()` (line 6)
+
+## `rc6/c5_catalog.py`
+
+Deduplicated C5 register and conservative scope classification.
+
+Internal dependencies: `rc6.c4_catalog`, `rc6.panini_c5`
+
+- `build()` (line 11)
+- `summary(rows)` (line 30)
+
+## `rc6/c5_cli.py`
+
+Internal dependencies: `rc6.clause`, `rc6.clause_c5`, `rc6.panini_c5`
+
+- `main()` (line 5)
+
+## `rc6/cert26_profile.py`
+
+Reproduce full finite-profile native/compatibility comparison; retain differences.
+
+Internal dependencies: `rc6.g3_clause`
+
+- `compare(binary)` (line 5)
+
+## `rc6/certification.py`
+
+Fail-closed Pāṇinian certification ledger. No self-issued scholarly approvals.
+
+Internal dependencies: `rc6.c5_catalog`, `rc6.g1_registry`, `rc6.g2_backend`, `rc6.native_oracle`, `rc6.review`
+
+- `verify_trace(c, d)` (line 14)
+  - Check exact output, variant identity, step index, before/after and source.
+- `ledger(certificates, bounded_evidence, deriver=None)` (line 26)
+
+## `rc6/clause.py`
+
+RC6-C1 finite controlled clause review. No execution or authorization.
+
+Pāṇinian-inspired role names are SCL mappings, not claims of new sutra implementations.
+The explicit input is a closed structured grammar; the English front end is a bounded adapter.
+
+Internal dependencies: `rc6.review`
+
+- Class `Entity` (line 38)
+- `_result(source, status, *, reason=None, candidates=(), question=None)` (line 44)
+- `_timestamp(value)` (line 48)
+- `_validate_frame(frame)` (line 56)
+- `analyze_frame(frame, entities, *, session, snapshot, source=None)` (line 87)
+  - Exhaustive finite product for the declared grammar and supplied catalog.
+- `resolve_frame(frame, entities, *, session, snapshot, receipt, trusted_receipt_lookup, source=None)` (line 152)
+  - Only the host-owned, requester-authenticated receipt store may narrow.
+- `parse_english(source)` (line 175)
+- `analyze_english(source, entities, *, session, snapshot)` (line 190)
+- `_no_duplicates(pairs)` (line 200)
+- `parse_scl(source)` (line 207)
+- `render_scl(frame)` (line 240)
+- `analyze_scl(source, entities, *, session, snapshot)` (line 247)
+
+## `rc6/clause_c3.py`
+
+C3 controlled Sanskrit clause processing with grammatical TAM retained.
+Never authorize or execute. No arbitrary prose, omitted roles, or group binding.
+
+Internal dependencies: `rc6.clause`, `rc6.morphology_c3`, `rc6.panini_case`, `rc6.review`
+
+- `_out(source, status, **kw)` (line 18)
+- `_snapshot_entities(entities)` (line 22)
+- `_lift(source, frame, tam, es, *, session, snapshot, grammar)` (line 30)
+  - C1 remains the binder; C3 IDs cover the full grammatical qualification.
+- `_frame(pred, roles, polarity, act='assert')` (line 44)
+- `_tam(v)` (line 47)
+- `_location(words, verb_index, negative, source, es, session, snapshot)` (line 49)
+- `analyze_sanskrit(source, entities, *, session, snapshot, participants=None)` (line 68)
+- `_analyze_sanskrit(source, entities, *, session, snapshot, participants=None, nominal_lookup=nominal_analyses)` (line 71)
+- `resolve_sanskrit(source, entities, *, session, snapshot, participants=None, receipt, trusted_receipt_lookup)` (line 161)
+- `analyze_english(source, entities, *, session, snapshot)` (line 190)
+
+## `rc6/clause_c4.py`
+
+C4 connected-clause review; grammar ambiguity never ranked by parse success.
+
+Internal dependencies: `rc6.clause`, `rc6.clause_c3`, `rc6.morphology_c3`, `rc6.review`, `rc6.sandhi_c4`
+
+- `_out(source, status, **kw)` (line 19)
+- `compound_report(word)` (line 21)
+- `_finish(source, es, session, snapshot, readings, grammar, **extra)` (line 24)
+- `_nonfinite(source, words, es, session, snapshot, participants, seg)` (line 33)
+- `analyze(source, entities, *, session, snapshot, vocabulary=None, participants=None, compound_bindings=None)` (line 72)
+- `resolve(source, entities, *, session, snapshot, receipt, trusted_receipt_lookup, **kwargs)` (line 129)
+
+## `rc6/clause_c5.py`
+
+C5 bounded recursive clause composition and explicit group/reference scope.
+Reports are semantic reviews, never execution plans or verified world facts.
+
+Internal dependencies: `rc6.clause`, `rc6.clause_c3`, `rc6.clause_c4`, `rc6.morphology_c3`, `rc6.panini_c5`, `rc6.panini_case`, `rc6.panini_definitions`, `rc6.review`
+
+- `_out(source, status, **kw)` (line 18)
+- `_finish(source, es, session, snapshot, meanings, evidence)` (line 20)
+- `_entity(e)` (line 28)
+- `_matches(alias, kind, es)` (line 29)
+- `_nom(word, case)` (line 30)
+- `_group_read(source, words, es, session, snapshot, distribution)` (line 31)
+- `_genitive(source, words, es, session, snapshot, genitive_relation)` (line 65)
+- `_participle(source, words, es, session, snapshot)` (line 86)
+- `analyze_sanskrit(source, entities, *, session, snapshot, distribution=None, genitive_relation=None, **c4_options)` (line 108)
+- `_english_leaf(s, es, session, snapshot)` (line 129)
+- `analyze_tree(tree, entities, *, session, snapshot)` (line 133)
+- `parse_english(source)` (line 179)
+  - Exact two-clause constructions; nested or ambiguous surface syntax
+- `analyze_english(source, entities, *, session, snapshot)` (line 192)
+- `resolve_tree(tree, entities, *, session, snapshot, receipt, trusted_receipt_lookup)` (line 197)
+
+## `rc6/clause_cli.py`
+
+Offline JSON entrypoint, without receipts or execution.
+
+Internal dependencies: `rc6.clause`
+
+- `main()` (line 6)
+
+## `rc6/code_docs33.py`
+
+Generate a deterministic API inventory from RC6 Python source, without imports.
+
+- `generate(root)` (line 5)
+  - Emit file-level docs, internal imports and module/class/function signatures.
+- `main()` (line 34)
+
+## `rc6/g1_registry.py`
+
+Pinned textual/lexical inventory, independent from claims of coded rules.
+
+Internal dependencies: `rc6.c5_catalog`
+
+- `source_manifest(directory=DATA)` (line 23)
+- `read_tsv(name, directory=DATA)` (line 33)
+- `canonical_id(legacy_id)` (line 38)
+- `build()` (line 39)
+- `root_inventory()` (line 59)
+- `summary(rows, roots)` (line 69)
+
+## `rc6/g2_backend.py`
+
+Opt-in pinned Vidyut derivation adapter. Not a clause parser.
+
+Internal dependencies: `rc6.g1_registry`, `rc6.review`
+
+- Class `BackendUnavailable` (line 9)
+- Class `Deriver` (line 10)
+  - `Deriver.__init__(self)` (line 11)
+  - `Deriver.iast(self, s)` (line 22)
+  - `Deriver.slp(self, s, encoding)` (line 23)
+  - `Deriver.enum(t, key)` (line 30)
+  - `Deriver.root(self, r)` (line 35)
+  - `Deriver.stem(self, r)` (line 46)
+  - `Deriver.input(self, r)` (line 50)
+  - `Deriver.derive(self, request)` (line 67)
+  - `Deriver.inverse_finite(self, surface, requests, encoding='IAST')` (line 82)
+    - Inverse only over caller-declared finite request universe, full traces.
+
+## `rc6/g2_cli.py`
+
+Optional G2 CLI: pinned backend generation, bounded inverse and registry lookup.
+
+Internal dependencies: `rc6.g1_registry`, `rc6.g2_backend`
+
+- `main()` (line 5)
+
+## `rc6/g3_clause.py`
+
+G3: finite generated morphological lattice + lexical dependency search.
+
+Structural readings only; no world grounding, execution, or global Sanskrit
+completeness claim. Caller can extend the reviewed lexical profile explicitly.
+
+Internal dependencies: `rc6`, `rc6.g2_backend`, `rc6.native_clause_deriver`, `rc6.panini_case`, `rc6.panini_clause28`, `rc6.panini_compounds27`, `rc6.panini_modality27`, `rc6.panini_pada27`, `rc6.panini_predicate28`, `rc6.panini_primitives`, `rc6.panini_relations`, `rc6.panini_taddhita29`, `rc6.review`, `rc6.sandhi_c4`
+
+- Class `SearchLimit` (line 62)
+- Class `Grammar` (line 64)
+  - `Grammar.__init__(self, nouns=NOUNS, verbs=VERBS, deriver=None)` (line 65)
+  - `Grammar.with_native(cls, binary, **profile)` (line 90)
+    - Opt-in exact native morphology; existing G2 path stays unchanged.
+  - `Grammar.derive_typed_relation(self, role_facts, case_context, *, stem, stem_kind, gender, number, encoding='IAST')` (line 94)
+    - Compose explicit role/case premises with this grammar's morphology.
+  - `Grammar.derive_typed_modality(self, context, *, root_id, number, person, prayoga='Kartari', sanadi=(), encoding='IAST')` (line 112)
+    - Keep all explicitly licensed alternatives; do not infer context from prose.
+  - `Grammar.derive_typed_temporal(self, context, *, root_id, number, person, prayoga='Kartari', sanadi=(), encoding='IAST')` (line 131)
+    - Realize explicitly licensed finite forms; ordinary tense branches remain open.
+  - `Grammar.derive_typed_nonfinite(self, context, *, root_id, sanadi=(), encoding='IAST')` (line 144)
+    - Only simple infinitives are sent to morphology. Contextually compounded
+  - `Grammar.derive_typed_nominal(self, context, *, stem, stem_kind='basic', encoding='SLP1')` (line 158)
+    - Typed nominal licenses, then optional unconditioned morphology.
+  - `Grammar.license_typed_extended_grammar(kind, **facts)` (line 179)
+    - Bounded explicit grammar operations. No automatic semantic inference.
+  - `Grammar.license_typed_recitation(operation, **facts)` (line 188)
+  - `Grammar.license_typed_suffix_roles(**facts)` (line 197)
+  - `Grammar.license_typed_compound(frame, facts)` (line 201)
+  - `Grammar.license_typed_pada(root, **facts)` (line 205)
+  - `Grammar._add(self, index, req, analysis)` (line 208)
+  - `Grammar._out(self, source, status, reason=None, **kw)` (line 220)
+  - `Grammar.analyze(self, source, *, encoding='IAST', participants=None, antecedents=None)` (line 223)
+  - `Grammar.analyze_connected(self, source, vocabulary, **context)` (line 277)
+    - C4 bounded sandhi inverse -> G3, preserving every path report.
+  - `Grammar._binding(i, n, participants, antecedents)` (line 291)
+  - `Grammar._assign(self, v, vi, ns, participants, antecedents, neg, question, tick)` (line 298)
+
+## `rc6/g3_cli.py`
+
+Explicit G3 review path, never an authorization or execution interface.
+
+Internal dependencies: `rc6.g2_backend`, `rc6.g3_clause`
+
+- `main()` (line 5)
+
+## `rc6/g4_cli.py`
+
+Explicit G4 contextual review CLI. No execution interface.
+
+Internal dependencies: `rc6.g2_backend`, `rc6.g4_ground`
+
+- `main()` (line 5)
+
+## `rc6/g4_ground.py`
+
+Ground G3 structural candidates in an explicitly scoped identity catalog.
+Identity grounding, not factual truth, workflow execution, or authorization.
+
+Internal dependencies: `rc6.g3_clause`, `rc6.review`
+
+- `_n(s)` (line 15)
+- `catalog_index(catalog)` (line 16)
+- `analyze(source, catalog, *, session, snapshot, encoding='IAST', participants=None, antecedents=None, vocabulary=None, grammar=None)` (line 29)
+
+## `rc6/gap_index33.py`
+
+Index unfinished native obligations without treating source text as evidence.
+
+- `index(source, gaps, fixtures, taxonomy)` (line 6)
+  - Join exact source locations and fixture IDs to remaining ledger rows.
+- `main()` (line 29)
+
+## `rc6/kashika_cert.py`
+
+Conservative literal bridge for pinned upstream Kashika Rust test fixtures.
+No Rust execution, no conversion of constrained semantic requests to unconstrained.
+Exact raw SCL output sets are intentionally stricter than upstream filtered sets.
+
+Internal dependencies: `rc6.g2_backend`
+
+- `tokens(s)` (line 8)
+- `split(xs, sep=',')` (line 10)
+- `stripref(xs)` (line 21)
+- `call(xs)` (line 24)
+- `literal(xs)` (line 28)
+- `array(xs)` (line 31)
+- `enum(xs)` (line 35)
+- Class `Bridge` (line 46)
+  - `Bridge.__init__(self, d)` (line 47)
+  - `Bridge.root(self, xs, env, depth=0)` (line 50)
+  - `Bridge.stem(self, xs, env, depth=0)` (line 61)
+  - `Bridge.request(self, name, args, env)` (line 69)
+- `scan(path)` (line 88)
+- `run(source, d)` (line 103)
+- `main()` (line 142)
+
+## `rc6/kashika_cert3.py`
+
+CERT3 exact-source fixture adapter. Separate from production G2.
+Raw and explicitly supported upstream-filter comparisons are both preserved.
+No assumed equivalence of an unconditioned and an artha-constrained request.
+
+Internal dependencies: `rc6.g2_backend`, `rc6.kashika_cert`, `rc6.review`
+
+- Class `LiteralDeriver` (line 10)
+  - Only explicit literal inputs; no lexical inference or automatic repair.
+  - `LiteralDeriver.root(self, r)` (line 12)
+  - `LiteralDeriver.stem(self, r)` (line 19)
+  - `LiteralDeriver.input(self, r)` (line 25)
+- Class `LiteralBridge` (line 33)
+  - `LiteralBridge.root(self, xs, env, depth=0)` (line 34)
+  - `LiteralBridge.stem(self, xs, env, depth=0)` (line 45)
+  - `LiteralBridge.request(self, name, args, env)` (line 57)
+- `partial_filter(mode, variants)` (line 61)
+- `classify(expected, actual, backend)` (line 71)
+- `run(source, d)` (line 76)
+- `main()` (line 127)
+
+## `rc6/morphology_c3.py`
+
+RC6-C3 finite productive morphology: closed paradigms and lexical declarations.
+
+Table-based surface realization is distinguished from the narrow rule-level
+śap derivation. No full Sanskrit morphology, accent, or sandhi is claimed.
+
+Internal dependencies: `rc6.review`
+
+- `derive_present(root, *, lakara, voice, person, number)` (line 33)
+  - Trace only three vetted class-one roots in exactly one tiP cell.
+- `_lexicon(declarations)` (line 60)
+- `_nominal(lemma, par, case, number)` (line 73)
+- `generate_nominal(lemma, case, number, declarations=None)` (line 84)
+- `_nom_index(lex)` (line 89)
+- `nominal_analyses(surface, declarations=None)` (line 97)
+- `_verb_decls(declarations)` (line 101)
+- `verb_inventory(declarations=None)` (line 115)
+- `verb_analyses(surface, declarations=None)` (line 141)
+
+## `rc6/native_audit32.py`
+
+Replay translated source fixtures against archived native runner.
+No test-name inference, result pruning or credit to nonexact outputs.
+
+- `main()` (line 7)
+
+## `rc6/native_audit33.py`
+
+Reproducible incremental native fixture replay with separate ignored strata.
+
+Every coverage credit requires raw exact expected-form sets and identical full
+backend reports on two fresh executions. No inferred rule IDs from test names.
+
+Internal dependencies: `rc6.bridge_translate33`, `rc6.native_audit32`
+
+- `run(binary, rows)` (line 11)
+  - Run each distinct closed request twice; reject backend schema changes.
+- `replay(binary, new, ledger)` (line 32)
+  - Keep accepted, mismatching, unsupported and forced results explicit.
+- `main()` (line 65)
+
+## `rc6/native_backend.py`
+
+Opt-in exact revision native SCL derivation subprocess, never authorizes actions.
+
+Internal dependencies: `rc6.g1_registry`, `rc6.review`
+
+- Class `NativeBackend` (line 7)
+  - `NativeBackend.__init__(self, binary)` (line 8)
+  - `NativeBackend.validate(self, r, request)` (line 10)
+  - `NativeBackend.derive(self, request)` (line 17)
+
+## `rc6/native_clause_deriver.py`
+
+Opt-in native G3 morphology backend; G2 validation/transliteration retained.
+No silent fallback and no weakening of unsupported native requests.
+
+Internal dependencies: `rc6.g2_backend`, `rc6.native_backend`
+
+- `atom(x)` (line 8)
+- Class `NativeClauseDeriver` (line 13)
+  - `NativeClauseDeriver.__init__(self, binary)` (line 14)
+  - `NativeClauseDeriver.slp(self, s, encoding)` (line 19)
+  - `NativeClauseDeriver.iast(self, s)` (line 20)
+  - `NativeClauseDeriver.root(self, r)` (line 21)
+  - `NativeClauseDeriver.derive(self, r)` (line 28)
+
+## `rc6/native_oracle.py`
+
+Finite independent expected-result tables for local native contracts.
+
+Not an independent Sanskrit scholarly oracle; conditions are those of the
+declared SCL subset. Positive, negative, overlap and unknown cases retained.
+
+Internal dependencies: `rc6.panini_c5`, `rc6.panini_case`, `rc6.panini_definitions`, `rc6.sandhi_c4`
+
+- `run()` (line 15)
+
+## `rc6/panini_affix30.py`
+
+Explicit contextual affix choices, lexical attestations, and bounded scopes.
+All annotations are caller-supplied; no claim of exhaustive interpretations.
+
+Internal dependencies: `rc6.panini_clause28`, `rc6.panini_primitives`, `rc6.panini_recitation29`, `rc6.panini_taddhita29`, `rc6.review`
+
+- `table(ch, pada, s)` (line 10)
+- `derive(**f)` (line 142)
+
+## `rc6/panini_c5.py`
+
+Two conservative case operations on explicitly established grammatical premises.
+
+Internal dependencies: `rc6.review`
+
+- `license_special(rule, premises)` (line 5)
+
+## `rc6/panini_case.py`
+
+RC6-C2: finite Pāṇinian case licensing on externally established premises.
+No inference of kāraka from a suffix, nor global Aṣṭādhyāyī rule ordering.
+
+Internal dependencies: `rc6.review`
+
+- `_base(status, reason=None)` (line 27)
+- `case_model(premises)` (line 31)
+  - Build a named scope-resolution model for a closed case fragment.
+- `license_cases(premises)` (line 73)
+- `verify_case_report(premises, report)` (line 89)
+- `generate_nominals(lemma, number, premises, lexicon=None)` (line 92)
+  - Compose case licensing with existing finite paradigms; do not overclaim
+
+## `rc6/panini_catalog.py`
+
+Edition-index audit. Rule identifiers alone are not implementation coverage.
+
+Internal dependencies: `rc6.panini_case`, `rc6.panini_definitions`
+
+- `build(edition, old_rows)` (line 20)
+- `load()` (line 39)
+- `summary(rows)` (line 44)
+
+## `rc6/panini_clause28.py`
+
+CERT28: contextual nonfinite morphology and linked-predicate grammar.
+
+Declared linguistic facts only, not an automatic semantic recognizer. The
+licenses are intermediate, not execution authority or full morphology.
+SLP1 lexical labels, integer cases, explicit booleans; no rule-id selector.
+
+Internal dependencies: `rc6.panini_primitives`, `rc6.review`
+
+- `_matches(f, conditions)` (line 12)
+- `_licenses(op, f, table)` (line 18)
+- `_r(n, values, **facts)` (line 29)
+- `_n(n, **facts)` (line 30)
+- `_obj(n, **facts)` (line 31)
+- `_instr(n, **facts)` (line 32)
+- `_agent(n, **facts)` (line 33)
+- `contextual_affixes(**facts)` (line 87)
+- `linked_predicate(**f)` (line 90)
+- `suffix_roles(*, affix, root=None, transitive=None, motion=None, beginning=None, root_sense=None, word=None, other_role_rule=None)` (line 110)
+
+## `rc6/panini_cli.py`
+
+Offline C2 structured case, morphological generation, or Sanskrit bridge.
+
+Internal dependencies: `rc6.clause`, `rc6.panini_case`, `rc6.sanskrit_clause`
+
+- `main()` (line 7)
+
+## `rc6/panini_closure31.py`
+
+CERT31: bounded metalinguistic, historical-corpus and derivation-order operations.
+Never infers social status, authority, real-world meaning or unattested forms.
+
+Internal dependencies: `rc6.panini_primitives`, `rc6.panini_recitation29`
+
+- `derive(**f)` (line 16)
+
+## `rc6/panini_compounds27.py`
+
+Typed compound licensing and agreement, CERT27. SLP1.
+Only bounded, explicitly established lexical/semantic premises. No unrestricted
+compound parser, surface derivation or claim of comprehensive normative scope.
+
+Internal dependencies: `rc6.panini_primitives`
+
+- `add(n, frame, kind=TP, optional=True, **conditions)` (line 15)
+- `match(conds, f)` (line 60)
+- `compound(frame, facts)` (line 68)
+- `order(kind, words, *, upasarjana=None, exception=None, ghi=None, locative=None, adjective=None, nistha=None)` (line 105)
+- `compound_gender(kind, second, second_gender, *, sense=None, exception=None, register=None)` (line 133)
+- `collective(words, *, category, exact_count=False, approximate=False, opposed=False, substance=True)` (line 142)
+
+## `rc6/panini_definitions.py`
+
+Bounded saṃjñā and vacana kernels: explicit grammatical premises only.
+
+- `pada(affix_class)` (line 7)
+- `vacana(count, *, ordinary_counting)` (line 11)
+
+## `rc6/panini_inventory.py`
+
+Reference-only coverage census. No new grammar is claimed by importing IDs.
+
+- `ids_from_reference(data)` (line 14)
+- `inventory(registry, edition_ids=None)` (line 21)
+
+## `rc6/panini_lexical28.py`
+
+Additional lexical, accent and atidesha operations; constrained non-exhaustive licenses.
+
+Internal dependencies: `rc6.panini_clause28`, `rc6.panini_primitives`
+
+- `derive(**facts)` (line 4)
+- `imperative_endings(*, lakara, ending, pada)` (line 22)
+
+## `rc6/panini_meta28.py`
+
+Typed rule-scope, phonological and nominal exceptions.
+
+Internal dependencies: `rc6.panini_primitives`
+
+- `pratyahara(start, marker, *, occurrence=1)` (line 5)
+- `phonology(op, **a)` (line 15)
+- `designation(op, **a)` (line 39)
+- `nominal_retention(**a)` (line 64)
+
+## `rc6/panini_modality27.py`
+
+Bounded tense/mood/affix licensing on declared speech-act premises.
+Outputs are grammatical licenses, not factual commitments or action authority.
+SLP1 lakara names; "ordinary" means ordinary contextual rules still required.
+
+Internal dependencies: `rc6.panini_primitives`
+
+- `derive(*, sense, particle, time, same_agent, proximity, continuous, limit, unit, explicit_hope, speed, capacity, supposition_verb, later_muhurta, optative_basis, action_failed)` (line 6)
+
+## `rc6/panini_morph30.py`
+
+Bounded Chapter 6 morphology. SLP1; annotations must be supplied,
+not inferred. Intermediate forms are not full Sanskrit surface derivations.
+
+Internal dependencies: `rc6.panini_clause28`, `rc6.panini_primitives`, `rc6.panini_recitation29`
+
+- `table(pada, s)` (line 8)
+- `_morph(action, f)` (line 133)
+- `morph(**f)` (line 178)
+- `sound_change(**f)` (line 258)
+- `accent(**f)` (line 350)
+- `reduplicate(**f)` (line 393)
+  - First duplication before abhyasa changes; actual portion and exclusion.
+
+## `rc6/panini_nominal28.py`
+
+Bounded nominal morphology and contextual case exclusions, SLP1.
+
+Internal dependencies: `rc6.panini_primitives`, `rc6.panini_relations`
+
+- `compound_gender(*, members, kind, vedic=False, first_gender=None, ardharca_list=False)` (line 5)
+- `anaphoric(*, stem, affix, anaphora, distinct_referent=None)` (line 16)
+- `lineage(*, stem, affix, relation, number, gender, same_suffixed_word, base_class=None, school=None, region=None, compound=None, base_affix=None)` (line 24)
+- `case_scope(domain, **f)` (line 43)
+  - Actual scoped use of earlier relation rule engine plus genitive exceptions.
+- `special_morphology(*, root, affix, register, stem=None, ending=None, compound=None, case=None)` (line 61)
+- `accent_group(*, first, first_category, next_word, next_vocative, connected)` (line 75)
+- `lexical_compound(*, members, meaning, connected)` (line 81)
+
+## `rc6/panini_pada27.py`
+
+Bounded pada licensing over explicit kartari lexical/semantic premises.
+Exclusions block only the indicated licensing rule, never assert the opposite pada.
+
+Internal dependencies: `rc6.panini_primitives`
+
+- `pada(root, *, prefix='', sense='', reciprocal=False, reciprocal_word=False, motion=False, injury=False, transitive=None, causative=False, base_pada=None, construction='', benefit=None, conscious=None, prayoga='Kartari')` (line 6)
+- `vedic_morphology(stem, *, affix, corpus='', sense='', prefix='', negated=False, verse_final=False)` (line 47)
+- `collective_number(category, *, dvandva, repeated=False, never_neuter=False, adjacent_study=False, mixed_gender=False, village=False)` (line 64)
+
+## `rc6/panini_phonology29.py`
+
+CERT29 bounded tripadi operations, SLP1 strings with explicit annotations.
+
+Internal dependencies: `rc6.panini_primitives`, `rc6.panini_recitation29`
+
+- `derive(**f)` (line 89)
+
+## `rc6/panini_predicate28.py`
+
+Tense and nominalization licenses, typed evidence; no factual commitment.
+
+Internal dependencies: `rc6.panini_clause28`, `rc6.panini_primitives`
+
+- `temporal(*, time, particle, not_today, perceived, context, expects_clause=None, recent=False, interrogative=False, later_muhurta=False)` (line 5)
+- `participle(**f)` (line 33)
+- `_x(n, affixes, **f)` (line 37)
+- `nominalize(**f)` (line 53)
+- `lexical_nominal(*, root, prefix, sense)` (line 64)
+
+## `rc6/panini_primitives.py`
+
+Bounded executable saṃjñā and metagrammatical operations, SLP1.
+All outputs follow from explicit inputs; no surface morphology is invented.
+
+Internal dependencies: `rc6.review`
+
+- `result(op, args, value, rules)` (line 11)
+- `derive(op, **a)` (line 16)
+
+## `rc6/panini_recitation29.py`
+
+CERT29 bounded recitation and clausal accent operations.
+
+Accent descriptors are structural (not audio or Vedic recitation authority).
+Inputs are explicit SLP1 word and grammatical circumstances; indefinite
+contexts preserve unresolved possibilities. No inferential change to facts.
+
+Internal dependencies: `rc6.panini_clause28`, `rc6.panini_primitives`, `rc6.review`
+
+- `table(pada, text)` (line 11)
+- `_report(op, facts, branches, pending=(), blocked=())` (line 118)
+- `_run(op, facts, rows, realize, extra=None)` (line 123)
+- `_valid_word(f)` (line 135)
+- `duplicate(**f)` (line 138)
+- `accent(**f)` (line 159)
+- `pluta(**f)` (line 179)
+
+## `rc6/panini_relations.py`
+
+CERT26 typed semantic derivation.
+
+Rules operate on declared lexical/event premises, not on supplied rule IDs or
+guessed senses. These are bounded SCL clause-grammar derivations, NOT native
+Rust prakriya traces. Unknown premises cannot be treated as negative ones.
+
+Internal dependencies: `rc6.review`
+
+- Class `Rule` (line 12)
+  - `Rule.source(self)` (line 19)
+- `rule(rid, domain, results, overrides=(), **conditions)` (line 23)
+- `k(n, role, overrides=(), **c)` (line 25)
+- `p(n, **c)` (line 26)
+- `v(n, cases, overrides=(), **c)` (line 27)
+- `_match(r, f)` (line 155)
+- `derive(domain, facts)` (line 163)
+- `_result(domain, facts, status, values, rules, missing)` (line 197)
+- `role_to_cases(facts, case_context)` (line 205)
+  - Composition: derive roles, then cases for every role, never collapse
+
+## `rc6/panini_residual30.py`
+
+Typed phonological and grammatical operations, with bounded scope.
+
+Internal dependencies: `rc6.panini_primitives`, `rc6.panini_recitation29`
+
+- `derive(**f)` (line 5)
+
+## `rc6/panini_source_cert.py`
+
+Source-linked rule taxonomy and explicit dependency graph (CERT1).
+
+The referenced dataset is a curated annotation, not independently certified
+truth. Never replace G1 sutra text or treat heading interval as rule order.
+
+Internal dependencies: `rc6.g1_registry`, `rc6.review`
+
+- `order(r)` (line 19)
+- `read_pinned(directory, name)` (line 20)
+- `norm_slp(s)` (line 24)
+- `slp(s)` (line 25)
+- `audit(directory, prior_ledger)` (line 27)
+
+## `rc6/panini_structure27.py`
+
+Typed nominal concord, accent description and metagrammatical operators.
+Bounded semantics on declared premises; no arbitrary Sanskrit interpretation.
+
+Internal dependencies: `rc6.panini_primitives`
+
+- `number(stem, *, count, generic=False, nakshatra=False, vedic=False, pair=None)` (line 5)
+- `retention(members, *, same_case, only_gender_diff=False, descent_only=False)` (line 18)
+- `concord(stem, gender, number, *, elision, adjective=False, denotes_class=False)` (line 32)
+- `accent(*, contour, morae, vedic=False, preceding=None, following=None, continuous=False)` (line 38)
+- `metagrammar(op, **a)` (line 49)
+- `recitation(*, setting, utterance, original_accent, distant=False, excluded=False, vedic=False)` (line 92)
+
+## `rc6/panini_taddhita29.py`
+
+CERT29 nominal derivation: guarded, nonexhaustive rule licenses.
+
+SLP1, explicit lexical and semantic annotations. The domain is a linguistic
+construction, never a supplied rule identifier. A license is not a surface
+form or a claim that every applicable exception has been enumerated.
+
+Internal dependencies: `rc6.panini_clause28`, `rc6.review`
+
+- `compile_rows(pada, text)` (line 10)
+- `derive(**facts)` (line 308)
+
+## `rc6/panini_vedic28.py`
+
+Bounded Vedic exceptions, deliberately not generalized from nipātana.
+
+Internal dependencies: `rc6.panini_primitives`
+
+- `derive(*, root, stem, affix, corpus, preceding=None, person=None, number=None, pada=None)` (line 4)
+
+## `rc6/plan32.py`
+
+Bounded clarification-to-plan compiler and atomic read-only fixture executor.
+
+Recompute authoritative analysis, never trust externally supplied report/plan.
+Receipts choose occurrences; separate host permit binds complete plan + facts.
+No network, real email, document mutation or external tool invocation.
+
+Internal dependencies: `rc6.analyzer31`, `rc6.review`
+
+- `compile_plan(packet, documents=(), people=(), *, session, snapshot, receipts=(), trusted_lookup)` (line 14)
+- `execute_read_fixture(packet, documents=(), people=(), *, session, snapshot, receipts=(), trusted_lookup, permit, permit_lookup, approval_lookup, clock, contents, run_id, ledger)` (line 70)
+  - Atomic read-only execution over host-owned in-memory fixture snapshot.
+
+## `rc6/review.py`
+
+Bounded document-reference clarification. No action or authority API.
+
+- Class `Document` (line 21)
+  - Only records accessible to this requester and reviewer are passed in.
+- `norm(value)` (line 32)
+- `label_safe(value)` (line 36)
+- `fingerprint(value)` (line 40)
+- `review(source: str, catalog: Iterable[Document], *, session: str, snapshot: str)` (line 45)
+  - Propose a reference, not a workflow. Catalog and snapshot come from the host.
+- `resolve(source, catalog, *, session, snapshot, receipt, trusted_receipt_lookup)` (line 94)
+  - Resolve only through a host-owned requester-confirmation store.
+
+## `rc6/sandhi_c4.py`
+
+Bounded inverse of a local, citation-or-saṃhitā boundary transducer.
+All returned paths have exact forward replay; no lexical completeness claim.
+
+Internal dependencies: `rc6.morphology_c3`, `rc6.review`
+
+- `_boundary(left, right)` (line 19)
+  - Each tuple: emitted prefix, pending right suffix, rule IDs, mode.
+- `_witness(previous, right, prefix, tail, rules, mode)` (line 40)
+- `analyze(source, vocabulary)` (line 42)
+
+## `rc6/sanskrit_clause.py`
+
+Opt-in bridge from inherited controlled Sanskrit reading to C1.
+Every candidate is retained as syntax evidence; unbridged alternatives block
+a resolved semantic result. No Sanskrit sentence is treated as authorization.
+
+Internal dependencies: `rc6.clause`, `rc6.panini_case`
+
+- `analyze_sanskrit(source, entities, *, session, snapshot)` (line 14)
+
+## `rc6/test_analyzer31.py`
+
+Internal dependencies: `rc6.analyzer31`, `rc6.g2_backend`, `rc6.g3_clause`, `rc6.review`, `rc6.workflow`
+
+- `p(s)` (line 7)
+- Class `Analyzer31` (line 8)
+  - `Analyzer31.a(self, s, docs=DOCS)` (line 9)
+  - `Analyzer31.test_source_preserved(self)` (line 10)
+  - `Analyzer31.test_authenticated_selection(self)` (line 19)
+  - `Analyzer31.test_unsupported_never_eligible(self)` (line 26)
+  - `Analyzer31.test_guard_scope_and_conflict(self)` (line 29)
+  - `Analyzer31.test_ready_not_permit(self)` (line 34)
+  - `Analyzer31.test_external_context_not_erased(self)` (line 37)
+  - `Analyzer31.test_grounded_clause_choices_preserved(self)` (line 42)
+  - `Analyzer31.test_missing_not_selection(self)` (line 57)
+  - `Analyzer31.test_ambiguity_kept(self)` (line 60)
+
+## `rc6/test_c3.py`
+
+Internal dependencies: `rc6.clause`, `rc6.clause_c3`, `rc6.morphology_c3`, `rc6.review`, `rc6.workflow`, `rc6.workplace`
+
+- Class `C3Tests` (line 18)
+  - `C3Tests.test_nominal_examples(self)` (line 19)
+  - `C3Tests.test_nominal_full_roundtrip(self)` (line 25)
+  - `C3Tests.test_nominal_syncretism_and_custom_declarations(self)` (line 32)
+  - `C3Tests.test_thematic_and_passive_cells(self)` (line 37)
+  - `C3Tests.test_verb_full_roundtrip(self)` (line 42)
+  - `C3Tests.test_verb_declared_not_guessed(self)` (line 46)
+  - `C3Tests.test_three_root_serial_derivation(self)` (line 51)
+  - `C3Tests.test_tam_remains_in_identity(self)` (line 60)
+  - `C3Tests.test_active_passive_voice_not_erased(self)` (line 67)
+  - `C3Tests.test_first_and_second_person_grounding(self)` (line 73)
+  - `C3Tests.test_imperative_does_not_authorize(self)` (line 79)
+  - `C3Tests.test_optative_is_not_hard_obligation(self)` (line 83)
+  - `C3Tests.test_relation_state_nonaction(self)` (line 88)
+  - `C3Tests.test_no_omitted_or_plural_role(self)` (line 94)
+  - `C3Tests.test_send_protected_confirmation_full_tam(self)` (line 97)
+  - `C3Tests.test_english_tense_state_move(self)` (line 107)
+  - `C3Tests.test_english_fallback_never_broadens(self)` (line 114)
+  - `C3Tests.test_workplace_new_route_backwards_compatible(self)` (line 117)
+  - `C3Tests.test_sanskrit_homography_and_scope_not_guessed(self)` (line 122)
+
+## `rc6/test_c4.py`
+
+Internal dependencies: `rc6.clause`, `rc6.clause_c3`, `rc6.clause_c4`, `rc6.sandhi_c4`, `rc6.test_c3`
+
+- Class `C4Tests` (line 10)
+  - `C4Tests.test_multi_boundary_spaced(self)` (line 11)
+  - `C4Tests.test_multi_boundary_fused(self)` (line 18)
+  - `C4Tests.test_ambiguous_whole_and_splits(self)` (line 22)
+  - `C4Tests.test_inherited_vowel_and_consonant(self)` (line 26)
+  - `C4Tests.test_replay_finite_pair_grid(self)` (line 32)
+  - `C4Tests.test_no_arbitrary_concatenation_or_visarga_guess(self)` (line 40)
+  - `C4Tests.test_limits_fail_closed(self)` (line 43)
+  - `C4Tests.test_connected_clause_preserves_tam_polarity(self)` (line 50)
+  - `C4Tests.test_no_selection_by_parse_success(self)` (line 56)
+  - `C4Tests.test_compound_head_and_external_preserved(self)` (line 61)
+  - `C4Tests.test_compound_grounding_required(self)` (line 67)
+  - `C4Tests.test_external_compound_grounded(self)` (line 77)
+  - `C4Tests.test_group_and_lexical_negative_not_direct_action(self)` (line 82)
+  - `C4Tests.test_nonfinite_prior_and_purpose(self)` (line 85)
+  - `C4Tests.test_lyap_and_writing(self)` (line 96)
+  - `C4Tests.test_nonfinite_missing_evidence_and_unsupported_scope(self)` (line 102)
+  - `C4Tests.test_nonfinite_cross_product_and_receipt(self)` (line 106)
+  - `C4Tests.test_no_execution_for_any_branch(self)` (line 116)
+
+## `rc6/test_c5.py`
+
+Internal dependencies: `rc6.c5_catalog`, `rc6.clause`, `rc6.clause_c5`, `rc6.panini_c5`, `rc6.review`, `rc6.test_c4`, `rc6.workflow`, `rc6.workplace`
+
+- `leaf(s, lang='en', **opts)` (line 11)
+- `node(op, *args)` (line 15)
+- Class `C5Tests` (line 16)
+  - `C5Tests.test_special_case_truth_table(self)` (line 17)
+  - `C5Tests.test_group_scope_and_agreement(self)` (line 26)
+  - `C5Tests.test_group_distribution_not_equated(self)` (line 33)
+  - `C5Tests.test_two_group_roles_and_pairing(self)` (line 41)
+  - `C5Tests.test_group_identity_ambiguity(self)` (line 48)
+  - `C5Tests.test_genitive_evidence(self)` (line 53)
+  - `C5Tests.test_participle(self)` (line 62)
+  - `C5Tests.test_locative_absolute(self)` (line 70)
+  - `C5Tests.test_scope_different_ids(self)` (line 75)
+  - `C5Tests.test_recursive_tree_and_temporal_direction(self)` (line 83)
+  - `C5Tests.test_exhaustive_product_and_evidence_narrowing(self)` (line 90)
+  - `C5Tests.test_composition_not_skip_unresolved_child(self)` (line 102)
+  - `C5Tests.test_tree_limits_fail_closed(self)` (line 109)
+  - `C5Tests.test_logic_rejects_request_as_proposition(self)` (line 118)
+  - `C5Tests.test_two_clause_adapter(self)` (line 120)
+  - `C5Tests.test_mixed_language_tree(self)` (line 126)
+  - `C5Tests.test_protected_tree_confirmation(self)` (line 130)
+  - `C5Tests.test_workplace_route(self)` (line 138)
+  - `C5Tests.test_catalog_counts(self)` (line 145)
+  - `C5Tests.test_no_execution(self)` (line 149)
+
+## `rc6/test_cert1.py`
+
+Internal dependencies: `rc6.g2_backend`, `rc6.panini_source_cert`, `rc6.vedic_probe`
+
+- Class `Cert1Tests` (line 6)
+  - `Cert1Tests.setUpClass(cls)` (line 8)
+  - `Cert1Tests.test_vedic_explicit_separation(self)` (line 12)
+  - `Cert1Tests.test_vedic_witness_replay(self)` (line 16)
+  - `Cert1Tests.test_bad_input(self)` (line 21)
+  - `Cert1Tests.test_extract_tamper(self)` (line 24)
+  - `Cert1Tests.test_numeric_order_not_lexical(self)` (line 28)
+
+## `rc6/test_cert26.py`
+
+CERT26 developer-designed diagnostic witnesses; not independent gold labels.
+
+Internal dependencies: `rc6.g3_clause`, `rc6.panini_primitives`, `rc6.panini_relations`
+
+- `k(rel, **c)` (line 8)
+- `p(particle, sense, **c)` (line 10)
+- `v(rel, **c)` (line 12)
+- `vr(role, **c)` (line 14)
+- `cause(**c)` (line 19)
+- `kr(**c)` (line 21)
+- `particle_case(**c)` (line 23)
+- Class `Cert26` (line 148)
+  - `Cert26.test_relations(self)` (line 149)
+  - `Cert26.test_primitives(self)` (line 164)
+  - `Cert26.test_uncertainty(self)` (line 171)
+  - `Cert26.tearDownClass(cls)` (line 185)
+- Class `Cert26NativeClause` (line 190)
+  - `Cert26NativeClause.test_native_clause(self)` (line 191)
+
+## `rc6/test_cert27.py`
+
+Diagnostic specifications, independently stated expected outputs.
+Pairs exercise licensed scope versus disqualifying/unknown conditions.
+
+Internal dependencies: `rc6.panini_compounds27`, `rc6.panini_structure27`
+
+- Class `Cert27` (line 16)
+  - `Cert27.test_compound(self)` (line 17)
+  - `Cert27.test_order_number(self)` (line 66)
+  - `Cert27.test_meta_accent(self)` (line 114)
+  - `Cert27.tearDownClass(cls)` (line 149)
+
+## `rc6/test_cert27_modality.py`
+
+Internal dependencies: `rc6.g2_backend`, `rc6.g3_clause`, `rc6.panini_modality27`
+
+- Class `Cert27Modality` (line 4)
+  - `Cert27Modality.test_licenses(self)` (line 5)
+- Class `Cert27Clause` (line 57)
+  - `Cert27Clause.test_alternatives_and_unresolved(self)` (line 58)
+
+## `rc6/test_cert27_pada.py`
+
+Internal dependencies: `rc6.panini_pada27`, `rc6.panini_primitives`
+
+- Class `Cert27Pada` (line 4)
+  - `Cert27Pada.test_pada(self)` (line 5)
+
+## `rc6/test_cert28.py`
+
+Bounded developer diagnostic evidence; each fixture has a changed/unknown premise.
+
+Internal dependencies: `rc6`, `rc6.g3_clause`
+
+- Class `Cert28` (line 5)
+  - `Cert28.check(self, fn, rid, f, expected, change, op=None)` (line 6)
+  - `Cert28.test_context(self)` (line 16)
+  - `Cert28.test_linked(self)` (line 69)
+  - `Cert28.test_vedic(self)` (line 79)
+  - `Cert28.test_meta(self)` (line 87)
+  - `Cert28.test_nominal(self)` (line 125)
+  - `Cert28.test_predicate(self)` (line 143)
+- `tearDownModule()` (line 154)
+- Class `Lexical28` (line 158)
+  - `Lexical28.test_extra(self)` (line 161)
+- Class `Clause28` (line 184)
+  - `Clause28.test_morphology_bridge(self)` (line 185)
+  - `Clause28.test_native_morphology_bridge(self)` (line 189)
+  - `Clause28.bridge(self, constructor)` (line 192)
+
+## `rc6/test_cert29.py`
+
+Specification-derived diagnostics; not independent philological adjudication.
+
+Internal dependencies: `rc6`, `rc6.g3_clause`
+
+- `first(c)` (line 5)
+- Class `Cert29` (line 6)
+  - `Cert29.check(self, fn, rid, f, change, expected=None)` (line 7)
+  - `Cert29.test_nominal_table(self)` (line 15)
+  - `Cert29.test_dup(self)` (line 20)
+  - `Cert29.test_accent(self)` (line 26)
+  - `Cert29.test_pluta(self)` (line 31)
+  - `Cert29.test_phonology(self)` (line 36)
+  - `Cert29.test_concrete_and_precedence(self)` (line 45)
+- Class `Clause29` (line 54)
+  - `Clause29.bridge(self, constructor)` (line 55)
+  - `Clause29.test_compat_nominal_bridge(self)` (line 69)
+  - `Clause29.test_native_nominal_bridge(self)` (line 73)
+- `tearDownModule()` (line 76)
+
+## `rc6/test_cert30.py`
+
+Developer specification diagnostics, not independent normative certification.
+
+Internal dependencies: `rc6`, `rc6.g3_clause`
+
+- `first(c)` (line 5)
+- Class `Cert30` (line 6)
+  - `Cert30.check(self, fn, rid, f, change, expected=None)` (line 7)
+  - `Cert30.test_morph(self)` (line 15)
+  - `Cert30.test_sound(self)` (line 22)
+  - `Cert30.test_accent(self)` (line 30)
+  - `Cert30.test_redup(self)` (line 34)
+  - `Cert30.test_affixes(self)` (line 37)
+  - `Cert30.test_grammar_bridge(self)` (line 49)
+  - `Cert30.test_scopes(self)` (line 56)
+  - `Cert30.test_residual_operations(self)` (line 69)
+  - `Cert30.test_interaction(self)` (line 97)
+- `tearDownModule()` (line 105)
+
+## `rc6/test_cert31.py`
+
+Internal dependencies: `rc6`, `rc6.g3_clause`
+
+- Class `Cert31` (line 4)
+  - `Cert31.check(self, rid, f, negative, expected)` (line 5)
+  - `Cert31.test_usage(self)` (line 13)
+  - `Cert31.test_historical(self)` (line 21)
+  - `Cert31.test_affix(self)` (line 24)
+  - `Cert31.test_visibility(self)` (line 29)
+  - `Cert31.test_phonology(self)` (line 34)
+  - `Cert31.test_bridge(self)` (line 40)
+- `tearDownModule()` (line 45)
+
+## `rc6/test_cert33.py`
+
+CERT33 translation and evidence integrity regression tests.
+
+Internal dependencies: `rc6.accent_translate33`, `rc6.bridge_translate33`, `rc6.code_docs33`, `rc6.gap_index33`, `rc6.kashika_cert`, `rc6.native_audit33`
+
+- `t(s)` (line 10)
+- Class `Cert33` (line 13)
+  - `Cert33.test_nama_and_nested_compound(self)` (line 14)
+  - `Cert33.test_qualified_semantics(self)` (line 23)
+  - `Cert33.test_reject_surface_constraints_and_unknown_alias(self)` (line 27)
+  - `Cert33.test_verified_fixed_gana_closure(self)` (line 34)
+  - `Cert33.test_ignored_and_panics_separate(self)` (line 39)
+  - `Cert33.test_accent_flag_and_reject_unknown_tester(self)` (line 54)
+  - `Cert33.test_native_ledger_strata_and_mismatch(self)` (line 70)
+  - `Cert33.test_gap_index_no_false_certification(self)` (line 82)
+  - `Cert33.test_documentation_generator_is_deterministic(self)` (line 89)
+
+## `rc6/test_certification.py`
+
+Internal dependencies: `rc6.certification`, `rc6.g2_backend`, `rc6.native_oracle`
+
+- Class `CertificationTest` (line 5)
+  - `CertificationTest.setUpClass(cls)` (line 7)
+  - `CertificationTest.test_exact_trace(self)` (line 14)
+  - `CertificationTest.test_tamper(self)` (line 15)
+  - `CertificationTest.test_native_oracle(self)` (line 19)
+  - `CertificationTest.test_no_automatic_full_certification(self)` (line 21)
+  - `CertificationTest.test_forged_oracle_rejected(self)` (line 25)
+  - `CertificationTest.test_unknown_witness_rejected(self)` (line 28)
+
+## `rc6/test_clause.py`
+
+Internal dependencies: `rc6.clause`, `rc6.review`, `rc6.workflow`, `rc6.workplace`
+
+- `frame(predicate, roles, **kwargs)` (line 15)
+- Class `ClauseTests` (line 20)
+  - `ClauseTests.test_action(self)` (line 21)
+  - `ClauseTests.test_states_and_relations(self)` (line 25)
+  - `ClauseTests.test_modal_negation(self)` (line 30)
+  - `ClauseTests.test_all_roles(self)` (line 33)
+  - `ClauseTests.test_send_is_ambiguous(self)` (line 40)
+  - `ClauseTests.test_unresolved_reference_and_wrong_type(self)` (line 44)
+  - `ClauseTests.test_untrusted_context(self)` (line 47)
+  - `ClauseTests.test_quantifier_order_and_types(self)` (line 49)
+  - `ClauseTests.test_time_and_guard(self)` (line 57)
+  - `ClauseTests.test_fallback_negative_cases(self)` (line 63)
+  - `ClauseTests.test_closed_fields(self)` (line 66)
+  - `ClauseTests.test_order_invariance_and_receipt_binding(self)` (line 70)
+  - `ClauseTests.test_exhaustive_cartesian_product(self)` (line 84)
+  - `ClauseTests.test_resource_limit_never_truncates(self)` (line 95)
+  - `ClauseTests.test_input_mutation_cannot_change_resolved_meaning(self)` (line 100)
+  - `ClauseTests.test_scl_iast_role_tagged_roundtrip(self)` (line 105)
+  - `ClauseTests.test_workplace_integration(self)` (line 113)
+
+## `rc6/test_g1_g2.py`
+
+Internal dependencies: `rc6.g1_registry`, `rc6.g2_backend`, `rc6.review`
+
+- Class `G1Test` (line 6)
+  - `G1Test.test_textual_crosswalk(self)` (line 7)
+  - `G1Test.test_no_false_implementation_promotions(self)` (line 14)
+  - `G1Test.test_byte_pinning_and_tamper(self)` (line 19)
+  - `G1Test.test_root_inventory(self)` (line 25)
+  - `G1Test.test_ancillary_inventory(self)` (line 31)
+- Class `G2Test` (line 34)
+  - `G2Test.setUpClass(cls)` (line 36)
+  - `G2Test.verb(self, root='01.0381', lak='Lat', **kw)` (line 39)
+  - `G2Test.nominal(self, stem='rājan', case='Prathama', n='Eka', **kw)` (line 41)
+  - `G2Test.forms(self, q)` (line 43)
+  - `G2Test.test_imported_engine_and_catalog(self)` (line 47)
+  - `G2Test.test_verbal_gap_forms(self)` (line 51)
+  - `G2Test.test_nominal_pronoun_gap_forms(self)` (line 54)
+  - `G2Test.test_prefix_and_derivation(self)` (line 57)
+  - `G2Test.test_trace_is_external_and_source_linked(self)` (line 62)
+  - `G2Test.test_finite_inverse_retains_syncretism(self)` (line 69)
+  - `G2Test.test_inverse_does_not_ignore_bad_request(self)` (line 74)
+  - `G2Test.test_optional_variants_preserved(self)` (line 78)
+  - `G2Test.test_fail_closed(self)` (line 83)
+  - `G2Test.test_devanagari_input(self)` (line 86)
+
+## `rc6/test_g3.py`
+
+Internal dependencies: `rc6.g2_backend`, `rc6.g3_clause`
+
+- Class `G3Test` (line 4)
+  - `G3Test.setUpClass(cls)` (line 6)
+  - `G3Test.parse(self, s, **kw)` (line 9)
+  - `G3Test.one(self, s, **kw)` (line 13)
+  - `G3Test.test_generated_index_and_replay(self)` (line 16)
+  - `G3Test.test_word_order_all_permutations(self)` (line 24)
+  - `G3Test.test_lexical_frames(self)` (line 28)
+  - `G3Test.test_non_action(self)` (line 31)
+  - `G3Test.test_tam(self)` (line 34)
+  - `G3Test.test_ktavatu_agreement(self)` (line 37)
+  - `G3Test.test_case_witnesses(self)` (line 40)
+  - `G3Test.test_number_negative_and_positive(self)` (line 43)
+  - `G3Test.test_pronoun_not_guessed(self)` (line 47)
+  - `G3Test.test_ellipsis_and_passive(self)` (line 50)
+  - `G3Test.test_adjective_and_genitive(self)` (line 55)
+  - `G3Test.test_morphology_does_not_fix_force(self)` (line 61)
+  - `G3Test.test_script(self)` (line 64)
+  - `G3Test.test_connected(self)` (line 67)
+  - `G3Test.test_negative_controls(self)` (line 71)
+  - `G3Test.test_bounds(self)` (line 74)
+  - `G3Test.test_extend_nominal_profile(self)` (line 76)
+  - `G3Test.test_explicit_lexical_ambiguity(self)` (line 81)
+
+## `rc6/test_g4.py`
+
+Internal dependencies: `rc6.g2_backend`, `rc6.g3_clause`, `rc6.g4_ground`
+
+- `e(id, kind, alias, members=None)` (line 5)
+- Class `G4Test` (line 7)
+  - `G4Test.setUpClass(cls)` (line 9)
+  - `G4Test.analyze(self, s, cat=C, **kw)` (line 12)
+  - `G4Test.test_grounded(self)` (line 16)
+  - `G4Test.test_type_and_alias_ambiguity(self)` (line 20)
+  - `G4Test.test_missing_does_not_erase(self)` (line 23)
+  - `G4Test.test_pronoun(self)` (line 27)
+  - `G4Test.test_speaker(self)` (line 31)
+  - `G4Test.test_group(self)` (line 33)
+  - `G4Test.test_genitive_ambiguity_not_dropped(self)` (line 37)
+  - `G4Test.test_send_and_modality(self)` (line 41)
+  - `G4Test.test_invalid_group(self)` (line 44)
+  - `G4Test.test_non_document_patient(self)` (line 46)
+  - `G4Test.test_structural_rejection(self)` (line 48)
+
+## `rc6/test_kashika_cert.py`
+
+Internal dependencies: `rc6.g2_backend`, `rc6.kashika_cert`
+
+- Class `KashikaBridgeTests` (line 5)
+  - `KashikaBridgeTests.setUpClass(cls)` (line 7)
+  - `KashikaBridgeTests.parse(self, s, env=None)` (line 8)
+  - `KashikaBridgeTests.test_plain_tip(self)` (line 11)
+  - `KashikaBridgeTests.test_sanadi(self)` (line 15)
+  - `KashikaBridgeTests.test_nominal(self)` (line 18)
+  - `KashikaBridgeTests.test_semantic_not_weakened(self)` (line 21)
+  - `KashikaBridgeTests.test_nonliteral_root_rejected(self)` (line 23)
+  - `KashikaBridgeTests.test_comments_and_ignore(self)` (line 25)
+  - `KashikaBridgeTests.test_nonliteral_expected(self)` (line 29)
+  - `KashikaBridgeTests.test_passive(self)` (line 31)
+
+## `rc6/test_kashika_cert3.py`
+
+Internal dependencies: `rc6.kashika_cert`, `rc6.kashika_cert3`
+
+- Class `Cert3Tests` (line 4)
+  - `Cert3Tests.setUpClass(cls)` (line 6)
+  - `Cert3Tests.parse(self, s)` (line 7)
+  - `Cert3Tests.test_explicit_root(self)` (line 9)
+  - `Cert3Tests.test_explicit_antargana(self)` (line 13)
+  - `Cert3Tests.test_nested_taddhita(self)` (line 16)
+  - `Cert3Tests.test_no_semantic_weakening(self)` (line 20)
+  - `Cert3Tests.test_filter_exactly_surface_conditions(self)` (line 22)
+  - `Cert3Tests.test_unsupported_not_pass(self)` (line 27)
+  - `Cert3Tests.test_rule_choice_is_not_dropped(self)` (line 29)
+
+## `rc6/test_native_backend.py`
+
+Internal dependencies: `rc6.native_backend`
+
+- Class `NativeTests` (line 4)
+  - `NativeTests.setUpClass(cls)` (line 6)
+  - `NativeTests.check(self, r, expected)` (line 7)
+  - `NativeTests.test_verb(self)` (line 13)
+  - `NativeTests.test_artha(self)` (line 15)
+  - `NativeTests.test_artha_negative(self)` (line 17)
+  - `NativeTests.test_upapada(self)` (line 19)
+  - `NativeTests.test_compound(self)` (line 21)
+  - `NativeTests.test_sandhi(self)` (line 23)
+  - `NativeTests.test_stri(self)` (line 25)
+  - `NativeTests.test_avyaya_explicit_slots(self)` (line 27)
+  - `NativeTests.test_vakya(self)` (line 29)
+  - `NativeTests.test_invalid_constraint_not_weakened(self)` (line 31)
+  - `NativeTests.test_closed_fields(self)` (line 34)
+
+## `rc6/test_panini_case.py`
+
+Internal dependencies: `rc6.clause`, `rc6.panini_case`, `rc6.panini_catalog`, `rc6.panini_definitions`, `rc6.sanskrit_clause`
+
+- `p(role, expressed, goal=None, route=None, nominal=None)` (line 9)
+- Class `C2Tests` (line 16)
+  - `C2Tests.test_definition_pada(self)` (line 17)
+  - `C2Tests.test_definition_vacana(self)` (line 21)
+  - `C2Tests.test_six_unexpressed_karakas(self)` (line 27)
+  - `C2Tests.test_anabhihita_never_assigns_to_expressed_role(self)` (line 33)
+  - `C2Tests.test_bounded_nominative(self)` (line 37)
+  - `C2Tests.test_motion_exception_keeps_both_cases(self)` (line 41)
+  - `C2Tests.test_motion_route_exclusion(self)` (line 47)
+  - `C2Tests.test_missing_premise_does_not_commit(self)` (line 51)
+  - `C2Tests.test_out_of_domain_and_contradictory(self)` (line 55)
+  - `C2Tests.test_certificate_replay_and_tamper(self)` (line 58)
+  - `C2Tests.test_morphology_composition(self)` (line 63)
+  - `C2Tests.test_unknown_lemma_is_not_guessed(self)` (line 68)
+  - `C2Tests.test_active_passive_read_preserve_same_projection(self)` (line 70)
+  - `C2Tests.test_sanskrit_send_retains_lexical_and_reference_ambiguity(self)` (line 78)
+  - `C2Tests.test_bridge_does_not_erase_omitted_roles_or_mood(self)` (line 83)
+  - `C2Tests.test_bridge_does_not_invent_entity(self)` (line 87)
+  - `C2Tests.test_catalog_distinguishes_index_from_coverage(self)` (line 90)
+  - `C2Tests.test_closed_premise_grid(self)` (line 99)
+
+## `rc6/test_panini_inventory.py`
+
+Internal dependencies: `rc6.panini_inventory`
+
+- Class `Inventory` (line 6)
+  - `Inventory.test_frozen_registry_classes(self)` (line 7)
+  - `Inventory.test_hypothetical_reference_is_not_encoded_coverage(self)` (line 13)
+  - `Inventory.test_rejects_duplicate_reference_numbers(self)` (line 19)
+
+## `rc6/test_plan32.py`
+
+Internal dependencies: `rc6.analyzer31`, `rc6.plan32`, `rc6.review`, `rc6.workflow`
+
+- `packet(s)` (line 9)
+- `none(*a)` (line 10)
+- Class `Plan32` (line 11)
+  - `Plan32.p(self, s, docs=D[:1], **kw)` (line 12)
+  - `Plan32.test_exact_plan(self)` (line 13)
+  - `Plan32.test_confirmation_to_plan(self)` (line 18)
+  - `Plan32.test_restriction_and_unsupported(self)` (line 25)
+  - `Plan32.test_read_fixture(self)` (line 30)
+  - `Plan32.test_approval_and_time(self)` (line 40)
+  - `Plan32.test_explicit_reference_and_independence(self)` (line 50)
+  - `Plan32.test_explicit_local_guard(self)` (line 57)
+
+## `rc6/test_review.py`
+
+Internal dependencies: `rc6.review`
+
+- Class `DocumentReview` (line 7)
+  - `DocumentReview.setUp(self)` (line 8)
+  - `DocumentReview.run_review(self, source=None, docs=None)` (line 17)
+  - `DocumentReview.test_ambiguous_version_date(self)` (line 23)
+  - `DocumentReview.test_feature_collision(self)` (line 30)
+  - `DocumentReview.test_unique_version_is_not_confirmation(self)` (line 33)
+  - `DocumentReview.test_no_evidence_match(self)` (line 37)
+  - `DocumentReview.test_no_broadening(self)` (line 41)
+  - `DocumentReview.test_duplicate_records_and_nonunique_labels(self)` (line 47)
+  - `DocumentReview.test_question_id_order_independent(self)` (line 52)
+  - `DocumentReview.test_receipt_binds_session_snapshot_exact_source_and_catalog(self)` (line 55)
+  - `DocumentReview.test_unknown_choice_cannot_resolve(self)` (line 71)
+
+## `rc6/test_workflow.py`
+
+Internal dependencies: `rc6.review`, `rc6.workflow`, `rc6.workplace`
+
+- Class `Workflow` (line 12)
+  - `Workflow.analyze(self, text, documents=DOCS, people=PEOPLE)` (line 13)
+  - `Workflow.test_sentence_deadline_binds_to_delivery(self)` (line 16)
+  - `Workflow.test_paragraph_preserves_guard_and_order(self)` (line 28)
+  - `Workflow.test_unavailable_evidence(self)` (line 41)
+  - `Workflow.test_ambiguous_grounding_never_chooses(self)` (line 46)
+  - `Workflow.test_negative_inputs_are_not_silently_truncated(self)` (line 53)
+  - `Workflow.test_workplace_entry_point(self)` (line 69)
+  - `Workflow.test_shared_approval_applies_to_both_and_keeps_time_scope(self)` (line 76)
+  - `Workflow.test_negative_constraint_is_represented_not_executed(self)` (line 87)
+  - `Workflow.test_positive_and_negative_send_require_clarification(self)` (line 95)
+  - `Workflow.test_never_guess_shared_scope_or_antecedent(self)` (line 101)
+
+## `rc6/test_workplace.py`
+
+Internal dependencies: `rc5.runtime`, `rc6.review`, `rc6.workplace`
+
+- Class `WorkplaceIntegration` (line 8)
+  - `WorkplaceIntegration.test_raw_prose_kept_and_ambiguous_reference_protected(self)` (line 9)
+  - `WorkplaceIntegration.test_unsupported_prose_keeps_exact_report(self)` (line 18)
+  - `WorkplaceIntegration.test_distinguishes_two_versions_with_same_feature(self)` (line 24)
+
+## `rc6/vedic_probe.py`
+
+Opt-in experimental Vedic derivation probe; never a classical fallback.
+
+Internal dependencies: `rc6.g2_backend`, `rc6.review`
+
+- Class `VedicProbe` (line 6)
+  - `VedicProbe.__init__(self, deriver=None)` (line 7)
+  - `VedicProbe.input(self, q)` (line 10)
+  - `VedicProbe.variant(self, r)` (line 15)
+  - `VedicProbe.derive(self, q)` (line 18)
+  - `VedicProbe.verify(self, c)` (line 26)
+
+## `rc6/workflow.py`
+
+Whole-request analysis for a bounded English workflow grammar, never execution.
+
+Internal dependencies: `rc6.review`
+
+- Class `Person` (line 27)
+- `analyze(source, documents, people, *, session, snapshot)` (line 34)
+  - Ground complete parses in a trusted, requester-scoped host snapshot.
+
+## `rc6/workflow_cli.py`
+
+Offline review via python -m rc6.workflow_cli; no effect endpoints.
+
+Internal dependencies: `rc6.review`, `rc6.workflow`, `rc6.workplace`
+
+- `main()` (line 10)
+
+## `rc6/workplace.py`
+
+Opt-in, read-only review facade for unmodified workplace prose.
+
+Internal dependencies: `rc5.runtime`, `rc6.clause`, `rc6.clause_c3`, `rc6.clause_c5`, `rc6.review`, `rc6.workflow`
+
+- `analyze_workplace(packet, documents, *, session, snapshot, people=())` (line 10)
+  - Maintain native precedence and preserve the RC5 fallback report exactly.
+

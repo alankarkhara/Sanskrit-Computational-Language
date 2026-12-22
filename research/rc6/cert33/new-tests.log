@@ -1,0 +1,14 @@
+test_accent_flag_and_reject_unknown_tester (rc6.test_cert33.Cert33.test_accent_flag_and_reject_unknown_tester) ... ok
+test_documentation_generator_is_deterministic (rc6.test_cert33.Cert33.test_documentation_generator_is_deterministic) ... ok
+test_gap_index_no_false_certification (rc6.test_cert33.Cert33.test_gap_index_no_false_certification) ... ok
+test_ignored_and_panics_separate (rc6.test_cert33.Cert33.test_ignored_and_panics_separate) ... ok
+test_nama_and_nested_compound (rc6.test_cert33.Cert33.test_nama_and_nested_compound) ... ok
+test_native_ledger_strata_and_mismatch (rc6.test_cert33.Cert33.test_native_ledger_strata_and_mismatch) ... ok
+test_qualified_semantics (rc6.test_cert33.Cert33.test_qualified_semantics) ... ok
+test_reject_surface_constraints_and_unknown_alias (rc6.test_cert33.Cert33.test_reject_surface_constraints_and_unknown_alias) ... ok
+test_verified_fixed_gana_closure (rc6.test_cert33.Cert33.test_verified_fixed_gana_closure) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.088s
+
+OK

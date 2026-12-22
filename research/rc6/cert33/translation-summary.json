@@ -1,0 +1,15 @@
+{
+  "translated": 448,
+  "ignored": 328,
+  "rejected": {
+    "unsupported helper": 203,
+    "unsupported compound constructor": 302,
+    "unreviewed closure": 83,
+    "not simple call": 9,
+    "tin arity": 8,
+    "unsupported root constructor": 80,
+    "nonliteral atom": 5,
+    "unbalanced": 23,
+    "unbound taddhita": 1
+  }
+}

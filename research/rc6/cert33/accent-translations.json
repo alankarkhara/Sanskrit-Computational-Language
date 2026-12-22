@@ -1,0 +1,1147 @@
+[
+  {
+    "file": "kashika_1_1.rs",
+    "line": 275,
+    "function": "sutra_1_1_21",
+    "source_rule_id": "1.1.21",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) tavya)",
+      "svaras": true
+    },
+    "expected": [
+      "karta/vya"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 276,
+    "function": "sutra_1_1_21",
+    "source_rule_id": "1.1.21",
+    "helper": "assert_has_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika upagu) aR)",
+      "svaras": true
+    },
+    "expected": [
+      "Opagava/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 41,
+    "function": "sutra_3_1_3",
+    "source_rule_id": "3.1.3",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) tavyat)",
+      "svaras": true
+    },
+    "expected": [
+      "kartavya^"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 42,
+    "function": "sutra_3_1_3",
+    "source_rule_id": "3.1.3",
+    "helper": "assert_has_artha_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika tittiri) CaR (arTa TenaProktam))",
+      "svaras": true
+    },
+    "expected": [
+      "tEttirI/ya"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 49,
+    "function": "sutra_3_1_4",
+    "source_rule_id": "3.1.4",
+    "helper": "assert_has_sup_1d",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika dfzad) Pum Prathama Dvi)",
+      "svaras": true
+    },
+    "expected": [
+      "dfza/dO"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 50,
+    "function": "sutra_3_1_4",
+    "source_rule_id": "3.1.4",
+    "helper": "assert_has_sup_1p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika dfzad) Pum Prathama Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "dfza/daH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 53,
+    "function": "sutra_3_1_4",
+    "source_rule_id": "3.1.4",
+    "helper": "assert_has_tip",
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qupa\\ca~^z Bhvadi) (vyatyAsa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada",
+      "svaras": true
+    },
+    "expected": [
+      "pa/cati"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 54,
+    "function": "sutra_3_1_4",
+    "source_rule_id": "3.1.4",
+    "helper": "assert_has_tip",
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (paWa~ Bhvadi) (vyatyAsa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada",
+      "svaras": true
+    },
+    "expected": [
+      "pa/Wati"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1220,
+    "function": "sutra_6_1_159",
+    "source_rule_id": "6.1.159",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (kf\\za~ Bhvadi) (vyatyAsa)) GaY)",
+      "svaras": true
+    },
+    "expected": [
+      "karza/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1237,
+    "function": "sutra_6_1_163",
+    "source_rule_id": "6.1.163",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (Ba\\njo~ Rudhadi) (vyatyAsa)) Gurac)",
+      "svaras": true
+    },
+    "expected": [
+      "BaNgura/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1238,
+    "function": "sutra_6_1_163",
+    "source_rule_id": "6.1.163",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (BAsf~\\ Bhvadi) (vyatyAsa)) Gurac)",
+      "svaras": true
+    },
+    "expected": [
+      "BAsura/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1239,
+    "function": "sutra_6_1_163",
+    "source_rule_id": "6.1.163",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (YimidA~ Divadi) (vyatyAsa)) Gurac)",
+      "svaras": true
+    },
+    "expected": [
+      "medura/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1246,
+    "function": "sutra_6_1_164",
+    "source_rule_id": "6.1.164",
+    "helper": "assert_has_artha_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika kuYja) cPaY (arTa Gotra))",
+      "svaras": true
+    },
+    "expected": [
+      "kOYjAyana/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1254,
+    "function": "sutra_6_1_165",
+    "source_rule_id": "6.1.165",
+    "helper": "assert_has_artha_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika naqa) Pak (arTa Gotra))",
+      "svaras": true
+    },
+    "expected": [
+      "nAqAyana/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1255,
+    "function": "sutra_6_1_165",
+    "source_rule_id": "6.1.165",
+    "helper": "assert_has_artha_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika cara) Pak (arTa Gotra))",
+      "svaras": true
+    },
+    "expected": [
+      "cArAyaRa/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1256,
+    "function": "sutra_6_1_165",
+    "source_rule_id": "6.1.165",
+    "helper": "assert_has_artha_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika akza) Wak (arTa TenaDivyatiJayatiJitam))",
+      "svaras": true
+    },
+    "expected": [
+      "Akzika/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1262,
+    "function": "sutra_6_1_166",
+    "source_rule_id": "6.1.166",
+    "helper": "assert_has_sup_1p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika tri) Stri Prathama Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "tisra/H"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1268,
+    "function": "sutra_6_1_167",
+    "source_rule_id": "6.1.167",
+    "helper": "assert_has_sup_2p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika catur) Pum Dvitiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "catu/raH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1274,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika zaz) Pum Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "zaqBi/H"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1275,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_4p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika zaz) Pum Caturthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "zaqBya/H"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1276,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_6p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika paYcan) Pum Sasthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "paYcAnA/m"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1277,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_6p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika zaz) Pum Sasthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "zaRRA/m"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1278,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_6p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika saptan) Pum Sasthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "saptAnA/m"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1280,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika tri) Pum Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "triBi/H"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1281,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_4p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika tri) Pum Caturthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "triBya/H"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1282,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_6p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika tri) Pum Sasthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "trayARA/m"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1285,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_6p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika catur) Pum Sasthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "caturRA/m"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1288,
+    "function": "sutra_6_1_179",
+    "source_rule_id": "6.1.179",
+    "helper": "assert_has_sup_2p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika catur) Stri Dvitiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "cata/sraH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1294,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika paYcan) Pum Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "paYca/BiH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1295,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika saptan) Pum Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "sapta/BiH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1296,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika tri) Stri Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "tisf/BiH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1297,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika catur) Pum Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "catu/rBiH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1300,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_6p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika paYcan) Pum Sasthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "paYcAnA/m"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1301,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_6p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika saptan) Pum Sasthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "saptAnA/m"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1304,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika zaz) Pum Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "zaqBi/H"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1305,
+    "function": "sutra_6_1_180",
+    "source_rule_id": "6.1.180",
+    "helper": "assert_has_sup_4p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika zaz) Pum Caturthi Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "zaqBya/H"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1311,
+    "function": "sutra_6_1_183",
+    "source_rule_id": "6.1.183",
+    "helper": "assert_has_sup_3d",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika div) Pum Trtiya Dvi)",
+      "svaras": true
+    },
+    "expected": [
+      "dyu/ByAm"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1312,
+    "function": "sutra_6_1_183",
+    "source_rule_id": "6.1.183",
+    "helper": "assert_has_sup_3p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika div) Pum Trtiya Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "dyu/BiH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1315,
+    "function": "sutra_6_1_183",
+    "source_rule_id": "6.1.183",
+    "helper": "assert_has_sup_3s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika div) Pum Trtiya Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "di/vA"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1323,
+    "function": "sutra_6_1_185",
+    "source_rule_id": "6.1.185",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (sanAdi san)) yat)",
+      "svaras": true
+    },
+    "expected": [
+      "cikIrzya^"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1324,
+    "function": "sutra_6_1_185",
+    "source_rule_id": "6.1.185",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (hf\\Y Bhvadi) (vyatyAsa) (sanAdi san)) yat)",
+      "svaras": true
+    },
+    "expected": [
+      "jihIrzya^"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1325,
+    "function": "sutra_6_1_185",
+    "source_rule_id": "6.1.185",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) Ryat)",
+      "svaras": true
+    },
+    "expected": [
+      "kArya^"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1326,
+    "function": "sutra_6_1_185",
+    "source_rule_id": "6.1.185",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (hf\\Y Bhvadi) (vyatyAsa)) Ryat)",
+      "svaras": true
+    },
+    "expected": [
+      "hArya^"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1332,
+    "function": "sutra_6_1_191",
+    "source_rule_id": "6.1.191",
+    "helper": "assert_has_sup_1s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika sarva) Pum Prathama Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "sa/rvaH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1333,
+    "function": "sutra_6_1_191",
+    "source_rule_id": "6.1.191",
+    "helper": "assert_has_sup_1d",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika sarva) Pum Prathama Dvi)",
+      "svaras": true
+    },
+    "expected": [
+      "sa/rvO"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1334,
+    "function": "sutra_6_1_191",
+    "source_rule_id": "6.1.191",
+    "helper": "assert_has_sup_1p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika sarva) Pum Prathama Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "sa/rve"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1342,
+    "function": "sutra_6_1_193",
+    "source_rule_id": "6.1.193",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (sanAdi san)) Rvul)",
+      "svaras": true
+    },
+    "expected": [
+      "cikI/rzaka"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1343,
+    "function": "sutra_6_1_193",
+    "source_rule_id": "6.1.193",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (hf\\Y Bhvadi) (vyatyAsa) (sanAdi san)) Rvul)",
+      "svaras": true
+    },
+    "expected": [
+      "jihI/rzaka"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1345,
+    "function": "sutra_6_1_193",
+    "source_rule_id": "6.1.193",
+    "helper": "assert_has_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika BOriki) viDal)",
+      "svaras": true
+    },
+    "expected": [
+      "BOriki/viDa"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1346,
+    "function": "sutra_6_1_193",
+    "source_rule_id": "6.1.193",
+    "helper": "assert_has_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika BOliki) viDal)",
+      "svaras": true
+    },
+    "expected": [
+      "BOliki/viDa"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1347,
+    "function": "sutra_6_1_193",
+    "source_rule_id": "6.1.193",
+    "helper": "assert_has_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika EzukAri) Baktal)",
+      "svaras": true
+    },
+    "expected": [
+      "EzukAri/Bakta"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1353,
+    "function": "sutra_6_1_197",
+    "source_rule_id": "6.1.197",
+    "helper": "assert_has_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika garga) yaY)",
+      "svaras": true
+    },
+    "expected": [
+      "gA/rgya"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1359,
+    "function": "sutra_6_1_199",
+    "source_rule_id": "6.1.199",
+    "helper": "assert_has_sup_1s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika paTin) Pum Prathama Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "pa/nTAH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1360,
+    "function": "sutra_6_1_199",
+    "source_rule_id": "6.1.199",
+    "helper": "assert_has_sup_1d",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika paTin) Pum Prathama Dvi)",
+      "svaras": true
+    },
+    "expected": [
+      "pa/nTAnO"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1361,
+    "function": "sutra_6_1_199",
+    "source_rule_id": "6.1.199",
+    "helper": "assert_has_sup_1p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika paTin) Pum Prathama Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "pa/nTAnaH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1363,
+    "function": "sutra_6_1_199",
+    "source_rule_id": "6.1.199",
+    "helper": "assert_has_sup_1s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika maTin) Pum Prathama Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "ma/nTAH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1364,
+    "function": "sutra_6_1_199",
+    "source_rule_id": "6.1.199",
+    "helper": "assert_has_sup_1d",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika maTin) Pum Prathama Dvi)",
+      "svaras": true
+    },
+    "expected": [
+      "ma/nTAnO"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1365,
+    "function": "sutra_6_1_199",
+    "source_rule_id": "6.1.199",
+    "helper": "assert_has_sup_1p",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika maTin) Pum Prathama Bahu)",
+      "svaras": true
+    },
+    "expected": [
+      "ma/nTAnaH"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1373,
+    "function": "sutra_6_1_211",
+    "source_rule_id": "6.1.211",
+    "helper": "assert_has_sup_6s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika yuzmad) Pum Sasthi Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "ta/va",
+      "te/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1374,
+    "function": "sutra_6_1_211",
+    "source_rule_id": "6.1.211",
+    "helper": "assert_has_sup_6s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika asmad) Pum Sasthi Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "ma/ma",
+      "me/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1380,
+    "function": "sutra_6_1_212",
+    "source_rule_id": "6.1.212",
+    "helper": "assert_has_sup_4s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika yuzmad) Pum Caturthi Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "te/",
+      "tu/Byam"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1381,
+    "function": "sutra_6_1_212",
+    "source_rule_id": "6.1.212",
+    "helper": "assert_has_sup_4s",
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:prAtipadika asmad) Pum Caturthi Eka)",
+      "svaras": true
+    },
+    "expected": [
+      "ma/hyam",
+      "me/"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1389,
+    "function": "sutra_6_1_217",
+    "source_rule_id": "6.1.217",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) anIyar)",
+      "svaras": true
+    },
+    "expected": [
+      "karaRI/ya"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1390,
+    "function": "sutra_6_1_217",
+    "source_rule_id": "6.1.217",
+    "helper": "assert_has_krdanta",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (hf\\Y Bhvadi) (vyatyAsa)) anIyar)",
+      "svaras": true
+    },
+    "expected": [
+      "haraRI/ya"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1392,
+    "function": "sutra_6_1_217",
+    "source_rule_id": "6.1.217",
+    "helper": "assert_has_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika pawu) jAtIyar)",
+      "svaras": true
+    },
+    "expected": [
+      "pawujAtI/ya"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 1393,
+    "function": "sutra_6_1_217",
+    "source_rule_id": "6.1.217",
+    "helper": "assert_has_taddhita",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika mfdu) jAtIyar)",
+      "svaras": true
+    },
+    "expected": [
+      "mfdujAtI/ya"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  },
+  {
+    "file": "kashika_6_2.rs",
+    "line": 29,
+    "function": "sutra_6_2_27",
+    "source_rule_id": "6.2.27",
+    "helper": "assert_has_karmadharaya",
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa karmaDAraya (:sup (:prAtipadika kumAra) Pum Prathama Eka) (:sup (:prAtipadika pratyenas) Pum Prathama Eka))",
+      "svaras": true
+    },
+    "expected": [
+      "ku/mArapratyenas"
+    ],
+    "status": "translated_cert33_accent",
+    "source_ignored": false
+  }
+]
