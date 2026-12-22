@@ -63,6 +63,7 @@ impl PrakriyaStack {
             use_svaras: self.use_svaras,
             nlp_mode: self.nlp_mode,
             scl_context: self.scl_context,
+            aparihvrt_plural: false,
         })
     }
 

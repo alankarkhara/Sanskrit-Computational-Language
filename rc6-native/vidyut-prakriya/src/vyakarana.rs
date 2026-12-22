@@ -47,6 +47,18 @@ pub enum SclContext {
     IntransitiveHumanSpeech,
     /// Action undertaken for the agent's benefit (1.3.73).
     AgentBenefit,
+    /// Humans collectively speaking, with sam+pra vad.
+    CollectiveHumanSpeech,
+    /// Vataṇḍa descent in the explicitly asserted Angirasa gotra.
+    AngirasaGotra,
+    /// Study at a prohibited time or place (4.4.71).
+    StudyProhibitedTimePlace,
+    /// Crossing by boat (4.4.91, single lexical sense).
+    CrossingByBoat,
+    /// Ploughing with a plough (4.4.97, single lexical sense).
+    Ploughing,
+    /// Explicit tomorrow-related derivative (4.3.15).
+    Tomorrow,
 }
 
 /// An interface to the Ashtadhyayi and its related works.

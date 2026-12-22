@@ -310,6 +310,8 @@ pub(crate) struct Config {
     pub use_svaras: bool,
     pub nlp_mode: bool,
     pub scl_context: crate::SclContext,
+    /// Internal scope derived from a fully specified plural negative compound.
+    pub(crate) aparihvrt_plural: bool,
 }
 
 impl Config {

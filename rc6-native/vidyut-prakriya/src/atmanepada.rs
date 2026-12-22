@@ -167,7 +167,13 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
 
     let dhatu = pp.p.get(i)?;
 
-    if pp.is(&[U::ni], &["vi\\Sa~"]) {
+    if dhatu.has_u("vada~") && pp.p.config.scl_context == crate::SclContext::CollectiveHumanSpeech
+        && pp.p.terms()[..i].iter().filter(|t|t.is_upasarga()).map(|t|t.u.as_deref().unwrap_or("")).eq(["sam","pra"])
+    {
+        pp.atma("1.3.48");
+    } else if pp.is(&[U::apa], &["vada~"]) && pp.p.config.scl_context == crate::SclContext::AgentBenefit {
+        pp.atma("1.3.73");
+    } else if pp.is(&[U::ni], &["vi\\Sa~"]) {
         pp.atma("1.3.17");
     } else if pp.is(&[U::pari, U::vi, U::ava], &["qukrI\\Y"]) {
         pp.atma("1.3.18");
@@ -303,8 +309,6 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
                 p.set(i - 1, |t| t.add_tag(T::ArthaHetubhaya));
             });
         }
-    } else if pp.is(&[U::apa], &["vada~"]) && pp.p.config.scl_context == crate::SclContext::AgentBenefit {
-        pp.atma("1.3.73");
     } else if pp.is(&[U::apa], &["vad"]) {
         // TODO: 1.3.67 - 1.3.71.
         // 1.3.72 is further below.

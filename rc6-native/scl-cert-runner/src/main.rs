@@ -60,6 +60,12 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         Some("ancestral_residence") if q.mode == "taddhita" => SclContext::AncestralResidence,
         Some("intransitive_human_speech") if q.mode == "tinanta" => SclContext::IntransitiveHumanSpeech,
         Some("agent_benefit") if q.mode == "tinanta" => SclContext::AgentBenefit,
+        Some("collective_human_speech") if q.mode == "tinanta" => SclContext::CollectiveHumanSpeech,
+        Some("angirasa_gotra") if q.mode == "taddhita" => SclContext::AngirasaGotra,
+        Some("study_prohibited_time_place") if q.mode == "taddhita" => SclContext::StudyProhibitedTimePlace,
+        Some("crossing_by_boat") if q.mode == "taddhita" => SclContext::CrossingByBoat,
+        Some("ploughing") if q.mode == "taddhita" => SclContext::Ploughing,
+        Some("tomorrow") if q.mode == "taddhita" => SclContext::Tomorrow,
         _ => return Err("unsupported or incompatible explicit scl_context".into()),
     };
     let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).scl_context(context).build();
@@ -117,6 +123,35 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         ("stri","strI")=>{for a in ev.eval_stri(&sexp)? {ps.extend(v.derive_stryantas(a));}}
         ("vakya","vAkya")=>{for a in ev.eval_vakya(&sexp)? {ps.extend(v.derive_vakyas(&a));}}
         _=>return Err("unsupported mode or head mismatch".into())
+    }
+    // An explicit context cannot silently fall back to an unrelated grammar
+    // path. Keep all optional variants if the operation was actually reached.
+    let required_rule = match context {
+        SclContext::Unspecified => None,
+        SclContext::RgvedaVerseFinal => Some("7.1.57"),
+        SclContext::RgvedaRc => Some("7.4.39"),
+        SclContext::KathakaYajus => Some("7.4.38"),
+        SclContext::AtmaPritiMaituna | SclContext::AtmaPritiLalasa => Some("7.1.51"),
+        SclContext::StudyRecitation => Some("7.2.26"),
+        SclContext::VedicRtVariation => Some("7.1.103"),
+        SclContext::VedicSaniSequence => Some("7.2.69"),
+        SclContext::PlaceCreatedBy => Some("4.2.68"),
+        SclContext::PlaceOfResidence => Some("4.2.69"),
+        SclContext::PlaceNearby => Some("4.2.70"),
+        SclContext::AncestralResidence => Some("4.3.90"),
+        SclContext::IntransitiveHumanSpeech => Some("1.3.49"),
+        SclContext::AgentBenefit => Some("1.3.73"),
+        SclContext::CollectiveHumanSpeech => Some("1.3.48"),
+        SclContext::AngirasaGotra => Some("4.1.108"),
+        SclContext::StudyProhibitedTimePlace => Some("4.4.71"),
+        SclContext::CrossingByBoat => Some("4.4.91"),
+        SclContext::Ploughing => Some("4.4.97"),
+        SclContext::Tomorrow => Some("4.3.15"),
+    };
+    if let Some(rule) = required_rule {
+        if !ps.iter().any(|p| p.history().iter().any(|s| s.rule().code() == rule)) {
+            return Err("explicit context not established by a supported native derivation; clarify scope".into());
+        }
     }
     variants(ps)
 }

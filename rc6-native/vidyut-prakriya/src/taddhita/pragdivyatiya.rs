@@ -327,6 +327,8 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
 
         let prati = tp.prati();
         if tp.has_taddhita {
+        } else if prati.has_text("vataRqa") && tp.p.config.scl_context == crate::SclContext::AngirasaGotra {
+            tp.try_add("4.1.108", yaY);
         } else if prati.has_text_in(gana::GARGADI) {
             tp.try_add("4.1.105", yaY);
         } else if prati.has_text_in(&["maDu", "baBru"]) {

@@ -1140,9 +1140,28 @@ fn is_tritiyadi_ajadi(vibhakti: Vibhakti, vacana: Vacana) -> bool {
 }
 
 /// Derives a single subanta from the given conditions.
+/// Identify the exact structured plural compound licensed by 7.2.32.
+fn is_aparihvrt_plural(args: &Subanta) -> bool {
+    if args.vacana() != Vacana::Bahu { return false; }
+    let Pratipadika::Samasa(s) = args.pratipadika() else { return false; };
+    if s.samasa_type() != crate::args::SamasaType::Tatpurusha || s.padas().len() != 2 { return false; }
+    let [a,b] = s.padas() else { return false; };
+    if !matches!(a.pratipadika(), Pratipadika::Basic(x) if x.text() == "naY") {return false;}
+    let Pratipadika::Krdanta(k) = b.pratipadika() else {return false;};
+    let d = k.dhatu();
+    k.krt() == Krt::Base(BaseKrt::kta) && d.aupadeshika() == Some("hvf\\")
+        && d.sanadi().is_empty() && d.prefixes().len() == 1 && d.prefixes()[0] == "pari"
+}
+
 pub fn derive_subanta(mut prakriya: Prakriya, args: &Subanta) -> Result<Prakriya> {
     let p = &mut prakriya;
-    prepare_pratipadika(p, args.pratipadika())?;
+    // Derive the nested krdanta under a narrowly scoped structural condition.
+    // No string-based guess, and a singular or dual cannot activate it.
+    let old_scope = p.config.aparihvrt_plural;
+    p.config.aparihvrt_plural = p.is_chandasi() && is_aparihvrt_plural(args);
+    let base_result = prepare_pratipadika(p, args.pratipadika());
+    p.config.aparihvrt_plural = old_scope;
+    base_result?;
 
     // 2.4.62: direct non-feminine plural where the tadrAja suffix itself
     // names the group. Limit to a simple lexical base: compound and

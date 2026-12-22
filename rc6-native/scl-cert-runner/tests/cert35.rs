@@ -41,11 +41,18 @@ fn plain<F:FnOnce()->Vec<Prakriya>>(rule:&str,label:&str,gold:&[&str],pos:F){
     probe("7.2.26","causative vrt in study sense",&["vftta"],None,||engine(C::StudyRecitation,false).derive_krdantas(&a),Some(||v.derive_krdantas(&a)));
     let a=krdanta(&[],&d("zaRu~^",Tanadi),K::kvasu);
     probe("7.2.69","explicit sani collocation",&["sasanivas","sasanivAs","sasanivat"],None,||engine(C::VedicSaniSequence,true).derive_krdantas(&a),Some(||engine(C::Unspecified,true).derive_krdantas(&a)));
+    let s=samasa(SamasaType::Tatpurusha,vec![pada_avyaya("naY"),
+        pada(Pratipadika::from(krdanta(&["pari"],&d("hvf\\",Bhvadi),K::kta)),Pum,Prathama,Eka)]);
+    let a=Subanta::new(Pratipadika::from(s.clone()),Pum,Prathama,Bahu);
+    let b=Subanta::new(Pratipadika::from(s),Pum,Prathama,Eka);
+    probe("7.2.32","explicit negative compound plural",&["aparihvftAH"],None,
+        ||engine(C::Unspecified,true).derive_subantas(&a),
+        Some(||engine(C::Unspecified,true).derive_subantas(&b)));
     let a=tin(yan_luk(&d("BU",Bhvadi)),Lot,Eka);
     probe("7.4.65","Vedic boBUtu",&["boBUtu"],None,||engine(C::Unspecified,true).derive_tinantas(&a),Some(||v.derive_tinantas(&a)));
-    for (base,gold) in [("yad","yakA"),("tad","sakA")] {
-        let a=Subanta::new(Pratipadika::from(taddhitanta(base,D::akac)),Stri,Prathama,Eka);
-        let b=Subanta::new(Pratipadika::from(taddhitanta("aSva",D::ka)),Stri,Prathama,Eka);
+    for (base,gold) in [("yA","yakA"),("sA","sakA")] {
+        let a=Subanta::new(Pratipadika::from(taddhitanta(nyap(base),D::kan)),Stri,Prathama,Eka);
+        let b=Subanta::new(Pratipadika::from(taddhitanta(nyap("iByA"),D::kan)),Stri,Prathama,Eka);
         probe("7.3.45",base,&[gold],None,||v.derive_subantas(&a),Some(||v.derive_subantas(&b)));
     }
 }
@@ -64,24 +71,30 @@ fn plain<F:FnOnce()->Vec<Prakriya>>(rule:&str,label:&str,gold:&[&str],pos:F){
     let a=artha_taddhitanta("izukAvat",A::Caturarthika,D::aY);
     let b=artha_taddhitanta("mAlAvat",A::Caturarthika,D::aR);
     probe("4.2.72","many-vowel matup stem",&["EzukAvata"],None,||v.derive_taddhitantas(&a),Some(||v.derive_taddhitantas(&b)));
-    plain("4.1.108","vataRqa gotra",&["vAtaRqya"],||v.derive_taddhitantas(&artha_taddhitanta("vataRqa",A::Gotra,D::yaY)));
-    plain("4.3.15","Svas WaY",&["SEvastika"],||v.derive_taddhitantas(&taddhitanta("Svas",D::WaY)));
-    plain("4.4.71","study at inappropriate time",&["cAturdaSika"],||v.derive_taddhitantas(&taddhitanta("caturdaSa",D::Wak)));
-    plain("4.4.91","nO + yat",&["nAvya"],||v.derive_taddhitantas(&taddhitanta("nO",D::yat)));
-    plain("4.4.97","hala + yat",&["halya"],||v.derive_taddhitantas(&taddhitanta("hala",D::yat)));
+    let a=artha_taddhitanta("vataRqa",A::Gotra,D::yaY);
+    probe("4.1.108","vataRqa Angirasa gotra",&["vAtaRqya"],None,||engine(C::AngirasaGotra,false).derive_taddhitantas(&a),Some(||v.derive_taddhitantas(&a)));
+    for (r,base,aff,ctx,gold) in [
+        ("4.3.15","Svas",D::WaY,C::Tomorrow,"SEvastika"),
+        ("4.4.71","caturdaSa",D::Wak,C::StudyProhibitedTimePlace,"cAturdaSika"),
+        ("4.4.91","nO",D::yat,C::CrossingByBoat,"nAvya"),
+        ("4.4.97","hala",D::yat,C::Ploughing,"halya"),
+    ] {
+        let a=taddhitanta(base,aff);
+        plain(r,base,&[gold],||engine(ctx,false).derive_taddhitantas(&a));
+    }
 }
 #[test] fn cert35_voice_and_gati(){
     let v=Vyakarana::new();
     let a=tin(d("BU",Bhvadi),Lit,Dvi);
     plain("1.2.6","BU perfect apit",&["baBUvatuH"],||v.derive_tinantas(&a));
     let a=tin(d("vada~",Bhvadi).with_prefixes(&["sam","pra"]),Lat,Bahu);
-    plain("1.3.48","collective speech",&["sampravadante"],||v.derive_tinantas(&a));
+    probe("1.3.48","collective speech",&["sampravadante","saMpravadante"],None,||engine(C::CollectiveHumanSpeech,false).derive_tinantas(&a),Some(||v.derive_tinantas(&a)));
     let a=tin(d("vada~",Bhvadi).with_prefixes(&["anu"]),Lat,Eka);
     probe("1.3.49","anu intransitive human speech",&["anuvadate"],None,||engine(C::IntransitiveHumanSpeech,false).derive_tinantas(&a),Some(||v.derive_tinantas(&a)));
     let a=tin(d("vada~",Bhvadi).with_prefixes(&["apa"]),Lat,Eka);
     probe("1.3.73","apa speech agent benefit",&["apavadate"],None,||engine(C::AgentBenefit,false).derive_tinantas(&a),Some(||v.derive_tinantas(&a)));
     for (r,w,root,gana,gold) in [("1.4.67","puras","qukf\\Y",Tanadi,"puraskfta"),("1.4.68","astam","ga\\mx~",Bhvadi,"astaNgata"),("1.4.69","acCa","ga\\mx~",Bhvadi,"acCagata")] {
-        let a=krdanta(&[],&d(root,gana).with_gati(GatiKind::Pada,w),K::kta);
+        let a=vidyut_prakriya::args::Krdanta::new(d(root,gana).with_gati(GatiKind::Pada,w),K::kta);
         let b=krdanta(&[],&d(root,gana),K::kta);
         probe(r,w,&[gold],None,||v.derive_krdantas(&a),Some(||v.derive_krdantas(&b)));
     }
@@ -93,8 +106,31 @@ fn plain<F:FnOnce()->Vec<Prakriya>>(rule:&str,label:&str,gold:&[&str],pos:F){
     }
     let a=Subanta::new(Pratipadika::from(artha_taddhitanta("garga",A::Gotra,D::yaY)),Stri,Prathama,Eka);
     plain("4.1.16","garga gotra feminine",&["gArgI"],||v.derive_subantas(&a));
+    plain("6.4.150","garga gotra feminine y-lopa",&["gArgI"],||v.derive_subantas(&a));
     let a=krdanta(&["pra"],&nic(&d("hlAdI~\\",Bhvadi)),K::kta);
     plain("6.4.95","hlad causative nistha",&["prahlanna"],||v.derive_krdantas(&a));
     let a=samasa(SamasaType::Avyayibhava,vec![pada_avyaya("apa"),pada("grAma",Pum,Panchami,Eka)]);
     plain("2.1.12","apa + ablative",&["apagrAma","apagrAmam"],||v.derive_samasas(&a));
+}
+
+#[test]
+fn cert35_cli_context_no_silent_fallback() {
+    use std::io::Write;
+    use std::process::{Command, Stdio};
+    fn run(q:serde_json::Value)->serde_json::Value {
+        let mut child=Command::new(env!("CARGO_BIN_EXE_scl-cert-runner"))
+            .stdin(Stdio::piped()).stdout(Stdio::piped()).spawn().unwrap();
+        child.stdin.take().unwrap().write_all(q.to_string().as_bytes()).unwrap();
+        let out=child.wait_with_output().unwrap();
+        assert!(out.status.success());
+        serde_json::from_slice(&out.stdout).unwrap()
+    }
+    let wrong=run(serde_json::json!({"mode":"subanta","expression":"(sup (:prAtipadika deva) Pum Sasthi Bahu)","chandasi":true,"scl_context":"rgveda_verse_final"}));
+    assert_eq!(wrong["report"]["status"],"unsupported_request");
+    assert_eq!(wrong["report"]["variants"],serde_json::json!([]));
+    let right=run(serde_json::json!({"mode":"subanta","expression":"(sup (:prAtipadika go) Pum Sasthi Bahu)","chandasi":true,"scl_context":"rgveda_verse_final"}));
+    assert_eq!(right["report"]["status"],"derived");
+    let forms:Vec<_>=right["report"]["variants"].as_array().unwrap().iter().filter_map(|p|p["surface_slp1"].as_str()).collect();
+    assert!(forms.contains(&"gonAm") && forms.contains(&"gavAm"));
+    assert_eq!(right["authorized"],false);
 }

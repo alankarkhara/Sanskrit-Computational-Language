@@ -49,6 +49,24 @@ pub fn run(prakriya: &mut Prakriya, taddhita: Taddhita) -> bool {
     let mut taddhita_prakriya = utils::TaddhitaPrakriya::new(prakriya, taddhita);
     let tp = &mut taddhita_prakriya;
 
+    // Explicitly typed, source-scoped relations must precede unrelated generic
+    // derivations with the same suffix. Unspecified callers keep their old path.
+    if tp.p.artha().is_none() {
+        use crate::SclContext::*;
+        let ctx = tp.p.config.scl_context;
+        let base = tp.prati();
+        let i = tp.i_prati;
+        if ctx == StudyProhibitedTimePlace && base.has_text_in(&["SmaSAna","catuzpaTa","caturdaSa","amAvAsyA"]) {
+            tp.try_add("4.4.71", Taddhita::Wak);
+        } else if ctx == CrossingByBoat && base.has_text("nO") {
+            tp.try_add("4.4.91", Taddhita::yat);
+        } else if ctx == Ploughing && base.has_text("hala") {
+            tp.try_add("4.4.97", Taddhita::yat);
+        } else if ctx == Tomorrow && base.has_text("Svas") {
+            tp.try_add_with("4.3.15", Taddhita::WaY, |p| p.set(i, |t| t.text += "t"));
+        }
+    }
+
     // Tradition divides the the taddhita rules into 12 distinct sections. Accordingly, we split
     // our rules into 12 distinct modules, one for each section.
 

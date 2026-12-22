@@ -196,7 +196,7 @@ pub(crate) fn try_ittva_before_aap(p: &mut Prakriya) -> Option<()> {
     if !is_ka_pratyaya {
         return None;
     }
-    if p.terms()[..i_k].iter().any(|t| t.has_u_in(&["yad", "tad"])) {
+    if p.terms()[..i_k].iter().any(|t| t.has_u_in(&["yad", "tad", "yA", "sA"])) {
         // 7.3.45 is a real prohibition: persist the blocked operation,
         // independently of whether step logging is enabled.
         p.add_tag_at("7.3.45", i_k, T::FlagNoIttva);
@@ -359,7 +359,21 @@ fn run_stri_pratyaya(p: &mut Prakriya) -> Option<()> {
         {
             sp.try_add("4.1.15", NIp);
         } else if last.is(D::yaY) {
-            sp.try_add("4.1.16", NIp);
+            // For the source-attested gotra stems gArgya and vAtsya, NIp
+            // triggers the two successive deletions (6.4.148, 6.4.150).
+            // Restrict to the named witnesses until general bhAsya ordering
+            // across embedded bases is certified.
+            let gotra_example = sp.p.terms()[..i_prati].iter().any(|t|t.has_u_in(&["garga","vatsa"]));
+            if sp.try_add("4.1.16", NIp) && gotra_example {
+                sp.p.allowing_settled_changes(|p| {
+                    if p.has(i_prati, |t|t.has_text("ya")) {
+                        p.run_at("6.4.148",i_prati,|t| t.antya_lopa());
+                    }
+                    if p.has(i_prati, |t|t.has_text("y")) {
+                        p.run_at("6.4.150",i_prati,|t| t.antya_lopa());
+                    }
+                });
+            }
         } else if last.has_tag(T::zit) || last.has_text_in(gana::GAURADI) {
             // nartanI, gOrI
             sp.try_add("4.1.41", NIz);
