@@ -1515,6 +1515,37 @@ fn try_anga_changes_for_sarva_krt(p: &mut Prakriya) {
         let kniti = n.is_knit();
         let yi_kniti = yi && kniti;
 
+        // Scope the special kyac operations to nominal dhatu preparation,
+        // before the general 7.4.33 lengthening and its Vedic exceptions.
+        if yi && n.last().is(S::kyac) && p.stage == Stage::DhatuPrep {
+            use crate::SclContext::*;
+            let context = p.config.scl_context;
+            if (context == AtmaPritiMaituna && anga.has_text_in(&["aSva", "vfza"]))
+                || (context == AtmaPritiLalasa && anga.has_text_in(&["kzIra", "lavaRa"]))
+            {
+                // 7.1.51: processed asuK on these a-final bases, before kyac.
+                // The resulting boundary is -as-y-. Keep the actual stem
+                // mutation in history; do not invent a separate surface form.
+                p.run_at("7.1.51", i, |t| t.text.push('s'));
+                return Some(());
+            }
+            if p.is_chandasi() && context == KathakaYajus
+                && anga.has_text_in(&["deva", "sumna"])
+            {
+                p.run_at("7.4.38", i, op::antya("A"));
+                return Some(());
+            }
+            if p.is_chandasi() && context == RgvedaRc
+                && anga.has_text_in(&["kavi", "aDvara", "pftanA"])
+            {
+                p.run_at("7.4.39", i, |t| {
+                    t.set_antya("");
+                    t.add_tag(T::FlagNoDirgha);
+                });
+                return Some(());
+            }
+        }
+
         if n.last().is_sarvadhatuka() && anga.is_u(Au::SIN) {
             // Sete
             p.run_at("7.4.21", i, op::text("Se"));

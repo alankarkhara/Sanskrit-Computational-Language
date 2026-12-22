@@ -309,6 +309,7 @@ pub(crate) struct Config {
     pub is_chandasi: bool,
     pub use_svaras: bool,
     pub nlp_mode: bool,
+    pub scl_context: crate::SclContext,
 }
 
 impl Config {

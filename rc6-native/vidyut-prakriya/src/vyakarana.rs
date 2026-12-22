@@ -13,6 +13,24 @@ use crate::core::prakriya_stack::PrakriyaStack;
 use crate::core::PrakriyaTag as PT;
 use crate::core::{Prakriya, RuleChoice};
 
+/// Explicit, independently established context for bounded SCL native rules.
+#[derive(Clone, Copy, Debug, Default, Eq, Hash, Ord, PartialEq, PartialOrd)]
+pub enum SclContext {
+    /// No explicitly supplied specialized context.
+    #[default]
+    Unspecified,
+    /// A genitive plural situated at the end of a Rigvedic verse.
+    RgvedaVerseFinal,
+    /// A derivation in a Rigvedic rc.
+    RgvedaRc,
+    /// A derivation in the Kathaka Yajus.
+    KathakaYajus,
+    /// Desire for sexual union, explicitly supplied by the caller.
+    AtmaPritiMaituna,
+    /// Intense longing, explicitly supplied by the caller.
+    AtmaPritiLalasa,
+}
+
 /// An interface to the Ashtadhyayi and its related works.
 ///
 /// This lightweight struct contains configuration options that might affect how a word is derived,
@@ -40,6 +58,7 @@ use crate::core::{Prakriya, RuleChoice};
 ///     .use_svaras(true)
 ///     .build();
 /// ```
+/// Native derivation options; specialized context is opt-in and never inferred.
 #[derive(Debug, Default)]
 pub struct Vyakarana {
     // Options we hope to add in the future:
@@ -58,6 +77,7 @@ pub struct Vyakarana {
     nlp_mode: bool,
     // If set, the rule choices to use for all prakriyas.
     rule_choices: Vec<RuleChoice>,
+    scl_context: SclContext,
 }
 
 // TODO: better error handling.
@@ -70,6 +90,7 @@ impl Vyakarana {
             use_svaras: false,
             nlp_mode: false,
             rule_choices: Vec::new(),
+            scl_context: SclContext::Unspecified,
         }
     }
 
@@ -94,6 +115,7 @@ impl Vyakarana {
             .use_svaras(self.use_svaras)
             .nlp_mode(self.nlp_mode)
             .rule_choices(self.rule_choices)
+            .scl_context(self.scl_context)
     }
 
     /// Returns all possible dhatu prakriyas that can be derived with the given initial
@@ -654,7 +676,7 @@ impl Vyakarana {
             self.use_svaras,
             self.nlp_mode,
             self.rule_choices.clone(),
-        )
+        ).with_scl_context(self.scl_context)
     }
 }
 
@@ -718,6 +740,14 @@ impl VyakaranaBuilder {
     /// *(default: empty vec)* Enforces specific rule decisions for optional rules in the prakriya.
     pub fn rule_choices(mut self, values: Vec<RuleChoice>) -> Self {
         self.vyakarana.rule_choices = values;
+        self
+    }
+
+    /// Supplies specialized context for bounded SCL rules. Defaults to unspecified.
+    /// The caller must establish the context independently; Vedic contexts also
+    /// require chandasi mode. No lexical or semantic inference is performed.
+    pub fn scl_context(mut self, value: SclContext) -> Self {
+        self.vyakarana.scl_context = value;
         self
     }
 

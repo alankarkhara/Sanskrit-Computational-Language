@@ -3,7 +3,7 @@
 use serde::Deserialize;
 use serde_json::{json, Value};
 use std::io::{self, Read, BufRead, Write};
-use vidyut_prakriya::{Dhatupatha, Prakriya, Rule, Vyakarana};
+use vidyut_prakriya::{Dhatupatha, Prakriya, Rule, SclContext, Vyakarana};
 use vidyut_prakriya::args::{Artha, DhatuPada, Pada, Linga, Subanta};
 use vidyut_prakriya::vyakarana_lisp_wrap::{parse, parse_vibhakti, parse_vacana, LispEvaluator, Sexp};
 const REV: &str = "13beec79245b566eb5c10b2eca572945c4f3de92";
@@ -16,6 +16,7 @@ struct Request {
     dhatu_pada: Option<String>,
     #[serde(default)] chandasi: bool,
     #[serde(default)] svaras: bool,
+    scl_context: Option<String>,
 }
 fn bounded(s: &Sexp, depth: usize, count: &mut usize) -> Result<(), String> {
     *count += 1;
@@ -43,7 +44,16 @@ fn variants(ps: Vec<Prakriya>) -> Result<Vec<Value>, String> {
     }).collect())
 }
 fn derive(q: &Request) -> Result<Vec<Value>, String> {
-    let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).build();
+    let context = match q.scl_context.as_deref() {
+        None => SclContext::Unspecified,
+        Some("rgveda_verse_final") if q.chandasi && q.mode == "subanta" => SclContext::RgvedaVerseFinal,
+        Some("rgveda_rc") if q.chandasi && matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::RgvedaRc,
+        Some("kathaka_yajus") if q.chandasi && matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::KathakaYajus,
+        Some("atma_priti_maituna") if matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::AtmaPritiMaituna,
+        Some("atma_priti_lalasa") if matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::AtmaPritiLalasa,
+        _ => return Err("unsupported or incompatible explicit scl_context".into()),
+    };
+    let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).scl_context(context).build();
     if q.mode=="sandhi" {
         if q.expression.is_some()||q.dhatu_pada.is_some(){return Err("closed sandhi request".into());}
         let words=q.words.as_ref().ok_or("words required")?;

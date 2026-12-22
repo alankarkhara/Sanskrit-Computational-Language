@@ -92,6 +92,11 @@ jobs:
       - name: Build native RC6 research engine
         working-directory: rc6-native
         run: cargo build --locked -p scl-cert-runner --bins
+      - name: CERT34 native context-specific operations
+        working-directory: rc6-native
+        run: |
+          set -o pipefail
+          cargo test --locked -p scl-cert-runner --test cert34 -- --test-threads=1 --nocapture 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert34.log"
       - name: Replay CERT33 source fixtures on freshly built native engine
         run: |
           set -euo pipefail

@@ -16,6 +16,7 @@ pub(crate) struct PrakriyaStack {
     use_svaras: bool,
     /// Whether NLP mode is enabled.
     nlp_mode: bool,
+    scl_context: crate::SclContext,
 
     /// Completed prakriyas.
     prakriyas: Vec<Prakriya>,
@@ -43,7 +44,14 @@ impl PrakriyaStack {
             use_svaras,
             nlp_mode,
             default_choices,
+            scl_context: crate::SclContext::Unspecified,
         }
+    }
+
+    /// Attach explicit per-derivation context without changing legacy callers.
+    pub fn with_scl_context(mut self, context: crate::SclContext) -> Self {
+        self.scl_context = context;
+        self
     }
 
     /// Creates a new `Prakriya` according to upstream options.
@@ -54,6 +62,7 @@ impl PrakriyaStack {
             is_chandasi: self.is_chandasi,
             use_svaras: self.use_svaras,
             nlp_mode: self.nlp_mode,
+            scl_context: self.scl_context,
         })
     }
 

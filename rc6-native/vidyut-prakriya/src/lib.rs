@@ -7,7 +7,7 @@
 
 pub use crate::core::{Decision, Error, Prakriya, Rule, RuleChoice, Step, TermSamjnas};
 pub use crate::dhatupatha::Dhatupatha;
-pub use crate::vyakarana::{Vyakarana, VyakaranaBuilder};
+pub use crate::vyakarana::{SclContext, Vyakarana, VyakaranaBuilder};
 
 // Public modules.
 // - `args` defines the API contract.

@@ -947,7 +947,13 @@ pub fn run_before_stritva(p: &mut Prakriya) -> Option<()> {
 
         // Check for `Bahuvacana` explicitly to exclude the `Am`-adesha for mAlAyAm, etc.
         if sup.has_text("Am") && sup.has_tag(T::Bahuvacana) {
-            if ends_in_sarvanama(&anga) {
+            if p.is_chandasi()
+                && p.config.scl_context == crate::SclContext::RgvedaVerseFinal
+                && anga.has_u("go")
+            {
+                // 7.1.57: optional nuT in the explicit verse-final context.
+                p.optionally("7.1.57", |rule, p| op::add_agama(rule, p, i_v, A::nuw));
+            } else if ends_in_sarvanama(&anga) {
                 // sarvezAm, ...
                 op::add_agama("7.1.52", p, i_v, A::suw);
             } else if p.is_chandasi() && anga.last().has_text_in(&["SrI","grAmaRI"]) {
