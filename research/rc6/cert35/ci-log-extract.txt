@@ -1,0 +1,84 @@
+2026-12-22T21:48:02.7041386Z RC5 rule counts: {'paninian_reference_count': 119, 'paninian_classes': {'structured_premise_recognizer': 36, 'bounded_direct_operation': 20, 'context_dependency_or_exclusion': 11, 'joint_bounded_operation_attribution': 4, 'definition_and_local_frame_witness': 6, 'bounded_review_witness': 34, 'bounded_grammatical_constraint_profile': 8}, 'native_function_count': 45, 'native_registered_rc3_rule_count': 15, 'historical_named_policy_count': 40, 'documented_later_policy_groups': 43, 'scl_register_rows': 128, 'scl_classes': {'native_function': 45, 'historical_named_policy': 40, 'architectural_policy_group': 37, 'assurance_policy_group': 6}, 'verbal_derivations': 54, 'recognizer_positive_negative_checks': 72, 'architecture_subsystems': 12}
+2026-12-22T21:48:24.0935680Z test_native_branch_workflow (test_e445_gateway.Tests.test_native_branch_workflow) ... ok
+2026-12-22T21:48:24.2513710Z test_signed_large_native_dialogue (test_e445_gateway.Tests.test_signed_large_native_dialogue) ... ok
+2026-12-22T21:48:29.4917120Z test_native_quantified_route (test_integrated.Integration.test_native_quantified_route) ... ok
+2026-12-22T21:48:29.5060378Z test_native_route (test_integrated.Integration.test_native_route) ... ok
+2026-12-22T21:48:35.1827520Z Ran 419 tests in 30.801s
+2026-12-22T21:49:21.1703564Z test cert34_7_1_51 ... CERT34_WITNESS {"rule":"7.1.51","surface":"aSvasyati","terms":["aSvas","","ya"]}
+2026-12-22T21:49:21.1712620Z CERT34_WITNESS {"rule":"7.1.51","surface":"vfzasyati","terms":["vfzas","","ya"]}
+2026-12-22T21:49:21.1721582Z CERT34_WITNESS {"rule":"7.1.51","surface":"kzIrasyati","terms":["kzIras","","ya"]}
+2026-12-22T21:49:21.1731180Z CERT34_WITNESS {"rule":"7.1.51","surface":"lavaRasyati","terms":["lavaRas","","ya"]}
+2026-12-22T21:49:21.1744737Z test cert34_7_1_57 ... CERT34_WITNESS {"rule":"7.1.57","surface":"gonAm","terms":["go","nAm"]}
+2026-12-22T21:49:21.1753334Z test cert34_7_4_38 ... CERT34_WITNESS {"rule":"7.4.38","surface":"devAyati","terms":["devA","","ya"]}
+2026-12-22T21:49:21.1764761Z CERT34_WITNESS {"rule":"7.4.38","surface":"sumnAyati","terms":["sumnA","","ya"]}
+2026-12-22T21:49:21.1778057Z test cert34_7_4_39 ... CERT34_WITNESS {"rule":"7.4.39","surface":"kavyati","terms":["kav","","ya"]}
+2026-12-22T21:49:21.1788844Z CERT34_WITNESS {"rule":"7.4.39","surface":"aDvaryati","terms":["aDvar","","ya"]}
+2026-12-22T21:49:21.1800058Z CERT34_WITNESS {"rule":"7.4.39","surface":"pftayati","terms":["pftan","","ya"]}
+2026-12-22T21:49:21.1810073Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T21:49:21.8411714Z test cert35_chapter7 ... CERT35_PROBE {"case":"Vedic nonlabial F -> ur","gold":[],"negative":true,"outputs":["gulati","gurati","gilati","girati"],"passed":true,"required_term":"gur","rule":"7.1.103","witnesses":[{"after":["gur","a","ti"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"gulati"},{"after":["gur","a","ti"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"gurati"}]}
+2026-12-22T21:49:21.8416197Z CERT35_PROBE {"case":"causative vrt in study sense","gold":["vftta"],"negative":true,"outputs":["vftta"],"passed":true,"required_term":null,"rule":"7.2.26","witnesses":[{"after":["vftta",""],"before":["== End: Prepare Dhatu  =="],"surface":"vftta"}]}
+2026-12-22T21:49:21.8421744Z CERT35_PROBE {"case":"explicit sani collocation","gold":["sasanivas","sasanivAs","sasanivat"],"negative":true,"outputs":["sasanivas"],"passed":true,"required_term":null,"rule":"7.2.69","witnesses":[{"after":["sa","san","iw","vas"],"before":["","sen","vas"],"surface":"sasanivas"}]}
+2026-12-22T21:49:21.8435257Z CERT35_PROBE {"case":"explicit negative compound plural","gold":["aparihvftAH"],"negative":true,"outputs":["aparihvftAH"],"passed":true,"required_term":null,"rule":"7.2.32","witnesses":[{"after":["pari","","hvf","ta"],"before":["pari","","hvf","ta"],"surface":"aparihvftAH"},{"after":["pari","","hvf","ta"],"before":["pari","","hvf","ta"],"surface":"aparihvftAH"}]}
+2026-12-22T21:49:21.8460528Z CERT35_PROBE {"case":"Vedic boBUtu","gold":["boBUtu"],"negative":true,"outputs":["boBUtAt","boBUtAd","boBuvItu","boBUtu"],"passed":true,"required_term":null,"rule":"7.4.65","witnesses":[{"after":["Bo","BU","","","tu"],"before":["==== Guna-vrddhi ===="],"surface":"boBUtu"}]}
+2026-12-22T21:49:21.8501991Z CERT35_PROBE {"case":"yA","gold":["yakA"],"negative":true,"outputs":["yakA","yakA","yakA"],"passed":true,"required_term":null,"rule":"7.3.45","witnesses":[{"after":["ya","","ka","A","s"],"before":["ya","","ka","A","s"],"surface":"yakA"},{"after":["ya","","ka","A","s"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"yakA"},{"after":["ya","","ka","A","s"],"before":["ya","","ka","A","s"],"surface":"yakA"},{"after":["ya","","ka","A","s"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"yakA"},{"after":["ya","","ka","A","s"],"before":["ya","","ka","A","s"],"surface":"yakA"},{"after":["ya","","ka","A","s"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"yakA"}]}
+2026-12-22T21:49:21.8525775Z CERT35_PROBE {"case":"sA","gold":["sakA"],"negative":true,"outputs":["sakA","sakA","sakA"],"passed":true,"required_term":null,"rule":"7.3.45","witnesses":[{"after":["sa","","ka","A","s"],"before":["sa","","ka","A","s"],"surface":"sakA"},{"after":["sa","","ka","A","s"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"sakA"},{"after":["sa","","ka","A","s"],"before":["sa","","ka","A","s"],"surface":"sakA"},{"after":["sa","","ka","A","s"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"sakA"},{"after":["sa","","ka","A","s"],"before":["sa","","ka","A","s"],"surface":"sakA"},{"after":["sa","","ka","A","s"],"before":["asiddhavat::run_for_ni_at_index"],"surface":"sakA"}]}
+2026-12-22T21:49:21.8568885Z test cert35_cli_context_no_silent_fallback ... ok
+2026-12-22T21:49:21.8572349Z test cert35_misc_sources ... CERT35_PROBE {"case":"ava~","gold":["Uti"],"negative":null,"outputs":["Uti"],"passed":true,"required_term":null,"rule":"3.3.97","witnesses":[{"after":["U","ktin"],"before":["== End: Prepare Dhatu  =="],"surface":"Uti"}]}
+2026-12-22T21:49:21.8574414Z CERT35_PROBE {"case":"yu","gold":["yUti"],"negative":null,"outputs":["yUti"],"passed":true,"required_term":null,"rule":"3.3.97","witnesses":[{"after":["yU","ktin"],"before":["== End: Prepare Dhatu  =="],"surface":"yUti"}]}
+2026-12-22T21:49:21.8576241Z CERT35_PROBE {"case":"ju","gold":["jUti"],"negative":null,"outputs":["jUti"],"passed":true,"required_term":null,"rule":"3.3.97","witnesses":[{"after":["jU","ktin"],"before":["jU"],"surface":"jUti"}]}
+2026-12-22T21:49:21.8578462Z CERT35_PROBE {"case":"zo\\","gold":["sAti"],"negative":null,"outputs":["sAti"],"passed":true,"required_term":null,"rule":"3.3.97","witnesses":[{"after":["sA","ktin"],"before":["== End: Prepare Dhatu  =="],"surface":"sAti"}]}
+2026-12-22T21:49:21.8580444Z CERT35_PROBE {"case":"ha\\na~","gold":["heti"],"negative":null,"outputs":["heti"],"passed":true,"required_term":null,"rule":"3.3.97","witnesses":[{"after":["he","ktin"],"before":["== End: Prepare Dhatu  =="],"surface":"heti"}]}
+2026-12-22T21:49:21.8584162Z CERT35_PROBE {"case":"garga gotra feminine","gold":["gArgI"],"negative":null,"outputs":["gArgI"],"passed":true,"required_term":null,"rule":"4.1.16","witnesses":[{"after":["gArg","ya","NIp","s"],"before":["==== uttarapade ===="],"surface":"gArgI"}]}
+2026-12-22T21:49:21.8586282Z CERT35_PROBE {"case":"garga gotra feminine y-lopa","gold":["gArgI"],"negative":null,"outputs":["gArgI"],"passed":true,"required_term":null,"rule":"6.4.150","witnesses":[{"after":["gArg","","I","s"],"before":["gArg","y","I","s"],"surface":"gArgI"}]}
+2026-12-22T21:49:21.8590598Z CERT35_PROBE {"case":"hlad causative nistha","gold":["prahlanna"],"negative":null,"outputs":["prahlAdita"],"passed":false,"required_term":null,"rule":"6.4.95","witnesses":[]}
+2026-12-22T21:49:21.8592674Z CERT35_PROBE {"case":"apa + ablative","gold":["apagrAma","apagrAmam"],"negative":null,"outputs":["apagrAmam"],"passed":false,"required_term":null,"rule":"2.1.12","witnesses":[]}
+2026-12-22T21:49:21.8597977Z test cert35_taddhita_context ... CERT35_PROBE {"case":"kuSAmba","gold":["kOSAmba"],"negative":true,"outputs":["kOSAmba"],"passed":true,"required_term":null,"rule":"4.2.68","witnesses":[{"after":["kuSAmba","aR"],"before":["Try 4.2.68: kuSAmba + aR"],"surface":"kOSAmba"}]}
+2026-12-22T21:49:21.8600990Z CERT35_PROBE {"case":"Siba","gold":["SEba"],"negative":true,"outputs":["SEba"],"passed":true,"required_term":null,"rule":"4.2.69","witnesses":[{"after":["Siba","aR"],"before":["Try 4.2.69: Siba + aR"],"surface":"SEba"}]}
+2026-12-22T21:49:21.8604699Z CERT35_PROBE {"case":"vidiSA","gold":["vEdiSa"],"negative":true,"outputs":["vEdiSa"],"passed":true,"required_term":null,"rule":"4.2.70","witnesses":[{"after":["vidiSA","aR"],"before":["Try 4.2.70: vidiSA + aR"],"surface":"vEdiSa"}]}
+2026-12-22T21:49:21.8608470Z CERT35_PROBE {"case":"maTurA","gold":["mATura"],"negative":true,"outputs":["mATura"],"passed":true,"required_term":null,"rule":"4.3.90","witnesses":[{"after":["maTurA","aR"],"before":["Try 4.3.90: maTurA + aR"],"surface":"mATura"}]}
+2026-12-22T21:49:21.8612013Z CERT35_PROBE {"case":"many-vowel matup stem","gold":["EzukAvata"],"negative":true,"outputs":["EzukAvata"],"passed":true,"required_term":null,"rule":"4.2.72","witnesses":[{"after":["izukAvat","aY"],"before":["Try 4.2.72: izukAvat + aY"],"surface":"EzukAvata"}]}
+2026-12-22T21:49:21.8615579Z CERT35_PROBE {"case":"vataRqa Angirasa gotra","gold":["vAtaRqya"],"negative":true,"outputs":["vAtaRqya"],"passed":true,"required_term":null,"rule":"4.1.108","witnesses":[{"after":["vataRqa","yaY"],"before":["Try 4.1.108: vataRqa + yaY"],"surface":"vAtaRqya"}]}
+2026-12-22T21:49:21.8617601Z CERT35_PROBE {"case":"Svas","gold":["SEvastika"],"negative":null,"outputs":["SOvatka"],"passed":false,"required_term":null,"rule":"4.3.15","witnesses":[]}
+2026-12-22T21:49:21.8620333Z CERT35_PROBE {"case":"caturdaSa","gold":["cAturdaSika"],"negative":null,"outputs":["cAturdaSika"],"passed":true,"required_term":null,"rule":"4.4.71","witnesses":[{"after":["caturdaSa","Wak"],"before":["Try 4.4.71: caturdaSa + Wak"],"surface":"cAturdaSika"}]}
+2026-12-22T21:49:21.8622135Z CERT35_PROBE {"case":"nO","gold":["nAvya"],"negative":null,"outputs":["nAvya"],"passed":true,"required_term":null,"rule":"4.4.91","witnesses":[{"after":["nO","yat"],"before":["Try 4.4.91: nO + yat"],"surface":"nAvya"}]}
+2026-12-22T21:49:21.8624941Z CERT35_PROBE {"case":"hala","gold":["halya"],"negative":null,"outputs":["halya"],"passed":true,"required_term":null,"rule":"4.4.97","witnesses":[{"after":["hala","yat"],"before":["Try 4.4.97: hala + yat"],"surface":"halya"}]}
+2026-12-22T21:49:21.8638208Z test cert35_voice_and_gati ... CERT35_PROBE {"case":"BU perfect apit","gold":["baBUvatuH"],"negative":null,"outputs":["baBUvatuH"],"passed":true,"required_term":null,"rule":"1.2.6","witnesses":[{"after":["BU","atus"],"before":["BU","atus"],"surface":"baBUvatuH"}]}
+2026-12-22T21:49:21.8656749Z CERT35_PROBE {"case":"collective speech","gold":["sampravadante","saMpravadante"],"negative":true,"outputs":["saMpravadante","sampravadante","saMpravadanti","sampravadanti"],"passed":false,"required_term":null,"rule":"1.3.48","witnesses":[]}
+2026-12-22T21:49:21.8665636Z CERT35_PROBE {"case":"anu intransitive human speech","gold":["anuvadate"],"negative":true,"outputs":["anuvadate"],"passed":true,"required_term":null,"rule":"1.3.49","witnesses":[{"after":["anu","","vad","l"],"before":["anu","","vad","l"],"surface":"anuvadate"}]}
+2026-12-22T21:49:21.8674744Z CERT35_PROBE {"case":"apa speech agent benefit","gold":["apavadate"],"negative":true,"outputs":["apavadate"],"passed":true,"required_term":null,"rule":"1.3.73","witnesses":[{"after":["apa","","vad","l"],"before":["apa","","vad","l"],"surface":"apavadate"}]}
+2026-12-22T21:49:21.8679857Z CERT35_PROBE {"case":"puras","gold":["puraskfta"],"negative":true,"outputs":["puraskfta"],"passed":true,"required_term":null,"rule":"1.4.67","witnesses":[{"after":["puras","kf"],"before":["kf"],"surface":"puraskfta"}]}
+2026-12-22T21:49:21.8687174Z CERT35_PROBE {"case":"astam","gold":["astaNgata"],"negative":true,"outputs":["astaMgata","astaNgata"],"passed":true,"required_term":null,"rule":"1.4.68","witnesses":[{"after":["astam","gam"],"before":["gam"],"surface":"astaNgata"}]}
+2026-12-22T21:49:21.8691730Z CERT35_PROBE {"case":"acCa","gold":["acCagata"],"negative":true,"outputs":["acCagata"],"passed":true,"required_term":null,"rule":"1.4.69","witnesses":[{"after":["acCa","gam"],"before":["gam"],"surface":"acCagata"}]}
+2026-12-22T21:49:21.8695327Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-12-22T21:49:21.8770051Z [36;1mpython -B -m rc6.native_audit33 rc6-native/target/debug/scl-cert-runner research/rc6/cert33/replay-inputs.json research/rc6/cert32/cert32-rule-ledger.csv "$RUNNER_TEMP/scl-rc6/cert33" --fresh-build-commit "$(git rev-parse HEAD)" | tee "$RUNNER_TEMP/scl-rc6/cert33/replay.log"[0m
+2026-12-22T21:49:23.6213723Z   "native_previous": 2670,
+2026-12-22T21:49:23.6214125Z   "native_gain": 1,
+2026-12-22T21:49:23.6214484Z   "native_combined": 2671,
+2026-12-22T21:49:23.6214889Z   "native_remaining": 1312,
+2026-12-22T21:49:23.6216851Z       "raw_exact": 179,
+2026-12-22T21:49:23.6217127Z       "raw_exact_empty": 2,
+2026-12-22T21:49:23.6217379Z       "nonexact": 8
+2026-12-22T21:49:23.6218009Z       "nonexact": 109,
+2026-12-22T21:49:23.6218238Z       "raw_exact": 219,
+2026-12-22T21:49:23.6218474Z       "raw_exact_empty": 3
+2026-12-22T21:49:23.6219968Z   "eligible_comparisons": 515,
+2026-12-22T21:49:23.6220242Z   "unique_requests": 506,
+2026-12-22T21:49:29.2374937Z test_native_clause (test_cert26.Cert26NativeClause.test_native_clause) ... ok
+2026-12-22T21:49:29.7372494Z test_native_morphology_bridge (test_cert28.Clause28.test_native_morphology_bridge) ... ok
+2026-12-22T21:49:30.6173995Z test_native_nominal_bridge (test_cert29.Clause29.test_native_nominal_bridge) ... ok
+2026-12-22T21:49:30.8770792Z test_native_ledger_strata_and_mismatch (test_cert33.Cert33.test_native_ledger_strata_and_mismatch) ... ok
+2026-12-22T21:49:31.1280848Z test_native_oracle (test_certification.CertificationTest.test_native_oracle) ... ok
+2026-12-22T21:49:33.9625213Z test_artha (test_native_backend.NativeTests.test_artha) ... ok
+2026-12-22T21:49:33.9640519Z test_artha_negative (test_native_backend.NativeTests.test_artha_negative) ... ok
+2026-12-22T21:49:33.9681592Z test_avyaya_explicit_slots (test_native_backend.NativeTests.test_avyaya_explicit_slots) ... ok
+2026-12-22T21:49:33.9694829Z test_closed_fields (test_native_backend.NativeTests.test_closed_fields) ... ok
+2026-12-22T21:49:33.9719836Z test_compound (test_native_backend.NativeTests.test_compound) ... ok
+2026-12-22T21:49:33.9734091Z test_invalid_constraint_not_weakened (test_native_backend.NativeTests.test_invalid_constraint_not_weakened) ... ok
+2026-12-22T21:49:33.9752339Z test_sandhi (test_native_backend.NativeTests.test_sandhi) ... ok
+2026-12-22T21:49:33.9772325Z test_stri (test_native_backend.NativeTests.test_stri) ... ok
+2026-12-22T21:49:33.9797804Z test_upapada (test_native_backend.NativeTests.test_upapada) ... ok
+2026-12-22T21:49:33.9820805Z test_vakya (test_native_backend.NativeTests.test_vakya) ... ok
+2026-12-22T21:49:33.9845645Z test_verb (test_native_backend.NativeTests.test_verb) ... ok
+2026-12-22T21:49:34.0671609Z Ran 265 tests in 9.472s
+2026-12-22T21:49:34.4787285Z test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-22T21:49:34.7990697Z test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s

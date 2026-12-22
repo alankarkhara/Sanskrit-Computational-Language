@@ -1,0 +1,955 @@
+[
+  {
+    "case": "Vedic nonlabial F -> ur",
+    "gold": [],
+    "negative": true,
+    "outputs": [
+      "gulati",
+      "gurati",
+      "gilati",
+      "girati"
+    ],
+    "passed": true,
+    "required_term": "gur",
+    "rule": "7.1.103",
+    "witnesses": [
+      {
+        "after": [
+          "gur",
+          "a",
+          "ti"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "gulati"
+      },
+      {
+        "after": [
+          "gur",
+          "a",
+          "ti"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "gurati"
+      }
+    ]
+  },
+  {
+    "case": "causative vrt in study sense",
+    "gold": [
+      "vftta"
+    ],
+    "negative": true,
+    "outputs": [
+      "vftta"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "7.2.26",
+    "witnesses": [
+      {
+        "after": [
+          "vftta",
+          ""
+        ],
+        "before": [
+          "== End: Prepare Dhatu  =="
+        ],
+        "surface": "vftta"
+      }
+    ]
+  },
+  {
+    "case": "explicit sani collocation",
+    "gold": [
+      "sasanivas",
+      "sasanivAs",
+      "sasanivat"
+    ],
+    "negative": true,
+    "outputs": [
+      "sasanivas"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "7.2.69",
+    "witnesses": [
+      {
+        "after": [
+          "sa",
+          "san",
+          "iw",
+          "vas"
+        ],
+        "before": [
+          "",
+          "sen",
+          "vas"
+        ],
+        "surface": "sasanivas"
+      }
+    ]
+  },
+  {
+    "case": "explicit negative compound plural",
+    "gold": [
+      "aparihvftAH"
+    ],
+    "negative": true,
+    "outputs": [
+      "aparihvftAH"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "7.2.32",
+    "witnesses": [
+      {
+        "after": [
+          "pari",
+          "",
+          "hvf",
+          "ta"
+        ],
+        "before": [
+          "pari",
+          "",
+          "hvf",
+          "ta"
+        ],
+        "surface": "aparihvftAH"
+      },
+      {
+        "after": [
+          "pari",
+          "",
+          "hvf",
+          "ta"
+        ],
+        "before": [
+          "pari",
+          "",
+          "hvf",
+          "ta"
+        ],
+        "surface": "aparihvftAH"
+      }
+    ]
+  },
+  {
+    "case": "Vedic boBUtu",
+    "gold": [
+      "boBUtu"
+    ],
+    "negative": true,
+    "outputs": [
+      "boBUtAt",
+      "boBUtAd",
+      "boBuvItu",
+      "boBUtu"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "7.4.65",
+    "witnesses": [
+      {
+        "after": [
+          "Bo",
+          "BU",
+          "",
+          "",
+          "tu"
+        ],
+        "before": [
+          "==== Guna-vrddhi ===="
+        ],
+        "surface": "boBUtu"
+      }
+    ]
+  },
+  {
+    "case": "yA",
+    "gold": [
+      "yakA"
+    ],
+    "negative": true,
+    "outputs": [
+      "yakA",
+      "yakA",
+      "yakA"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "7.3.45",
+    "witnesses": [
+      {
+        "after": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "surface": "yakA"
+      },
+      {
+        "after": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "yakA"
+      },
+      {
+        "after": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "surface": "yakA"
+      },
+      {
+        "after": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "yakA"
+      },
+      {
+        "after": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "surface": "yakA"
+      },
+      {
+        "after": [
+          "ya",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "yakA"
+      }
+    ]
+  },
+  {
+    "case": "sA",
+    "gold": [
+      "sakA"
+    ],
+    "negative": true,
+    "outputs": [
+      "sakA",
+      "sakA",
+      "sakA"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "7.3.45",
+    "witnesses": [
+      {
+        "after": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "surface": "sakA"
+      },
+      {
+        "after": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "sakA"
+      },
+      {
+        "after": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "surface": "sakA"
+      },
+      {
+        "after": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "sakA"
+      },
+      {
+        "after": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "surface": "sakA"
+      },
+      {
+        "after": [
+          "sa",
+          "",
+          "ka",
+          "A",
+          "s"
+        ],
+        "before": [
+          "asiddhavat::run_for_ni_at_index"
+        ],
+        "surface": "sakA"
+      }
+    ]
+  },
+  {
+    "case": "ava~",
+    "gold": [
+      "Uti"
+    ],
+    "negative": null,
+    "outputs": [
+      "Uti"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "3.3.97",
+    "witnesses": [
+      {
+        "after": [
+          "U",
+          "ktin"
+        ],
+        "before": [
+          "== End: Prepare Dhatu  =="
+        ],
+        "surface": "Uti"
+      }
+    ]
+  },
+  {
+    "case": "yu",
+    "gold": [
+      "yUti"
+    ],
+    "negative": null,
+    "outputs": [
+      "yUti"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "3.3.97",
+    "witnesses": [
+      {
+        "after": [
+          "yU",
+          "ktin"
+        ],
+        "before": [
+          "== End: Prepare Dhatu  =="
+        ],
+        "surface": "yUti"
+      }
+    ]
+  },
+  {
+    "case": "ju",
+    "gold": [
+      "jUti"
+    ],
+    "negative": null,
+    "outputs": [
+      "jUti"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "3.3.97",
+    "witnesses": [
+      {
+        "after": [
+          "jU",
+          "ktin"
+        ],
+        "before": [
+          "jU"
+        ],
+        "surface": "jUti"
+      }
+    ]
+  },
+  {
+    "case": "zo\\",
+    "gold": [
+      "sAti"
+    ],
+    "negative": null,
+    "outputs": [
+      "sAti"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "3.3.97",
+    "witnesses": [
+      {
+        "after": [
+          "sA",
+          "ktin"
+        ],
+        "before": [
+          "== End: Prepare Dhatu  =="
+        ],
+        "surface": "sAti"
+      }
+    ]
+  },
+  {
+    "case": "ha\\na~",
+    "gold": [
+      "heti"
+    ],
+    "negative": null,
+    "outputs": [
+      "heti"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "3.3.97",
+    "witnesses": [
+      {
+        "after": [
+          "he",
+          "ktin"
+        ],
+        "before": [
+          "== End: Prepare Dhatu  =="
+        ],
+        "surface": "heti"
+      }
+    ]
+  },
+  {
+    "case": "garga gotra feminine",
+    "gold": [
+      "gArgI"
+    ],
+    "negative": null,
+    "outputs": [
+      "gArgI"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.1.16",
+    "witnesses": [
+      {
+        "after": [
+          "gArg",
+          "ya",
+          "NIp",
+          "s"
+        ],
+        "before": [
+          "==== uttarapade ===="
+        ],
+        "surface": "gArgI"
+      }
+    ]
+  },
+  {
+    "case": "garga gotra feminine y-lopa",
+    "gold": [
+      "gArgI"
+    ],
+    "negative": null,
+    "outputs": [
+      "gArgI"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "6.4.150",
+    "witnesses": [
+      {
+        "after": [
+          "gArg",
+          "",
+          "I",
+          "s"
+        ],
+        "before": [
+          "gArg",
+          "y",
+          "I",
+          "s"
+        ],
+        "surface": "gArgI"
+      }
+    ]
+  },
+  {
+    "case": "kuSAmba",
+    "gold": [
+      "kOSAmba"
+    ],
+    "negative": true,
+    "outputs": [
+      "kOSAmba"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.2.68",
+    "witnesses": [
+      {
+        "after": [
+          "kuSAmba",
+          "aR"
+        ],
+        "before": [
+          "Try 4.2.68: kuSAmba + aR"
+        ],
+        "surface": "kOSAmba"
+      }
+    ]
+  },
+  {
+    "case": "Siba",
+    "gold": [
+      "SEba"
+    ],
+    "negative": true,
+    "outputs": [
+      "SEba"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.2.69",
+    "witnesses": [
+      {
+        "after": [
+          "Siba",
+          "aR"
+        ],
+        "before": [
+          "Try 4.2.69: Siba + aR"
+        ],
+        "surface": "SEba"
+      }
+    ]
+  },
+  {
+    "case": "vidiSA",
+    "gold": [
+      "vEdiSa"
+    ],
+    "negative": true,
+    "outputs": [
+      "vEdiSa"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.2.70",
+    "witnesses": [
+      {
+        "after": [
+          "vidiSA",
+          "aR"
+        ],
+        "before": [
+          "Try 4.2.70: vidiSA + aR"
+        ],
+        "surface": "vEdiSa"
+      }
+    ]
+  },
+  {
+    "case": "maTurA",
+    "gold": [
+      "mATura"
+    ],
+    "negative": true,
+    "outputs": [
+      "mATura"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.3.90",
+    "witnesses": [
+      {
+        "after": [
+          "maTurA",
+          "aR"
+        ],
+        "before": [
+          "Try 4.3.90: maTurA + aR"
+        ],
+        "surface": "mATura"
+      }
+    ]
+  },
+  {
+    "case": "many-vowel matup stem",
+    "gold": [
+      "EzukAvata"
+    ],
+    "negative": true,
+    "outputs": [
+      "EzukAvata"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.2.72",
+    "witnesses": [
+      {
+        "after": [
+          "izukAvat",
+          "aY"
+        ],
+        "before": [
+          "Try 4.2.72: izukAvat + aY"
+        ],
+        "surface": "EzukAvata"
+      }
+    ]
+  },
+  {
+    "case": "vataRqa Angirasa gotra",
+    "gold": [
+      "vAtaRqya"
+    ],
+    "negative": true,
+    "outputs": [
+      "vAtaRqya"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.1.108",
+    "witnesses": [
+      {
+        "after": [
+          "vataRqa",
+          "yaY"
+        ],
+        "before": [
+          "Try 4.1.108: vataRqa + yaY"
+        ],
+        "surface": "vAtaRqya"
+      }
+    ]
+  },
+  {
+    "case": "caturdaSa",
+    "gold": [
+      "cAturdaSika"
+    ],
+    "negative": null,
+    "outputs": [
+      "cAturdaSika"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.4.71",
+    "witnesses": [
+      {
+        "after": [
+          "caturdaSa",
+          "Wak"
+        ],
+        "before": [
+          "Try 4.4.71: caturdaSa + Wak"
+        ],
+        "surface": "cAturdaSika"
+      }
+    ]
+  },
+  {
+    "case": "nO",
+    "gold": [
+      "nAvya"
+    ],
+    "negative": null,
+    "outputs": [
+      "nAvya"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.4.91",
+    "witnesses": [
+      {
+        "after": [
+          "nO",
+          "yat"
+        ],
+        "before": [
+          "Try 4.4.91: nO + yat"
+        ],
+        "surface": "nAvya"
+      }
+    ]
+  },
+  {
+    "case": "hala",
+    "gold": [
+      "halya"
+    ],
+    "negative": null,
+    "outputs": [
+      "halya"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "4.4.97",
+    "witnesses": [
+      {
+        "after": [
+          "hala",
+          "yat"
+        ],
+        "before": [
+          "Try 4.4.97: hala + yat"
+        ],
+        "surface": "halya"
+      }
+    ]
+  },
+  {
+    "case": "BU perfect apit",
+    "gold": [
+      "baBUvatuH"
+    ],
+    "negative": null,
+    "outputs": [
+      "baBUvatuH"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "1.2.6",
+    "witnesses": [
+      {
+        "after": [
+          "BU",
+          "atus"
+        ],
+        "before": [
+          "BU",
+          "atus"
+        ],
+        "surface": "baBUvatuH"
+      }
+    ]
+  },
+  {
+    "case": "anu intransitive human speech",
+    "gold": [
+      "anuvadate"
+    ],
+    "negative": true,
+    "outputs": [
+      "anuvadate"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "1.3.49",
+    "witnesses": [
+      {
+        "after": [
+          "anu",
+          "",
+          "vad",
+          "l"
+        ],
+        "before": [
+          "anu",
+          "",
+          "vad",
+          "l"
+        ],
+        "surface": "anuvadate"
+      }
+    ]
+  },
+  {
+    "case": "apa speech agent benefit",
+    "gold": [
+      "apavadate"
+    ],
+    "negative": true,
+    "outputs": [
+      "apavadate"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "1.3.73",
+    "witnesses": [
+      {
+        "after": [
+          "apa",
+          "",
+          "vad",
+          "l"
+        ],
+        "before": [
+          "apa",
+          "",
+          "vad",
+          "l"
+        ],
+        "surface": "apavadate"
+      }
+    ]
+  },
+  {
+    "case": "puras",
+    "gold": [
+      "puraskfta"
+    ],
+    "negative": true,
+    "outputs": [
+      "puraskfta"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "1.4.67",
+    "witnesses": [
+      {
+        "after": [
+          "puras",
+          "kf"
+        ],
+        "before": [
+          "kf"
+        ],
+        "surface": "puraskfta"
+      }
+    ]
+  },
+  {
+    "case": "astam",
+    "gold": [
+      "astaNgata"
+    ],
+    "negative": true,
+    "outputs": [
+      "astaMgata",
+      "astaNgata"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "1.4.68",
+    "witnesses": [
+      {
+        "after": [
+          "astam",
+          "gam"
+        ],
+        "before": [
+          "gam"
+        ],
+        "surface": "astaNgata"
+      }
+    ]
+  },
+  {
+    "case": "acCa",
+    "gold": [
+      "acCagata"
+    ],
+    "negative": true,
+    "outputs": [
+      "acCagata"
+    ],
+    "passed": true,
+    "required_term": null,
+    "rule": "1.4.69",
+    "witnesses": [
+      {
+        "after": [
+          "acCa",
+          "gam"
+        ],
+        "before": [
+          "gam"
+        ],
+        "surface": "acCagata"
+      }
+    ]
+  }
+]
