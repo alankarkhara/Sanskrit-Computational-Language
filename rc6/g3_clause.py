@@ -176,6 +176,15 @@ class Grammar:
         return dict(license=license,branches=branches,profile=self.profile,exhaustive=False,
                     semantic_constraint_unverified=True,authorized=False,executed=False)
     @staticmethod
+    def license_typed_extended_grammar(kind, **facts):
+        """Bounded explicit grammar operations. No automatic semantic inference."""
+        from rc6 import panini_morph30,panini_affix30,panini_residual30
+        from rc6.panini_primitives import result
+        fn={'morphology':panini_morph30.morph,'sound':panini_morph30.sound_change,
+            'accent':panini_morph30.accent,'reduplication':panini_morph30.reduplicate,
+            'affix':panini_affix30.derive,'residual':panini_residual30.derive}.get(kind)
+        return fn(**facts) if fn else result('unknown_extended_grammar_operation',facts,None,[])
+    @staticmethod
     def license_typed_recitation(operation, **facts):
         from rc6 import panini_recitation29,panini_phonology29
         fn={'duplication':panini_recitation29.duplicate,'accent':panini_recitation29.accent,
