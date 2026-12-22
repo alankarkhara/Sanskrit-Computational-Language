@@ -49,3 +49,10 @@ separate. Some operations specify intermediate affix choices; optional branch
 completeness across the entire grammar and independent philological validation
 are not established. The return envelope's transport status is not a claim of
 surface derivation or permission to act.
+
+## Profile provenance
+The exact earlier Python profile hashes are recorded in profile-source-sha256.txt.
+The generator is included for reproducibility. It does not generate a new
+philological specification and cannot convert a prior diagnostic into independent gold.
+The per-domain rule registers will distinguish conditional rows, unique IDs,
+positive/negative evidence, and the scope of the native licensing operation.
