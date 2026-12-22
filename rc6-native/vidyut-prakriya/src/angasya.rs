@@ -253,7 +253,11 @@ fn try_anga_changes_before_t(p: &mut Prakriya, i_anga: usize) -> Option<()> {
         } else if anga.has_u_in(&["So\\", "Co\\"]) {
             p.optional_run_at("7.4.41", i_anga, op::antya("i"));
         } else if anga.is_u(Au::quDAY) {
-            p.run_at("7.4.42", i_anga, op::text("hi"));
+            if p.is_chandasi() && next.is(K::kta) && p.has_prev_non_empty(i_anga, |t| t.is(U::su)) {
+                p.run_at("7.4.45", i_anga, op::text("Di"));
+            } else {
+                p.run_at("7.4.42", i_anga, op::text("hi"));
+            }
         } else if anga.has_u("o~hA\\k") && next.is(K::ktvA) {
             // Only `o~hA\\k`. ("jahāternideśāt jihīterna bhavati। hātvā" -- KV)
             if p.is_chandasi() {
@@ -1240,6 +1244,11 @@ fn try_hrsva_rules_for_kan_kap(p: &mut Prakriya) {
         let i = p.find_last_where(|t| t.is_any_taddhita(&[D::kan,D::kap]) && !t.is_lupta())?;
         let j = p.find_prev_where(i, |t| !t.is_empty())?;
         if p.has(i,|t|t.is(D::kap)) {
+            // Restore the optional long feminine ending after 1.2.48 has
+            // shortened the compound member. Restrict to typed nyap stems.
+            if p.has(j, |t| t.has_tag(T::StriNyap) && t.has_text_in(&["Kawva", "mAla"])) {
+                p.optional_run_at("7.4.15", j, op::antya("A"));
+            }
             if p.has(j,|t|t.has_antya(Set::from("IU"))) {
                 p.step("7.4.14");
             }
@@ -1251,7 +1260,7 @@ fn try_hrsva_rules_for_kan_kap(p: &mut Prakriya) {
             Some(crate::args::Artha::Taddhita(crate::args::TaddhitaArtha::Kamita))) {
             return Some(());
         }
-        if p.get(j)?.has_antya(Set::from("AIU")) {
+        if p.get(j)?.has_antya(Set::from("AIU")) && !p.history().iter().any(|s| s.rule().code()=="7.3.49") {
             p.run_at("7.4.13", j, |t| {
                 if t.has_antya('A') {
                     t.set_antya("a");
@@ -1563,6 +1572,11 @@ fn try_anga_changes_for_sarva_krt(p: &mut Prakriya) {
             if anga.has_antya(AA) && n.last().is(S::kyac) && p.stage == Stage::DhatuPrep {
                 // 7.4.35 blocks ordinary kyac lengthening in the Vedic register
                 // except putra. 7.4.37 specifies A for aSva and aGa.
+                if p.is_chandasi() && anga.has_text_in(&["vfza","rizWa"]) {
+                    let replacement = if anga.has_text("vfza") { "vfzaR" } else { "rizaR" };
+                    p.run_at("7.4.36", i, |t| { t.set_text(replacement); t.add_tag(T::FlagNoDirgha); });
+                    return Some(());
+                }
                 if p.is_chandasi() && anga.has_text_in(&["mitra","aSva","aGa"]) {
                     if anga.has_text_in(&["aSva","aGa"]) {
                         p.run_at("7.4.37",i,op::antya("A"));

@@ -172,7 +172,7 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
 ///   nizeDaH* (upatyakA) and *ASizi vunaS ca na* (jIvakA: 3.1.150 flags its vun). The others
 ///   depend on meaning (tArakA *jyotizi*), region, a samAsa, or a list (kzipakAdi) and are not.
 ///
-/// The optional variants of 7.3.46 - 7.3.49 are not implemented. The rule is idempotent: once
+/// Bounded variants of 7.3.46 - 7.3.49 are implemented for typed stems. The rule is idempotent: once
 /// the `a` has become `i` it no longer matches, so calling it again later is harmless.
 pub(crate) fn try_ittva_before_aap(p: &mut Prakriya) -> Option<()> {
     let i_ap = p.find_last_where(|t| t.is_aap_pratyaya())?;
@@ -198,6 +198,9 @@ pub(crate) fn try_ittva_before_aap(p: &mut Prakriya) -> Option<()> {
     }
     if p.terms()[..i_k].iter().any(|t| t.has_u_in(&["yad", "tad"])) {
         // 7.3.45 na yAsayoH
+        return None;
+    }
+    if p.has(i_k, |t| t.has_tag(T::FlagNoIttva)) && p.history().iter().any(|s| matches!(s.rule().code(), "7.3.46" | "7.3.47" | "7.3.48")) {
         return None;
     }
     let blocked_by = if p.has(i_k, |t| t.is(D::tyakan)) {
@@ -243,6 +246,30 @@ pub(crate) fn try_ittva_before_aap(p: &mut Prakriya) -> Option<()> {
         // A bare `ka` pratyaya: the `a` is the last sound of the term before it.
         let i_prev = p.find_prev_where(i_k, |t| !t.is_empty())?;
         if p.has(i_prev, |t| t.has_antya('a')) {
+            // The typed nyap stem was shortened by 7.4.13 before kan.
+            // Preserve competing traditions; block repeated ittva on the
+            // no-ittva branch when this routine runs a second time.
+            if p.has(i_prev, |t| t.has_tag(T::StriNyap))
+                && p.has(i_k, |t| t.is(D::kan))
+                && p.history().iter().any(|s| s.rule().code() == "7.4.13")
+            {
+                let t = p.get(i_prev)?;
+                let rule = if t.has_text_in(&["Kawva", "mAla"]) {
+                    if p.optional_run_at("7.3.49", i_prev, |t| t.set_antya("A")) {
+                        return Some(());
+                    }
+                    Some("7.3.48")
+                } else if t.has_text_in(&["ajA", "aja", "BastrA", "Bastra"]) {
+                    Some("7.3.47")
+                } else if (t.has_upadha('y') || t.has_upadha('k')) {
+                    Some("7.3.46")
+                } else { None };
+                if let Some(rule) = rule {
+                    if p.optional_run_at(rule, i_k, |t| t.add_tag(T::FlagNoIttva)) {
+                        return Some(());
+                    }
+                }
+            }
             p.run_at("7.3.44", i_prev, |t| t.set_antya("i"));
         }
     }

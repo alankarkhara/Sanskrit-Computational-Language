@@ -148,6 +148,12 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
     let la = pp.p.terms().last()?;
     let is_vidhi_lin = la.has_lakara(VidhiLin);
     let is_lun = la.has_lakara(Lun);
+    if pp.p.is_chandasi() && la.has_lakara(Lit)
+        && pp.p.has_tag(PT::Prathama) && pp.p.has_tag(PT::Ekavacana)
+        && pp.p.has(i, |t| t.has_u("zUN") && t.has_gana(Gana::Adadi)) {
+        pp.para("7.4.74");
+        return Some(());
+    }
     // Needed for rules 1.3.60 and 1.3.61 below.
     // TODO: remove hack for san.
     let is_sarvadhatuka =

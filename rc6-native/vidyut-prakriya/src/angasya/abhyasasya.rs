@@ -354,7 +354,9 @@ fn try_rules_for_lit(p: &mut Prakriya, i: usize) -> Option<()> {
         return None;
     }
 
-    if abhyasa.has_text("a") {
+    if p.is_chandasi() && dhatu.has_u("zUN") && dhatu.has_gana(Gana::Adadi) && next.is_parasmaipada() {
+        p.run_at("7.4.74", i, op::text("sa"));
+    } else if abhyasa.has_text("a") {
         p.run_at("7.4.70", i, op::text("A"));
 
         // From the Kashika-vrtti:
@@ -382,7 +384,6 @@ fn try_rules_for_lit(p: &mut Prakriya, i: usize) -> Option<()> {
         // We check gana 1 for `BU` and gana 2 for `as` replaced by `BU`. This check excludes BU
         // with gana 10.
         p.run_at("7.4.73", i, op::text("Ba"));
-        // TODO: 7.4.74
     }
 
     Some(())

@@ -459,7 +459,9 @@ fn run_valadau_ardhadhatuke_before_attva_for_term(ip: &mut ItPrakriya) -> Option
     let sri_uk = anga.has_text("Sri") || is_uk;
     let krti = n.is_krt();
 
-    if n.is(K::kta) && ip.p.is_chandasi() && anga.has_u("hvf\\") && ip.p.has_artha(Krt(KrtArtha::Soma)) {
+    if n.is(K::kta) && ip.p.is_chandasi() && anga.has_u("grasu~\\") {
+        ip.try_add("7.2.34");
+    } else if n.is(K::kta) && ip.p.is_chandasi() && anga.has_u("hvf\\") && ip.p.has_artha(Krt(KrtArtha::Soma)) {
         ip.try_add("7.2.33");
         ip.p.run_at("7.2.33",ip.i_anga,op::text("hvar"));
     } else if n.is(K::kta) && ((anga.has_u("svana~") && ip.p.has_artha(Krt(KrtArtha::Mind))) ||

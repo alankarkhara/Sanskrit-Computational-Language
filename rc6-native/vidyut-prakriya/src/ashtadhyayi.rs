@@ -1494,6 +1494,11 @@ fn run_vakya_rules(p: &mut Prakriya) {
             let i_start = (0..=i_end).rev().find(|&i| p.has(i, |t| !t.is_empty()));
             let i_next = (i_end + 1..p.terms().len()).find(|&i| p.has(i, |t| !t.is_empty()));
             if let (Some(i_start), Some(i_next)) = (i_start, i_next) {
+                // 7.1.43 is a Vedic nipatana of this specific phrase.
+                if p.is_chandasi() && p.has(i_start, |t| t.has_text("yajaDvam"))
+                    && p.has(i_next, |t| t.has_text("enam")) {
+                    p.run_at("7.1.43", i_start, |t| t.set_antya(""));
+                }
                 ac_sandhi::apply_general_ac_sandhi(p, i_start, i_next);
             }
         }

@@ -1132,7 +1132,7 @@ impl Prakriya {
             (7, 2) => s == 117 || s == 118,
             // taddhita anga rules, and 7.3.44, which the strI-pratyaya (wAp) of a finished base
             // triggers (jawila + ka -> jawilikA)
-            (7, 3) => s <= 31 || s == 44,
+            (7, 3) => s <= 31 || s == 44 || s == 49,
             _ => false,
         }
     }

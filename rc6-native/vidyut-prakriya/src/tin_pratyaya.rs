@@ -373,6 +373,10 @@ fn siddhi(p: &mut Prakriya, la: Lakara) -> Option<()> {
         let taam_tam = &["tAm", "tam", "ta", "am"];
         if p.has(i, |t| t.has_u_in(tas_thas)) {
             yatha("3.4.101", p, i, tas_thas, taam_tam);
+            if p.is_chandasi() && la == Lakara::Lun && p.has(i, |t| t.has_text("am"))
+                && p.terms()[..i].iter().any(|t| t.is_dhatu() && t.has_text("vaDa")) {
+                p.optional_run_at("7.1.40", i, op::text("m"));
+            }
         }
 
         if p.has(i, |t| t.is_parasmaipada()) {

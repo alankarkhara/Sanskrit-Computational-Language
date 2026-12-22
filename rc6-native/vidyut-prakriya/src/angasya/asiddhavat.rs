@@ -702,7 +702,10 @@ pub fn run_before_guna(p: &mut Prakriya, i: usize) -> Option<()> {
     let n = p.view(j, i_p)?;
     let last = n.last();
 
-    if anga.has_text("BU") && n.has_adi(AC) && last.has_lakara_in(&[Lun, Lit]) {
+    if p.is_chandasi() && anga.has_u("zUN") && anga.has_gana(crate::args::Gana::Adadi)
+        && last.has_lakara(Lit) && last.is_parasmaipada() && n.has_adi(AC) {
+        op::add_agama("7.4.74", p, i, A::vuk);
+    } else if anga.has_text("BU") && n.has_adi(AC) && last.has_lakara_in(&[Lun, Lit]) {
         // aBUvan and ABUvam but not aBUt
         op::add_agama("6.4.88", p, i, A::vuk);
     } else if anga.is_u(Au::guhU) && n.has_adi(AC) && !n.is_knit() {

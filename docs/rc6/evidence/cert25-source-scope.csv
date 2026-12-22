@@ -1,0 +1,12 @@
+rule_id,source_url,implementation,scope,limitations
+7.1.40,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.40.htm,tin_pratyaya.rs,Optional replacement of am by m in Vedic han aorist with vaDa substitution,Other attested roots and connected-pada phonology not implemented
+7.1.43,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.1.43.htm,ashtadhyayi.rs,Drop m at exact raw yajaDvam plus enam boundary before ordinary sandhi,Structured tinanta phrase decomposition not yet generalized
+7.2.34,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.34.htm,it_agama.rs,Vedic gras-kta adds it,Other nipatanas pending
+7.3.46,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.46.htm,stritva.rs,Typed shortened feminine nyap with y or k before final a and kan; retain a optionally,Full dhatvanta exceptions and regional school selection pending
+7.3.47,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.47.htm,stritva.rs,Typed aja or bastra shortened feminine before kan; optional non-ittva,Full listed lexemes and compound forms pending
+7.3.48,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.48.htm,stritva.rs,Typed KawvA and mAlA with kan retain shortened a optionally,General inherently feminine lexical classification pending
+7.3.49,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.3.49.htm,stritva.rs and core/prakriya.rs,Allow A alternative in the same typed feminine domain and preserve it after stem sealing,School-specific selection and compound range pending
+7.4.15,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.15.htm,angasya.rs,Optional long A before kap for typed KawvA and mAlA bahuvrihi after shortening,Other A stems pending
+7.4.36,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.36.htm,angasya.rs,Vedic kyac substitutions vfza and rizWa,Other listed nipatanas pending
+7.4.45,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.45.htm,angasya.rs,Vedic su plus dhA plus kta substitution Di,Other prefixed forms and imperatives pending
+7.4.74,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.4.74.htm,atmanepada.rs and angasya/asiddhavat.rs and angasya/abhyasasya.rs,Vedic Adadi zUN perfect third singular parasmaipada with vuk and sa reduplication,Other nipatanas not licensed by this bounded operation

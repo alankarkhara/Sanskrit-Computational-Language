@@ -97,10 +97,11 @@ jobs:
           SCL_NATIVE_BINARY: ${{ github.workspace }}/rc6-native/target/debug/scl-cert-runner
         run: |
           python -B -m unittest discover -s rc6 -p 'test*.py' -v 2>&1 | tee "$RUNNER_TEMP/scl-rc6/rc6-regression.log"
-      - name: Run current CERT24 native tests
+      - name: Run CERT24 and CERT25 native tests
         working-directory: rc6-native
         run: |
           cargo test --locked -p scl-cert-runner --test cert24 -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert24.log"
+          cargo test --locked -p scl-cert-runner --test cert25 -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert25.log"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
