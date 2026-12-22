@@ -744,7 +744,7 @@ fn run_rules_for_nistha_t_at(p: &mut Prakriya, i_d: usize) -> Option<()> {
             C::ShyaiContact if dhatu.has_text("SI") => { /* retain -ta for contact */ }
             C::ShyaiSolidification | C::ShyaiNonContact if dhatu.has_text("SI") =>
                 {to_n("8.2.47",p);}
-            _=>optional_to_n("8.2.47",p),
+            _=>{optional_to_n("8.2.47",p);},
         }
     } else if dhatu.has_u("ancu~") {
         optional_to_n("8.2.48", p);

@@ -122,6 +122,27 @@ jobs:
         run: |
           cargo test --locked -p scl-cert-runner --test cert24 -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert24.log"
           cargo test --locked -p scl-cert-runner --test cert25 -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert25.log"
+      - name: Re-run enabled historical native grammar suites
+        working-directory: rc6-native
+        run: |
+          set -euo pipefail
+          for n in $(seq 6 23); do
+            echo "CERT36_HISTORICAL cert$n"
+            cargo test --locked -p scl-cert-runner --test "cert$n" --quiet -- --test-threads=1
+          done 2>&1 | tee "$RUNNER_TEMP/scl-rc6/historical-native.log"
+          cargo test --locked -p scl-cert-runner --test supplemental --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/supplemental-native.log"
+          cargo test --locked -p scl-cert-runner --test kashika --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/kashika-enabled.log"
+      - name: Diagnostic forced Kashika and Vedic suites (known outstanding failures)
+        if: always()
+        working-directory: rc6-native
+        run: |
+          set +e
+          set -o pipefail
+          for suite in kashika vedic; do
+            timeout 420 cargo test --locked -p scl-cert-runner --test "$suite" --quiet -- --include-ignored --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/forced-$suite.log"
+            echo "CERT36_FORCED_STATUS $suite ${PIPESTATUS[0]}"
+          done
+          exit 0
       - uses: actions/upload-artifact@v4
         if: always()
         with:
