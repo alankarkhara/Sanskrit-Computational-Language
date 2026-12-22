@@ -10,8 +10,8 @@ _WORD = r"(?!(?:and|or|then|if|unless|except|before|after|at|to|now|not|approves
 _NAME = rf"{_WORD}(?: {_WORD}){{0,4}}"
 _TIME = r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:Z|[+-][0-9]{2}:[0-9]{2})"
 _STEP = re.compile(
-    rf"(?:please )?(?:if (?P<approver>{_NAME}) approves, )?have (?P<actor>{_NAME}) "
-    rf"(?P<verb>review|read|draft|email|share|update) (?:the )?(?P<object>{_NAME}|it)"
+    rf"(?:please )?(?:if (?P<approver>{_NAME}) approves(?P<local_scope> this step)?, )?have (?P<actor>{_NAME}) "
+    rf"(?P<verb>review|read|draft|email|share|update) (?:the )?(?P<object>document from step [1-9][0-9]*|{_NAME}|it)"
     rf"(?: to (?P<recipient>{_NAME}))?(?: (?:(?P<bound>before|at) (?P<time>{_TIME})|(?P<now>now)))?",
     re.I | re.ASCII,
 )
@@ -72,6 +72,9 @@ def analyze(source, documents, people, *, session, snapshot):
                 return result("unsupported", "invalid_timestamp")
         if fields["object"].lower() == "it" and not (matches and link == "then"):
             return result("unsupported", "unbound_pronoun")
+        explicit = re.fullmatch(r"document from step ([1-9][0-9]*)", fields["object"], re.I)
+        if explicit and int(explicit[1]) > len(matches):
+            return result("unsupported", "invalid_explicit_antecedent")
         matches.append((match, fields, link))
         if not sep:
             break
@@ -100,8 +103,9 @@ def analyze(source, documents, people, *, session, snapshot):
         val = match[field]
         if not val:
             return None
-        if kind == "document" and val.lower() == "it":
-            return {"inherits_from": stepid - 1,
+        ref = re.fullmatch(r"document from step ([1-9][0-9]*)", val, re.I) if kind == "document" else None
+        if kind == "document" and (val.lower() == "it" or ref):
+            return {"inherits_from": int(ref[1]) if ref else stepid - 1,
                     "span": {"start": match.start(field), "end": match.end(field), "text": val}}
         choices = [{"id": r.key, "label": r.label, "provenance": r.provenance}
                    for r in inventories[kind]
@@ -124,8 +128,8 @@ def analyze(source, documents, people, *, session, snapshot):
         group_guard = None
     for stepid, (m, f, link) in enumerate(matches, 1):
         approver = bind("person", "approver", m, stepid)
-        guard = group_guard or ({"kind": "approval", "by": approver, "scope": "not_specified",
-                                "state": "unverified"} if approver else None)
+        guard = group_guard or ({"kind": "approval", "by": approver, "scope": "step_only" if f["local_scope"] else "not_specified",
+                                "steps": [stepid] if f["local_scope"] else [], "state": "unverified"} if approver else None)
         steps.append({"id": stepid, "action": f["verb"].lower(),
                       "actor": bind("person", "actor", m, stepid),
                       "object": bind("document", "object", m, stepid),

@@ -1,0 +1,12 @@
+test_approval_and_time (rc6.test_plan32.Plan32.test_approval_and_time) ... ok
+test_confirmation_to_plan (rc6.test_plan32.Plan32.test_confirmation_to_plan) ... ok
+test_exact_plan (rc6.test_plan32.Plan32.test_exact_plan) ... ok
+test_explicit_local_guard (rc6.test_plan32.Plan32.test_explicit_local_guard) ... ok
+test_explicit_reference_and_independence (rc6.test_plan32.Plan32.test_explicit_reference_and_independence) ... ok
+test_read_fixture (rc6.test_plan32.Plan32.test_read_fixture) ... ok
+test_restriction_and_unsupported (rc6.test_plan32.Plan32.test_restriction_and_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.032s
+
+OK

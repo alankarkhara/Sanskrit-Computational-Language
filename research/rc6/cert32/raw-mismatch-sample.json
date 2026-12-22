@@ -1,0 +1,1331 @@
+[
+  {
+    "file": "kashika_1_1.rs",
+    "line": 44,
+    "expected": [
+      "akArzIt"
+    ],
+    "actual": [
+      "akArzId",
+      "akArzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 45,
+    "expected": [
+      "ahArzIt"
+    ],
+    "actual": [
+      "ahArzId",
+      "ahArzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 46,
+    "expected": [
+      "acEzIt"
+    ],
+    "actual": [
+      "acEzId",
+      "acEzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 47,
+    "expected": [
+      "anEzIt"
+    ],
+    "actual": [
+      "anEzId",
+      "anEzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 48,
+    "expected": [
+      "alAvIt"
+    ],
+    "actual": [
+      "alAvId",
+      "alAvIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 49,
+    "expected": [
+      "astAvIt"
+    ],
+    "actual": [
+      "astAvId",
+      "astAvIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 317,
+    "expected": [
+      "zaw"
+    ],
+    "actual": [
+      "zaq",
+      "zaw"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 350,
+    "expected": [
+      "sarvasmAt"
+    ],
+    "actual": [
+      "sarvasmAd",
+      "sarvasmAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 359,
+    "expected": [
+      "viSvasmAt"
+    ],
+    "actual": [
+      "viSvasmAd",
+      "viSvasmAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 366,
+    "expected": [
+      "uBayasmAt"
+    ],
+    "actual": [
+      "uBayasmAd",
+      "uBayasmAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 642,
+    "expected": [
+      "Awiwat"
+    ],
+    "actual": [
+      "Awiwad",
+      "Awiwat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 682,
+    "expected": [
+      "aDok"
+    ],
+    "actual": [
+      "aDog",
+      "aDok"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 220,
+    "expected": [
+      "asrAkzIt"
+    ],
+    "actual": [
+      "asrAkzId",
+      "asrAkzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 221,
+    "expected": [
+      "adarSat",
+      "adrAkzIt"
+    ],
+    "actual": [
+      "adarSad",
+      "adarSat",
+      "adrAkzId",
+      "adrAkzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 254,
+    "expected": [
+      "saNgaMsIzwa",
+      "saNgasIzwa"
+    ],
+    "actual": [
+      "saMgaMsIzwa",
+      "saMgasIzwa",
+      "saNgaMsIzwa",
+      "saNgasIzwa"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 26,
+    "expected": [
+      "vfkzAt"
+    ],
+    "actual": [
+      "vfkzAd",
+      "vfkzAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 27,
+    "expected": [
+      "plakzAt"
+    ],
+    "actual": [
+      "plakzAd",
+      "plakzAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 132,
+    "expected": [
+      "vfkzAt"
+    ],
+    "actual": [
+      "vfkzAd",
+      "vfkzAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 213,
+    "expected": [
+      "saNkrIqate"
+    ],
+    "actual": [
+      "saMkrIqate",
+      "saNkrIqate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 223,
+    "expected": [
+      "santizWate"
+    ],
+    "actual": [
+      "saMtizWate",
+      "santizWate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 270,
+    "expected": [
+      "saNgacCate",
+      "saNgacCati"
+    ],
+    "actual": [
+      "saMgacCate",
+      "saMgacCati",
+      "saNgacCate",
+      "saNgacCati"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 276,
+    "expected": [
+      "sampfcCate",
+      "sampfcCati"
+    ],
+    "actual": [
+      "saMpfcCate",
+      "saMpfcCati",
+      "sampfcCate",
+      "sampfcCati"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 408,
+    "expected": [
+      "saYjAnAti",
+      "saYjAnIte"
+    ],
+    "actual": [
+      "saMjAnAti",
+      "saMjAnIte",
+      "saYjAnAti",
+      "saYjAnIte"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 421,
+    "expected": [
+      "sampravadate",
+      "sampravadati"
+    ],
+    "actual": [
+      "saMpravadate",
+      "saMpravadati",
+      "sampravadate",
+      "sampravadati"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 446,
+    "expected": [
+      "saNgilate",
+      "saNgilati",
+      "saNgirate",
+      "saNgirati"
+    ],
+    "actual": [
+      "saMgilate",
+      "saMgilati",
+      "saMgirate",
+      "saMgirati",
+      "saNgilate",
+      "saNgilati",
+      "saNgirate",
+      "saNgirati"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 462,
+    "expected": [
+      "saYcarate",
+      "saYcarati"
+    ],
+    "actual": [
+      "saMcarate",
+      "saMcarati",
+      "saYcarate",
+      "saYcarati"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 468,
+    "expected": [
+      "samprayacCate",
+      "samprayacCati"
+    ],
+    "actual": [
+      "saMprayacCate",
+      "saMprayacCati",
+      "samprayacCate",
+      "samprayacCati"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 509,
+    "expected": [
+      "aSatsyat"
+    ],
+    "actual": [
+      "aSatsyad",
+      "aSatsyat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 521,
+    "expected": [
+      "amarizyat"
+    ],
+    "actual": [
+      "amarizyad",
+      "amarizyat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 570,
+    "expected": [
+      "saNkzRute"
+    ],
+    "actual": [
+      "saMkzRute",
+      "saNkzRute"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 772,
+    "expected": [
+      "vyadyotizwa",
+      "vyadyutat"
+    ],
+    "actual": [
+      "vyadyotizwa",
+      "vyadyutad",
+      "vyadyutat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 773,
+    "expected": [
+      "aloWizwa",
+      "aluWat"
+    ],
+    "actual": [
+      "aloWizwa",
+      "aluWad",
+      "aluWat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 781,
+    "expected": [
+      "vyadyotizwa",
+      "vyadyutat"
+    ],
+    "actual": [
+      "vyadyotizwa",
+      "vyadyutad",
+      "vyadyutat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 782,
+    "expected": [
+      "aloWizwa",
+      "aluWat"
+    ],
+    "actual": [
+      "aloWizwa",
+      "aluWad",
+      "aluWat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 791,
+    "expected": [
+      "avartizyata",
+      "avartsyat"
+    ],
+    "actual": [
+      "avartizyata",
+      "avartsyad",
+      "avartsyat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 796,
+    "expected": [
+      "avarDizyata",
+      "avartsyat"
+    ],
+    "actual": [
+      "avarDizyata",
+      "avartsyad",
+      "avartsyat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 130,
+    "expected": [
+      "acIkarat"
+    ],
+    "actual": [
+      "acIkarad",
+      "acIkarat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 131,
+    "expected": [
+      "ajIharat"
+    ],
+    "actual": [
+      "ajIharad",
+      "ajIharat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 164,
+    "expected": [
+      "akarizyat"
+    ],
+    "actual": [
+      "akarizyad",
+      "akarizyat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 332,
+    "expected": [
+      "alaNkftya"
+    ],
+    "actual": [
+      "alaMkftya",
+      "alaNkftya"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 333,
+    "expected": [
+      "alaNkfta"
+    ],
+    "actual": [
+      "alaMkfta",
+      "alaNkfta"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 334,
+    "expected": [
+      "alaNkaroti"
+    ],
+    "actual": [
+      "alaMkaroti",
+      "alaNkaroti"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 347,
+    "expected": [
+      "astaNgamya",
+      "astaNgatya"
+    ],
+    "actual": [
+      "astaMgamya",
+      "astaMgatya",
+      "astaNgamya",
+      "astaNgatya"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_1_4.rs",
+    "line": 348,
+    "expected": [
+      "astaNgata"
+    ],
+    "actual": [
+      "astaMgata",
+      "astaNgata"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_1.rs",
+    "line": 32,
+    "expected": [
+      "anuvyacalat"
+    ],
+    "actual": [
+      "anuvyacalad",
+      "anuvyacalat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_1.rs",
+    "line": 33,
+    "expected": [
+      "anuprAvarzat"
+    ],
+    "actual": [
+      "anuprAvarzad",
+      "anuprAvarzat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_1.rs",
+    "line": 218,
+    "expected": [
+      "kaRwakasaYceya"
+    ],
+    "actual": [
+      "kaRwakasaMceya",
+      "kaRwakasaYceya"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_3.rs",
+    "line": 8,
+    "expected": [
+      "aDyayanAt"
+    ],
+    "actual": [
+      "aDyayanAd",
+      "aDyayanAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_3.rs",
+    "line": 10,
+    "expected": [
+      "prAsAdAt"
+    ],
+    "actual": [
+      "prAsAdAd",
+      "prAsAdAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_3.rs",
+    "line": 12,
+    "expected": [
+      "AsanAt"
+    ],
+    "actual": [
+      "AsanAd",
+      "AsanAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_3.rs",
+    "line": 13,
+    "expected": [
+      "SayanAt"
+    ],
+    "actual": [
+      "SayanAd",
+      "SayanAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_3.rs",
+    "line": 15,
+    "expected": [
+      "pAwaliputrAt"
+    ],
+    "actual": [
+      "pAwaliputrAd",
+      "pAwaliputrAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_3.rs",
+    "line": 21,
+    "expected": [
+      "grAmAt"
+    ],
+    "actual": [
+      "grAmAd",
+      "grAmAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 39,
+    "expected": [
+      "aGasat"
+    ],
+    "actual": [
+      "aGasad",
+      "aGasat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 82,
+    "expected": [
+      "vaDyAt"
+    ],
+    "actual": [
+      "vaDyAd",
+      "vaDyAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 90,
+    "expected": [
+      "avaDIt"
+    ],
+    "actual": [
+      "avaDId",
+      "avaDIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 106,
+    "expected": [
+      "agAt"
+    ],
+    "actual": [
+      "agAd",
+      "agAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 116,
+    "expected": [
+      "aDyagAt"
+    ],
+    "actual": [
+      "aDyagAd",
+      "aDyagAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 191,
+    "expected": [
+      "aDyApipat",
+      "aDyajIgapat"
+    ],
+    "actual": [
+      "aDyApipad",
+      "aDyApipat",
+      "aDyajIgapad",
+      "aDyajIgapat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 325,
+    "expected": [
+      "agAt"
+    ],
+    "actual": [
+      "agAd",
+      "agAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 326,
+    "expected": [
+      "asTAt"
+    ],
+    "actual": [
+      "asTAd",
+      "asTAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 327,
+    "expected": [
+      "adAt"
+    ],
+    "actual": [
+      "adAd",
+      "adAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 328,
+    "expected": [
+      "aDAt"
+    ],
+    "actual": [
+      "aDAd",
+      "aDAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 329,
+    "expected": [
+      "apAt"
+    ],
+    "actual": [
+      "apAd",
+      "apAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 330,
+    "expected": [
+      "aBUt"
+    ],
+    "actual": [
+      "aBUd",
+      "aBUt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 333,
+    "expected": [
+      "agAsIt"
+    ],
+    "actual": [
+      "agAsId",
+      "agAsIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 334,
+    "expected": [
+      "apAsIt"
+    ],
+    "actual": [
+      "apAsId",
+      "apAsIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 342,
+    "expected": [
+      "aGrAsIt",
+      "aGrAt"
+    ],
+    "actual": [
+      "aGrAd",
+      "aGrAsId",
+      "aGrAsIt",
+      "aGrAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 343,
+    "expected": [
+      "aDAsIt",
+      "aDAt",
+      "adaDat"
+    ],
+    "actual": [
+      "aDAd",
+      "aDAsId",
+      "aDAsIt",
+      "aDAt",
+      "adaDad",
+      "adaDat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 344,
+    "expected": [
+      "aSAsIt",
+      "aSAt"
+    ],
+    "actual": [
+      "aSAd",
+      "aSAsId",
+      "aSAsIt",
+      "aSAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 345,
+    "expected": [
+      "acCAsIt",
+      "acCAt"
+    ],
+    "actual": [
+      "acCAd",
+      "acCAsId",
+      "acCAsIt",
+      "acCAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_2_4.rs",
+    "line": 346,
+    "expected": [
+      "asAsIt",
+      "asAt"
+    ],
+    "actual": [
+      "asAd",
+      "asAsId",
+      "asAsIt",
+      "asAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 268,
+    "expected": [
+      "caNkramyate"
+    ],
+    "actual": [
+      "caMkramyate",
+      "caNkramyate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 269,
+    "expected": [
+      "dandramyate"
+    ],
+    "actual": [
+      "daMdramyate",
+      "dandramyate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 276,
+    "expected": [
+      "caYcUryate"
+    ],
+    "actual": [
+      "caMcUryate",
+      "caYcUryate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 277,
+    "expected": [
+      "jaYjapyate"
+    ],
+    "actual": [
+      "jaMjapyate",
+      "jaYjapyate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 278,
+    "expected": [
+      "jaYjaByate"
+    ],
+    "actual": [
+      "jaMjaByate",
+      "jaYjaByate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 279,
+    "expected": [
+      "dandahyate"
+    ],
+    "actual": [
+      "daMdahyate",
+      "dandahyate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 280,
+    "expected": [
+      "dandaSyate"
+    ],
+    "actual": [
+      "daMdaSyate",
+      "dandaSyate"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 385,
+    "expected": [
+      "akarizyat"
+    ],
+    "actual": [
+      "akarizyad",
+      "akarizyat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 388,
+    "expected": [
+      "saNgantA"
+    ],
+    "actual": [
+      "saMgantA",
+      "saNgantA"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 396,
+    "expected": [
+      "jozizat"
+    ],
+    "actual": [
+      "jozizad",
+      "jozizat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 397,
+    "expected": [
+      "tArizat"
+    ],
+    "actual": [
+      "tArizad",
+      "tArizat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 398,
+    "expected": [
+      "mandizat"
+    ],
+    "actual": [
+      "mandizad",
+      "mandizat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 402,
+    "expected": [
+      "patAt",
+      "patAti"
+    ],
+    "actual": [
+      "patAd",
+      "patAt",
+      "patAti"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 403,
+    "expected": [
+      "cyAvayAt",
+      "cyAvayAti"
+    ],
+    "actual": [
+      "cyAvayAd",
+      "cyAvayAt",
+      "cyAvayAti"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 534,
+    "expected": [
+      "vettu",
+      "vidANkarotu",
+      "vidANkurutAt",
+      "vittAt"
+    ],
+    "actual": [
+      "vettu",
+      "vidANkarotu",
+      "vidANkurutAd",
+      "vidANkurutAt",
+      "vittAd",
+      "vittAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 541,
+    "expected": [
+      "vidANkuru",
+      "vidANkurutAt",
+      "vidDi",
+      "vittAt"
+    ],
+    "actual": [
+      "vidANkuru",
+      "vidANkurutAd",
+      "vidANkurutAt",
+      "vidDi",
+      "vittAd",
+      "vittAt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 555,
+    "expected": [
+      "akArzIt"
+    ],
+    "actual": [
+      "akArzId",
+      "akArzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 556,
+    "expected": [
+      "ahArzIt"
+    ],
+    "actual": [
+      "ahArzId",
+      "ahArzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 561,
+    "expected": [
+      "aspArkzIt",
+      "aspfkzat",
+      "asprAkzIt"
+    ],
+    "actual": [
+      "aspArkzId",
+      "aspArkzIt",
+      "aspfkzad",
+      "aspfkzat",
+      "asprAkzId",
+      "asprAkzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 567,
+    "expected": [
+      "amArkzIt",
+      "amfkzat",
+      "amrAkzIt"
+    ],
+    "actual": [
+      "amArkzId",
+      "amArkzIt",
+      "amfkzad",
+      "amfkzat",
+      "amrAkzId",
+      "amrAkzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 573,
+    "expected": [
+      "akArkzIt",
+      "akfkzat",
+      "akrAkzIt"
+    ],
+    "actual": [
+      "akArkzId",
+      "akArkzIt",
+      "akfkzad",
+      "akfkzat",
+      "akrAkzId",
+      "akrAkzIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 579,
+    "expected": [
+      "atArpsIt",
+      "atarpIt",
+      "atfpat",
+      "atrApsIt"
+    ],
+    "actual": [
+      "atArpsId",
+      "atArpsIt",
+      "atarpId",
+      "atarpIt",
+      "atfpad",
+      "atfpat",
+      "atrApsId",
+      "atrApsIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 585,
+    "expected": [
+      "adArpsIt",
+      "adarpIt",
+      "adfpat",
+      "adrApsIt"
+    ],
+    "actual": [
+      "adArpsId",
+      "adArpsIt",
+      "adarpId",
+      "adarpIt",
+      "adfpad",
+      "adfpat",
+      "adrApsId",
+      "adrApsIt"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 595,
+    "expected": [
+      "aDukzat"
+    ],
+    "actual": [
+      "aDukzad",
+      "aDukzat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 596,
+    "expected": [
+      "alikzat"
+    ],
+    "actual": [
+      "alikzad",
+      "alikzat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 598,
+    "expected": [
+      "aBEtsIt",
+      "aBidat"
+    ],
+    "actual": [
+      "aBEtsId",
+      "aBEtsIt",
+      "aBidad",
+      "aBidat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 599,
+    "expected": [
+      "acCEtsIt",
+      "acCidat"
+    ],
+    "actual": [
+      "acCEtsId",
+      "acCEtsIt",
+      "acCidad",
+      "acCidat"
+    ],
+    "status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 601,
+    "expected": [
+      "aDAkzIt"
+    ],
+    "actual": [
+      "aDAkzId",
+      "aDAkzIt"
+    ],
+    "status": "derived"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "edition": 3983,
+  "source_revision": "13beec79245b566eb5c10b2eca572945c4f3de92",
+  "binary_sha256": "57bfea989dee63bae067c8bef02af611d86fcb2bf7d65a9eef871087a2955e21",
+  "archived_binary": true,
+  "fixture_count": 10118,
+  "translated": 8617,
+  "untranslated": 1501,
+  "distinct_requests": 7312,
+  "counts": {
+    "raw_exact": 7934,
+    "nonexact": 683,
+    "raw_exact_empty": 94
+  },
+  "raw_exact_by_mode": {
+    "taddhita": 1767,
+    "krdanta": 2273,
+    "tinanta": 2171,
+    "subanta": 1158,
+    "sandhi": 220,
+    "samasa": 345
+  },
+  "distinct_exact_trace_ids": 1755,
+  "prior_native_combined": 2670,
+  "new_archived_native_positive": 0,
+  "combined_native": 2670,
+  "native_remaining": 1313,
+  "independent_normative_certification": false
+}

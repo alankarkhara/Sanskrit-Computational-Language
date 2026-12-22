@@ -1,0 +1,386 @@
+[
+  {
+    "file": "kashika_1_1.rs",
+    "line": 183,
+    "function": "sutra_1_1_12",
+    "source_rule_id": "1.1.12",
+    "helper": "assert_has_vakya",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "sandhi",
+      "words": [
+        "SamI",
+        "atra"
+      ]
+    },
+    "expected": [
+      "Samyatra"
+    ]
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 184,
+    "function": "sutra_1_1_12",
+    "source_rule_id": "1.1.12",
+    "helper": "assert_has_vakya",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "sandhi",
+      "words": [
+        "dAqimI",
+        "atra"
+      ]
+    },
+    "expected": [
+      "dAqimyatra"
+    ]
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 211,
+    "function": "sutra_1_1_14",
+    "source_rule_id": "1.1.14",
+    "helper": "assert_has_vakya",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "sandhi",
+      "words": [
+        "cakAra",
+        "atra"
+      ]
+    },
+    "expected": [
+      "cakArAtra"
+    ]
+  },
+  {
+    "file": "kashika_1_1.rs",
+    "line": 212,
+    "function": "sutra_1_1_14",
+    "source_rule_id": "1.1.14",
+    "helper": "assert_has_vakya",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "sandhi",
+      "words": [
+        "jahAra",
+        "atra"
+      ]
+    },
+    "expected": [
+      "jahArAtra"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 320,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (SIN Adadi) (vyatyAsa)) kta)"
+    },
+    "expected": [
+      "Sayita"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 321,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (SIN Adadi) (vyatyAsa)) ktavatu)"
+    },
+    "expected": [
+      "Sayitavat"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 330,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (zvi\\dA~ Divadi) (vyatyAsa) (upasarga pra)) kta (arTa Bhava))"
+    },
+    "expected": [
+      "prasvedita",
+      "prasvinna"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 337,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (zvi\\dA~ Divadi) (vyatyAsa) (upasarga pra)) ktavatu (arTa Bhava))"
+    },
+    "expected": [
+      "prasveditavat",
+      "prasvinnavat"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 346,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (YimidA~\\ Bhvadi) (vyatyAsa) (upasarga pra)) kta (arTa Bhava))"
+    },
+    "expected": [
+      "pramedita",
+      "praminna"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 353,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (YimidA~\\ Bhvadi) (vyatyAsa) (upasarga pra)) ktavatu (arTa Bhava))"
+    },
+    "expected": [
+      "prameditavat",
+      "praminnavat"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 362,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (YikzvidA~ Bhvadi) (vyatyAsa) (upasarga pra)) kta (arTa Bhava))"
+    },
+    "expected": [
+      "prakzvedita",
+      "prakzviRRa"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 369,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (YikzvidA~ Bhvadi) (vyatyAsa) (upasarga pra)) ktavatu (arTa Bhava))"
+    },
+    "expected": [
+      "prakzveditavat",
+      "prakzviRRavat"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 378,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (YiDfzA~ Svadi) (vyatyAsa) (upasarga pra)) kta (arTa Bhava))"
+    },
+    "expected": [
+      "praDarzita",
+      "praDfzwa"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 385,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_artha_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (YiDfzA~ Svadi) (vyatyAsa) (upasarga pra)) ktavatu (arTa Bhava))"
+    },
+    "expected": [
+      "praDarzitavat",
+      "praDfzwavat"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 394,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (zvi\\dA~ Divadi) (vyatyAsa)) kta)"
+    },
+    "expected": [
+      "svinna"
+    ]
+  },
+  {
+    "file": "kashika_1_2.rs",
+    "line": 395,
+    "function": "sutra_1_2_19",
+    "source_rule_id": "1.2.19",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (zvi\\dA~ Divadi) (vyatyAsa)) ktavatu)"
+    },
+    "expected": [
+      "svinnavat"
+    ]
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 149,
+    "function": "sutra_1_3_10",
+    "source_rule_id": "1.3.10",
+    "helper": "assert_has_artha_taddhita",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika tUdI) Qak (arTa AsyaNivasa))"
+    },
+    "expected": [
+      "tOdeya"
+    ]
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 150,
+    "function": "sutra_1_3_10",
+    "source_rule_id": "1.3.10",
+    "helper": "assert_has_artha_taddhita",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika SAlAtura) CaR (arTa AsyaNivasa))"
+    },
+    "expected": [
+      "SAlAturIya"
+    ]
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 151,
+    "function": "sutra_1_3_10",
+    "source_rule_id": "1.3.10",
+    "helper": "assert_has_artha_taddhita",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika varmatI) QaY (arTa AsyaNivasa))"
+    },
+    "expected": [
+      "vArmateya"
+    ]
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 152,
+    "function": "sutra_1_3_10",
+    "source_rule_id": "1.3.10",
+    "helper": "assert_has_artha_taddhita",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:prAtipadika kUcavAra) yak (arTa AsyaNivasa))"
+    },
+    "expected": [
+      "kOcavArya"
+    ]
+  },
+  {
+    "file": "kashika_7_4.rs",
+    "line": 457,
+    "function": "sutra_7_4_41",
+    "source_rule_id": "7.4.41",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (So\\ Divadi) (vyatyAsa) (upasarga ni)) kta)"
+    },
+    "expected": [
+      "niSAta",
+      "niSita"
+    ]
+  },
+  {
+    "file": "kashika_7_4.rs",
+    "line": 458,
+    "function": "sutra_7_4_41",
+    "source_rule_id": "7.4.41",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (So\\ Divadi) (vyatyAsa) (upasarga ni)) ktavatu)"
+    },
+    "expected": [
+      "niSAtavat",
+      "niSitavat"
+    ]
+  },
+  {
+    "file": "kashika_7_4.rs",
+    "line": 461,
+    "function": "sutra_7_4_41",
+    "source_rule_id": "7.4.41",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (Co\\ Divadi) (vyatyAsa) (upasarga ava)) kta)"
+    },
+    "expected": [
+      "avacCAta",
+      "avacCita"
+    ]
+  },
+  {
+    "file": "kashika_7_4.rs",
+    "line": 462,
+    "function": "sutra_7_4_41",
+    "source_rule_id": "7.4.41",
+    "helper": "assert_has_krdanta",
+    "status": "translated_cert32",
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:DAtu (Co\\ Divadi) (vyatyAsa) (upasarga ava)) ktavatu)"
+    },
+    "expected": [
+      "avacCAtavat",
+      "avacCitavat"
+    ]
+  }
+]

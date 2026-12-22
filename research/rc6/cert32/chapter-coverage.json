@@ -1,0 +1,58 @@
+{
+  "1": {
+    "edition": 351,
+    "previous": 166,
+    "new": 0,
+    "combined": 166,
+    "remaining": 185
+  },
+  "2": {
+    "edition": 268,
+    "previous": 101,
+    "new": 0,
+    "combined": 101,
+    "remaining": 167
+  },
+  "3": {
+    "edition": 631,
+    "previous": 395,
+    "new": 0,
+    "combined": 395,
+    "remaining": 236
+  },
+  "4": {
+    "edition": 635,
+    "previous": 340,
+    "new": 0,
+    "combined": 340,
+    "remaining": 295
+  },
+  "5": {
+    "edition": 555,
+    "previous": 555,
+    "new": 0,
+    "combined": 555,
+    "remaining": 0
+  },
+  "6": {
+    "edition": 736,
+    "previous": 505,
+    "new": 0,
+    "combined": 505,
+    "remaining": 231
+  },
+  "7": {
+    "edition": 438,
+    "previous": 428,
+    "new": 0,
+    "combined": 428,
+    "remaining": 10
+  },
+  "8": {
+    "edition": 369,
+    "previous": 180,
+    "new": 0,
+    "combined": 180,
+    "remaining": 189
+  }
+}

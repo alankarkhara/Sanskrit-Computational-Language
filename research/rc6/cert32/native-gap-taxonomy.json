@@ -1,0 +1,9277 @@
+{
+  "rule_count": 1313,
+  "taxonomy_counts_nonexclusive": {
+    "samjna": 175,
+    "paribhasha": 19,
+    "atidesha": 35,
+    "vidhi": 1112,
+    "adhikara": 46
+  },
+  "rows": [
+    {
+      "rule_id": "1.1.1",
+      "text_slp1": "vfdDirAdEc",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.2",
+      "text_slp1": "adeN guRaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.3",
+      "text_slp1": "iko guRavfdDI",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.7",
+      "text_slp1": "halo'nantarAH saMyogaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.8",
+      "text_slp1": "muKanAsikAvacano'nunAsikaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.9",
+      "text_slp1": "tulyAsyaprayatnaM savarRam",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.10",
+      "text_slp1": "nAjJalO",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.16",
+      "text_slp1": "sambudDO SAkalyasyetAvanArze",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.19",
+      "text_slp1": "IdUtO ca saptamyarTe",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.21",
+      "text_slp1": "Adyantavadekasmin",
+      "source_taxonomy": [
+        "paribhasha",
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.1.25",
+      "text_slp1": "qati ca",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.28",
+      "text_slp1": "viBAzA diksamAse bahuvrIhO",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.32",
+      "text_slp1": "viBAzA jasi",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.35",
+      "text_slp1": "svamajYAtiDanAKyAyAm",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.36",
+      "text_slp1": "antaraM bahiryogopasaMvyAnayoH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.44",
+      "text_slp1": "na veti viBAzA",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.45",
+      "text_slp1": "igyaRaH samprasAraRam",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.46",
+      "text_slp1": "AdyantO wakitO",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.47",
+      "text_slp1": "midaco'ntyAtparaH",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.48",
+      "text_slp1": "eca igGrasvAdeSe",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.49",
+      "text_slp1": "zazWI sTAneyogA",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.50",
+      "text_slp1": "sTAne'ntaratamaH",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.54",
+      "text_slp1": "AdeH parasya",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.56",
+      "text_slp1": "sTAnivadAdeSo'nalviDO",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.1.57",
+      "text_slp1": "acaH parasmin pUrvaviDO",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.1.58",
+      "text_slp1": "na padAntadvirvacanavareyalopasvarasavarRAnusvAradIrGajaScarviDizu",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.1.59",
+      "text_slp1": "dvirvacane'ci",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.1.60",
+      "text_slp1": "adarSanaM lopaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.61",
+      "text_slp1": "pratyayasya lukSlulupaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.62",
+      "text_slp1": "pratyayalope pratyayalakzaRam",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.63",
+      "text_slp1": "na lumatANgasya",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.64",
+      "text_slp1": "aco'ntyAdi wi",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.65",
+      "text_slp1": "alo'ntyAt pUrva upaDA",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.66",
+      "text_slp1": "tasminniti nirdizwe pUrvasya",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.67",
+      "text_slp1": "tasmAdityuttarasya",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.1.68",
+      "text_slp1": "svaM rUpaM SabdasyASabdasaMjYA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.1.69",
+      "text_slp1": "aRudit savarRasya cApratyayaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.1.70",
+      "text_slp1": "taparastatkAlasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.1.71",
+      "text_slp1": "Adirantyena sahetA",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.1.72",
+      "text_slp1": "yena viDistadantasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.1.75",
+      "text_slp1": "eN prAcAM deSe",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.6",
+      "text_slp1": "inDiBavatiByAM ca",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.2.16",
+      "text_slp1": "viBAzopayamane",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.2.21",
+      "text_slp1": "udupaDAdBAvAdikarmaRoranyatarasyAm",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.2.27",
+      "text_slp1": "UkAlo'jJrasvadIrGaplutaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.28",
+      "text_slp1": "acaSca",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.2.29",
+      "text_slp1": "uccErudAttaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.30",
+      "text_slp1": "nIcEranudAttaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.31",
+      "text_slp1": "samAhAraH svaritaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.32",
+      "text_slp1": "tasyAdita udAttamarDahrasvam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.33",
+      "text_slp1": "ekaSruti dUrAt sambudDO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.34",
+      "text_slp1": "yajYakarmaRyajapanyUNKasAmasu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.35",
+      "text_slp1": "uccEstarAM vA vazawkAraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.36",
+      "text_slp1": "viBAzA Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.37",
+      "text_slp1": "na subrahmaRyAyAM svaritasya tUdAttaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.38",
+      "text_slp1": "devabrahmaRoranudAttaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.39",
+      "text_slp1": "svaritAt saMhitAyAmanudAttAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.40",
+      "text_slp1": "udAttasvaritaparasya sannataraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.41",
+      "text_slp1": "apfkta ekAl pratyayaH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.43",
+      "text_slp1": "praTamAnirdizwaM samAsa upasarjanam",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.44",
+      "text_slp1": "ekaviBakti cApUrvanipAte",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.2.49",
+      "text_slp1": "luk tadDitaluki",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.50",
+      "text_slp1": "idgoRyAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.51",
+      "text_slp1": "lupi yuktavadvyaktivacane",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.2.52",
+      "text_slp1": "viSezaRAnAM cAjAteH",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.2.53",
+      "text_slp1": "tadaSizyaM saMjYApramARatvAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.54",
+      "text_slp1": "lubyogApraKyAnAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.55",
+      "text_slp1": "yogapramARe ca tadaBAve'darSanaM syAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.56",
+      "text_slp1": "praDAnapratyayArTavacanamarTasyAnyapramARatvAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.57",
+      "text_slp1": "kAlopasarjane ca tulyam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.58",
+      "text_slp1": "jAtyAKyAyAmekasmin bahuvacanamanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.59",
+      "text_slp1": "asmado dvayoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.60",
+      "text_slp1": "PalgunIprozWapadAnAM ca nakzatre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.61",
+      "text_slp1": "Candasi punarvasvorekavacanam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.62",
+      "text_slp1": "viSAKayoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.63",
+      "text_slp1": "tizyapunarvasvornakzatradvandve bahuvacanasya dvivacanaM nityam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.64",
+      "text_slp1": "sarUpARAmekaSeza ekaviBaktO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.65",
+      "text_slp1": "vfdDo yUnA tallakzaRaScedeva viSezaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.66",
+      "text_slp1": "strI puMvacca",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.2.67",
+      "text_slp1": "pumAn striyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.68",
+      "text_slp1": "BrAtfputrO svasfduhitfByAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.69",
+      "text_slp1": "napuMsakamanapuMsakenEkavaccAsyAnyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.70",
+      "text_slp1": "pitA mAtrA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.71",
+      "text_slp1": "SvaSuraH SvaSrvA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.72",
+      "text_slp1": "tyadAdIni sarvErnityam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.2.73",
+      "text_slp1": "grAmyapaSusaMGezvataruRezu strI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.10",
+      "text_slp1": "yaTAsaMKyamanudeSaH samAnAm",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.3.11",
+      "text_slp1": "svaritenADikAraH",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.3.14",
+      "text_slp1": "kartari karmavyatihAre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.15",
+      "text_slp1": "na gatihiMsArTeByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.16",
+      "text_slp1": "itaretarAnyonyopapadAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.32",
+      "text_slp1": "ganDanAvakzepaRasevanasAhasikyapratiyatnaprakaTanopayogezu kfYaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.35",
+      "text_slp1": "akarmakAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.36",
+      "text_slp1": "sammAnanotsaYjanAcAryakaraRajYAnaBftivigaRanavyayezu niyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.37",
+      "text_slp1": "kartfsTe cASarIre karmaRi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.38",
+      "text_slp1": "vfttisargatAyanezu kramaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.45",
+      "text_slp1": "akarmakAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.48",
+      "text_slp1": "vyaktavAcAM samuccAraRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.49",
+      "text_slp1": "anorakarmakAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.50",
+      "text_slp1": "viBAzA vipralApe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.62",
+      "text_slp1": "pUrvavat sanaH",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "1.3.63",
+      "text_slp1": "Ampratyayavat kfYo'nuprayogasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.67",
+      "text_slp1": "ReraRO yatkarma RO cet sa kartA'nADyAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.69",
+      "text_slp1": "gfDivaYcyoH pralamBane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.70",
+      "text_slp1": "liyaH sammAnanaSAlInIkaraRayoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.71",
+      "text_slp1": "miTyopapadAt kfYo'ByAse",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.73",
+      "text_slp1": "apAdvadaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.77",
+      "text_slp1": "viBAzopapadena pratIyamAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.84",
+      "text_slp1": "upAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.87",
+      "text_slp1": "nigaraRacalanArTeByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.88",
+      "text_slp1": "aRAvakarmakAccittavatkartfkAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.3.89",
+      "text_slp1": "na pAdamyANyamANyasaparimuharucinftivadavasaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.4.1",
+      "text_slp1": "A kaqArAdekA saMjYA",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "1.4.2",
+      "text_slp1": "vipratizeDe paraM kAryam",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "1.4.9",
+      "text_slp1": "zazWIyuktaSCandasi vA",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.10",
+      "text_slp1": "hrasvaM laGu",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.11",
+      "text_slp1": "saMyoge guru",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.12",
+      "text_slp1": "dIrGaM ca",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.20",
+      "text_slp1": "ayasmayAdIni cCandasi",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.23",
+      "text_slp1": "kArake",
+      "source_taxonomy": [
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "1.4.24",
+      "text_slp1": "DruvamapAye'pAdAnam",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.25",
+      "text_slp1": "BItrArTAnAM BayahetuH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.26",
+      "text_slp1": "parAjerasoQaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.27",
+      "text_slp1": "vAraRArTAnAmIpsitaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.28",
+      "text_slp1": "antardDO yenAdarSanamicCati",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.29",
+      "text_slp1": "AKyAtopayoge",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.30",
+      "text_slp1": "janikartuH prakftiH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.31",
+      "text_slp1": "BuvaH praBavaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.32",
+      "text_slp1": "karmaRA yamaBiprEti sa sampradAnam",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.33",
+      "text_slp1": "rucyarTAnAM prIyamARaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.34",
+      "text_slp1": "SlAGahnuNsTASapAM jYIpsyamAnaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.35",
+      "text_slp1": "DAreruttamarRaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.36",
+      "text_slp1": "spfherIpsitaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.37",
+      "text_slp1": "kruDadruherzyA'sUyArTAnAM yaM prati kopaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.38",
+      "text_slp1": "kruDadruhorupasfzwayoH karma",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.39",
+      "text_slp1": "rADIkzyoryasya vipraSnaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.40",
+      "text_slp1": "pratyANByAM SruvaH pUrvasya kartA",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.41",
+      "text_slp1": "anupratigfRaSca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.42",
+      "text_slp1": "sADakatamaM karaRam",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.43",
+      "text_slp1": "divaH karma ca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.44",
+      "text_slp1": "parikrayaRe sampradAnamanyatarasyAm",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.45",
+      "text_slp1": "ADAro'DikaraRam",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.46",
+      "text_slp1": "aDiSINsTA''sAM karma",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.47",
+      "text_slp1": "aBiniviSaSca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.48",
+      "text_slp1": "upAnvaDyANvasaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.49",
+      "text_slp1": "karturIpsitatamaM karma",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.50",
+      "text_slp1": "taTAyuktaM cAnIpsitam",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.51",
+      "text_slp1": "akaTitaM ca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.52",
+      "text_slp1": "gatibudDipratyavasAnArTaSabdakarmAkarmakARAmaRi kartA sa RO",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.53",
+      "text_slp1": "hfkroranyatarasyAm",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.54",
+      "text_slp1": "svatantraH kartA",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.55",
+      "text_slp1": "tatprayojako hetuSca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.56",
+      "text_slp1": "prAgrISvarAnnipAtAH",
+      "source_taxonomy": [
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "1.4.62",
+      "text_slp1": "anukaraRaM cAnitiparam",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.67",
+      "text_slp1": "puro'vyayam",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.68",
+      "text_slp1": "astaM ca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.69",
+      "text_slp1": "acCa gatyarTavadezu",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.81",
+      "text_slp1": "Candasi pare'pi",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.82",
+      "text_slp1": "vyavahitASca",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.83",
+      "text_slp1": "karmapravacanIyAH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "1.4.84",
+      "text_slp1": "anurlakzaRe",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.85",
+      "text_slp1": "tftIyArTe",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.86",
+      "text_slp1": "hIne",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.87",
+      "text_slp1": "upo'Dike ca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.88",
+      "text_slp1": "apaparI varjane",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.89",
+      "text_slp1": "AN maryAdAvacane",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.90",
+      "text_slp1": "lakzaRetTamBUtAKyAnaBAgavIpsAsu pratiparyanavaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.91",
+      "text_slp1": "aBiraBAge",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.92",
+      "text_slp1": "pratiH pratiniDipratidAnayoH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.93",
+      "text_slp1": "aDiparI anarTakO",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.94",
+      "text_slp1": "suH pUjAyAm",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.95",
+      "text_slp1": "atiratikramaRe ca",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.96",
+      "text_slp1": "apiH padArTasamBAvanAnvavasargagarhAsamuccayezu",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.97",
+      "text_slp1": "aDirISvare",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.98",
+      "text_slp1": "viBAzA kfYi",
+      "source_taxonomy": [
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.101",
+      "text_slp1": "tiNastrIRi trIRi praTamamaDyamottamAH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.102",
+      "text_slp1": "tAnyekavacanadvivacanabahuvacanAnyekaSaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.103",
+      "text_slp1": "supaH",
+      "source_taxonomy": [
+        "samjna",
+        "samjna",
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.104",
+      "text_slp1": "viBaktiSca",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.105",
+      "text_slp1": "yuzmadyupapade samAnADikaraRe sTAninyapi maDyamaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.4.106",
+      "text_slp1": "prahAse ca manyopapade manyateruttama ekavacca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.4.107",
+      "text_slp1": "asmadyuttamaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.4.108",
+      "text_slp1": "Seze praTamaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "1.4.109",
+      "text_slp1": "paraH sannikarzaH saMhitA",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "1.4.110",
+      "text_slp1": "virAmo'vasAnam",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "2.1.1",
+      "text_slp1": "samarTaH padaviDiH",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "2.1.2",
+      "text_slp1": "subAmantrite parANgavat svare",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "2.1.3",
+      "text_slp1": "prAk kaqArAt samAsaH",
+      "source_taxonomy": [
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "2.1.5",
+      "text_slp1": "avyayIBAvaH",
+      "source_taxonomy": [
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "2.1.11",
+      "text_slp1": "viBAzA",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "2.1.12",
+      "text_slp1": "apaparibahiraYcavaH paYcamyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.16",
+      "text_slp1": "yasya cAyAmaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.17",
+      "text_slp1": "tizWadgupraBftIni ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.18",
+      "text_slp1": "pAre maDye zazWyA vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.20",
+      "text_slp1": "nadIBiSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.21",
+      "text_slp1": "anyapadArTe ca saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.22",
+      "text_slp1": "tatpuruzaH",
+      "source_taxonomy": [
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "2.1.23",
+      "text_slp1": "dviguSca",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "2.1.29",
+      "text_slp1": "atyantasaMyoge ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.35",
+      "text_slp1": "BakzyeRa miSrIkaraRam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.43",
+      "text_slp1": "kftyErfRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.45",
+      "text_slp1": "ktenAhorAtrAvayavAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.47",
+      "text_slp1": "kzepe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.48",
+      "text_slp1": "pAtresamitAdayaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.50",
+      "text_slp1": "diksaMKye saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.53",
+      "text_slp1": "kutsitAni kutsanEH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.55",
+      "text_slp1": "upamAnAni sAmAnyavacanEH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.56",
+      "text_slp1": "upamitaM vyAGrAdiBiH sAmAnyAprayoge",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.58",
+      "text_slp1": "pUrvAparapraTamacaramajaGanyasamAnamaDyamaDyamavIrASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.59",
+      "text_slp1": "SreRyAdayaH kftAdiBiH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.60",
+      "text_slp1": "ktena naYviSizwenAnaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.66",
+      "text_slp1": "praSaMsAvacanESca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.69",
+      "text_slp1": "varRo varRena",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.71",
+      "text_slp1": "catuzpAdo garBiRyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.1.72",
+      "text_slp1": "mayUravyaMsakAdayaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.2",
+      "text_slp1": "arDaM napuMsakam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.3",
+      "text_slp1": "dvitIyatftIyacaturTaturyARyanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.4",
+      "text_slp1": "prAptApanne ca dvitIyayA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.5",
+      "text_slp1": "kAlAH parimARinA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.10",
+      "text_slp1": "na nirDAraRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.11",
+      "text_slp1": "pUraRaguRasuhitArTasadavyayatavyasamAnADikaraRena",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.12",
+      "text_slp1": "ktena ca pUjAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.13",
+      "text_slp1": "aDikaraRavAcinA ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.14",
+      "text_slp1": "karmaRi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.15",
+      "text_slp1": "tfjakAByAM kartari",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.16",
+      "text_slp1": "kartari  ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.17",
+      "text_slp1": "nityaM krIqAjIvikayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.20",
+      "text_slp1": "amEvAvyayena",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.21",
+      "text_slp1": "tftIyApraBftInyanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.22",
+      "text_slp1": "ktvA ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.23",
+      "text_slp1": "Sezo bahuvrIhiH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "2.2.25",
+      "text_slp1": "saMKyayA'vyayAsannAdUrADikasaMKyAH saMKyeye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.26",
+      "text_slp1": "diNnAmAnyantarAle",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.27",
+      "text_slp1": "tatra tenedamiti sarUpe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.30",
+      "text_slp1": "upasarjanaM pUrvam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.31",
+      "text_slp1": "rAjadantAdizu param",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.32",
+      "text_slp1": "dvandve Gi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.33",
+      "text_slp1": "ajAdyadantam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.34",
+      "text_slp1": "alpActaram",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.35",
+      "text_slp1": "saptamIviSezaRe bahuvrIhO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.36",
+      "text_slp1": "nizWA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.37",
+      "text_slp1": "vAhitAgnyAdizu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.2.38",
+      "text_slp1": "kaqArAH karmaDAraye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.1",
+      "text_slp1": "anaBihite",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "2.3.3",
+      "text_slp1": "tftIyA ca hoSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.4",
+      "text_slp1": "antarA'ntareRa yukte",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.5",
+      "text_slp1": "kAlADvanoratyantasaMyoge",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.6",
+      "text_slp1": "apavarge tftIyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.7",
+      "text_slp1": "saptamIpaYcamyO kArakamaDye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.8",
+      "text_slp1": "karmapravacanIyayukte dvitIyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.9",
+      "text_slp1": "yasmAdaDikaM yasya ceSvaravacanaM tatra saptamI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.10",
+      "text_slp1": "paYcamyapANpariBiH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.11",
+      "text_slp1": "pratiniDipratidAne ca yasmAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.14",
+      "text_slp1": "kriyArTopapadasya ca karmaRi sTAninaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.15",
+      "text_slp1": "tumarTAcca BAvavacanAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.16",
+      "text_slp1": "namaHsvastisvAhAsvaDAlamvazaqyogAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.17",
+      "text_slp1": "manyakarmaRyanAdare viBAzA'prARizu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.19",
+      "text_slp1": "sahayukte'praDAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.20",
+      "text_slp1": "yenANgavikAraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.21",
+      "text_slp1": "itTaMBUtalakzaRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.22",
+      "text_slp1": "saMjYo'nyatarasyAM karmaRi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.23",
+      "text_slp1": "hetO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.24",
+      "text_slp1": "akartaryfRe paYcamI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.25",
+      "text_slp1": "viBAzA guRe'striyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.26",
+      "text_slp1": "zazWI hetuprayoge",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.27",
+      "text_slp1": "sarvanAmnastftIyA ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.29",
+      "text_slp1": "anyArAditarartedikCabdAYcUttarapadAjAhiyukte",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.30",
+      "text_slp1": "zazWyatasarTapratyayena",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.31",
+      "text_slp1": "enapA dvitIyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.32",
+      "text_slp1": "pfTagvinAnAnABistftIyA'nyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.33",
+      "text_slp1": "karaRe ca stokAlpakfcCrakatipayasyAsattvavacanasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.34",
+      "text_slp1": "dUrAntikArTEH zazWyanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.35",
+      "text_slp1": "dUrAntikArTeByo dvitIyA ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.38",
+      "text_slp1": "zazWI cAnAdare",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.39",
+      "text_slp1": "svAmISvarADipatidAyAdasAkzipratiBUprasUtESca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.40",
+      "text_slp1": "AyuktakuSalAByAM cAsevAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.41",
+      "text_slp1": "yataSca nirDAraRam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.42",
+      "text_slp1": "paYcamI viBakte",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.43",
+      "text_slp1": "sADunipuRAByAmarcAyAM saptamyaprateH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.44",
+      "text_slp1": "prasitotsukAByAM tftIyA ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.45",
+      "text_slp1": "nakzatre ca lupi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.47",
+      "text_slp1": "samboDane ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.51",
+      "text_slp1": "jYo'vidarTasya karaRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.52",
+      "text_slp1": "aDIgarTadayeSAM karmaRi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.53",
+      "text_slp1": "kfYaH pratiyatne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.54",
+      "text_slp1": "rujArTAnAM BAvavacanAnAmajvareH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.55",
+      "text_slp1": "ASizi nATaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.56",
+      "text_slp1": "jAsiniprahaRanAwakrATapizAM hiMsAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.57",
+      "text_slp1": "vyavahfpaRoH samarTayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.58",
+      "text_slp1": "divastadarTasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.59",
+      "text_slp1": "viBAzopasarge",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.60",
+      "text_slp1": "dvitIyA brAhmaRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.61",
+      "text_slp1": "prezyabruvorhavizo devatAsampradAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.62",
+      "text_slp1": "caturTyarTe bahulaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.63",
+      "text_slp1": "yajeSca karaRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.64",
+      "text_slp1": "kftvo'rTaprayoge kAle'DikaraRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.65",
+      "text_slp1": "kartfkarmaRoH kfti",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.66",
+      "text_slp1": "uBayaprAptO karmaRi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.67",
+      "text_slp1": "ktasya ca vartamAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.68",
+      "text_slp1": "aDikaraRavAcinaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.69",
+      "text_slp1": "na lokAvyayanizWAKalarTatfnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.70",
+      "text_slp1": "akenorBavizyadADamarRyayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.71",
+      "text_slp1": "kftyAnAM kartari vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.72",
+      "text_slp1": "tulyArTEratulopamAByAM tftIyA'nyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.3.73",
+      "text_slp1": "caturTI cASizyAyuzyamadraBadrakuSalasuKArTahitEH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.2",
+      "text_slp1": "dvandvaSca prARitUryasenANgAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.3",
+      "text_slp1": "anuvAde caraRAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.4",
+      "text_slp1": "aDvaryukraturanapuMsakam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.5",
+      "text_slp1": "aDyayanato'viprakfzwAKyAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.6",
+      "text_slp1": "jAtiraprARinAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.7",
+      "text_slp1": "viSizwaliNgo nadI deSo'grAmAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.8",
+      "text_slp1": "kzudrajantavaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.9",
+      "text_slp1": "yezAM ca viroDaH SASvatikaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.10",
+      "text_slp1": "SUdrARAmaniravasitAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.11",
+      "text_slp1": "gavASvapraBftIni ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.12",
+      "text_slp1": "viBAzA vfkzamfgatfRaDAnyavyaYjanapaSuSakunyaSvavaqavapUrvAparADarottarARAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.13",
+      "text_slp1": "vipratizidDaM cAnaDikaraRavAci",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.14",
+      "text_slp1": "na daDipayaAdIni",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.15",
+      "text_slp1": "aDikaraREtAvattve ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.16",
+      "text_slp1": "viBAzA samIpe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.18",
+      "text_slp1": "avyayIBAvaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.19",
+      "text_slp1": "tatpuruzo'naY karmaDArayaH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "2.4.21",
+      "text_slp1": "upajYopakramaM tadAdyAciKyAsAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.22",
+      "text_slp1": "CAyA bAhulye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.26",
+      "text_slp1": "paravalliNgaM dvandvatatpuruzayoH",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "2.4.27",
+      "text_slp1": "pUrvavadaSvavaqavO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.28",
+      "text_slp1": "hemantaSiSirAvahorAtre ca cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.29",
+      "text_slp1": "rAtrAhnAhAH puMsi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.30",
+      "text_slp1": "apaTaM napuMsakam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.31",
+      "text_slp1": "arDarcAH puMsi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.32",
+      "text_slp1": "idamo'nvAdeSe'SanudAttastftIyAdO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.33",
+      "text_slp1": "etadastratasostratasO cAnudAttO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.34",
+      "text_slp1": "dvitIyAwOssvenaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.35",
+      "text_slp1": "ArDaDAtuke",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "2.4.39",
+      "text_slp1": "bahulaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.58",
+      "text_slp1": "RyakzatriyArzaYito yUni lugaRiYoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.59",
+      "text_slp1": "pElAdiByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.60",
+      "text_slp1": "iYaH prAcAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.61",
+      "text_slp1": "na tOlvaliByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.63",
+      "text_slp1": "yaskAdiByo gotre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.64",
+      "text_slp1": "yaYaYoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.65",
+      "text_slp1": "atriBfgukutsavasizWagotamANgiroByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.66",
+      "text_slp1": "bahvacaH iYaH prAcyaBaratezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.67",
+      "text_slp1": "na gopavanAdiByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.68",
+      "text_slp1": "tikakitavAdiByo dvandve",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.69",
+      "text_slp1": "upakAdiByo'nyatarasyAmadvandve",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.70",
+      "text_slp1": "AgastyakORqinyayoragastikuRqinac",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.73",
+      "text_slp1": "bahulaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.76",
+      "text_slp1": "bahulaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.80",
+      "text_slp1": "mantre GasahvaraRaSavfdahAdvfckfgamijaniByo leH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.81",
+      "text_slp1": "AmaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "2.4.84",
+      "text_slp1": "tftIyAsaptamyorbahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.1",
+      "text_slp1": "pratyayaH",
+      "source_taxonomy": [
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.1.2",
+      "text_slp1": "paraSca",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.1.10",
+      "text_slp1": "upamAnAdAcAre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.23",
+      "text_slp1": "nityaM kOwilye gatO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.42",
+      "text_slp1": "aByutsAdayAMprajanayAMcikayAMramayAmakaH pAvayAMkriyAdvidAmakranniti cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.51",
+      "text_slp1": "nonayatiDvanayatyelayatyardayatiByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.62",
+      "text_slp1": "acaH karmakartari",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.63",
+      "text_slp1": "duhaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.64",
+      "text_slp1": "na ruDaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.65",
+      "text_slp1": "tapo'nutApe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.85",
+      "text_slp1": "vyatyayo bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.86",
+      "text_slp1": "liNyASizyaN",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.87",
+      "text_slp1": "karmavat karmaRA tulyakriyaH",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "3.1.88",
+      "text_slp1": "tapastapaHkarmakasyEva",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.89",
+      "text_slp1": "na duhasnunamAM yakciRO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.90",
+      "text_slp1": "kuzirajoH prAcAM Syan parasmEpadaM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.91",
+      "text_slp1": "DAtoH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.1.92",
+      "text_slp1": "tatropapadaM saptamIsTam",
+      "source_taxonomy": [
+        "samjna",
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "3.1.93",
+      "text_slp1": "kfdatiN",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "3.1.94",
+      "text_slp1": "vA'sarUpo'striyAm",
+      "source_taxonomy": [
+        "paribhasha"
+      ]
+    },
+    {
+      "rule_id": "3.1.95",
+      "text_slp1": "kftyAH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "3.1.101",
+      "text_slp1": "avadyapaRyavaryA garhyapaRitavyAniroDezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.105",
+      "text_slp1": "ajaryaM saMgatam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.114",
+      "text_slp1": "rAjasUyasUryamfzodyarucyakupyakfzwapacyAvyaTyAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.115",
+      "text_slp1": "BidyodDyO nade",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.116",
+      "text_slp1": "puzyasidDyO nakzatre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.117",
+      "text_slp1": "vipUyavinIyajityA muYjakalkahalizu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.118",
+      "text_slp1": "pratyapiByAM graheSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.119",
+      "text_slp1": "padAsvEribAhyApakzyezu ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.121",
+      "text_slp1": "yugyaM ca patre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.122",
+      "text_slp1": "amAvasyadanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.123",
+      "text_slp1": "Candasi nizwarkyadevahUyapraRIyonnIyocCizyamaryastaryADvaryaKanyaKAnyadevayajyApfcCyapratizIvyabrahmavAdyaBAvyastAvyopacAyyapfqAni",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.127",
+      "text_slp1": "AnAyyo'nitye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.128",
+      "text_slp1": "praRAyyo'saMmatO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.129",
+      "text_slp1": "pAyyasAnnAyyanikAyyaDAyyA mAnahavirnivAsasAmiDenIzu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.130",
+      "text_slp1": "kratO kuRqapAyyasaMcAyyO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.131",
+      "text_slp1": "agnO paricAyyopacAyyasamUhyAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.132",
+      "text_slp1": "cityAgnicitye ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.1.147",
+      "text_slp1": "Ryuw ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.10",
+      "text_slp1": "vayasi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.63",
+      "text_slp1": "Candasi sahaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.71",
+      "text_slp1": "mantre SvetavahokTaSaspuroqASo Rvin",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.72",
+      "text_slp1": "ave yajaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.73",
+      "text_slp1": "vijupe Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.79",
+      "text_slp1": "kartaryupamAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.81",
+      "text_slp1": "bahulamABIkzRye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.84",
+      "text_slp1": "BUte",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.2.88",
+      "text_slp1": "bahulaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.89",
+      "text_slp1": "sukarmapApamantrapuRyezu kfYaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.92",
+      "text_slp1": "karmaRyagnyAKyAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.105",
+      "text_slp1": "Candasi liw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.109",
+      "text_slp1": "upeyivAnanASvAnanUcAnaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.112",
+      "text_slp1": "aBijYAvacane lfw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.113",
+      "text_slp1": "na yadi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.114",
+      "text_slp1": "viBAzA sAkANkze",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.116",
+      "text_slp1": "haSaSvatorlaN ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.117",
+      "text_slp1": "praSne cAsannakAle",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.118",
+      "text_slp1": "law sme",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.119",
+      "text_slp1": "aparokze ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.120",
+      "text_slp1": "nanO pfzwaprativacane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.121",
+      "text_slp1": "nanvorviBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.122",
+      "text_slp1": "puri luN cAsme",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.125",
+      "text_slp1": "samboDane ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.126",
+      "text_slp1": "lakzaRahetvoH kriyAyAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.130",
+      "text_slp1": "iNDAryoH SatrakfcCriRi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.134",
+      "text_slp1": "AkvestacCIlatadDarmatatsADukArizu",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.2.149",
+      "text_slp1": "anudAttetaSca halAdeH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.150",
+      "text_slp1": "jucaNkramyadandramyasfgfDijvalaSucalazapatapadaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.151",
+      "text_slp1": "kruDamaRqArTeByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.152",
+      "text_slp1": "na yaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.153",
+      "text_slp1": "sUdadIpadIkzaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.156",
+      "text_slp1": "prajoriniH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.157",
+      "text_slp1": "jidfkziviSrIRvamAvyaTAByamapariBUprasUByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.159",
+      "text_slp1": "dADewsiSadasado ruH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.169",
+      "text_slp1": "vinduricCuH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.170",
+      "text_slp1": "kyAcCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.171",
+      "text_slp1": "AdfgamahanajanaH kikinO liw ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.179",
+      "text_slp1": "BuvaH saMjYA'ntarayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.2.188",
+      "text_slp1": "matibudDipUjArTeByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.2",
+      "text_slp1": "BUte'pi dfSyante",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.3",
+      "text_slp1": "Bavizyati gamyAdayaH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.3.4",
+      "text_slp1": "yAvatpurAnipAtayorlaw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.5",
+      "text_slp1": "viBAzA kadAkarhyoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.6",
+      "text_slp1": "kiMvftte lipsAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.7",
+      "text_slp1": "lipsyamAnasidDO ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.8",
+      "text_slp1": "loqarTalakzaRe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.9",
+      "text_slp1": "liN corDvamOhUrtike",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.11",
+      "text_slp1": "BAvavacanASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.12",
+      "text_slp1": "aR karmaRi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.20",
+      "text_slp1": "parimARAKyAyAM sarveByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.68",
+      "text_slp1": "pramadasammadO harze",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.70",
+      "text_slp1": "akzezu glahaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.74",
+      "text_slp1": "nipAnamAhAvaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.79",
+      "text_slp1": "agArEkadeSe praGaRaH praGARaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.80",
+      "text_slp1": "udGano'tyADAnam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.81",
+      "text_slp1": "apaGano'Ngam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.82",
+      "text_slp1": "karaRe'yovidruzu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.83",
+      "text_slp1": "stambe ka ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.84",
+      "text_slp1": "parO GaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.85",
+      "text_slp1": "upaGna ASraye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.86",
+      "text_slp1": "saMGodGO gaRapraSaMsayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.87",
+      "text_slp1": "niGo nimitam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.93",
+      "text_slp1": "karmaRyaDikaraRe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.96",
+      "text_slp1": "mantre vfzezapacamanavidaBUvIrA udAttaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.97",
+      "text_slp1": "UtiyUtijUtisAtihetikIrtayaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.100",
+      "text_slp1": "kfYaH Sa ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.105",
+      "text_slp1": "cintipUjikaTikumbicarcaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.108",
+      "text_slp1": "rogAKyAyAM Rvul bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.109",
+      "text_slp1": "saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.110",
+      "text_slp1": "viBAzA''KyAnaparipraSnayoriY ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.111",
+      "text_slp1": "paryAyArharRotpattizu Rvuc",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.112",
+      "text_slp1": "AkroSe naYyaniH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.113",
+      "text_slp1": "kftyalyuwo bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.114",
+      "text_slp1": "napuMsake BAve ktaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.116",
+      "text_slp1": "karmaRi ca yena saMsparSAt kartuH SarIrasuKam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.119",
+      "text_slp1": "gocarasaMcaravahavrajavyajApaRanigamASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.122",
+      "text_slp1": "aDyAyanyAyodyAvasaMhArADArAvAyASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.123",
+      "text_slp1": "udaNko'nudake",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.124",
+      "text_slp1": "jAlamAnAyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.127",
+      "text_slp1": "kartfkarmaRoSca BUkfYoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.128",
+      "text_slp1": "Ato yuc",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.129",
+      "text_slp1": "Candasi gatyarTeByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.130",
+      "text_slp1": "anyeByo'pi dfSyate",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.131",
+      "text_slp1": "vartamAnasAmIpye vartamAnavadvA",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "3.3.132",
+      "text_slp1": "ASaMsAyAM BUtavacca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.133",
+      "text_slp1": "kzipravacane lfw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.134",
+      "text_slp1": "ASaMsAvacane liN",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.135",
+      "text_slp1": "nAnadyatanavat kriyAprabanDasAmIpyayoH",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "3.3.136",
+      "text_slp1": "Bavizyati maryAdAvacane'varasmin",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.137",
+      "text_slp1": "kAlaviBAge cAnahorAtrARAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.138",
+      "text_slp1": "parasmin viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.140",
+      "text_slp1": "BUte ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.141",
+      "text_slp1": "votApyoH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.3.142",
+      "text_slp1": "garhAyAM laqapijAtvoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.143",
+      "text_slp1": "viBAzA kaTami liN ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.144",
+      "text_slp1": "kiMvftte liNlfwO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.145",
+      "text_slp1": "anavakxptyamarzayorakiMvftte'pi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.146",
+      "text_slp1": "kiMkilAstyarTezu lfw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.147",
+      "text_slp1": "jAtuyadorliN",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.148",
+      "text_slp1": "yaccayatrayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.149",
+      "text_slp1": "garhAyAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.150",
+      "text_slp1": "citrIkaraRe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.151",
+      "text_slp1": "Seze lfqayadO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.152",
+      "text_slp1": "utApyoH samarTayorliN",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.153",
+      "text_slp1": "kAmapravedane'kacciti",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.154",
+      "text_slp1": "samBAvane'lamiti cet sidDAprayoge",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.155",
+      "text_slp1": "viBAzA DAtO samBAvanavacane'yadi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.156",
+      "text_slp1": "hetuhetumatorliN",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.157",
+      "text_slp1": "icCArTezu liNlowO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.158",
+      "text_slp1": "samAnakartfkezu tumun",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.159",
+      "text_slp1": "liN ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.160",
+      "text_slp1": "icCArTeByo viBAzA vartamAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.163",
+      "text_slp1": "prEzAtisargaprAptakAlezu kftyASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.164",
+      "text_slp1": "liN corDvamOhUrtike",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.165",
+      "text_slp1": "sme low",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.166",
+      "text_slp1": "aDIzwe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.167",
+      "text_slp1": "kAlasamayavelAsu tumun",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.168",
+      "text_slp1": "liN yadi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.169",
+      "text_slp1": "arhe kftyatfcaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.170",
+      "text_slp1": "AvaSyakADamarRyayorRiniH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.171",
+      "text_slp1": "kftyASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.172",
+      "text_slp1": "Saki liN ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.175",
+      "text_slp1": "mANi luN",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.3.176",
+      "text_slp1": "smottare laN ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.1",
+      "text_slp1": "DAtusambanDe pratyayAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.2",
+      "text_slp1": "kriyAsamaBihAre low; lowo hisvO; vA ca taDvamoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.3",
+      "text_slp1": "samuccaye'nyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.4",
+      "text_slp1": "yaTAviDyanuprayogaH pUrvasmin",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.5",
+      "text_slp1": "samuccaye sAmAnyavacanasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.6",
+      "text_slp1": "Candasi luNlaNliwaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.8",
+      "text_slp1": "upasaMvAdASaNkayoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.9",
+      "text_slp1": "tumarTe sesenase'senksekasenaDyEaDyEnkaDyEkaDyEnSaDyESaDyEntavEtaveNtavenaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.10",
+      "text_slp1": "prayE rohizyE avyaTizyE",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.11",
+      "text_slp1": "dfSe viKye ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.13",
+      "text_slp1": "ISvare tosunkasunO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.15",
+      "text_slp1": "avacakze ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.16",
+      "text_slp1": "BAvalakzaRe sTeRkfYvadicarihutamijaniByastosun",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.18",
+      "text_slp1": "alaNKalvoH pratizeDayoH prAcAM ktvA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.19",
+      "text_slp1": "udIcAM mANo vyatIhAre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.20",
+      "text_slp1": "parAvarayoge ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.23",
+      "text_slp1": "na yadyanAkANkze",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.24",
+      "text_slp1": "viBAzA'grepraTamapUrvezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.25",
+      "text_slp1": "karmaRyAkroSe kfYaH KamuY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.26",
+      "text_slp1": "svAdumi Ramul",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.27",
+      "text_slp1": "anyaTEvaMkaTamitTaMsu sidDAprayogaScet",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.28",
+      "text_slp1": "yaTAtaTayorasUyAprativacane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.29",
+      "text_slp1": "karmaRi dfSividoH sAkalye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.30",
+      "text_slp1": "yAvati vindajIvoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.31",
+      "text_slp1": "carmodarayoH pUreH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.32",
+      "text_slp1": "varzapramARa UlopaScAsyAnyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.33",
+      "text_slp1": "cele knopeH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.34",
+      "text_slp1": "nimUlasamUlayoH kazaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.35",
+      "text_slp1": "SuzkacUrRarUkzezu pizaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.36",
+      "text_slp1": "samUlAkftajIvezu hankfYgrahaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.37",
+      "text_slp1": "karaRe hanaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.38",
+      "text_slp1": "snehane pizaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.39",
+      "text_slp1": "haste varttigrahoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.40",
+      "text_slp1": "sve puzaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.41",
+      "text_slp1": "aDikaraRe banDaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.42",
+      "text_slp1": "saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.43",
+      "text_slp1": "kartrorjIvapuruzayornaSivahoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.44",
+      "text_slp1": "UrDve SuzipUroH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.45",
+      "text_slp1": "upamAne karmaRi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.46",
+      "text_slp1": "kazAdizu yaTAviDyanuprayogaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.47",
+      "text_slp1": "upadaMSastftIyAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.48",
+      "text_slp1": "hiMsArTAnAM ca samAnakarmakARAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.49",
+      "text_slp1": "saptamyAM copapIqaruDakarzaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.50",
+      "text_slp1": "samAsattO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.51",
+      "text_slp1": "pramARe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.52",
+      "text_slp1": "apAdAne parIpsAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.53",
+      "text_slp1": "dvitIyAyAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.54",
+      "text_slp1": "svANge'Druve",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.55",
+      "text_slp1": "parikliSyamAne ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.56",
+      "text_slp1": "viSipatipadiskandAM vyApyamAnAsevyamAnayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.57",
+      "text_slp1": "asyatitfzoH kriyA'ntare kAlezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.58",
+      "text_slp1": "nAmnyAdiSigrahoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.59",
+      "text_slp1": "avyaye'yaTABipretAKyAne kfYaH ktvARamulO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.60",
+      "text_slp1": "tiryacyapavarge",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.61",
+      "text_slp1": "svANge taspratyaye kfBvoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.62",
+      "text_slp1": "nADA'rTapratyaye cvyarTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.63",
+      "text_slp1": "tUzRImi BuvaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.64",
+      "text_slp1": "anvacyAnulomye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.65",
+      "text_slp1": "SakaDfzajYAglAGawaraBalaBakramasahArhAstyarTezu tumun",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.66",
+      "text_slp1": "paryAptivacanezvalamarTezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.67",
+      "text_slp1": "kartari kft",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.68",
+      "text_slp1": "BavyageyapravacanIyopasTAnIyajanyAplAvyApAtyA vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.69",
+      "text_slp1": "laH karmaRi ca BAve cAkarmakeByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.70",
+      "text_slp1": "tayoreva kftyaktaKalarTAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.71",
+      "text_slp1": "AdikarmaRi ktaH kartari ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.72",
+      "text_slp1": "gatyarTAkarmakaSlizaSINsTA''savasajanaruhajIryatiByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.73",
+      "text_slp1": "dASagoGnO sampradAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.74",
+      "text_slp1": "BImAdayo'pAdAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.75",
+      "text_slp1": "tAByAmanyatroRAdayaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.76",
+      "text_slp1": "kto'DikaraRe ca DrOvyagatipratyavasAnArTeByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "3.4.77",
+      "text_slp1": "lasya",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "3.4.85",
+      "text_slp1": "lowo laNvat",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "4.1.1",
+      "text_slp1": "NyApprAtipadikAt",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.1.3",
+      "text_slp1": "striyAm",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.1.12",
+      "text_slp1": "ano bahuvrIheH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.14",
+      "text_slp1": "anupasarjanAt",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.1.16",
+      "text_slp1": "yaYaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.17",
+      "text_slp1": "prAcAM zPa tadDitaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.18",
+      "text_slp1": "sarvatra lohitAdikatanteByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.19",
+      "text_slp1": "kOravyamARqUkAByAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.22",
+      "text_slp1": "aparimARabistAcitakambalyeByo na tadDitaluki",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.23",
+      "text_slp1": "kARqAntAt kzetre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.24",
+      "text_slp1": "puruzAt pramARe'nyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.25",
+      "text_slp1": "bahuvrIherUDaso NIz",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.26",
+      "text_slp1": "saMKyAvyayAderNIp",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.27",
+      "text_slp1": "dAmahAyanAntAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.28",
+      "text_slp1": "ana upaDAlopinonyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.29",
+      "text_slp1": "nityaM saMjYACandasoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.30",
+      "text_slp1": "kevalamAmakaBAgaDeyapApAparasamAnAryakfta-sumaNgalaBezajAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.31",
+      "text_slp1": "rAtreScAjasO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.32",
+      "text_slp1": "antarvatpativatornuk",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.33",
+      "text_slp1": "patyurno yajYasaMyoge",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.34",
+      "text_slp1": "viBAzA sapUrvasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.35",
+      "text_slp1": "nityaM sapatnyAdizu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.36",
+      "text_slp1": "pUtakratorE ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.37",
+      "text_slp1": "vfzAkapyagnikusitakusidAnAmudAttaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.38",
+      "text_slp1": "manorO vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.39",
+      "text_slp1": "varRAdanudAttAttopaDAtto naH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.40",
+      "text_slp1": "anyato NIz",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.42",
+      "text_slp1": "jAnapadakuRqagoRasTalaBAjanAgakAlanIlakuSakAmukakabarAdvfttyamatrAvapanAkftrimASrARAsTOlyavarRAnAcCAdanAyovikAramETunecCAkeSaveSezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.43",
+      "text_slp1": "SoRAt prAcAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.44",
+      "text_slp1": "voto guRavacanAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.46",
+      "text_slp1": "nityaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.47",
+      "text_slp1": "BuvaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.48",
+      "text_slp1": "puMyogAdAKyAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.50",
+      "text_slp1": "krItAt karaRapUrvAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.51",
+      "text_slp1": "ktAdalpAKyAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.52",
+      "text_slp1": "bahuvrIheScAntodAttAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.53",
+      "text_slp1": "asvANgapUrvapadAdvA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.54",
+      "text_slp1": "svANgAccopasarjanAdasaMyogopaDAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.55",
+      "text_slp1": "nAsikodarOzWajaNGAdantakarRaSfNgAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.56",
+      "text_slp1": "na kroqAdibahvacaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.57",
+      "text_slp1": "sahanaYvidyamAnapUrvAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.58",
+      "text_slp1": "naKamuKAt saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.59",
+      "text_slp1": "dIrGajihvI ca cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.60",
+      "text_slp1": "dikpUrvapadAnNIp",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.61",
+      "text_slp1": "vAhaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.63",
+      "text_slp1": "jAterastrIvizayAdayopaDAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.64",
+      "text_slp1": "pAkakarRaparRapuzpaPalamUlavAlottarapadAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.65",
+      "text_slp1": "ito manuzyajAteH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.66",
+      "text_slp1": "UNutaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.67",
+      "text_slp1": "bAhvantAt saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.69",
+      "text_slp1": "UrUttarapadAdOpamye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.70",
+      "text_slp1": "saMhitaSaPalakzaRavAmAdeSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.72",
+      "text_slp1": "saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.74",
+      "text_slp1": "yaNaScAp",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.76",
+      "text_slp1": "tadDitAH",
+      "source_taxonomy": [
+        "samjna",
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.1.77",
+      "text_slp1": "yUnastiH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.78",
+      "text_slp1": "aRiYoranArzayorgurUpottamayoH zyaN gotre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.79",
+      "text_slp1": "gotrAvayavAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.80",
+      "text_slp1": "krOqyAdiByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.81",
+      "text_slp1": "dEvayajYiSOcivfkzisAtyamugrikARWevidDiByo'nyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.82",
+      "text_slp1": "samarTAnAM praTamAdvA",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.1.83",
+      "text_slp1": "prAgdIvyato'R",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.1.88",
+      "text_slp1": "dvigorluganapatye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.89",
+      "text_slp1": "gotre'lugaci",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.90",
+      "text_slp1": "yUni luk",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.91",
+      "text_slp1": "PakPiYoranyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.93",
+      "text_slp1": "eko gotre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.94",
+      "text_slp1": "gotrAdyUnyastriyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.100",
+      "text_slp1": "haritAdiByo'YaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.101",
+      "text_slp1": "yaYiYoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.108",
+      "text_slp1": "vataRqAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.109",
+      "text_slp1": "luk striyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.114",
+      "text_slp1": "fzyanDakavfzRikuruByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.131",
+      "text_slp1": "kzudrAByo vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.147",
+      "text_slp1": "gotrastriyAH kutsane Ra ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.148",
+      "text_slp1": "vfdDAwWak sOvIrezu bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.149",
+      "text_slp1": "PeSCa ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.150",
+      "text_slp1": "PARwAhftimimatAByAM RaPiYO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.151",
+      "text_slp1": "kurvAdiByo RyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.152",
+      "text_slp1": "senAntalakzaRakAriByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.153",
+      "text_slp1": "udIcAmiY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.154",
+      "text_slp1": "tikAdiByaH PiY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.155",
+      "text_slp1": "kOsalyakArmAryAByAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.156",
+      "text_slp1": "aRo dvyacaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.160",
+      "text_slp1": "prAcAmavfdDAt Pin bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.162",
+      "text_slp1": "apatyaM pOtrapraBfti gotram",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "4.1.163",
+      "text_slp1": "jIvati tu vaMSye yuvA",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "4.1.164",
+      "text_slp1": "BrAtari ca jyAyasi",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "4.1.165",
+      "text_slp1": "vAnyasmin sapiRqe sTaviratare jIvati",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "4.1.166",
+      "text_slp1": "vfdDasya ca pUjAyAm",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "4.1.167",
+      "text_slp1": "yUnaSca kutsAyAm",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "4.1.174",
+      "text_slp1": "te tadrAjAH",
+      "source_taxonomy": [
+        "samjna"
+      ]
+    },
+    {
+      "rule_id": "4.1.176",
+      "text_slp1": "striyAmavantikuntikuruByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.177",
+      "text_slp1": "ataSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.1.178",
+      "text_slp1": "na prAcyaBargAdiyODeyAdiByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.3",
+      "text_slp1": "nakzatreRa yuktaH kAlaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.4",
+      "text_slp1": "lubaviSeze",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.5",
+      "text_slp1": "saMjYAyAM SravaRASvatTAByAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.6",
+      "text_slp1": "dvandvAcCaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.7",
+      "text_slp1": "dfzwaM sAma",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.8",
+      "text_slp1": "kalerQak",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.9",
+      "text_slp1": "vAmadevAqqyaqqyO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.10",
+      "text_slp1": "parivfto raTaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.11",
+      "text_slp1": "pARqukambalAdiniH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.12",
+      "text_slp1": "dvEpavEyAGrAdaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.13",
+      "text_slp1": "kOmArApUrvavacane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.14",
+      "text_slp1": "tatrodDftamamatreByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.15",
+      "text_slp1": "sTaRqilAcCayitari vrate",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.21",
+      "text_slp1": "sAsmin pOrRamAsIti saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.22",
+      "text_slp1": "AgrahAyaRyaSvatTAwWak",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.23",
+      "text_slp1": "viBAzA PAlgunISravaRAkArttikIcEtrIByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.34",
+      "text_slp1": "kAleByo Bavavat",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "4.2.36",
+      "text_slp1": "pitfvyamAtulamAtAmahapitAmahAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.46",
+      "text_slp1": "caraReByo Darmavat",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "4.2.51",
+      "text_slp1": "initrakawyacaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.55",
+      "text_slp1": "so'syAdiriti cCandasaH pragATezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.56",
+      "text_slp1": "saMgrAme prayojanayodDfByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.57",
+      "text_slp1": "tadasyAM praharaRamiti krIqAyAm RaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.58",
+      "text_slp1": "GaYaH sA'syAM kriyeti YaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.60",
+      "text_slp1": "kratUkTAdisUtrAntAwWak",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.62",
+      "text_slp1": "anubrAhmaRAdiniH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.63",
+      "text_slp1": "vasantAdiByazWak",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.64",
+      "text_slp1": "proktAlluk",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.65",
+      "text_slp1": "sUtrAcca kopaDAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.66",
+      "text_slp1": "CandobrAhmaRAni ca tadvizayARi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.68",
+      "text_slp1": "tena nirvfttam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.69",
+      "text_slp1": "tasya nivAsaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.70",
+      "text_slp1": "adUraBavaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.72",
+      "text_slp1": "matoSca bahvajaNgAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.73",
+      "text_slp1": "bahvacaH kUpezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.74",
+      "text_slp1": "udak ca vipASaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.76",
+      "text_slp1": "strIzu sOvIrasAlvaprAkzu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.80",
+      "text_slp1": "vuYCaRkaWajilaSeniraQaYRyayaPakPiYiYYyakakWako'rIhaRakfSASvarSyakumudakASatfRaprekzA'SmasaKisaMkASabalapakzakarRasutaMgamapragadinvarAhakumudAdiByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.81",
+      "text_slp1": "janapade lup",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.82",
+      "text_slp1": "varaRAdiByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.83",
+      "text_slp1": "SarkarAyA vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.85",
+      "text_slp1": "nadyAM matup",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.88",
+      "text_slp1": "naqaSAdAqqvalac",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.89",
+      "text_slp1": "SiKAyA valac",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.90",
+      "text_slp1": "utkarAdiByaSCaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.91",
+      "text_slp1": "naqAdInAM kuk ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.92",
+      "text_slp1": "Seze",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.107",
+      "text_slp1": "dikpUrvapadAdasaMjYAyAM YaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.108",
+      "text_slp1": "madreByo'Y",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.109",
+      "text_slp1": "udIcyagrAmAcca bahvaco'ntodAttAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.110",
+      "text_slp1": "prasTottarapadapaladyAdikopaDAdaR",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.111",
+      "text_slp1": "kaRvAdiByo gotre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.112",
+      "text_slp1": "iYaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.113",
+      "text_slp1": "na dvyacaH prAcyaBaratezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.118",
+      "text_slp1": "viBAzoSInarezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.119",
+      "text_slp1": "ordeSe WaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.120",
+      "text_slp1": "vfdDAt prAcAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.121",
+      "text_slp1": "DanvayopaDAdvuY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.122",
+      "text_slp1": "prasTapuravahAntAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.123",
+      "text_slp1": "ropaDetoH prAcAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.125",
+      "text_slp1": "avfdDAdapi bahuvacanavizayAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.126",
+      "text_slp1": "kacCAgnivaktravarttottarapadAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.127",
+      "text_slp1": "DUmAdiByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.128",
+      "text_slp1": "nagarAt kutsanaprAvIRyayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.129",
+      "text_slp1": "araRyAnmanuzye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.130",
+      "text_slp1": "viBAzA kuruyuganDarAByAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.134",
+      "text_slp1": "manuzyatatsTayorvuY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.135",
+      "text_slp1": "apadAtO sAlvAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.136",
+      "text_slp1": "goyavAgvoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.137",
+      "text_slp1": "gartottarapadAcCaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.139",
+      "text_slp1": "prAcAM kawAdeH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.140",
+      "text_slp1": "rAjYaH ka ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.141",
+      "text_slp1": "vfdDAdakekAntaKopaDAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.142",
+      "text_slp1": "kanTApaladanagaragrAmahfdottarapadAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.144",
+      "text_slp1": "viBAzA'manuzye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.2.145",
+      "text_slp1": "kfkaRaparRAdBAradvAje",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.3",
+      "text_slp1": "tavakamamakAvekavacane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.6",
+      "text_slp1": "dikpUrvapadAwWaY ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.7",
+      "text_slp1": "grAmajanapadEkadeSAdaYWaYO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.9",
+      "text_slp1": "a sAmpratike",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.10",
+      "text_slp1": "dvIpAdanusamudraM yaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.11",
+      "text_slp1": "kAlAwWaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.12",
+      "text_slp1": "SrAdDe SaradaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.13",
+      "text_slp1": "viBAzA rogAtapayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.15",
+      "text_slp1": "Svasastuw ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.19",
+      "text_slp1": "Candasi WaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.20",
+      "text_slp1": "vasantAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.21",
+      "text_slp1": "hemantAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.29",
+      "text_slp1": "paTaH panTa ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.35",
+      "text_slp1": "sTAnAntagoSAlaKaraSAlAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.36",
+      "text_slp1": "vatsaSAlABijidaSvayukCataBizajo vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.37",
+      "text_slp1": "nakzatreByo bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.43",
+      "text_slp1": "kAlAt sADupuzpyatpacyamAnezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.44",
+      "text_slp1": "upte ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.47",
+      "text_slp1": "deyamfRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.48",
+      "text_slp1": "kalApyaSvatTayavabusAdvun",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.49",
+      "text_slp1": "grIzmAvarasamAdvuY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.50",
+      "text_slp1": "saMvatsarAgrahAyaRIByAM WaY ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.51",
+      "text_slp1": "vyAharati mfgaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.52",
+      "text_slp1": "tadasya soQam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.55",
+      "text_slp1": "SarIrAvayavAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.59",
+      "text_slp1": "avyayIBAvAcca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.60",
+      "text_slp1": "antaHpUrvapadAwWaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.64",
+      "text_slp1": "aSabde yatKAvanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.66",
+      "text_slp1": "tasya vyAKyAna iti ca vyAKyAtavyanAmnaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.67",
+      "text_slp1": "bahvaco'ntodAttAwWaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.68",
+      "text_slp1": "kratuyajYeByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.69",
+      "text_slp1": "aDyAyezvevarzeH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.70",
+      "text_slp1": "pOroqASapuroqASAt zWan",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.71",
+      "text_slp1": "Candaso yadaRO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.72",
+      "text_slp1": "dvyajfdbrAhmaRarkpraTamADvarapuraScaraRanAmAKyAtAwWak",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.73",
+      "text_slp1": "aRfgayanAdiByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.75",
+      "text_slp1": "WagAyasTAneByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.77",
+      "text_slp1": "vidyAyonisaMbanDeByo vuY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.78",
+      "text_slp1": "ftazWaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.80",
+      "text_slp1": "gotrAdaNkavat",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.81",
+      "text_slp1": "hetumanuzyeByo'nyatarasyAM rUpyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.82",
+      "text_slp1": "mayaw ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.83",
+      "text_slp1": "praBavati",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.84",
+      "text_slp1": "vidUrAYYyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.85",
+      "text_slp1": "tadgacCati paTidUtayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.86",
+      "text_slp1": "aBinizkrAmati dvAram",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.87",
+      "text_slp1": "aDikftya kfte granTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.88",
+      "text_slp1": "SiSukrandayamasaBadvandvendrajananAdiByaSCaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.90",
+      "text_slp1": "aBijanaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.91",
+      "text_slp1": "AyuDajIviByaSCaH parvate",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.96",
+      "text_slp1": "acittAdadeSakAlAwWak",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.99",
+      "text_slp1": "gotrakzatriyAKyeByo bahulaM vuY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.100",
+      "text_slp1": "janapadinAM janapadavat sarvaM janapadena samAnaSabdAnAM bahuvacane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.104",
+      "text_slp1": "kalApivESampAyanAntevAsiByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.105",
+      "text_slp1": "purARaproktezu brAhmaRakalpezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.106",
+      "text_slp1": "SOnakAdiByaSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.112",
+      "text_slp1": "tenEkadik",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.113",
+      "text_slp1": "tasiSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.114",
+      "text_slp1": "uraso yacca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.115",
+      "text_slp1": "upajYAte",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.116",
+      "text_slp1": "kfte granTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.117",
+      "text_slp1": "saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.122",
+      "text_slp1": "patrapUrvAdaY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.125",
+      "text_slp1": "dvandvAdvun vEramETunikayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.126",
+      "text_slp1": "gotracaraRAdvuY",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.127",
+      "text_slp1": "saMGANkalakzaRezvaYyaYiYAmaR",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.128",
+      "text_slp1": "SAkalAdvA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.130",
+      "text_slp1": "na daRqamARavAntevAsizu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.133",
+      "text_slp1": "ATarvaRikasyekalopaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.140",
+      "text_slp1": "anudAttAdeSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.143",
+      "text_slp1": "mayaqvEtayorBAzAyAmaBakzyAcCAdanayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.148",
+      "text_slp1": "vrIheH puroqASe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.149",
+      "text_slp1": "asaMjYAyAM tilayavAByAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.150",
+      "text_slp1": "dvyacaSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.151",
+      "text_slp1": "notvadvarDrabilvAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.152",
+      "text_slp1": "tAlAdiByo'R",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.153",
+      "text_slp1": "jAtarUpeByaH parimARe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.155",
+      "text_slp1": "YitaSca tatpratyayAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.156",
+      "text_slp1": "krItavat parimARAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.163",
+      "text_slp1": "Pale luk",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.166",
+      "text_slp1": "lup ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.167",
+      "text_slp1": "harItakyAdiByaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.3.168",
+      "text_slp1": "kaMsIyaparaSavyayoryaYaYO luk ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.1",
+      "text_slp1": "prAgvahatezWak",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.4.64",
+      "text_slp1": "bahvacpUrvapadAwWac",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.71",
+      "text_slp1": "aDyAyinyadeSakAlAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.75",
+      "text_slp1": "prAgGitAdyat",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "4.4.79",
+      "text_slp1": "ekaDurAlluk ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.89",
+      "text_slp1": "saMjYAyAM DenuzyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.91",
+      "text_slp1": "nOvayoDarmavizamUlamUlasItAtulAByastAryatulyaprApyavaDyAnAmyasamasamitasammitezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.94",
+      "text_slp1": "uraso'R ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.96",
+      "text_slp1": "banDane carzO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.97",
+      "text_slp1": "matajanahalAt karaRajalpakarzezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.108",
+      "text_slp1": "samAnodare Sayita o codAttaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.109",
+      "text_slp1": "sodarAdyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.110",
+      "text_slp1": "Bave Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.113",
+      "text_slp1": "srotaso viBAzA qyaqqyO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.114",
+      "text_slp1": "sagarBasayUTasanutAdyan",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.119",
+      "text_slp1": "barhizi dattam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.120",
+      "text_slp1": "dUtasya BAgakarmaRI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.121",
+      "text_slp1": "rakzoyAtUnAM hananI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.122",
+      "text_slp1": "revatIjagatIhavizyAByaH praSasye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.123",
+      "text_slp1": "asurasya svam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.124",
+      "text_slp1": "mAyAyAmaR",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.125",
+      "text_slp1": "tadvAnAsAmupaDAno mantra itIzwakAsu luk ca matoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.126",
+      "text_slp1": "aSvimAnaR",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.127",
+      "text_slp1": "vayasyAsu mUrDno matup",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.128",
+      "text_slp1": "matvarTe mAsatanvoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.129",
+      "text_slp1": "maDorYa ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.130",
+      "text_slp1": "ojaso'hani yatKO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.131",
+      "text_slp1": "veSoyaSaAderBagAdyal",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.132",
+      "text_slp1": "Ka ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.133",
+      "text_slp1": "pUrvEH kftaminayO ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.134",
+      "text_slp1": "adBiH saMskftam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.135",
+      "text_slp1": "sahasreRa saMmitO GaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.136",
+      "text_slp1": "matO ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.137",
+      "text_slp1": "somamarhati yaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.138",
+      "text_slp1": "maye ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.139",
+      "text_slp1": "maDoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.140",
+      "text_slp1": "vasoH samUhe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.141",
+      "text_slp1": "nakzatrAdGaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.142",
+      "text_slp1": "sarvadevAt tAtil",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.143",
+      "text_slp1": "SivaSamarizwasya kare",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "4.4.144",
+      "text_slp1": "BAve ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.1",
+      "text_slp1": "ekAco dve praTamasya",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.1.2",
+      "text_slp1": "ajAderdvitIyasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.3",
+      "text_slp1": "na ndrAH saMyogAdayaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.7",
+      "text_slp1": "tujAdInAM dIrGo'ByAsasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.13",
+      "text_slp1": "zyaNaH samprasAraRaM putrapatyostatpuruze",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.14",
+      "text_slp1": "banDuni bahuvrIhO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.24",
+      "text_slp1": "dravamUrtisparSayoH SyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.25",
+      "text_slp1": "prateSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.26",
+      "text_slp1": "viBAzA'ByavapUrvasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.27",
+      "text_slp1": "SftaM pAke",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.34",
+      "text_slp1": "bahulaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.35",
+      "text_slp1": "cAyaH kI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.36",
+      "text_slp1": "apaspfDeTAmAnfcurAnfhuScicyuzetityAjaSrAtAHSritamASIrASIrttAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.37",
+      "text_slp1": "na samprasAraRe samprasAraRam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.38",
+      "text_slp1": "liwi vayo yaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.52",
+      "text_slp1": "KideSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.53",
+      "text_slp1": "apaguro Ramuli",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.60",
+      "text_slp1": "SIrzaMSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.61",
+      "text_slp1": "ye ca tadDite",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.62",
+      "text_slp1": "aci SIrzaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.70",
+      "text_slp1": "SeSCandasi bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.72",
+      "text_slp1": "saMhitAyAm",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.1.74",
+      "text_slp1": "ANmANoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.76",
+      "text_slp1": "padAntAdvA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.81",
+      "text_slp1": "kzayyajayyO SakyArTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.82",
+      "text_slp1": "krayyastadarTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.83",
+      "text_slp1": "Bayyapravayye ca cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.84",
+      "text_slp1": "ekaH pUrvaparayoH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.1.85",
+      "text_slp1": "antAdivacca",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.1.86",
+      "text_slp1": "zatvatukorasidDaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.92",
+      "text_slp1": "vA supyApiSaleH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.95",
+      "text_slp1": "omANoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.98",
+      "text_slp1": "avyaktAnukaraRasyAta itO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.99",
+      "text_slp1": "nAmreqitasyAntyasya tu vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.106",
+      "text_slp1": "vA Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.115",
+      "text_slp1": "prakftyA'ntaHpAdamavyapare",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.116",
+      "text_slp1": "avyAdavadyAdavakramuravratAyamavantvavasyuzu ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.117",
+      "text_slp1": "yajuzyuraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.118",
+      "text_slp1": "ApojuzARovfzRovarzizWe'mbe'mbAle'mbikepUrve",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.119",
+      "text_slp1": "aNga ityAdO ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.120",
+      "text_slp1": "anudAtte ca kuDapare",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.121",
+      "text_slp1": "avapaTAsi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.126",
+      "text_slp1": "ANo'nunAsikaSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.127",
+      "text_slp1": "iko'savarRe SAkalyasya hrasvaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.128",
+      "text_slp1": "ftyakaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.129",
+      "text_slp1": "aplutavadupasTite",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.1.130",
+      "text_slp1": "I3 cAkravarmaRasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.132",
+      "text_slp1": "etattadoH sulopo'koranaYsamAse hali",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.133",
+      "text_slp1": "syaSCandasi bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.134",
+      "text_slp1": "so'ci lope cet pAdapUraRam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.135",
+      "text_slp1": "suw kAt pUrvaH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.1.136",
+      "text_slp1": "aqaByAsavyavAye'pi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.138",
+      "text_slp1": "samavAye ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.139",
+      "text_slp1": "upAt pratiyatnavEkftavAkyADyAhArezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.143",
+      "text_slp1": "kustumburURi jAtiH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.144",
+      "text_slp1": "aparasparAH kriyAsAtatye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.145",
+      "text_slp1": "gozpadaM sevitAsevitapramARezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.146",
+      "text_slp1": "AspadaM pratizWAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.147",
+      "text_slp1": "AScaryamanitye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.148",
+      "text_slp1": "varcaske'vaskaraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.149",
+      "text_slp1": "apaskaro raTANgam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.150",
+      "text_slp1": "vizkiraH SakunO vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.151",
+      "text_slp1": "hrasvAccandrottarapade mantre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.152",
+      "text_slp1": "pratizkaSaSca kaSeH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.153",
+      "text_slp1": "praskaRvahariScandrAvfzI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.154",
+      "text_slp1": "maskaramaskariRO veRuparivrAjakayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.155",
+      "text_slp1": "kAstIrAjastunde nagare",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.160",
+      "text_slp1": "uYCAdInAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.161",
+      "text_slp1": "anudAttasya ca yatrodAttalopaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.162",
+      "text_slp1": "DAtoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.168",
+      "text_slp1": "sAvekAcastftIyAdirviBaktiH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.169",
+      "text_slp1": "antodAttAduttarapadAdanyatarasyAmanityasamAse",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.170",
+      "text_slp1": "aYceSCandasyasarvanAmasTAnam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.171",
+      "text_slp1": "UqidampadAdyappumrEdyuByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.172",
+      "text_slp1": "azwano dIrGAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.173",
+      "text_slp1": "Saturanumo nadyajAdI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.174",
+      "text_slp1": "udAttayaRo halpUrvAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.175",
+      "text_slp1": "noNDAtvoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.176",
+      "text_slp1": "hrasvanuqByAM matup",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.177",
+      "text_slp1": "nAmanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.178",
+      "text_slp1": "NyASCandasi bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.181",
+      "text_slp1": "viBAzA BAzAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.182",
+      "text_slp1": "na goSvantsAvavarRarAqaNkruNkfdByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.185",
+      "text_slp1": "titsvaritam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.186",
+      "text_slp1": "tAsyanudAttenNidadupadeSAllasArvaDAtukamanudAttamahnviNoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.187",
+      "text_slp1": "AdiH sico'nyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.188",
+      "text_slp1": "svapAdihiMsAmacyaniwi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.189",
+      "text_slp1": "aByastAnAmAdiH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.190",
+      "text_slp1": "anudAtte ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.192",
+      "text_slp1": "BIhrIBfhumadajanaDanadaridrAjAgarAM pratyayAt pUrvam piti",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.194",
+      "text_slp1": "AdirRamulyanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.195",
+      "text_slp1": "acaH kartfyaki",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.196",
+      "text_slp1": "Tali ca sewIqanto vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.198",
+      "text_slp1": "Amantritasya ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.200",
+      "text_slp1": "antaSca tavE yugapat",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.201",
+      "text_slp1": "kzayo nivAse",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.202",
+      "text_slp1": "jayaH karaRam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.203",
+      "text_slp1": "vfzAdInAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.204",
+      "text_slp1": "saMjYAyAmupamAnam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.205",
+      "text_slp1": "nizWA ca dvyajanAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.206",
+      "text_slp1": "SuzkaDfzwO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.207",
+      "text_slp1": "ASitaH kartA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.208",
+      "text_slp1": "rikte viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.209",
+      "text_slp1": "juzwArpite ca Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.210",
+      "text_slp1": "nityaM mantre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.211",
+      "text_slp1": "yuzmadasmadorNasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.213",
+      "text_slp1": "yato'nAvaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.214",
+      "text_slp1": "IqavandavfSaMsaduhAM RyataH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.215",
+      "text_slp1": "viBAzA veRvinDAnayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.216",
+      "text_slp1": "tyAgarAgahAsakuhaSvaWakraTAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.218",
+      "text_slp1": "caNyanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.219",
+      "text_slp1": "matoH pUrvamAt saMjYAyAM striyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.220",
+      "text_slp1": "anto'vatyAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.221",
+      "text_slp1": "IvatyAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.1.222",
+      "text_slp1": "cO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.1",
+      "text_slp1": "aluguttarapade",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.3.32",
+      "text_slp1": "mAtarapitarAvudIcAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.33",
+      "text_slp1": "pitarAmAtarA ca cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.34",
+      "text_slp1": "striyAH puMvadBAzitapuMskAdanUN samAnADikaraRe striyAmapUraRIpriyA''dizu",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.35",
+      "text_slp1": "tasilAdizvAkftvasucaH",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.36",
+      "text_slp1": "kyaNmAninoSca",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.37",
+      "text_slp1": "na kopaDAyAH",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.38",
+      "text_slp1": "saMjYApUraRyoSca",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.39",
+      "text_slp1": "vfdDinimittasya ca tadDitasyAraktavikAre",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.40",
+      "text_slp1": "svANgAcceto'mAnini",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.41",
+      "text_slp1": "jAteSca",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.42",
+      "text_slp1": "puMvat karmaDArayajAtIyadeSIyezu",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.3.44",
+      "text_slp1": "nadyAH SezasyAnyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.45",
+      "text_slp1": "ugitaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.48",
+      "text_slp1": "trestrayaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.49",
+      "text_slp1": "viBAzA catvAriMSatpraBftO sarvezAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.51",
+      "text_slp1": "vA SokazyaYrogezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.52",
+      "text_slp1": "pAdasya padAjyAtigopahatezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.54",
+      "text_slp1": "himakAzihatizu ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.55",
+      "text_slp1": "fcaH Se",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.56",
+      "text_slp1": "vA GozamiSraSabdezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.57",
+      "text_slp1": "udakasyodaH saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.58",
+      "text_slp1": "pezaMvAsavAhanaDizu ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.59",
+      "text_slp1": "ekahalAdO pUrayitavye'nyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.60",
+      "text_slp1": "manTOdanasaktubinduvajraBArahAravIvaDagAhezu ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.61",
+      "text_slp1": "iko hrasvo'Nyo gAlavasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.62",
+      "text_slp1": "eka tadDite ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.63",
+      "text_slp1": "NyApoH saMjYACandasorbahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.64",
+      "text_slp1": "tve ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.65",
+      "text_slp1": "izwakezIkAmAlAnAM citatUlaBArizu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.70",
+      "text_slp1": "kAre satyAgadasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.71",
+      "text_slp1": "Syenatilasya pAte Ye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.72",
+      "text_slp1": "rAtreH kfti viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.75",
+      "text_slp1": "naBrARnapAnnavedAnAsatyAnamucinakulanaKanapuMsakanakzatranakranAkezu prakftyA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.76",
+      "text_slp1": "ekAdiScEkasya cAduk",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.77",
+      "text_slp1": "nago'prARizvanyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.79",
+      "text_slp1": "granTAntADike ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.80",
+      "text_slp1": "dvitIye cAnupAKye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.81",
+      "text_slp1": "avyayIBAve cAkAle",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.83",
+      "text_slp1": "prakftyA''Sizyagovatsahalezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.84",
+      "text_slp1": "samAnasya CandasyamUrDapraBftyudarkezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.86",
+      "text_slp1": "caraRe brahmacAriRi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.87",
+      "text_slp1": "tIrTe ye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.88",
+      "text_slp1": "viBAzodare",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.92",
+      "text_slp1": "vizvagdevayoSca weradryaYcatAvapratyaye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.93",
+      "text_slp1": "samaH sami",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.94",
+      "text_slp1": "tirasastiryalope",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.95",
+      "text_slp1": "sahasya saDriH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.96",
+      "text_slp1": "saDa mAdasTayoSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.97",
+      "text_slp1": "dvyantarupasargeByo'pa It",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.98",
+      "text_slp1": "UdanordeSe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.99",
+      "text_slp1": "azazWyatftIyAsTasyAnyasya dugASIrASA''sTA''sTitotsukotikArakarAgacCezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.100",
+      "text_slp1": "arTe viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.103",
+      "text_slp1": "tfRe ca jAtO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.105",
+      "text_slp1": "IzadarTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.106",
+      "text_slp1": "viBAzA puruze",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.107",
+      "text_slp1": "kavaM cozRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.108",
+      "text_slp1": "paTi ca cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.110",
+      "text_slp1": "saMKyAvisAyapUrvasyAhnasyAhannanyatarasyAM NO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.113",
+      "text_slp1": "sAQyE sAQvA sAQeti nigame",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.114",
+      "text_slp1": "saMhitAyAm",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.3.115",
+      "text_slp1": "karRe lakzaRasyAvizwAzwapaYcamaRiBinnaCinnaCidrasruvasvastikasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.117",
+      "text_slp1": "vanagiryoH saMjYAyAM kowarakiMSulakAdInAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.119",
+      "text_slp1": "matO bahvaco'najirAdInAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.120",
+      "text_slp1": "SarAdInAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.121",
+      "text_slp1": "ikaH vahe'pIloH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.126",
+      "text_slp1": "Candasi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.127",
+      "text_slp1": "citeH kapi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.128",
+      "text_slp1": "viSvasya vasurAwoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.129",
+      "text_slp1": "nare saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.130",
+      "text_slp1": "mitre carzO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.131",
+      "text_slp1": "mantre somASvendriyaviSvadevyasya matO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.132",
+      "text_slp1": "ozaDeSca viBaktAvapraTamAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.133",
+      "text_slp1": "fci tunuGamakzutaNkutroruzyARAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.134",
+      "text_slp1": "ikaH suYi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.135",
+      "text_slp1": "dvyaco'tastiNaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.136",
+      "text_slp1": "nipAtasya ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.137",
+      "text_slp1": "anyezAmapi dfSyate",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.3.139",
+      "text_slp1": "samprasAraRasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.1",
+      "text_slp1": "aNgasya",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.4.5",
+      "text_slp1": "CandasyuBayaTA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.9",
+      "text_slp1": "vA zapUrvasya nigame",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.22",
+      "text_slp1": "asidDavadatrABAt",
+      "source_taxonomy": [
+        "adhikara",
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "6.4.29",
+      "text_slp1": "avodEDOdmapraSraTahimaSraTAH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.45",
+      "text_slp1": "sanaH ktici lopaScAsyAnyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.46",
+      "text_slp1": "ArDaDAtuke",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.4.53",
+      "text_slp1": "janitA mantre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.54",
+      "text_slp1": "SamitA yajYe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.57",
+      "text_slp1": "viBAzApaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.58",
+      "text_slp1": "yupluvordIrGaSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.59",
+      "text_slp1": "kziyaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.60",
+      "text_slp1": "nizWAyAmaRyadarTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.61",
+      "text_slp1": "vAkroSadEnyayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.73",
+      "text_slp1": "Candasyapi dfSyate",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.75",
+      "text_slp1": "bahulaM CandasyamANyoge'pi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.76",
+      "text_slp1": "irayo re",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.86",
+      "text_slp1": "CandasyuBayaTA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.95",
+      "text_slp1": "hlAdo nizWAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.99",
+      "text_slp1": "tanipatyoSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.102",
+      "text_slp1": "SruSfRupFkfvfByaSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.103",
+      "text_slp1": "aNitaSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.127",
+      "text_slp1": "arvaRastrasAvanaYaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.128",
+      "text_slp1": "maGavA bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.129",
+      "text_slp1": "Basya",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "6.4.141",
+      "text_slp1": "mantrezvANyAderAtmanaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.142",
+      "text_slp1": "ti viMSaterqiti",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.150",
+      "text_slp1": "halastadDitasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.151",
+      "text_slp1": "Apatyasya ca tadDite'nAti",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.152",
+      "text_slp1": "kyacvyoSca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.153",
+      "text_slp1": "bilvakAdiByaSCasya luk",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.162",
+      "text_slp1": "viBAzarjoSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.170",
+      "text_slp1": "na mapUrvo'patye'varmaRaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.171",
+      "text_slp1": "brAhmo'jAtO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.172",
+      "text_slp1": "kArmastAcCIlye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.173",
+      "text_slp1": "Okzamanapatye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "6.4.175",
+      "text_slp1": "ftvyavAstvyavAstvamADvIhiraRyayAni cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.1.51",
+      "text_slp1": "aSvakzIravfzalavaRAnAmAtmaprItO kyaci",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.1.57",
+      "text_slp1": "goH pAdAnte",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.1.103",
+      "text_slp1": "bahulaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.2.26",
+      "text_slp1": "ReraDyayane vfttam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.2.32",
+      "text_slp1": "aparihvftASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.2.69",
+      "text_slp1": "saniMsasanivAMsam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.3.45",
+      "text_slp1": "na yAsayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.4.38",
+      "text_slp1": "devasumnayoryajuzi kAWake",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.4.39",
+      "text_slp1": "kavyaDvarapftanasyarci lopaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "7.4.65",
+      "text_slp1": "dADartidarDartidarDarziboBUtutetikte'larzyApanIPaRatsaMsanizyadatkarikratkanikradadBariBraddaviDvatodavidyutattaritrataHsarIsfpataMvarIvfjanmarmfjyAganIgantIti ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.1",
+      "text_slp1": "sarvasya dve",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.1.3",
+      "text_slp1": "anudAttaM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.4",
+      "text_slp1": "nityavIpsayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.5",
+      "text_slp1": "parervarjane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.6",
+      "text_slp1": "prasamupodaH pAdapUraRe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.7",
+      "text_slp1": "uparyaDyaDasaH sAmIpye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.8",
+      "text_slp1": "vAkyAderAmantritasyAsUyAsammatikopakutsanaBartsanezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.9",
+      "text_slp1": "ekaM bahuvrIhivat",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "8.1.10",
+      "text_slp1": "AbADe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.11",
+      "text_slp1": "karmaDArayavat uttarezu",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "8.1.12",
+      "text_slp1": "prakAre guRavacanasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.13",
+      "text_slp1": "akfcCre priyasuKayoranyatarasyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.14",
+      "text_slp1": "yaTAsve yaTAyaTam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.15",
+      "text_slp1": "dvandvaM rahasyamaryAdAvacanavyutkramaRayajYapAtraprayogABivyaktizu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.16",
+      "text_slp1": "padasya",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.1.17",
+      "text_slp1": "padAt",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.1.18",
+      "text_slp1": "anudAttaM sarvamapAdAdO",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.1.19",
+      "text_slp1": "Amantritasya ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.24",
+      "text_slp1": "na cavAhAhEvayukte",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.25",
+      "text_slp1": "paSyArTEScAnAlocane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.26",
+      "text_slp1": "sapUrvAyAH praTamAyA viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.27",
+      "text_slp1": "tiNo gotrAdIni kutsanABIkzRyayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.28",
+      "text_slp1": "tiNNatiNaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.29",
+      "text_slp1": "na luw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.30",
+      "text_slp1": "nipAtEryadyadihantakuvinnecceccaRkaccidyatrayuktam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.31",
+      "text_slp1": "naha pratyAramBe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.32",
+      "text_slp1": "satyaM praSne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.33",
+      "text_slp1": "aNgAprAtilomye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.34",
+      "text_slp1": "hi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.35",
+      "text_slp1": "Candasyanekamapi sAkANkzam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.36",
+      "text_slp1": "yAvadyaTAByAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.37",
+      "text_slp1": "pUjAyAM nAnantaram",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.38",
+      "text_slp1": "upasargavyapetaM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.39",
+      "text_slp1": "tupaSyapaSyatAhEH pUjAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.40",
+      "text_slp1": "aho ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.41",
+      "text_slp1": "Seze viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.42",
+      "text_slp1": "purA ca parIpsAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.43",
+      "text_slp1": "nanvityanujYEzaRAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.44",
+      "text_slp1": "kiM kriyApraSne'nupasargamapratizidDam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.45",
+      "text_slp1": "lope viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.46",
+      "text_slp1": "ehimanye prahAse lfw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.47",
+      "text_slp1": "jAtvapUrvam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.48",
+      "text_slp1": "kimvfttaM ca ciduttaram",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.49",
+      "text_slp1": "Aho utAho cAnantaram",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.50",
+      "text_slp1": "Seze viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.51",
+      "text_slp1": "gatyarTalowA lfRna cet kArakaM sarvAnyat",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.52",
+      "text_slp1": "low ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.53",
+      "text_slp1": "viBAzitaM sopasargamanuttamam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.54",
+      "text_slp1": "hanta ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.55",
+      "text_slp1": "Ama ekAntaramAmantritamanantike",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.56",
+      "text_slp1": "yadDituparaM Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.57",
+      "text_slp1": "canacidivagotrAditadDitAmreqitezvagateH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.58",
+      "text_slp1": "cAdizu ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.59",
+      "text_slp1": "cavAyoge praTamA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.60",
+      "text_slp1": "heti kziyAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.61",
+      "text_slp1": "aheti viniyoge ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.62",
+      "text_slp1": "cAhalopa evetyavaDAraRam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.63",
+      "text_slp1": "cAdilope viBAzA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.64",
+      "text_slp1": "vEvAveti ca cCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.65",
+      "text_slp1": "ekAnyAByAM samarTAByAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.66",
+      "text_slp1": "yadvfttAnnityaM",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.67",
+      "text_slp1": "pUjanAt pUjitamanudAttaM kAzWAdiByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.68",
+      "text_slp1": "sagatirapi tiN",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.69",
+      "text_slp1": "kutsane ca supyagotrAdO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.70",
+      "text_slp1": "gatirgatO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.71",
+      "text_slp1": "tiNi codAttavati",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.72",
+      "text_slp1": "AmantritaM pUrvamavidyamAnavat",
+      "source_taxonomy": [
+        "atidesha"
+      ]
+    },
+    {
+      "rule_id": "8.1.73",
+      "text_slp1": "nAmantrite samAnADikaraRe sAmAnyavacanam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.1.74",
+      "text_slp1": "viBAzitaM viSezavacane bahuvacanam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.1",
+      "text_slp1": "pUrvatrAsidDam",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.2.2",
+      "text_slp1": "nalopaH supsvarasaMjYAtugviDizu kfti",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.3",
+      "text_slp1": "na mu ne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.11",
+      "text_slp1": "saMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.12",
+      "text_slp1": "AsandIvadazWIvaccakrIvatkakzIvadrumaRvaccarmaRvatI",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.13",
+      "text_slp1": "udanvAnudaDO ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.14",
+      "text_slp1": "rAjanvAn sOrAjye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.15",
+      "text_slp1": "CandasIraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.16",
+      "text_slp1": "ano nuw",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.17",
+      "text_slp1": "nAdGasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.22",
+      "text_slp1": "pareSca GANkayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.47",
+      "text_slp1": "Syo'sparSe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.58",
+      "text_slp1": "vitto BogapratyayayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.59",
+      "text_slp1": "BittaM Sakalam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.60",
+      "text_slp1": "fRamADamarRye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.61",
+      "text_slp1": "nasattanizattAnuttapratUrtasUrtagUrtAni Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.67",
+      "text_slp1": "avayAHSvetavAHpuroqASca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.70",
+      "text_slp1": "amnarUDaravarityuBayaTA Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.71",
+      "text_slp1": "BuvaSca mahAvyAhfteH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.82",
+      "text_slp1": "vAkyasya weH pluta udAttaH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.2.83",
+      "text_slp1": "pratyaBivAde'SUdre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.84",
+      "text_slp1": "dUrAdDUte ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.85",
+      "text_slp1": "hEheprayoge hEhayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.86",
+      "text_slp1": "guroranfto'nantyasyApyekEkasya prAcAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.87",
+      "text_slp1": "omaByAdAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.88",
+      "text_slp1": "ye yajYakarmaRi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.89",
+      "text_slp1": "praRavazweH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.90",
+      "text_slp1": "yAjyA'ntaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.91",
+      "text_slp1": "brUhiprezyaSrOzaqvOzaqAvahAnAmAdeH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.92",
+      "text_slp1": "agnItprezaRe parasya ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.93",
+      "text_slp1": "viBAzA pfzwaprativacane heH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.94",
+      "text_slp1": "nigfhyAnuyoge ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.95",
+      "text_slp1": "AmreqitaM Bartsane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.96",
+      "text_slp1": "aNgayuktaM tiN AkANkzam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.97",
+      "text_slp1": "vicAryamARAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.98",
+      "text_slp1": "pUrvaM tu BAzAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.99",
+      "text_slp1": "pratiSravaRe ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.100",
+      "text_slp1": "anudAttaM praSnAntABipUjitayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.101",
+      "text_slp1": "ciditi copamA'rTe prayujyamAne",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.102",
+      "text_slp1": "uparisvidAsIditi ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.103",
+      "text_slp1": "svaritamAmreqite'sUyAsammatikopakutsanezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.104",
+      "text_slp1": "kziyA''SIHprEzezu tiN AkANkzam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.105",
+      "text_slp1": "anantyasyApi praSnAKyAnayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.106",
+      "text_slp1": "plutAvEca idutO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.107",
+      "text_slp1": "eco'pragfhyasyAdUrAdDUte pUrvasyArDasyAduttarasyedutO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.2.108",
+      "text_slp1": "tayoryvAvaci saMhitAyAm",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.3.1",
+      "text_slp1": "matuvaso ru sambudDO Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.3",
+      "text_slp1": "Ato'wi nityam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.5",
+      "text_slp1": "samaH suwi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.6",
+      "text_slp1": "pumaH Kayyampare",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.8",
+      "text_slp1": "uBayaTarkzu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.9",
+      "text_slp1": "dIrGAdawi samAnapAde",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.10",
+      "text_slp1": "nFn pe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.11",
+      "text_slp1": "svatavAn pAyO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.12",
+      "text_slp1": "kAnAmreqite",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.18",
+      "text_slp1": "vyorlaGuprayatnataraH SAkawAyanasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.20",
+      "text_slp1": "oto gArgyasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.21",
+      "text_slp1": "uYi ca pade",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.25",
+      "text_slp1": "mo rAji samaH kvO",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.26",
+      "text_slp1": "he mapare vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.27",
+      "text_slp1": "napare naH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.33",
+      "text_slp1": "maya uYo vo vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.43",
+      "text_slp1": "dvistriScaturiti kftvo'rTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.44",
+      "text_slp1": "isusoH sAmarTye",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.45",
+      "text_slp1": "nityaM samAse'nuttarapadasTasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.47",
+      "text_slp1": "aDaHSirasI pade",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.49",
+      "text_slp1": "Candasi vA'prAmreqitayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.50",
+      "text_slp1": "kaHkaratkaratikfDikftezvanaditeH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.51",
+      "text_slp1": "paYcamyAH parAvaDyarTe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.52",
+      "text_slp1": "pAtO ca bahulam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.53",
+      "text_slp1": "zazWyAH patiputrapfzWapArapadapayaspozezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.54",
+      "text_slp1": "iqAyA vA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.55",
+      "text_slp1": "apadAntasya mUrDanyaH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.3.57",
+      "text_slp1": "iRkoH",
+      "source_taxonomy": [
+        "adhikara"
+      ]
+    },
+    {
+      "rule_id": "8.3.63",
+      "text_slp1": "prAksitAdaqvyavAye'pi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.75",
+      "text_slp1": "pariskandaH prAcyaBaratezu",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.83",
+      "text_slp1": "jyotirAyuzaH stomaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.86",
+      "text_slp1": "aBinisaH stanaH SabdasaMjYAyAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.89",
+      "text_slp1": "ninadIByAM snAteH kOSale",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.90",
+      "text_slp1": "sUtraM pratizRAtam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.91",
+      "text_slp1": "kapizWalo gotre",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.92",
+      "text_slp1": "prazWo'gragAmini",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.93",
+      "text_slp1": "vfkzAsanayorvizwaraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.94",
+      "text_slp1": "CandonAmni ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.95",
+      "text_slp1": "gaviyuDiByAM sTiraH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.99",
+      "text_slp1": "eti saMjYAyAmagAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.100",
+      "text_slp1": "nakzatrAdvA",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.102",
+      "text_slp1": "nisastapatAvanAsevane",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.103",
+      "text_slp1": "yuzmattattatakzuHzvantaHpAdam",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.104",
+      "text_slp1": "yajuzyekezAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.105",
+      "text_slp1": "stutastomayoSCandasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.106",
+      "text_slp1": "pUrvapadAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.107",
+      "text_slp1": "suYaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.108",
+      "text_slp1": "sanoteranaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.109",
+      "text_slp1": "saheH pftanartAByAM ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.114",
+      "text_slp1": "pratistabDanistabDO ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.116",
+      "text_slp1": "stamBusivusahAM caNi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.3.119",
+      "text_slp1": "nivyaBiByo'qvyavAye vA Candasi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.3",
+      "text_slp1": "pUrvapadAt saMjYAyAmagaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.4",
+      "text_slp1": "vanaM puragAmiSrakAsiDrakASArikAkowarA'greByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.5",
+      "text_slp1": "pranirantaHSarekzuplakzAmrakArzyaKadirapIyUkzAByo'saMjYAyAmapi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.6",
+      "text_slp1": "viBAzOzaDivanaspatiByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.7",
+      "text_slp1": "ahno'dantAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.9",
+      "text_slp1": "pAnaM deSe",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.10",
+      "text_slp1": "vA BAvakaraRayoH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.13",
+      "text_slp1": "kumati ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.20",
+      "text_slp1": "antaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.26",
+      "text_slp1": "CandasyfdavagrahAt",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.27",
+      "text_slp1": "naSca DAtusToruzuByaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.38",
+      "text_slp1": "padavyavAye'pi",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.46",
+      "text_slp1": "aco rahAByAM dve",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.47",
+      "text_slp1": "anaci ca",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.48",
+      "text_slp1": "nAdinyAkroSe putrasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.49",
+      "text_slp1": "Saro'ci",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.50",
+      "text_slp1": "tripraBftizu SAkawAyanasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.51",
+      "text_slp1": "sarvatra SAkalyasya",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.52",
+      "text_slp1": "dIrGAdAcAryARAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.57",
+      "text_slp1": "aRo'pragfhyasyAnunAsikaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.66",
+      "text_slp1": "udAttAdanudAttasya svaritaH",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    },
+    {
+      "rule_id": "8.4.67",
+      "text_slp1": "nodAttasvaritodayamagArgyakASyapagAlavAnAm",
+      "source_taxonomy": [
+        "vidhi"
+      ]
+    }
+  ]
+}
