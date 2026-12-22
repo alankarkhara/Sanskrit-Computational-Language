@@ -83,11 +83,12 @@ fn run_before_it_agama_at_index(p: &mut Prakriya, i: usize) -> Option<()> {
     let apit = !n.has_tag(T::pit);
     let n_is_lit = n.has_lakara(Lit);
 
-    if !cur.is_samyoganta() && n_is_lit && !n.has_tag(T::pit) {
-        ap.add_kit("1.2.5", i_n);
-    } else if cur.has_text_in(&["BU", "inD"]) && n_is_lit && apit {
-        // baBUva
+    if cur.has_text_in(&["BU", "inD"]) && n_is_lit && apit {
+        // The named-root rule takes precedence over the generic non-cluster
+        // rule. Same kit designation, no change to the derived forms.
         ap.add_kit("1.2.6", i_n);
+    } else if !cur.is_samyoganta() && n_is_lit && !n.has_tag(T::pit) {
+        ap.add_kit("1.2.5", i_n);
     } else if n_is_lit && cur.has_text_in(&["SranT", "granT", "danB", "svanj"]) && apit {
         // Optional per Siddhanta-kaumudi.
         ap.optional_add_kit(Varttika("1.2.6.1"), i_n);

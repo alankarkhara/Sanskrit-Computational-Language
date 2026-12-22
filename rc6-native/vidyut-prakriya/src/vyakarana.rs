@@ -29,6 +29,24 @@ pub enum SclContext {
     AtmaPritiMaituna,
     /// Intense longing, explicitly supplied by the caller.
     AtmaPritiLalasa,
+    /// Study or recitation sense (7.2.26).
+    StudyRecitation,
+    /// Explicit Vedic lexical use of variable vocalic-r substitution (7.1.103).
+    VedicRtVariation,
+    /// Exact Vedic sani + perfect-participle sequence (7.2.69).
+    VedicSaniSequence,
+    /// Place named after its maker or cause (4.2.68).
+    PlaceCreatedBy,
+    /// Place named for its inhabitants (4.2.69).
+    PlaceOfResidence,
+    /// Place named for a nearby feature (4.2.70).
+    PlaceNearby,
+    /// Place of ancestral residence (4.3.90).
+    AncestralResidence,
+    /// Explicit intransitive human speech after anu (1.3.49).
+    IntransitiveHumanSpeech,
+    /// Action undertaken for the agent's benefit (1.3.73).
+    AgentBenefit,
 }
 
 /// An interface to the Ashtadhyayi and its related works.

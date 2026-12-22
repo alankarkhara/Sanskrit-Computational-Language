@@ -1819,7 +1819,7 @@ fn try_add_strilinga_pratyayas(kp: &mut KrtPrakriya) -> Option<bool> {
 
         if matches {
             // Uti, yUti, ...
-            kp.try_add_with(Varttika("3.3.97"), ktin, |p| {
+            kp.try_add_with("3.3.97", ktin, |p| {
                 p.set(i_dhatu_start, |t| {
                     t.set_text(sub);
                     t.add_tag(T::Complete)
@@ -1896,6 +1896,15 @@ fn try_add_strilinga_pratyayas(kp: &mut KrtPrakriya) -> Option<bool> {
 /// Runs the rules that add a krt-pratyaya to a given dhatu. Returns whether a pratyaya was added.
 pub fn run(p: &mut Prakriya, krt: BaseKrt) -> bool {
     let mut kp = KrtPrakriya::new(p, krt);
+
+    // 7.2.26 is a nipatana for the causative of vrt in the study sense.
+    // Restrict to the explicitly supplied, unprefixed kta witness.
+    if krt == BaseKrt::kta && kp.p.config.scl_context == crate::SclContext::StudyRecitation
+        && kp.has_sanadi("vftu~\\", S::Ric) && kp.i_dhatu == 0
+    {
+        kp.do_nipatana("7.2.26", "vftta");
+        return true;
+    }
 
     if krt==BaseKrt::ac && kp.dhatu_end().is_u(Au::SIN)
         && kp.p.terms().iter().any(|t| t.is_sup() && t.has_tag(T::V7)) {

@@ -521,6 +521,15 @@ fn try_dhatu_rt_adesha(p: &mut Prakriya, i: usize) -> Option<()> {
     }
 
     if dhatu.has_antya('F') {
+        // 7.1.103: bounded explicit Vedic variation; do not enable every
+        // possible bahulam variant in ordinary chandas mode.
+        if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicRtVariation
+            && dhatu.has_text_in(&["tF", "gF", "pF", "vF"])
+        {
+            let sub = if dhatu.has_upadha(OSHTHYA) { "ir" } else { "ur" };
+            if p.optional_run_at("7.1.103", i, op::antya(sub)) { return Some(()); }
+        }
+        let dhatu = p.get(i)?;
         if dhatu.has_upadha(OSHTHYA) {
             p.run_at("7.1.102", i, op::antya("ur"));
         } else {

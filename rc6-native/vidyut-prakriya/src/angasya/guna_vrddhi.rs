@@ -720,7 +720,12 @@ fn try_guna_adesha(p: &mut Prakriya, i_anga: usize, i_n: usize) -> Option<()> {
     } else {
         let is_yan_luk = || gp.p.has(i_anga + 1, |t| t.is(S::yaN) && t.is_lupta());
         // Exceptions
-        if anga.has_text_in(&["BU", "sU"])
+        if gp.p.is_chandasi() && anga.has_text("BU") && is_yan_luk()
+            && n.is_tin() && n.has_lakara(Lot) && n.has_text("tu")
+        {
+            // The boBUtu prescription of 7.4.65 blocks guna in this slot.
+            gp.try_block("7.4.65");
+        } else if anga.has_text_in(&["BU", "sU"])
             && n.is_tin()
             && piti_sarvadhatuke
             // See KV on 7.3.88 for why we exclude yaN-luk forms (boBoti, etc.)

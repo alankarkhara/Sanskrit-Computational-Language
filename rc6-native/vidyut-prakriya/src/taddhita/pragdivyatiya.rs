@@ -807,10 +807,16 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
                 tp.try_add("4.2.71", aY);
             } else {
                 // This is the fourfold sense in which these pratyayas are added.
-                try_base_cases(tp, "4.2.67");
-                try_base_cases(tp, "4.2.68");
-                try_base_cases(tp, "4.2.69");
-                try_base_cases(tp, "4.2.70");
+                // The four meanings share affixes, but are not the same
+                // semantic relation. Legacy unspecified requests keep the
+                // original base selection; callers may disambiguate explicitly.
+                let rule = match tp.p.config.scl_context {
+                    crate::SclContext::PlaceCreatedBy => "4.2.68",
+                    crate::SclContext::PlaceOfResidence => "4.2.69",
+                    crate::SclContext::PlaceNearby => "4.2.70",
+                    _ => "4.2.67",
+                };
+                try_base_cases(tp, rule);
             }
         }
     });
@@ -964,8 +970,10 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
             };
             tp.try_add("4.3.94", sub);
         } else {
-            try_shaishika_rules(tp, "4.3.89");
-            try_shaishika_rules(tp, "4.3.90");
+            let rule = if tp.p.config.scl_context == crate::SclContext::AncestralResidence {
+                "4.3.90"
+            } else { "4.3.89" };
+            try_shaishika_rules(tp, rule);
         }
     });
 

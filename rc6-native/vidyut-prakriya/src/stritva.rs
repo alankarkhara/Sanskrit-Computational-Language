@@ -197,7 +197,9 @@ pub(crate) fn try_ittva_before_aap(p: &mut Prakriya) -> Option<()> {
         return None;
     }
     if p.terms()[..i_k].iter().any(|t| t.has_u_in(&["yad", "tad"])) {
-        // 7.3.45 na yAsayoH
+        // 7.3.45 is a real prohibition: persist the blocked operation,
+        // independently of whether step logging is enabled.
+        p.add_tag_at("7.3.45", i_k, T::FlagNoIttva);
         return None;
     }
     if p.has(i_k, |t| t.has_tag(T::FlagNoIttva)) && p.history().iter().any(|s| matches!(s.rule().code(), "7.3.46" | "7.3.47" | "7.3.48")) {

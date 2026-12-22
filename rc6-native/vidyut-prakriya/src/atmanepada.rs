@@ -241,8 +241,12 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
         pp.optional_atma("1.3.46");
     } else if pp.has_all_upasargas(&[U::sam, U::pra]) && dhatu.has_u("vada~") {
         pp.optional_atma("1.3.48");
+    } else if pp.is(&[U::anu], &["vada~"]) && pp.p.config.scl_context == crate::SclContext::IntransitiveHumanSpeech {
+        pp.atma("1.3.49");
     } else if pp.has_all_upasargas(&[U::vi, U::pra]) && dhatu.has_u("vada~") {
-        pp.optional_atma("1.3.49");
+        // Legacy optional behavior retained; the reciprocal vi+pra pattern
+        // belongs to 1.3.50, not the anu/intransitive condition.
+        pp.optional_atma("1.3.50");
     } else if pp.is(&[], &["vada~"]) {
         pp.optional_atma("1.3.47");
         // 1.3.48 - 1.3.50 can be handled with 1.3.47.
@@ -299,6 +303,8 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
                 p.set(i - 1, |t| t.add_tag(T::ArthaHetubhaya));
             });
         }
+    } else if pp.is(&[U::apa], &["vada~"]) && pp.p.config.scl_context == crate::SclContext::AgentBenefit {
+        pp.atma("1.3.73");
     } else if pp.is(&[U::apa], &["vad"]) {
         // TODO: 1.3.67 - 1.3.71.
         // 1.3.72 is further below.

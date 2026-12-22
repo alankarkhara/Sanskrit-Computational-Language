@@ -234,6 +234,17 @@ pub fn run_for_kvasu_pratyaya(p: &mut Prakriya, i: usize) -> Option<bool> {
     }
 
     let dhatu = ip.anga();
+    if ip.p.is_chandasi() && ip.p.config.scl_context == crate::SclContext::VedicSaniSequence
+        && dhatu.has_u_in(&["zaRa~", "zaRu~^"]) && i > 0 && ip.p.has(i-1, |t| t.is_abhyasa())
+    {
+        // In this explicitly established collocation, restore the reduplicant
+        // and non-e-grade stem, and insert iw as prescribed.
+        ip.try_add_with("7.2.69", |p| {
+            p.set(i-1, |t| t.set_text("sa"));
+            p.set(i, |t| t.set_text("san"));
+        });
+        return Some(true);
+    }
 
     // Dhatus that start with vowels (Adivas, ASivas, ...)
     let is_ac_adi = dhatu.has_adi(AC);

@@ -274,7 +274,8 @@ fn try_add_num_agama(p: &mut Prakriya, i: usize) {
 /// one.
 pub(crate) fn gati_padas() -> impl Iterator<Item = (&'static str, &'static str)> {
     let uryadi = URYADI.items().iter().map(|x| (*x, "1.4.61"));
-    std::iter::once(("antar", "1.4.65")).chain(uryadi)
+    [("antar", "1.4.65"), ("puras", "1.4.67"), ("astam", "1.4.68"),
+     ("acCa", "1.4.69")].into_iter().chain(uryadi)
 }
 
 /// The dhatus that `cvi` and `qAc` go with (*kfBvasti-yoga*).
@@ -286,6 +287,11 @@ fn add_gati(p: &mut Prakriya, i: usize, kind: GatiKind, word: &str) -> Option<()
     let (taddhita, allowed): (Taddhita, &[&str]) = match kind {
         GatiKind::Pada => {
             let (_, rule) = gati_padas().find(|(x, _)| *x == word)?;
+            // For acCa, restrict this bounded implementation to the two
+            // source examples (motion gam and speech vad).
+            if word == "acCa" && !p.terms().iter().any(|t| t.has_u_in(&["ga\\mx~", "vada~"])) {
+                return None;
+            }
             p.insert(i, Term::make_upadesha(word));
             // Not through `try_nipata_rules`, where 1.4.65 is optional: asking for the gati asks
             // for its sense (aparigraha).

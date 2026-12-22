@@ -51,6 +51,15 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         Some("kathaka_yajus") if q.chandasi && matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::KathakaYajus,
         Some("atma_priti_maituna") if matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::AtmaPritiMaituna,
         Some("atma_priti_lalasa") if matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::AtmaPritiLalasa,
+        Some("study_recitation") if q.mode == "krdanta" => SclContext::StudyRecitation,
+        Some("vedic_rt_variation") if q.chandasi && matches!(q.mode.as_str(), "tinanta" | "krdanta") => SclContext::VedicRtVariation,
+        Some("vedic_sani_sequence") if q.chandasi && q.mode == "krdanta" => SclContext::VedicSaniSequence,
+        Some("place_created_by") if q.mode == "taddhita" => SclContext::PlaceCreatedBy,
+        Some("place_of_residence") if q.mode == "taddhita" => SclContext::PlaceOfResidence,
+        Some("place_nearby") if q.mode == "taddhita" => SclContext::PlaceNearby,
+        Some("ancestral_residence") if q.mode == "taddhita" => SclContext::AncestralResidence,
+        Some("intransitive_human_speech") if q.mode == "tinanta" => SclContext::IntransitiveHumanSpeech,
+        Some("agent_benefit") if q.mode == "tinanta" => SclContext::AgentBenefit,
         _ => return Err("unsupported or incompatible explicit scl_context".into()),
     };
     let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).scl_context(context).build();
