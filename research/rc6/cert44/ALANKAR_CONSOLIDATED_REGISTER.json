@@ -1,0 +1,3471 @@
+{
+  "aliases": {
+    "AL-CL-001": [
+      "AL-CL-001"
+    ],
+    "AL-CMP-001": [
+      "AL-CMP-001"
+    ],
+    "AL-CMP-002": [
+      "AL-CMP-002"
+    ],
+    "AL-CMP-003": [
+      "AL-CMP-003"
+    ],
+    "AL-CMP-004": [
+      "AL-CMP-004"
+    ],
+    "AL-CMP-005": [
+      "AL-CMP-005"
+    ],
+    "AL-EN-001": [
+      "AL-EN-001"
+    ],
+    "AL-EN-002": [
+      "AL-EN-002"
+    ],
+    "AL-EN-003": [
+      "AL-EN-003"
+    ],
+    "AL-EN-004": [
+      "AL-EN-004"
+    ],
+    "AL-INT-001": [
+      "AL-INT-001"
+    ],
+    "AL-INT-002": [
+      "AL-INT-002"
+    ],
+    "AL-INT-003": [
+      "AL-INT-003"
+    ],
+    "AL-INT-004": [
+      "AL-INT-004"
+    ],
+    "AL-INT-005": [
+      "AL-INT-005"
+    ],
+    "AL-LEG-RC5-C-CANONICAL": [
+      "AL-LEG-RC5-C-CANONICAL"
+    ],
+    "AL-LEG-RC5-C-EXTENDED": [
+      "AL-LEG-RC5-C-EXTENDED"
+    ],
+    "AL-LEG-RC5-C-REPLAY": [
+      "AL-LEG-RC5-C-REPLAY"
+    ],
+    "AL-LEG-RC5-C-REVIEW-INTEROP": [
+      "AL-LEG-RC5-C-REVIEW-INTEROP"
+    ],
+    "AL-LEG-RC5-C-WIRE": [
+      "AL-LEG-RC5-C-WIRE"
+    ],
+    "AL-LEG-RC5-C-WORKFLOW-WIRE": [
+      "AL-LEG-RC5-C-WORKFLOW-WIRE"
+    ],
+    "AL-LEG-RC5-G-AGREEMENT": [
+      "AL-LEG-RC5-G-AGREEMENT"
+    ],
+    "AL-LEG-RC5-G-COMPOUND-CONTEXT": [
+      "AL-LEG-RC5-G-COMPOUND-CONTEXT"
+    ],
+    "AL-LEG-RC5-G-GENERATED-NOMINAL": [
+      "AL-LEG-RC5-G-GENERATED-NOMINAL"
+    ],
+    "AL-LEG-RC5-G-MIXED-AGREEMENT": [
+      "AL-LEG-RC5-G-MIXED-AGREEMENT"
+    ],
+    "AL-LEG-RC5-G-SAHA": [
+      "AL-LEG-RC5-G-SAHA"
+    ],
+    "AL-LEG-RC5-G-VINA": [
+      "AL-LEG-RC5-G-VINA"
+    ],
+    "AL-LEG-RC5-G-VOCATIVE": [
+      "AL-LEG-RC5-G-VOCATIVE"
+    ],
+    "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW": [
+      "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW"
+    ],
+    "AL-LEG-RC5-W-CALC-REPLAY": [
+      "AL-LEG-RC5-W-CALC-REPLAY"
+    ],
+    "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN": [
+      "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN"
+    ],
+    "AL-LEG-RC5-W-CANDIDATE-COLLECTION": [
+      "AL-LEG-RC5-W-CANDIDATE-COLLECTION"
+    ],
+    "AL-LEG-RC5-W-CANDIDATE-SOURCE-REPLAY": [
+      "AL-LEG-RC5-W-CANDIDATE-SOURCE-REPLAY"
+    ],
+    "AL-LEG-RC5-W-CANDIDATE-SUBSET-PRESERVE": [
+      "AL-LEG-RC5-W-CANDIDATE-SUBSET-PRESERVE"
+    ],
+    "AL-LEG-RC5-W-CLARIFICATION-CHAIN": [
+      "AL-LEG-RC5-W-CLARIFICATION-CHAIN"
+    ],
+    "AL-LEG-RC5-W-CLARIFICATION-SIGNATURE": [
+      "AL-LEG-RC5-W-CLARIFICATION-SIGNATURE"
+    ],
+    "AL-LEG-RC5-W-E5": [
+      "AL-LEG-RC5-W-E5"
+    ],
+    "AL-LEG-RC5-W-FORCE": [
+      "AL-LEG-RC5-W-FORCE"
+    ],
+    "AL-LEG-RC5-W-GUARD": [
+      "AL-LEG-RC5-W-GUARD"
+    ],
+    "AL-LEG-RC5-W-HANDOFF": [
+      "AL-LEG-RC5-W-HANDOFF"
+    ],
+    "AL-LEG-RC5-W-INDEPENDENT-CONTEXT": [
+      "AL-LEG-RC5-W-INDEPENDENT-CONTEXT"
+    ],
+    "AL-LEG-RC5-W-ORDERED-PREFIX": [
+      "AL-LEG-RC5-W-ORDERED-PREFIX"
+    ],
+    "AL-LEG-RC5-W-PENDING-CHALLENGE": [
+      "AL-LEG-RC5-W-PENDING-CHALLENGE"
+    ],
+    "AL-LEG-RC5-W-PRECISION": [
+      "AL-LEG-RC5-W-PRECISION"
+    ],
+    "AL-LEG-RC5-W-PROPOSAL-ISOLATION": [
+      "AL-LEG-RC5-W-PROPOSAL-ISOLATION"
+    ],
+    "AL-LEG-RC5-W-PROTECTED-REVIEW": [
+      "AL-LEG-RC5-W-PROTECTED-REVIEW"
+    ],
+    "AL-LEG-RC5-W-QUANTIFIED": [
+      "AL-LEG-RC5-W-QUANTIFIED"
+    ],
+    "AL-LEG-RC5-W-REFERENCE": [
+      "AL-LEG-RC5-W-REFERENCE"
+    ],
+    "AL-LEG-RC5-W-REVIEW-EDITION": [
+      "AL-LEG-RC5-W-REVIEW-EDITION"
+    ],
+    "AL-LEG-RC5-W-REVIEW-SCOPE-DISPATCH": [
+      "AL-LEG-RC5-W-REVIEW-SCOPE-DISPATCH"
+    ],
+    "AL-LEG-RC5-W-SELECTION": [
+      "AL-LEG-RC5-W-SELECTION"
+    ],
+    "AL-LEG-RC5-W-SIGNED-REVIEW": [
+      "AL-LEG-RC5-W-SIGNED-REVIEW"
+    ],
+    "AL-LEG-RC5-W-WITNESS-DISCOVER": [
+      "AL-LEG-RC5-W-WITNESS-DISCOVER"
+    ],
+    "AL-LEG-RC5-W-WITNESS-REVALIDATE": [
+      "AL-LEG-RC5-W-WITNESS-REVALIDATE"
+    ],
+    "AL-LEG-RC5-W-WITNESS-SCOPE": [
+      "AL-LEG-RC5-W-WITNESS-SCOPE"
+    ],
+    "AL-LEG-SCL-E410-GRAPH": [
+      "AL-LEG-SCL-E410-GRAPH"
+    ],
+    "AL-LEG-SCL-E411-PARAGRAPH": [
+      "AL-LEG-SCL-E411-PARAGRAPH"
+    ],
+    "AL-LEG-SCL-E412-EVENTS": [
+      "AL-LEG-SCL-E412-EVENTS"
+    ],
+    "AL-LEG-SCL-E413-NATIVE": [
+      "AL-LEG-SCL-E413-NATIVE"
+    ],
+    "AL-LEG-SCL-E414-QUANTIFIED": [
+      "AL-LEG-SCL-E414-QUANTIFIED"
+    ],
+    "AL-LEG-SCL-E415-CONNECTIVES": [
+      "AL-LEG-SCL-E415-CONNECTIVES"
+    ],
+    "AL-LEG-SCL-E416-DISCOURSE": [
+      "AL-LEG-SCL-E416-DISCOURSE"
+    ],
+    "AL-LEG-SCL-E417-UNIFIED": [
+      "AL-LEG-SCL-E417-UNIFIED"
+    ],
+    "AL-LEG-SCL-E418-IMPLICIT": [
+      "AL-LEG-SCL-E418-IMPLICIT"
+    ],
+    "AL-LEG-SCL-E419-SUBORDINATE": [
+      "AL-LEG-SCL-E419-SUBORDINATE"
+    ],
+    "AL-LEG-SCL-E420-PRODUCTIVE": [
+      "AL-LEG-SCL-E420-PRODUCTIVE"
+    ],
+    "AL-LEG-SCL-E421-PURE-COMPUTE": [
+      "AL-LEG-SCL-E421-PURE-COMPUTE"
+    ],
+    "AL-LEG-SCL-E422-EXPRESSION": [
+      "AL-LEG-SCL-E422-EXPRESSION"
+    ],
+    "AL-LEG-SCL-E423-DEPENDENCY": [
+      "AL-LEG-SCL-E423-DEPENDENCY"
+    ],
+    "AL-LEG-SCL-E424-CACHE": [
+      "AL-LEG-SCL-E424-CACHE"
+    ],
+    "AL-LEG-SCL-E425-PARALLEL": [
+      "AL-LEG-SCL-E425-PARALLEL"
+    ],
+    "AL-LEG-SCL-E426-CONTROL": [
+      "AL-LEG-SCL-E426-CONTROL"
+    ],
+    "AL-LEG-SCL-E427-PERMIT": [
+      "AL-LEG-SCL-E427-PERMIT"
+    ],
+    "AL-LEG-SCL-E428-OPERATIONS": [
+      "AL-LEG-SCL-E428-OPERATIONS"
+    ],
+    "AL-LEG-SCL-E429-ATOMIC-WORKFLOW": [
+      "AL-LEG-SCL-E429-ATOMIC-WORKFLOW"
+    ],
+    "AL-LEG-SCL-E430-AMBIGUITY-ASSURANCE": [
+      "AL-LEG-SCL-E430-AMBIGUITY-ASSURANCE"
+    ],
+    "AL-LEG-SCL-E431-INDEPENDENT-COMPARATOR": [
+      "AL-LEG-SCL-E431-INDEPENDENT-COMPARATOR"
+    ],
+    "AL-LEG-SCL-E432-DELEGATION": [
+      "AL-LEG-SCL-E432-DELEGATION"
+    ],
+    "AL-LEG-SCL-E433-INTAKE": [
+      "AL-LEG-SCL-E433-INTAKE"
+    ],
+    "AL-LEG-SCL-E434-TRANSACTION": [
+      "AL-LEG-SCL-E434-TRANSACTION"
+    ],
+    "AL-LEG-SCL-E435-ADAPTER": [
+      "AL-LEG-SCL-E435-ADAPTER"
+    ],
+    "AL-LEG-SCL-E436-CALENDAR": [
+      "AL-LEG-SCL-E436-CALENDAR"
+    ],
+    "AL-LEG-SCL-E436-MINIMAX": [
+      "AL-LEG-SCL-E436-MINIMAX"
+    ],
+    "AL-LEG-SCL-E439-COMPARATOR": [
+      "AL-LEG-SCL-E439-COMPARATOR"
+    ],
+    "AL-LEG-SCL-E440-REVIEW": [
+      "AL-LEG-SCL-E440-REVIEW"
+    ],
+    "AL-LEG-SCL-E441-SIGNED-DIALOGUE": [
+      "AL-LEG-SCL-E441-SIGNED-DIALOGUE"
+    ],
+    "AL-LEG-SCL-E442-EVALUATION": [
+      "AL-LEG-SCL-E442-EVALUATION"
+    ],
+    "AL-LEG-SCL-E444-ENGLISH-BRIDGE": [
+      "AL-LEG-SCL-E444-ENGLISH-BRIDGE"
+    ],
+    "AL-LEG-SCL-E445-EXECUTION-GATE": [
+      "AL-LEG-SCL-E445-EXECUTION-GATE"
+    ],
+    "AL-LEG-SCL-E445-LARGE-PARTITION": [
+      "AL-LEG-SCL-E445-LARGE-PARTITION"
+    ],
+    "AL-LEG-SCL-E446-ADVISORY-ISOLATION": [
+      "AL-LEG-SCL-E446-ADVISORY-ISOLATION"
+    ],
+    "AL-LEG-SCL-E446-EXECUTION-REFUSAL": [
+      "AL-LEG-SCL-E446-EXECUTION-REFUSAL"
+    ],
+    "AL-LEG-SCL-E446-FALLBACK-PARITY": [
+      "AL-LEG-SCL-E446-FALLBACK-PARITY"
+    ],
+    "AL-LEG-SCL-E446-LOCAL-HYPOTHESES": [
+      "AL-LEG-SCL-E446-LOCAL-HYPOTHESES"
+    ],
+    "AL-LEG-SCL-E446-LOSSLESS-PROSE": [
+      "AL-LEG-SCL-E446-LOSSLESS-PROSE"
+    ],
+    "AL-LEG-SCL-E446-MATCHED-BASELINE": [
+      "AL-LEG-SCL-E446-MATCHED-BASELINE"
+    ],
+    "AL-LEG-SCL-E446-SOURCE-REPLAY": [
+      "AL-LEG-SCL-E446-SOURCE-REPLAY"
+    ],
+    "AL-LEG-SCL-E446-WHOLE-CONFIRMATION": [
+      "AL-LEG-SCL-E446-WHOLE-CONFIRMATION"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-APPROVED": [
+      "AL-LEG-SCL-RC3-NATIVE-APPROVED"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-AUTHORIZATION": [
+      "AL-LEG-SCL-RC3-NATIVE-AUTHORIZATION"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-CLARIFICATION-CONFLICT": [
+      "AL-LEG-SCL-RC3-NATIVE-CLARIFICATION-CONFLICT"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-DELIVERY-BINDING": [
+      "AL-LEG-SCL-RC3-NATIVE-DELIVERY-BINDING"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-DELIVERY-STATUS": [
+      "AL-LEG-SCL-RC3-NATIVE-DELIVERY-STATUS"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-HELD-BY": [
+      "AL-LEG-SCL-RC3-NATIVE-HELD-BY"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-HOLDER-AFTER": [
+      "AL-LEG-SCL-RC3-NATIVE-HOLDER-AFTER"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-IS-ON": [
+      "AL-LEG-SCL-RC3-NATIVE-IS-ON"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-MAY-CONTINUE": [
+      "AL-LEG-SCL-RC3-NATIVE-MAY-CONTINUE"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-NEEDS-ROLE": [
+      "AL-LEG-SCL-RC3-NATIVE-NEEDS-ROLE"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-PUBLISH-OUTPUT": [
+      "AL-LEG-SCL-RC3-NATIVE-PUBLISH-OUTPUT"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-READ-STATUS": [
+      "AL-LEG-SCL-RC3-NATIVE-READ-STATUS"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-REPLAY-MATCHES": [
+      "AL-LEG-SCL-RC3-NATIVE-REPLAY-MATCHES"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-SAME-REFERENT": [
+      "AL-LEG-SCL-RC3-NATIVE-SAME-REFERENT"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-SUPPORTED-EFFECT": [
+      "AL-LEG-SCL-RC3-NATIVE-SUPPORTED-EFFECT"
+    ],
+    "AL-LEG-SCL-RC3-NATIVE-UNIQUE-REFERENCE": [
+      "AL-LEG-SCL-RC3-NATIVE-UNIQUE-REFERENCE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-ALLOWED-ACTION": [
+      "AL-LEG-SCL-RC4-NATIVE-ALLOWED-ACTION"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-ALLOWED-SNAPSHOT": [
+      "AL-LEG-SCL-RC4-NATIVE-ALLOWED-SNAPSHOT"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE": [
+      "AL-LEG-SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE": [
+      "AL-LEG-SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-CAN-OVERRIDE": [
+      "AL-LEG-SCL-RC4-NATIVE-CAN-OVERRIDE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY": [
+      "AL-LEG-SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON": [
+      "AL-LEG-SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-DOMAINS-OVERLAP": [
+      "AL-LEG-SCL-RC4-NATIVE-DOMAINS-OVERLAP"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS": [
+      "AL-LEG-SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND": [
+      "AL-LEG-SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE": [
+      "AL-LEG-SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-FITS-WINDOW": [
+      "AL-LEG-SCL-RC4-NATIVE-FITS-WINDOW"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT": [
+      "AL-LEG-SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME": [
+      "AL-LEG-SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-GUARD-STATUS": [
+      "AL-LEG-SCL-RC4-NATIVE-GUARD-STATUS"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER": [
+      "AL-LEG-SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-INVERSE-TRANSFER": [
+      "AL-LEG-SCL-RC4-NATIVE-INVERSE-TRANSFER"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE": [
+      "AL-LEG-SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-PRECEDES": [
+      "AL-LEG-SCL-RC4-NATIVE-PRECEDES"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-PROSE-EVENT-WORLD": [
+      "AL-LEG-SCL-RC4-NATIVE-PROSE-EVENT-WORLD"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED": [
+      "AL-LEG-SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE": [
+      "AL-LEG-SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-QUANTITY-MATCHES": [
+      "AL-LEG-SCL-RC4-NATIVE-QUANTITY-MATCHES"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS": [
+      "AL-LEG-SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-REQUIRED-STATUS": [
+      "AL-LEG-SCL-RC4-NATIVE-REQUIRED-STATUS"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED": [
+      "AL-LEG-SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-SAME-SCOPE": [
+      "AL-LEG-SCL-RC4-NATIVE-SAME-SCOPE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE": [
+      "AL-LEG-SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE"
+    ],
+    "AL-LEG-SCL-RC4-NATIVE-UNIQUE-BINDING": [
+      "AL-LEG-SCL-RC4-NATIVE-UNIQUE-BINDING"
+    ],
+    "AL-PAR-001": [
+      "AL-PAR-001"
+    ],
+    "AL-PAR-002": [
+      "AL-PAR-002"
+    ],
+    "AL-PAR-003": [
+      "AL-PAR-003"
+    ],
+    "AL-PAR-004": [
+      "AL-PAR-004"
+    ],
+    "AL-SEN-001": [
+      "AL-SEN-001"
+    ],
+    "AL-SEN-002": [
+      "AL-SEN-002"
+    ],
+    "AL-SEN-003": [
+      "AL-SEN-003"
+    ],
+    "AL-SEN-004": [
+      "AL-SEN-004"
+    ],
+    "AL-SEN-005": [
+      "AL-SEN-005"
+    ],
+    "AL-SEN-006": [
+      "AL-SEN-006"
+    ],
+    "AL-SEN-007": [
+      "AL-SEN-007"
+    ],
+    "AL-SRC-001": [
+      "AL-SRC-001"
+    ],
+    "AL-WF-001": [
+      "AL-WF-001"
+    ],
+    "INT-CALENDAR-01": [
+      "AL-LEG-SCL-E436-CALENDAR"
+    ],
+    "INT-CLARIFY-01": [
+      "AL-LEG-SCL-E436-MINIMAX",
+      "AL-LEG-SCL-E441-SIGNED-DIALOGUE",
+      "AL-LEG-SCL-E445-LARGE-PARTITION"
+    ],
+    "INT-DISC-01": [
+      "AL-LEG-SCL-E416-DISCOURSE",
+      "AL-LEG-SCL-E418-IMPLICIT",
+      "AL-LEG-RC5-W-REFERENCE"
+    ],
+    "INT-EN-01": [
+      "AL-LEG-SCL-E444-ENGLISH-BRIDGE",
+      "AL-LEG-SCL-E417-UNIFIED"
+    ],
+    "INT-EVID-01": [
+      "AL-LEG-RC5-W-SIGNED-REVIEW",
+      "AL-LEG-RC5-W-INDEPENDENT-CONTEXT",
+      "AL-LEG-SCL-E440-REVIEW"
+    ],
+    "INT-FORCE-01": [
+      "AL-LEG-RC5-W-FORCE",
+      "AL-LEG-SCL-E440-REVIEW"
+    ],
+    "INT-GRAM-01": [
+      "AL-LEG-SCL-E420-PRODUCTIVE",
+      "AL-LEG-RC5-G-GENERATED-NOMINAL"
+    ],
+    "INT-HANDOFF-01": [
+      "AL-LEG-SCL-E446-SOURCE-REPLAY",
+      "AL-LEG-RC5-W-HANDOFF",
+      "AL-LEG-RC5-C-REPLAY"
+    ],
+    "INT-SOURCE-01": [
+      "AL-LEG-SCL-E441-SIGNED-DIALOGUE",
+      "AL-LEG-SCL-E444-ENGLISH-BRIDGE"
+    ],
+    "INT-TEMPLATE-01": [
+      "AL-LEG-SCL-E444-ENGLISH-BRIDGE",
+      "AL-LEG-SCL-E416-DISCOURSE"
+    ],
+    "INT-TIME-01": [
+      "AL-LEG-RC5-W-PRECISION",
+      "AL-LEG-SCL-E436-CALENDAR",
+      "AL-LEG-SCL-E423-DEPENDENCY"
+    ],
+    "RC5-C-CANONICAL": [
+      "AL-LEG-RC5-C-CANONICAL"
+    ],
+    "RC5-C-EXTENDED": [
+      "AL-LEG-RC5-C-EXTENDED"
+    ],
+    "RC5-C-REPLAY": [
+      "AL-LEG-RC5-C-REPLAY"
+    ],
+    "RC5-C-REVIEW-INTEROP": [
+      "AL-LEG-RC5-C-REVIEW-INTEROP"
+    ],
+    "RC5-C-WIRE": [
+      "AL-LEG-RC5-C-WIRE"
+    ],
+    "RC5-C-WORKFLOW-WIRE": [
+      "AL-LEG-RC5-C-WORKFLOW-WIRE"
+    ],
+    "RC5-G-AGREEMENT": [
+      "AL-LEG-RC5-G-AGREEMENT"
+    ],
+    "RC5-G-COMPOUND-CONTEXT": [
+      "AL-LEG-RC5-G-COMPOUND-CONTEXT"
+    ],
+    "RC5-G-GENERATED-NOMINAL": [
+      "AL-LEG-RC5-G-GENERATED-NOMINAL"
+    ],
+    "RC5-G-MIXED-AGREEMENT": [
+      "AL-LEG-RC5-G-MIXED-AGREEMENT"
+    ],
+    "RC5-G-SAHA": [
+      "AL-LEG-RC5-G-SAHA"
+    ],
+    "RC5-G-VINA": [
+      "AL-LEG-RC5-G-VINA"
+    ],
+    "RC5-G-VOCATIVE": [
+      "AL-LEG-RC5-G-VOCATIVE"
+    ],
+    "RC5-W-CALC-DENY": [
+      "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW"
+    ],
+    "RC5-W-CALC-DENY/EVIDENCE/REVIEW": [
+      "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW"
+    ],
+    "RC5-W-CALC-DOMAIN": [
+      "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN"
+    ],
+    "RC5-W-CALC-EVIDENCE": [
+      "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW"
+    ],
+    "RC5-W-CALC-INPUT": [
+      "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN"
+    ],
+    "RC5-W-CALC-REPLAY": [
+      "AL-LEG-RC5-W-CALC-REPLAY"
+    ],
+    "RC5-W-CALC-REVIEW": [
+      "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW"
+    ],
+    "RC5-W-CALC-SCHEMA": [
+      "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN"
+    ],
+    "RC5-W-CALC-SCHEMA/INPUT/TYPE/DOMAIN": [
+      "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN"
+    ],
+    "RC5-W-CALC-TYPE": [
+      "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN"
+    ],
+    "RC5-W-CANDIDATE-COLLECTION": [
+      "AL-LEG-RC5-W-CANDIDATE-COLLECTION"
+    ],
+    "RC5-W-CANDIDATE-SOURCE-REPLAY": [
+      "AL-LEG-RC5-W-CANDIDATE-SOURCE-REPLAY"
+    ],
+    "RC5-W-CANDIDATE-SUBSET-PRESERVE": [
+      "AL-LEG-RC5-W-CANDIDATE-SUBSET-PRESERVE"
+    ],
+    "RC5-W-CLARIFICATION-CHAIN": [
+      "AL-LEG-RC5-W-CLARIFICATION-CHAIN"
+    ],
+    "RC5-W-CLARIFICATION-SIGNATURE": [
+      "AL-LEG-RC5-W-CLARIFICATION-SIGNATURE"
+    ],
+    "RC5-W-E5": [
+      "AL-LEG-RC5-W-E5"
+    ],
+    "RC5-W-FORCE": [
+      "AL-LEG-RC5-W-FORCE"
+    ],
+    "RC5-W-GUARD": [
+      "AL-LEG-RC5-W-GUARD"
+    ],
+    "RC5-W-HANDOFF": [
+      "AL-LEG-RC5-W-HANDOFF"
+    ],
+    "RC5-W-INDEPENDENT-CONTEXT": [
+      "AL-LEG-RC5-W-INDEPENDENT-CONTEXT"
+    ],
+    "RC5-W-ORDERED-PREFIX": [
+      "AL-LEG-RC5-W-ORDERED-PREFIX"
+    ],
+    "RC5-W-PENDING-CHALLENGE": [
+      "AL-LEG-RC5-W-PENDING-CHALLENGE"
+    ],
+    "RC5-W-PRECISION": [
+      "AL-LEG-RC5-W-PRECISION"
+    ],
+    "RC5-W-PROPOSAL-ISOLATION": [
+      "AL-LEG-RC5-W-PROPOSAL-ISOLATION"
+    ],
+    "RC5-W-PROTECTED-REVIEW": [
+      "AL-LEG-RC5-W-PROTECTED-REVIEW"
+    ],
+    "RC5-W-QUANTIFIED": [
+      "AL-LEG-RC5-W-QUANTIFIED"
+    ],
+    "RC5-W-REFERENCE": [
+      "AL-LEG-RC5-W-REFERENCE"
+    ],
+    "RC5-W-REVIEW-EDITION": [
+      "AL-LEG-RC5-W-REVIEW-EDITION"
+    ],
+    "RC5-W-REVIEW-SCOPE-DISPATCH": [
+      "AL-LEG-RC5-W-REVIEW-SCOPE-DISPATCH"
+    ],
+    "RC5-W-SELECTION": [
+      "AL-LEG-RC5-W-SELECTION"
+    ],
+    "RC5-W-SIGNED-REVIEW": [
+      "AL-LEG-RC5-W-SIGNED-REVIEW"
+    ],
+    "RC5-W-WITNESS-DISCOVER": [
+      "AL-LEG-RC5-W-WITNESS-DISCOVER"
+    ],
+    "RC5-W-WITNESS-REVALIDATE": [
+      "AL-LEG-RC5-W-WITNESS-REVALIDATE"
+    ],
+    "RC5-W-WITNESS-SCOPE": [
+      "AL-LEG-RC5-W-WITNESS-SCOPE"
+    ],
+    "SCL-ARG-PRESERVE": [
+      "AL-LEG-SCL-RC3-NATIVE-CLARIFICATION-CONFLICT"
+    ],
+    "SCL-AUTH-OBJECT": [
+      "AL-LEG-SCL-RC3-NATIVE-AUTHORIZATION"
+    ],
+    "SCL-AUTH-SIGN": [
+      "AL-LEG-SCL-RC3-NATIVE-APPROVED"
+    ],
+    "SCL-COMP-ATOMIC": [
+      "AL-LEG-SCL-RC3-NATIVE-PUBLISH-OUTPUT"
+    ],
+    "SCL-E410-GRAPH": [
+      "AL-LEG-SCL-E410-GRAPH"
+    ],
+    "SCL-E411-PARAGRAPH": [
+      "AL-LEG-SCL-E411-PARAGRAPH"
+    ],
+    "SCL-E412-EVENTS": [
+      "AL-LEG-SCL-E412-EVENTS"
+    ],
+    "SCL-E413-NATIVE": [
+      "AL-LEG-SCL-E413-NATIVE"
+    ],
+    "SCL-E414-QUANTIFIED": [
+      "AL-LEG-SCL-E414-QUANTIFIED"
+    ],
+    "SCL-E415-CONNECTIVES": [
+      "AL-LEG-SCL-E415-CONNECTIVES"
+    ],
+    "SCL-E416-DISCOURSE": [
+      "AL-LEG-SCL-E416-DISCOURSE"
+    ],
+    "SCL-E417-UNIFIED": [
+      "AL-LEG-SCL-E417-UNIFIED"
+    ],
+    "SCL-E418-IMPLICIT": [
+      "AL-LEG-SCL-E418-IMPLICIT"
+    ],
+    "SCL-E419-SUBORDINATE": [
+      "AL-LEG-SCL-E419-SUBORDINATE"
+    ],
+    "SCL-E420-PRODUCTIVE": [
+      "AL-LEG-SCL-E420-PRODUCTIVE"
+    ],
+    "SCL-E421-PURE-COMPUTE": [
+      "AL-LEG-SCL-E421-PURE-COMPUTE"
+    ],
+    "SCL-E422-EXPRESSION": [
+      "AL-LEG-SCL-E422-EXPRESSION"
+    ],
+    "SCL-E423-DEPENDENCY": [
+      "AL-LEG-SCL-E423-DEPENDENCY"
+    ],
+    "SCL-E424-CACHE": [
+      "AL-LEG-SCL-E424-CACHE"
+    ],
+    "SCL-E425-PARALLEL": [
+      "AL-LEG-SCL-E425-PARALLEL"
+    ],
+    "SCL-E426-CONTROL": [
+      "AL-LEG-SCL-E426-CONTROL"
+    ],
+    "SCL-E427-PERMIT": [
+      "AL-LEG-SCL-E427-PERMIT"
+    ],
+    "SCL-E428-OPERATIONS": [
+      "AL-LEG-SCL-E428-OPERATIONS"
+    ],
+    "SCL-E429-ATOMIC-WORKFLOW": [
+      "AL-LEG-SCL-E429-ATOMIC-WORKFLOW"
+    ],
+    "SCL-E430-AMBIGUITY-ASSURANCE": [
+      "AL-LEG-SCL-E430-AMBIGUITY-ASSURANCE"
+    ],
+    "SCL-E431-INDEPENDENT-COMPARATOR": [
+      "AL-LEG-SCL-E431-INDEPENDENT-COMPARATOR"
+    ],
+    "SCL-E432-DELEGATION": [
+      "AL-LEG-SCL-E432-DELEGATION"
+    ],
+    "SCL-E433-INTAKE": [
+      "AL-LEG-SCL-E433-INTAKE"
+    ],
+    "SCL-E434-TRANSACTION": [
+      "AL-LEG-SCL-E434-TRANSACTION"
+    ],
+    "SCL-E435-ADAPTER": [
+      "AL-LEG-SCL-E435-ADAPTER"
+    ],
+    "SCL-E436-CALENDAR": [
+      "AL-LEG-SCL-E436-CALENDAR"
+    ],
+    "SCL-E436-MINIMAX": [
+      "AL-LEG-SCL-E436-MINIMAX"
+    ],
+    "SCL-E439-COMPARATOR": [
+      "AL-LEG-SCL-E439-COMPARATOR"
+    ],
+    "SCL-E440-REVIEW": [
+      "AL-LEG-SCL-E440-REVIEW"
+    ],
+    "SCL-E441-SIGNED-DIALOGUE": [
+      "AL-LEG-SCL-E441-SIGNED-DIALOGUE"
+    ],
+    "SCL-E442-EVALUATION": [
+      "AL-LEG-SCL-E442-EVALUATION"
+    ],
+    "SCL-E444-ENGLISH-BRIDGE": [
+      "AL-LEG-SCL-E444-ENGLISH-BRIDGE"
+    ],
+    "SCL-E445-EXECUTION-GATE": [
+      "AL-LEG-SCL-E445-EXECUTION-GATE"
+    ],
+    "SCL-E445-LARGE-PARTITION": [
+      "AL-LEG-SCL-E445-LARGE-PARTITION"
+    ],
+    "SCL-E446-ADVISORY-ISOLATION": [
+      "AL-LEG-SCL-E446-ADVISORY-ISOLATION"
+    ],
+    "SCL-E446-EXECUTION-REFUSAL": [
+      "AL-LEG-SCL-E446-EXECUTION-REFUSAL"
+    ],
+    "SCL-E446-FALLBACK-PARITY": [
+      "AL-LEG-SCL-E446-FALLBACK-PARITY"
+    ],
+    "SCL-E446-LOCAL-HYPOTHESES": [
+      "AL-LEG-SCL-E446-LOCAL-HYPOTHESES"
+    ],
+    "SCL-E446-LOSSLESS-PROSE": [
+      "AL-LEG-SCL-E446-LOSSLESS-PROSE"
+    ],
+    "SCL-E446-MATCHED-BASELINE": [
+      "AL-LEG-SCL-E446-MATCHED-BASELINE"
+    ],
+    "SCL-E446-SOURCE-REPLAY": [
+      "AL-LEG-SCL-E446-SOURCE-REPLAY"
+    ],
+    "SCL-E446-WHOLE-CONFIRMATION": [
+      "AL-LEG-SCL-E446-WHOLE-CONFIRMATION"
+    ],
+    "SCL-PRED-HOLD": [
+      "AL-LEG-SCL-RC3-NATIVE-HELD-BY"
+    ],
+    "SCL-PRED-STATE": [
+      "AL-LEG-SCL-RC3-NATIVE-IS-ON"
+    ],
+    "SCL-PREVIEW": [
+      "AL-LEG-SCL-RC3-NATIVE-DELIVERY-STATUS"
+    ],
+    "SCL-RC3-NATIVE-APPROVED": [
+      "AL-LEG-SCL-RC3-NATIVE-APPROVED"
+    ],
+    "SCL-RC3-NATIVE-AUTHORIZATION": [
+      "AL-LEG-SCL-RC3-NATIVE-AUTHORIZATION"
+    ],
+    "SCL-RC3-NATIVE-CLARIFICATION-CONFLICT": [
+      "AL-LEG-SCL-RC3-NATIVE-CLARIFICATION-CONFLICT"
+    ],
+    "SCL-RC3-NATIVE-DELIVERY-BINDING": [
+      "AL-LEG-SCL-RC3-NATIVE-DELIVERY-BINDING"
+    ],
+    "SCL-RC3-NATIVE-DELIVERY-STATUS": [
+      "AL-LEG-SCL-RC3-NATIVE-DELIVERY-STATUS"
+    ],
+    "SCL-RC3-NATIVE-HELD-BY": [
+      "AL-LEG-SCL-RC3-NATIVE-HELD-BY"
+    ],
+    "SCL-RC3-NATIVE-HOLDER-AFTER": [
+      "AL-LEG-SCL-RC3-NATIVE-HOLDER-AFTER"
+    ],
+    "SCL-RC3-NATIVE-IS-ON": [
+      "AL-LEG-SCL-RC3-NATIVE-IS-ON"
+    ],
+    "SCL-RC3-NATIVE-MAY-CONTINUE": [
+      "AL-LEG-SCL-RC3-NATIVE-MAY-CONTINUE"
+    ],
+    "SCL-RC3-NATIVE-NEEDS-ROLE": [
+      "AL-LEG-SCL-RC3-NATIVE-NEEDS-ROLE"
+    ],
+    "SCL-RC3-NATIVE-PUBLISH-OUTPUT": [
+      "AL-LEG-SCL-RC3-NATIVE-PUBLISH-OUTPUT"
+    ],
+    "SCL-RC3-NATIVE-READ-STATUS": [
+      "AL-LEG-SCL-RC3-NATIVE-READ-STATUS"
+    ],
+    "SCL-RC3-NATIVE-REPLAY-MATCHES": [
+      "AL-LEG-SCL-RC3-NATIVE-REPLAY-MATCHES"
+    ],
+    "SCL-RC3-NATIVE-SAME-REFERENT": [
+      "AL-LEG-SCL-RC3-NATIVE-SAME-REFERENT"
+    ],
+    "SCL-RC3-NATIVE-SUPPORTED-EFFECT": [
+      "AL-LEG-SCL-RC3-NATIVE-SUPPORTED-EFFECT"
+    ],
+    "SCL-RC3-NATIVE-UNIQUE-REFERENCE": [
+      "AL-LEG-SCL-RC3-NATIVE-UNIQUE-REFERENCE"
+    ],
+    "SCL-RC4-NATIVE-ALLOWED-ACTION": [
+      "AL-LEG-SCL-RC4-NATIVE-ALLOWED-ACTION"
+    ],
+    "SCL-RC4-NATIVE-ALLOWED-SNAPSHOT": [
+      "AL-LEG-SCL-RC4-NATIVE-ALLOWED-SNAPSHOT"
+    ],
+    "SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE": [
+      "AL-LEG-SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE"
+    ],
+    "SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE": [
+      "AL-LEG-SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE"
+    ],
+    "SCL-RC4-NATIVE-CAN-OVERRIDE": [
+      "AL-LEG-SCL-RC4-NATIVE-CAN-OVERRIDE"
+    ],
+    "SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY": [
+      "AL-LEG-SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY"
+    ],
+    "SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON": [
+      "AL-LEG-SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON"
+    ],
+    "SCL-RC4-NATIVE-DOMAINS-OVERLAP": [
+      "AL-LEG-SCL-RC4-NATIVE-DOMAINS-OVERLAP"
+    ],
+    "SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS": [
+      "AL-LEG-SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS"
+    ],
+    "SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND": [
+      "AL-LEG-SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND"
+    ],
+    "SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE": [
+      "AL-LEG-SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE"
+    ],
+    "SCL-RC4-NATIVE-FITS-WINDOW": [
+      "AL-LEG-SCL-RC4-NATIVE-FITS-WINDOW"
+    ],
+    "SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT": [
+      "AL-LEG-SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT"
+    ],
+    "SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME": [
+      "AL-LEG-SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME"
+    ],
+    "SCL-RC4-NATIVE-GUARD-STATUS": [
+      "AL-LEG-SCL-RC4-NATIVE-GUARD-STATUS"
+    ],
+    "SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER": [
+      "AL-LEG-SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER"
+    ],
+    "SCL-RC4-NATIVE-INVERSE-TRANSFER": [
+      "AL-LEG-SCL-RC4-NATIVE-INVERSE-TRANSFER"
+    ],
+    "SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE": [
+      "AL-LEG-SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE"
+    ],
+    "SCL-RC4-NATIVE-PRECEDES": [
+      "AL-LEG-SCL-RC4-NATIVE-PRECEDES"
+    ],
+    "SCL-RC4-NATIVE-PROSE-EVENT-WORLD": [
+      "AL-LEG-SCL-RC4-NATIVE-PROSE-EVENT-WORLD"
+    ],
+    "SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED": [
+      "AL-LEG-SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED"
+    ],
+    "SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE": [
+      "AL-LEG-SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE"
+    ],
+    "SCL-RC4-NATIVE-QUANTITY-MATCHES": [
+      "AL-LEG-SCL-RC4-NATIVE-QUANTITY-MATCHES"
+    ],
+    "SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS": [
+      "AL-LEG-SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS"
+    ],
+    "SCL-RC4-NATIVE-REQUIRED-STATUS": [
+      "AL-LEG-SCL-RC4-NATIVE-REQUIRED-STATUS"
+    ],
+    "SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED": [
+      "AL-LEG-SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED"
+    ],
+    "SCL-RC4-NATIVE-SAME-SCOPE": [
+      "AL-LEG-SCL-RC4-NATIVE-SAME-SCOPE"
+    ],
+    "SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE": [
+      "AL-LEG-SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE"
+    ],
+    "SCL-RC4-NATIVE-UNIQUE-BINDING": [
+      "AL-LEG-SCL-RC4-NATIVE-UNIQUE-BINDING"
+    ],
+    "SCL-REF-IDENTITY": [
+      "AL-LEG-SCL-RC3-NATIVE-DELIVERY-BINDING"
+    ],
+    "SCL-REF-SELECT": [
+      "AL-LEG-SCL-RC3-NATIVE-UNIQUE-REFERENCE"
+    ],
+    "SCL-ROLE-COMPLETE": [
+      "AL-LEG-SCL-RC3-NATIVE-NEEDS-ROLE"
+    ],
+    "SCL-SEQ-BLOCK": [
+      "AL-LEG-SCL-RC3-NATIVE-MAY-CONTINUE"
+    ],
+    "SCL-SEQ-READ": [
+      "AL-LEG-SCL-RC3-NATIVE-READ-STATUS"
+    ],
+    "SCL-STATE-CUSTODY": [
+      "AL-LEG-SCL-RC3-NATIVE-HOLDER-AFTER"
+    ],
+    "SCL-TYPE-DISPATCH": [
+      "AL-LEG-SCL-RC3-NATIVE-SUPPORTED-EFFECT"
+    ],
+    "SCL-VERIFY-REPLAY": [
+      "AL-LEG-SCL-RC3-NATIVE-REPLAY-MATCHES"
+    ]
+  },
+  "counts": {
+    "alias_keys": 317,
+    "inherited_rows": 128,
+    "integration_labels": 11,
+    "native_operational_ids": 15,
+    "new_rc6_rows": 28,
+    "total_rows": 156
+  },
+  "entries": [
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-REF-SELECT",
+      "id": "AL-LEG-SCL-RC3-NATIVE-UNIQUE-REFERENCE",
+      "implementation": "language/rc3_rules.scl:3",
+      "legacy_identifier": "SCL-RC3-NATIVE-UNIQUE-REFERENCE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "unique_reference",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "A type selector containing multiple registered IDs requires an explicit choice before execution.",
+      "test_evidence": "`core080.typed_objects.review`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC3-NATIVE-SAME-REFERENT",
+      "implementation": "language/rc3_rules.scl:4",
+      "legacy_identifier": "SCL-RC3-NATIVE-SAME-REFERENT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "same_referent",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-REF-IDENTITY",
+      "id": "AL-LEG-SCL-RC3-NATIVE-DELIVERY-BINDING",
+      "implementation": "language/rc3_rules.scl:6",
+      "legacy_identifier": "SCL-RC3-NATIVE-DELIVERY-BINDING",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "delivery_binding",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "Bind the dependent read and any delivery receipt to the selected document ID.",
+      "test_evidence": "`core080.sequence104.run`, `validation_rc3/reproduce.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-ROLE-COMPLETE",
+      "id": "AL-LEG-SCL-RC3-NATIVE-NEEDS-ROLE",
+      "implementation": "language/rc3_rules.scl:9",
+      "legacy_identifier": "SCL-RC3-NATIVE-NEEDS-ROLE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "needs_role",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "Prompt for a required missing recipient in a typed handover.",
+      "test_evidence": "`core080.typed_objects.review`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-ARG-PRESERVE",
+      "id": "AL-LEG-SCL-RC3-NATIVE-CLARIFICATION-CONFLICT",
+      "implementation": "language/rc3_rules.scl:10",
+      "legacy_identifier": "SCL-RC3-NATIVE-CLARIFICATION-CONFLICT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "clarification_conflict",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "A clarification can supply a missing declarative argument. A change to an explicit argument requires a revised request.",
+      "test_evidence": "`core080.operational_rules.clarification_value`, `tests/test_rc3_final.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-AUTH-SIGN",
+      "id": "AL-LEG-SCL-RC3-NATIVE-APPROVED",
+      "implementation": "language/rc3_rules.scl:11",
+      "legacy_identifier": "SCL-RC3-NATIVE-APPROVED",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "approved",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "Typed execution requires the authority and all acting principals to approve the same context.",
+      "test_evidence": "`core080.typed_objects.execute`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-AUTH-OBJECT",
+      "id": "AL-LEG-SCL-RC3-NATIVE-AUTHORIZATION",
+      "implementation": "language/rc3_rules.scl:12",
+      "legacy_identifier": "SCL-RC3-NATIVE-AUTHORIZATION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "authorization",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "Typed operations require possession and an exact actor, verb, object and recipient grant.",
+      "test_evidence": "`core080.operational_rules.denial_reason`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-TYPE-DISPATCH",
+      "id": "AL-LEG-SCL-RC3-NATIVE-SUPPORTED-EFFECT",
+      "implementation": "language/rc3_rules.scl:14",
+      "legacy_identifier": "SCL-RC3-NATIVE-SUPPORTED-EFFECT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "supported_effect",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "The registered object type selects the operation, custody effect and evidence fields.",
+      "test_evidence": "`core080.typed_objects.validate_catalog`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-STATE-CUSTODY",
+      "id": "AL-LEG-SCL-RC3-NATIVE-HOLDER-AFTER",
+      "implementation": "language/rc3_rules.scl:17",
+      "legacy_identifier": "SCL-RC3-NATIVE-HOLDER-AFTER",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "holder_after",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "Observe preserves holders, share adds the recipient, and transfer assigns exclusive custody to the recipient.",
+      "test_evidence": "`core080.operational_rules.apply_custody`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-SEQ-BLOCK",
+      "id": "AL-LEG-SCL-RC3-NATIVE-MAY-CONTINUE",
+      "implementation": "language/rc3_rules.scl:20",
+      "legacy_identifier": "SCL-RC3-NATIVE-MAY-CONTINUE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "may_continue",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "In a linear workflow the first unsuccessful action blocks following actions and preserves the successful prefix.",
+      "test_evidence": "`core080.typed_objects.execute`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-SEQ-READ",
+      "id": "AL-LEG-SCL-RC3-NATIVE-READ-STATUS",
+      "implementation": "language/rc3_rules.scl:21",
+      "legacy_identifier": "SCL-RC3-NATIVE-READ-STATUS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "read_status",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "In the native sequence failed delivery blocks reading. Read denial preserves an already completed delivery.",
+      "test_evidence": "`core080.sequence104.run`, `validation_rc3/reproduce.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-COMP-ATOMIC",
+      "id": "AL-LEG-SCL-RC3-NATIVE-PUBLISH-OUTPUT",
+      "implementation": "language/rc3_rules.scl:23",
+      "legacy_identifier": "SCL-RC3-NATIVE-PUBLISH-OUTPUT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "publish_output",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "A declared document verb publishes a new document only after every primitive succeeds.",
+      "test_evidence": "`core080.workflow.execute`, `validate_verbs.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-VERIFY-REPLAY",
+      "id": "AL-LEG-SCL-RC3-NATIVE-REPLAY-MATCHES",
+      "implementation": "language/rc3_rules.scl:24",
+      "legacy_identifier": "SCL-RC3-NATIVE-REPLAY-MATCHES",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "replay_matches",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "Rebuild the typed execution from the expected context and public keys and compare its canonical record.",
+      "test_evidence": "`core080.typed_objects.replay`, `validate_objects.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-PRED-STATE",
+      "id": "AL-LEG-SCL-RC3-NATIVE-IS-ON",
+      "implementation": "language/rc3_rules.scl:25",
+      "legacy_identifier": "SCL-RC3-NATIVE-IS-ON",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "is_on",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "is_on reads a declared Boolean on field from a verified snapshot. Observation, sharing and transfer preserve its value.",
+      "test_evidence": "`core080.predicates.evaluate`, `tests/test_rc3_final.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-PRED-HOLD",
+      "id": "AL-LEG-SCL-RC3-NATIVE-HELD-BY",
+      "implementation": "language/rc3_rules.scl:26",
+      "legacy_identifier": "SCL-RC3-NATIVE-HELD-BY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "held_by",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "held_by uses initial holdings and completed changes through the requested step. A denied or blocked step leaves the relation intact.",
+      "test_evidence": "`core080.predicates.evaluate`, `tests/test_rc3_final.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "SCL-PREVIEW",
+      "id": "AL-LEG-SCL-RC3-NATIVE-DELIVERY-STATUS",
+      "implementation": "language/rc3_rules.scl:27",
+      "legacy_identifier": "SCL-RC3-NATIVE-DELIVERY-STATUS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "delivery_status",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728"
+      },
+      "specification": "For the bounded give/read plan compute expected statuses under supplied policy and valid approvals before execution.",
+      "test_evidence": "`core080.rc3.preview_request`, `tests/test_policy_preview.py`"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-UNIQUE-BINDING",
+      "implementation": "language/rc4_rules.scl:3",
+      "legacy_identifier": "SCL-RC4-NATIVE-UNIQUE-BINDING",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "unique_binding",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-FITS-WINDOW",
+      "implementation": "language/rc4_rules.scl:4",
+      "legacy_identifier": "SCL-RC4-NATIVE-FITS-WINDOW",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "fits_window",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-PRECEDES",
+      "implementation": "language/rc4_rules.scl:6",
+      "legacy_identifier": "SCL-RC4-NATIVE-PRECEDES",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "precedes",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-CAN-OVERRIDE",
+      "implementation": "language/rc4_rules.scl:7",
+      "legacy_identifier": "SCL-RC4-NATIVE-CAN-OVERRIDE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "can_override",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-GUARD-STATUS",
+      "implementation": "language/rc4_rules.scl:9",
+      "legacy_identifier": "SCL-RC4-NATIVE-GUARD-STATUS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "guard_status",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-REQUIRED-STATUS",
+      "implementation": "language/rc4_rules.scl:11",
+      "legacy_identifier": "SCL-RC4-NATIVE-REQUIRED-STATUS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "required_status",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-ALLOWED-ACTION",
+      "implementation": "language/rc4_rules.scl:13",
+      "legacy_identifier": "SCL-RC4-NATIVE-ALLOWED-ACTION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "allowed_action",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-DOMAINS-OVERLAP",
+      "implementation": "language/rc4_rules.scl:15",
+      "legacy_identifier": "SCL-RC4-NATIVE-DOMAINS-OVERLAP",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "domains_overlap",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-SAME-SCOPE",
+      "implementation": "language/rc4_rules.scl:17",
+      "legacy_identifier": "SCL-RC4-NATIVE-SAME-SCOPE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "same_scope",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-ALLOWED-SNAPSHOT",
+      "implementation": "language/rc4_rules.scl:18",
+      "legacy_identifier": "SCL-RC4-NATIVE-ALLOWED-SNAPSHOT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "allowed_snapshot",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-QUANTITY-MATCHES",
+      "implementation": "language/rc4_rules.scl:19",
+      "legacy_identifier": "SCL-RC4-NATIVE-QUANTITY-MATCHES",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "quantity_matches",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-INVERSE-TRANSFER",
+      "implementation": "language/rc4_rules.scl:27",
+      "legacy_identifier": "SCL-RC4-NATIVE-INVERSE-TRANSFER",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "inverse_transfer",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED",
+      "implementation": "language/rc4_rules.scl:29",
+      "legacy_identifier": "SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "retry_slot_separated",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER",
+      "implementation": "language/rc4_rules.scl:30",
+      "legacy_identifier": "SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "include_completed_member",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT",
+      "implementation": "language/rc4_rules.scl:32",
+      "legacy_identifier": "SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "footprints_conflict",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME",
+      "implementation": "language/rc4_rules.scl:34",
+      "legacy_identifier": "SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "guard_committed_outcome",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE",
+      "implementation": "language/rc4_rules.scl:37",
+      "legacy_identifier": "SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "may_lower_discourse",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS",
+      "implementation": "language/rc4_rules.scl:39",
+      "legacy_identifier": "SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "exclusive_focus_allows",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED",
+      "implementation": "language/rc4_rules.scl:45",
+      "legacy_identifier": "SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "prosody_contrast_supported",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE",
+      "implementation": "language/rc4_rules.scl:47",
+      "legacy_identifier": "SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "prosody_implies_exclusive",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY",
+      "implementation": "language/rc4_rules.scl:49",
+      "legacy_identifier": "SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "clause_analysis_confers_authority",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON",
+      "implementation": "language/rc4_rules.scl:51",
+      "legacy_identifier": "SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "controlled_paninian_person",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE",
+      "implementation": "language/rc4_rules.scl:54",
+      "legacy_identifier": "SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "first_person_reference",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE",
+      "implementation": "language/rc4_rules.scl:62",
+      "legacy_identifier": "SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "same_voice_role_tuple",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS",
+      "implementation": "language/rc4_rules.scl:66",
+      "legacy_identifier": "SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "reference_review_status",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE",
+      "implementation": "language/rc4_rules.scl:77",
+      "legacy_identifier": "SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "anchored_reference_candidate",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-PROSE-EVENT-WORLD",
+      "implementation": "language/rc4_rules.scl:83",
+      "legacy_identifier": "SCL-RC4-NATIVE-PROSE-EVENT-WORLD",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "prose_event_world",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE",
+      "implementation": "language/rc4_rules.scl:90",
+      "legacy_identifier": "SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "argument_question_usage",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_native_function",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND",
+      "implementation": "language/rc4_rules.scl:95",
+      "legacy_identifier": "SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "explanatory_claim_kind",
+      "scope": "Finite native function; not necessarily distinct independent language rule.",
+      "source_hashes": {
+        "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c"
+      },
+      "specification": "Native typed declaration; normative definition at source anchor.",
+      "test_evidence": "core080_cli.py; inherited regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-C-CANONICAL",
+      "id": "AL-LEG-RC5-C-CANONICAL",
+      "implementation": "rc5/RULE_CATALOG.md:40",
+      "legacy_identifier": "RC5-C-CANONICAL",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-C-CANONICAL",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "- RC5-C-CANONICAL: preserve bounded predicate and nominal features; remove only surface positions from semantic projection.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-C-EXTENDED",
+      "id": "AL-LEG-RC5-C-EXTENDED",
+      "implementation": "rc5/RULE_CATALOG.md:45",
+      "legacy_identifier": "RC5-C-EXTENDED",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-C-EXTENDED",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "- RC5-C-EXTENDED: preserve complete base clause IR and one bounded extension, including surviving ambiguity; uses earlier RC5 adjective agreement, vocative, saha and vinā profiles, not additional Pāṇinian rule coverage.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-C-REPLAY",
+      "id": "AL-LEG-RC5-C-REPLAY",
+      "implementation": "rc5/RULE_CATALOG.md:42",
+      "legacy_identifier": "RC5-C-REPLAY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-C-REPLAY",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "- RC5-C-REPLAY: source-bound candidate recomputation; no authority or external event claim.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-C-REVIEW-INTEROP",
+      "id": "AL-LEG-RC5-C-REVIEW-INTEROP",
+      "implementation": "rc5/RULE_CATALOG.md:47",
+      "legacy_identifier": "RC5-C-REVIEW-INTEROP",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-C-REVIEW-INTEROP",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "- RC5-C-REVIEW-INTEROP: same inherited semantic reviewer for native and JSON; signed review separate from legacy execution certificate. No authority inferred.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-C-WIRE",
+      "id": "AL-LEG-RC5-C-WIRE",
+      "implementation": "rc5/RULE_CATALOG.md:41",
+      "legacy_identifier": "RC5-C-WIRE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-C-WIRE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "- RC5-C-WIRE: versioned clause codec with strict role order, frame and gender checks and exact IR round trip.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-C-WORKFLOW-WIRE",
+      "id": "AL-LEG-RC5-C-WORKFLOW-WIRE",
+      "implementation": "rc5/RULE_CATALOG.md:46",
+      "legacy_identifier": "RC5-C-WORKFLOW-WIRE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-C-WORKFLOW-WIRE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "- RC5-C-WORKFLOW-WIRE: reversible, canonical, versioned transport with shared key codebook; preserve order and scalar types; reject duplicate or unknown fields.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-G-AGREEMENT",
+      "id": "AL-LEG-RC5-G-AGREEMENT",
+      "implementation": "rc5/E246_RULE_CATALOG.md:16; rc5/RULE_CATALOG.md:8",
+      "legacy_identifier": "RC5-G-AGREEMENT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-G-AGREEMENT",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84",
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "The modifier agreement ablation concerns the existing bounded RC5-G-AGREEMENT policy based on gender, case and number; both arms retain the inherited Paninian role analyzer. The dialogue candidate reduction relies on inherited RC4 grammar/workflow clarification, not a newly claimed grammar implementation. Existing three-valued quantification is a bounded SCL workflow extension. No new sutra count is claimed. References are not represented as full implementations. No rule grants authorization or proves an external event. | | RC5-G-AGREEMENT | SCL local grammatical constraint | finite nava adjective forms; compare gender, case, number with native role readings | general adjectives, predicative reading, compounds, unrestricted clauses |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-G-COMPOUND-CONTEXT",
+      "id": "AL-LEG-RC5-G-COMPOUND-CONTEXT",
+      "implementation": "rc5/RULE_CATALOG.md:31",
+      "legacy_identifier": "RC5-G-COMPOUND-CONTEXT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-G-COMPOUND-CONTEXT",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-G-COMPOUND-CONTEXT | inherited A 2.1.57, 2.2.8, 2.2.24, 2.2.29, 2.2.6 | compare unfiltered and explicit scope-filtered RC4 readings; unsupported token handling | no new general sutra implementation; scope evidence supplied by caller |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-G-GENERATED-NOMINAL",
+      "id": "AL-LEG-RC5-G-GENERATED-NOMINAL",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:7",
+      "legacy_identifier": "RC5-G-GENERATED-NOMINAL",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-G-GENERATED-NOMINAL",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5"
+      },
+      "specification": "| RC5-G-GENERATED-NOMINAL | Generate regular vocative forms and the single nava/navā adjective profile from inherited SCL finite nominal inflection tables, rather than a separate address-form whitelist. Retain all generated matches. |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-G-MIXED-AGREEMENT",
+      "id": "AL-LEG-RC5-G-MIXED-AGREEMENT",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:10",
+      "legacy_identifier": "RC5-G-MIXED-AGREEMENT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-G-MIXED-AGREEMENT",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5"
+      },
+      "specification": "| RC5-G-MIXED-AGREEMENT | SCL-controlled segmentation with one address, participant phrase, and free adjective. Enumerate compatible heads, preserve syncretism and competing attachments. |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-G-SAHA",
+      "id": "AL-LEG-RC5-G-SAHA",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:9; rc5/RULE_CATALOG.md:6",
+      "legacy_identifier": "RC5-G-SAHA",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-G-SAHA",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5",
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-G-SAHA / RC5-G-VINA | Inherited bounded accompaniment/exclusion case licensing referencing 2.3.19 and 2.3.32, respectively. | | | RC5-G-SAHA | A 2.3.19 (instrumental inherited from 2.3.18) | explicit postposed saha with finite human instrumental forms, supported motion/read frames | general accompaniment, implicit saha, sandhi and other predicates |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-G-VINA",
+      "id": "AL-LEG-RC5-G-VINA",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:9; rc5/RULE_CATALOG.md:20",
+      "legacy_identifier": "RC5-G-VINA",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-G-VINA",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5",
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-G-SAHA / RC5-G-VINA | Inherited bounded accompaniment/exclusion case licensing referencing 2.3.19 and 2.3.32, respectively. | | | RC5-G-VINA | A 2.3.32 (2.3.28, 2.3.31 carried forward) | postposed vinā; admitted human accusative, instrumental, ablative forms in controlled read/motion frames | other particles, arbitrary nominals, alternative segmentation, general derivation |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-G-VOCATIVE",
+      "id": "AL-LEG-RC5-G-VOCATIVE",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:8; rc5/RULE_CATALOG.md:7",
+      "legacy_identifier": "RC5-G-VOCATIVE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-G-VOCATIVE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5",
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-G-VOCATIVE | Inherited explicit direct-address segmentation; bounded grammatical references 2.3.47–49, not a full Sanskrit parser. | | | RC5-G-VOCATIVE | A 2.3.47–49 | explicitly comma-marked admitted singular address forms separated from an overt agent | unmarked address, general vocative derivation, runtime identities |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CALC-DENY/EVIDENCE/REVIEW",
+      "id": "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW",
+      "implementation": "rc5/RULE_CATALOG.md:22",
+      "legacy_identifier": "RC5-W-CALC-DENY/EVIDENCE/REVIEW",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CALC-DENY/EVIDENCE/REVIEW",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-CALC-DENY/EVIDENCE/REVIEW | SCL | separate denied, unknown, and review-ready outcomes; never authorize execution | external permission verification and actual execution |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CALC-REPLAY",
+      "id": "AL-LEG-RC5-W-CALC-REPLAY",
+      "implementation": "rc5/RULE_CATALOG.md:23",
+      "legacy_identifier": "RC5-W-CALC-REPLAY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CALC-REPLAY",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-CALC-REPLAY | SCL | deterministic recomputation against supplied fictional request and permission | authentication, external event proof, legacy execution certificate integration |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CALC-SCHEMA/INPUT/TYPE/DOMAIN",
+      "id": "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN",
+      "implementation": "rc5/RULE_CATALOG.md:21",
+      "legacy_identifier": "RC5-W-CALC-SCHEMA/INPUT/TYPE/DOMAIN",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CALC-SCHEMA/INPUT/TYPE/DOMAIN",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-CALC-SCHEMA/INPUT/TYPE/DOMAIN | SCL | typed two-operand integer requests, explicit missing operand question, exact arithmetic domain checks | unrestricted math prose, units, floating point, arbitrary expressions |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CANDIDATE-COLLECTION",
+      "id": "AL-LEG-RC5-W-CANDIDATE-COLLECTION",
+      "implementation": "rc5/E246_RULE_CATALOG.md:14",
+      "legacy_identifier": "RC5-W-CANDIDATE-COLLECTION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CANDIDATE-COLLECTION",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-CANDIDATE-COLLECTION | Preserve all admitted clause meanings, with exact M5.1 or explicit fallback | test_morphology_and_explicit_fallback |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CANDIDATE-SOURCE-REPLAY",
+      "id": "AL-LEG-RC5-W-CANDIDATE-SOURCE-REPLAY",
+      "implementation": "rc5/E3_E212_RULE_CATALOG.md:5",
+      "legacy_identifier": "RC5-W-CANDIDATE-SOURCE-REPLAY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CANDIDATE-SOURCE-REPLAY",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E3_E212_RULE_CATALOG.md": "24f79753923df955405ec85c33556ed86c06683f82fb50fd4d7d3cd0e118aeb5"
+      },
+      "specification": "- `RC5-W-CANDIDATE-SOURCE-REPLAY`: replace complete admitted candidate collection with source-replay recipe only if exact status and ordered candidate semantics are reconstructed.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CANDIDATE-SUBSET-PRESERVE",
+      "id": "AL-LEG-RC5-W-CANDIDATE-SUBSET-PRESERVE",
+      "implementation": "rc5/E3_E212_RULE_CATALOG.md:6",
+      "legacy_identifier": "RC5-W-CANDIDATE-SUBSET-PRESERVE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CANDIDATE-SUBSET-PRESERVE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E3_E212_RULE_CATALOG.md": "24f79753923df955405ec85c33556ed86c06683f82fb50fd4d7d3cd0e118aeb5"
+      },
+      "specification": "- `RC5-W-CANDIDATE-SUBSET-PRESERVE`: no reconstruction recipe may merge selected/confirmed subset with a larger unconfirmed collection.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CLARIFICATION-CHAIN",
+      "id": "AL-LEG-RC5-W-CLARIFICATION-CHAIN",
+      "implementation": "rc5/E246_RULE_CATALOG.md:7",
+      "legacy_identifier": "RC5-W-CLARIFICATION-CHAIN",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CLARIFICATION-CHAIN",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-CLARIFICATION-CHAIN | Ordered explicit confirmations; replay verified prefix only | e24_dialogue.py; 72 checks |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-CLARIFICATION-SIGNATURE",
+      "id": "AL-LEG-RC5-W-CLARIFICATION-SIGNATURE",
+      "implementation": "rc5/E246_RULE_CATALOG.md:9",
+      "legacy_identifier": "RC5-W-CLARIFICATION-SIGNATURE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-CLARIFICATION-SIGNATURE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-CLARIFICATION-SIGNATURE | Verify signature and independent current head; reject replay/tamper | e24_dialogue.py; test_signature_not_just_digest |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-E5",
+      "id": "AL-LEG-RC5-W-E5",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:14",
+      "legacy_identifier": "RC5-W-E5",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-E5",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5"
+      },
+      "specification": "| RC5-W-E5.1-TRANSPORT | Compress admitted clause and workflow candidates and completed dialogue paragraphs with versioned codecs; reconstruct and verify the full signed protected body. Strong JSON control receives the same morphology and workflow codebook. |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-FORCE",
+      "id": "AL-LEG-RC5-W-FORCE",
+      "implementation": "rc5/RULE_CATALOG.md:10",
+      "legacy_identifier": "RC5-W-FORCE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-FORCE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-FORCE | SCL | bounded Has X read Y? vs Have X read Y | no actual read status established |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-GUARD",
+      "id": "AL-LEG-RC5-W-GUARD",
+      "implementation": "rc5/RULE_CATALOG.md:34",
+      "legacy_identifier": "RC5-W-GUARD",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-GUARD",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-GUARD | SCL | reuse RC4 strong Kleene guard evaluation for named event facts | external facts trusted by caller |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-HANDOFF",
+      "id": "AL-LEG-RC5-W-HANDOFF",
+      "implementation": "rc5/RULE_CATALOG.md:11",
+      "legacy_identifier": "RC5-W-HANDOFF",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-HANDOFF",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-HANDOFF | SCL | native candidate and object-state projection; evidence-dependent reuse | trusted snapshot external; conservative invalidation, incomplete guard/event coverage |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-INDEPENDENT-CONTEXT",
+      "id": "AL-LEG-RC5-W-INDEPENDENT-CONTEXT",
+      "implementation": "rc5/E3_E212_RULE_CATALOG.md:7",
+      "legacy_identifier": "RC5-W-INDEPENDENT-CONTEXT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-INDEPENDENT-CONTEXT",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E3_E212_RULE_CATALOG.md": "24f79753923df955405ec85c33556ed86c06683f82fb50fd4d7d3cd0e118aeb5"
+      },
+      "specification": "- `RC5-W-INDEPENDENT-CONTEXT`: verify reconstructed signed body against independently provided current expected body and source.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-ORDERED-PREFIX",
+      "id": "AL-LEG-RC5-W-ORDERED-PREFIX",
+      "implementation": "rc5/E246_RULE_CATALOG.md:11",
+      "legacy_identifier": "RC5-W-ORDERED-PREFIX",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-ORDERED-PREFIX",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-ORDERED-PREFIX | Bind the reviewed selected identities and editions, not irrelevant suffix reorder | 16 selection checks |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-PENDING-CHALLENGE",
+      "id": "AL-LEG-RC5-W-PENDING-CHALLENGE",
+      "implementation": "rc5/E246_RULE_CATALOG.md:8",
+      "legacy_identifier": "RC5-W-PENDING-CHALLENGE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-PENDING-CHALLENGE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-PENDING-CHALLENGE | Pending reply must bind current relevant facts, native question and trusted head | test_pending_reply_evidence_binding |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-PRECISION",
+      "id": "AL-LEG-RC5-W-PRECISION",
+      "implementation": "rc5/RULE_CATALOG.md:9",
+      "legacy_identifier": "RC5-W-PRECISION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-PRECISION",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-PRECISION | SCL | date-only read directive retains calendar date; no invented time | scheduling policy not inferred |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-PROPOSAL-ISOLATION",
+      "id": "AL-LEG-RC5-W-PROPOSAL-ISOLATION",
+      "implementation": "rc5/E246_RULE_CATALOG.md:13",
+      "legacy_identifier": "RC5-W-PROPOSAL-ISOLATION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-PROPOSAL-ISOLATION",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-PROPOSAL-ISOLATION | AI output is diagnostic; no silent formal decision mutation | test_model_conflict_diagnostic_only |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-PROTECTED-REVIEW",
+      "id": "AL-LEG-RC5-W-PROTECTED-REVIEW",
+      "implementation": "rc5/E246_RULE_CATALOG.md:12",
+      "legacy_identifier": "RC5-W-PROTECTED-REVIEW",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-PROTECTED-REVIEW",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-PROTECTED-REVIEW | Recompute against trusted context and verify signed, canonical record | e26_pipeline.py |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-QUANTIFIED",
+      "id": "AL-LEG-RC5-W-QUANTIFIED",
+      "implementation": "rc5/RULE_CATALOG.md:33",
+      "legacy_identifier": "RC5-W-QUANTIFIED",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-QUANTIFIED",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-QUANTIFIED | SCL | finite-domain success interval for all/any/exactly/at least/at most | structured inputs; no implicit domain or scheduling |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-REFERENCE",
+      "id": "AL-LEG-RC5-W-REFERENCE",
+      "implementation": "rc5/RULE_CATALOG.md:32",
+      "legacy_identifier": "RC5-W-REFERENCE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-REFERENCE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-REFERENCE | SCL | typed candidate ID filter, explicit confirmation, hold on missing object evidence | no free-prose antecedent extraction or authenticated provenance |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-REVIEW-EDITION",
+      "id": "AL-LEG-RC5-W-REVIEW-EDITION",
+      "implementation": "rc5/E246_RULE_CATALOG.md:10",
+      "legacy_identifier": "RC5-W-REVIEW-EDITION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-REVIEW-EDITION",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84"
+      },
+      "specification": "| RC5-W-REVIEW-EDITION | Require document type, version, text; relevant verified changes reopen question; missing evidence holds | e24_dialogue.py |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-REVIEW-SCOPE-DISPATCH",
+      "id": "AL-LEG-RC5-W-REVIEW-SCOPE-DISPATCH",
+      "implementation": "rc5/E3_E212_RULE_CATALOG.md:8",
+      "legacy_identifier": "RC5-W-REVIEW-SCOPE-DISPATCH",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-REVIEW-SCOPE-DISPATCH",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E3_E212_RULE_CATALOG.md": "24f79753923df955405ec85c33556ed86c06683f82fb50fd4d7d3cd0e118aeb5"
+      },
+      "specification": "- `RC5-W-REVIEW-SCOPE-DISPATCH`: route truth-only and generic guard confirmation through different revalidation policies; scope/schema mismatch holds.",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-SELECTION",
+      "id": "AL-LEG-RC5-W-SELECTION",
+      "implementation": "rc5/RULE_CATALOG.md:12",
+      "legacy_identifier": "RC5-W-SELECTION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-SELECTION",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-SELECTION | SCL | compare reviewed and current ordered selection prefix | review evidence provenance/signature external |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-SIGNED-REVIEW",
+      "id": "AL-LEG-RC5-W-SIGNED-REVIEW",
+      "implementation": "rc5/RULE_CATALOG.md:35",
+      "legacy_identifier": "RC5-W-SIGNED-REVIEW",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-SIGNED-REVIEW",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421"
+      },
+      "specification": "| RC5-W-SIGNED-REVIEW | SCL | existing Ed25519 signing primitives bind review and context digest; verify with trusted key and independently supplied expected report | no execution certificate, authority grant, freshness or external event proof |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-WITNESS-DISCOVER",
+      "id": "AL-LEG-RC5-W-WITNESS-DISCOVER",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:11",
+      "legacy_identifier": "RC5-W-WITNESS-DISCOVER",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-WITNESS-DISCOVER",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5"
+      },
+      "specification": "| RC5-W-WITNESS-DISCOVER | Enumerate all inclusion-minimal sufficient verified evidence sets for a definite bounded Strong Kleene guard truth. Maximum ten referenced identities. |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-WITNESS-REVALIDATE",
+      "id": "AL-LEG-RC5-W-WITNESS-REVALIDATE",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:13",
+      "legacy_identifier": "RC5-W-WITNESS-REVALIDATE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-WITNESS-REVALIDATE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5"
+      },
+      "specification": "| RC5-W-WITNESS-REVALIDATE | Verify signed original witness certificate and current trusted anchor. Reuse only if an original sufficient witness survives; no silent substitution of a new proof. |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_historical_named_policy",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "RC5-W-WITNESS-SCOPE",
+      "id": "AL-LEG-RC5-W-WITNESS-SCOPE",
+      "implementation": "rc5/E210_E211_RULE_CATALOG.md:12",
+      "legacy_identifier": "RC5-W-WITNESS-SCOPE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "RC5-W-WITNESS-SCOPE",
+      "scope": "Historical catalogue entry; may group several constraints or overlap native functions.",
+      "source_hashes": {
+        "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5"
+      },
+      "specification": "| RC5-W-WITNESS-SCOPE | Use reduced truth dependencies only with explicit truth-only confirmation; arbitrary intent/authority not eligible. |",
+      "test_evidence": "See linked catalogue, profile protocol and regression suite"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E410-GRAPH",
+      "implementation": "rc5/e410_graph.py",
+      "legacy_identifier": "SCL-E410-GRAPH",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "GRAPH",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e410_graph.py": "304d561bdb808e34bd54c95d3e0fc2bfe2290bc8ba138ad38bfac09fd058e663"
+      },
+      "specification": "Joint graph constraints and complete candidate preservation",
+      "test_evidence": "rc5/test_e410_graph.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E411-PARAGRAPH",
+      "implementation": "rc5/e411_paragraph.py",
+      "legacy_identifier": "SCL-E411-PARAGRAPH",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "PARAGRAPH",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e411_paragraph.py": "5d41e183dcaab33a6f31cca71a83ab2e67af04ec9ad8eb69dca84a08651ffb28"
+      },
+      "specification": "Whole controlled paragraph parsing and graph review",
+      "test_evidence": "rc5/test_e411_paragraph.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E412-EVENTS",
+      "implementation": "rc5/e412_events.py",
+      "legacy_identifier": "SCL-E412-EVENTS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "EVENTS",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e412_events.py": "b35941fda556778c3045b4871151483a65415f3583b59dfca7160e7b492d7fc3"
+      },
+      "specification": "Explicit event labels and dependencies; finite graph limits",
+      "test_evidence": "rc5/test_e412_events.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E413-NATIVE",
+      "implementation": "rc5/e413_native.py",
+      "legacy_identifier": "SCL-E413-NATIVE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "NATIVE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e413_native.py": "02d49d62b9405e30b407aa81fbf907295d89e51db7124227651e35153ad8f1e7"
+      },
+      "specification": "Native clause event role extraction and validation",
+      "test_evidence": "rc5/test_e413_native.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E414-QUANTIFIED",
+      "implementation": "rc5/e414_quantified.py",
+      "legacy_identifier": "SCL-E414-QUANTIFIED",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "QUANTIFIED",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e414_quantified.py": "1deee357497ab04e2fae62b85dd17f5fe266946c06d61620d1de7edf2eab8581"
+      },
+      "specification": "Finite registered groups and quantified participant semantics",
+      "test_evidence": "rc5/test_e414_quantified.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E415-CONNECTIVES",
+      "implementation": "rc5/e415_connectives.py",
+      "legacy_identifier": "SCL-E415-CONNECTIVES",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "CONNECTIVES",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e415_connectives.py": "ffe19244fd0d55ff16783c96713d2fb2bf3b569135de4da222127d9f6655891b"
+      },
+      "specification": "Conditional connectives, Boolean relationships and temporal dependencies",
+      "test_evidence": "rc5/test_e415_connectives.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E416-DISCOURSE",
+      "implementation": "rc5/e416_discourse.py",
+      "legacy_identifier": "SCL-E416-DISCOURSE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "DISCOURSE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e416_discourse.py": "1d83a89cf1f43c95fe6e723013f89867255e683d3a47abb725865eeabc371738"
+      },
+      "specification": "Discourse antecedent and identity/version constraints",
+      "test_evidence": "rc5/test_e416_discourse.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E417-UNIFIED",
+      "implementation": "rc5/e417_unified.py",
+      "legacy_identifier": "SCL-E417-UNIFIED",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "UNIFIED",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e417_unified.py": "623da08cc8896f54fe663104d7aea1d61fdda723f8f4c08b0ce2a12759d4f92a"
+      },
+      "specification": "Combine grammatical candidate sets and workflow constraints without guessing",
+      "test_evidence": "rc5/test_e417_unified.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E418-IMPLICIT",
+      "implementation": "rc5/e418_implicit.py",
+      "legacy_identifier": "SCL-E418-IMPLICIT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "IMPLICIT",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e418_implicit.py": "95737bf5864c3211619b003f9aa48c67e75b88c30e5ae8d3f9593d385d9d7974"
+      },
+      "specification": "Candidate inheritance for omitted participants",
+      "test_evidence": "rc5/test_e418_implicit.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E419-SUBORDINATE",
+      "implementation": "rc5/e419_subordinate.py",
+      "legacy_identifier": "SCL-E419-SUBORDINATE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "SUBORDINATE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e419_subordinate.py": "bf5afe1c0d1b359bee4b416e2fac0591c525a3244887d929e4979af765ef4761"
+      },
+      "specification": "Bounded subordinate purpose and prior-action relationships",
+      "test_evidence": "rc5/test_e419_subordinate.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E420-PRODUCTIVE",
+      "implementation": "rc5/e420_productive.py",
+      "legacy_identifier": "SCL-E420-PRODUCTIVE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "PRODUCTIVE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e420_productive.py": "9c6033de134884d6ebda09b73b51e6138a09b1795aa2c7dd884b1a2b426978e9"
+      },
+      "specification": "Declared productive lexical classes and supported argument frames",
+      "test_evidence": "rc5/test_e420_productive.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E421-PURE-COMPUTE",
+      "implementation": "rc5/e421_compute.py",
+      "legacy_identifier": "SCL-E421-PURE-COMPUTE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "PURE-COMPUTE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e421_compute.py": "6ca112703e4435550b1edf1e04748b60becafcd7655cdf60062123e7e424f0af"
+      },
+      "specification": "Bind exact computation to unique review-ready event and independent permit",
+      "test_evidence": "rc5/test_e421_compute.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E422-EXPRESSION",
+      "implementation": "rc5/e422_expression.py",
+      "legacy_identifier": "SCL-E422-EXPRESSION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "EXPRESSION",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e422_expression.py": "21667c16cf3bf3bb11aac8cca296c3f9d11bc0a5f980d705609ab098ef3efe77"
+      },
+      "specification": "Typed bounded prefix expression evaluation",
+      "test_evidence": "rc5/test_e422_expression.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E423-DEPENDENCY",
+      "implementation": "rc5/e423_workflow.py",
+      "legacy_identifier": "SCL-E423-DEPENDENCY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "DEPENDENCY",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e423_workflow.py": "45aa9445557cf40d047a8225f73ba5e300ee4eaaa0d52856d010b14860f25bbd"
+      },
+      "specification": "Result-dependent computation and workflow ordering",
+      "test_evidence": "rc5/test_e423_workflow.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E424-CACHE",
+      "implementation": "rc5/e424_cache.py",
+      "legacy_identifier": "SCL-E424-CACHE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "CACHE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e424_cache.py": "3208d06d2280f458fc7687e8a74c24684605a3991b7c8f30c8f0de2871930990"
+      },
+      "specification": "Bound cached results to admissible computation premises",
+      "test_evidence": "rc5/test_e424_cache.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E425-PARALLEL",
+      "implementation": "rc5/e425_parallel.py",
+      "legacy_identifier": "SCL-E425-PARALLEL",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "PARALLEL",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e425_parallel.py": "0bc8d017f863db4d5d5b8b19dc7d0402feba81efe62762694d460a1f200a5a9f"
+      },
+      "specification": "Bounded computational graph parallel execution",
+      "test_evidence": "rc5/test_e425_parallel.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E426-CONTROL",
+      "implementation": "rc5/e426_control.py",
+      "legacy_identifier": "SCL-E426-CONTROL",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "CONTROL",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e426_control.py": "96820e563cfd62e99987511e80aec183b8b3f98ed3fec0d01a27799f2f2009a4"
+      },
+      "specification": "Conditional computation and verified branch results",
+      "test_evidence": "rc5/test_e426_control.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E427-PERMIT",
+      "implementation": "rc5/e427_authority.py",
+      "legacy_identifier": "SCL-E427-PERMIT",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "PERMIT",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e427_authority.py": "4aa60ec27d2125da137f8f66a88699e8675799579b107f73024449c238c4eff1"
+      },
+      "specification": "Single-use authority for local mathematical execution",
+      "test_evidence": "rc5/test_e427_authority.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E428-OPERATIONS",
+      "implementation": "rc5/e428_operations.py",
+      "legacy_identifier": "SCL-E428-OPERATIONS",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "OPERATIONS",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e428_operations.py": "cdf448419bd4c98169b06e99e2c562e7e11313cc5c52810aefa1ff13ab2bd2ee"
+      },
+      "specification": "Local simulated agent operations with independent permissions",
+      "test_evidence": "rc5/test_e428_operations.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E429-ATOMIC-WORKFLOW",
+      "implementation": "rc5/e429_workflow.py",
+      "legacy_identifier": "SCL-E429-ATOMIC-WORKFLOW",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "ATOMIC-WORKFLOW",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e429_workflow.py": "67861ded1a070d9fbcfc39f7fe763438be414d4da16628fc5e943f1719834e3b"
+      },
+      "specification": "Atomic simulated multi-agent workflow and replay",
+      "test_evidence": "rc5/test_e429_workflow.py"
+    },
+    {
+      "classification": "inherited_assurance_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E430-AMBIGUITY-ASSURANCE",
+      "implementation": "rc5/e430_ambiguity.py",
+      "legacy_identifier": "SCL-E430-AMBIGUITY-ASSURANCE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "AMBIGUITY-ASSURANCE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e430_ambiguity.py": "e6e9a6e133811126f06c02fa6634f69965278828639a46c33b62a2326f307ebb"
+      },
+      "specification": "Bounded candidate-set comparison fixture; assurance only, not grammar",
+      "test_evidence": "rc5/test_e430_ambiguity.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E431-INDEPENDENT-COMPARATOR",
+      "implementation": "rc5/e431_source_control.py",
+      "legacy_identifier": "SCL-E431-INDEPENDENT-COMPARATOR",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "INDEPENDENT-COMPARATOR",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e431_source_control.py": "0e28199259cb569dab4f593506c8f55b6417d447e1251f8e688d6af9ed402c77"
+      },
+      "specification": "Independent restricted source parser; historical assurance control, not raw baseline",
+      "test_evidence": "rc5/test_e430_ambiguity.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E432-DELEGATION",
+      "implementation": "rc5/e432_delegation.py",
+      "legacy_identifier": "SCL-E432-DELEGATION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "DELEGATION",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e432_delegation.py": "c3c89af6d5e754fa3c6152252f3b47668d92dc768855f7da9799ed1b2e122eca"
+      },
+      "specification": "Bounded delegation, expiry, revocation and usage controls",
+      "test_evidence": "rc5/test_e432_delegation.py"
+    },
+    {
+      "classification": "inherited_assurance_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E433-INTAKE",
+      "implementation": "rc5/e433_certification_intake.py",
+      "legacy_identifier": "SCL-E433-INTAKE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "INTAKE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e433_certification_intake.py": "df0a2f6ad9c814248313ddcd7db5637c7fa31737bdb23fa075601c59ac11e7c3"
+      },
+      "specification": "Dataset manifest and experiment intake; assurance only",
+      "test_evidence": "rc5/test_e433_certification_intake.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E434-TRANSACTION",
+      "implementation": "rc5/e434_integrated.py",
+      "legacy_identifier": "SCL-E434-TRANSACTION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "TRANSACTION",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e434_integrated.py": "fd9da13589bfa0652474f3960622dc294d9660a9bcc88b4150b11b65362fa2a8"
+      },
+      "specification": "Direct/delegated operations, transactional grants and historical replay",
+      "test_evidence": "rc5/test_e434_integrated.py"
+    },
+    {
+      "classification": "inherited_assurance_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E435-ADAPTER",
+      "implementation": "rc5/e435_adapters.py",
+      "legacy_identifier": "SCL-E435-ADAPTER",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "ADAPTER",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e435_adapters.py": "23578fb7d121c252468caa1ed1ccb5e31a87107dd5c43da89e0617f41b9c1dd1"
+      },
+      "specification": "Historical matched adapter interface; assurance only",
+      "test_evidence": "rc5/test_e435_e436.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E436-CALENDAR",
+      "implementation": "rc5/e436_semantics.py",
+      "legacy_identifier": "SCL-E436-CALENDAR",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "CALENDAR",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e436_semantics.py": "35ffb83e1c97c78d987b96b9470bd8147ca3a07b41ed70a93bf9aaec9f19d5c2"
+      },
+      "specification": "Date-only or timestamp review with explicit zone and trusted clock",
+      "test_evidence": "rc5/test_e435_e436.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E436-MINIMAX",
+      "implementation": "rc5/e436_semantics.py",
+      "legacy_identifier": "SCL-E436-MINIMAX",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "MINIMAX",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e436_semantics.py": "35ffb83e1c97c78d987b96b9470bd8147ca3a07b41ed70a93bf9aaec9f19d5c2"
+      },
+      "specification": "Exact finite minimax clarification with candidate budget",
+      "test_evidence": "rc5/test_e435_e436.py"
+    },
+    {
+      "classification": "inherited_assurance_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E439-COMPARATOR",
+      "implementation": "rc5/e439_comparator.py",
+      "legacy_identifier": "SCL-E439-COMPARATOR",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "COMPARATOR",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e439_comparator.py": "d8b97f46717a2ee36b66a573000dc23a18cdf6a6ea3f23dd9af93682ef905caf"
+      },
+      "specification": "Expanded independent controlled-source comparator; historical assurance only",
+      "test_evidence": "rc5/test_e439_e443.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E440-REVIEW",
+      "implementation": "rc5/e440_review.py",
+      "legacy_identifier": "SCL-E440-REVIEW",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "REVIEW",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e440_review.py": "41c69555f257ccd7daa15b78f843f16fc706967b550f9e86c5c2e028a714f443"
+      },
+      "specification": "Temporal semantics and protected productive event review",
+      "test_evidence": "rc5/test_e439_e443.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E441-SIGNED-DIALOGUE",
+      "implementation": "rc5/e441_dialogue.py",
+      "legacy_identifier": "SCL-E441-SIGNED-DIALOGUE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "SIGNED-DIALOGUE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e441_dialogue.py": "e73382ccc53ef383d46f659bcce1f9e28955d20b4ddb2a1df295801b4ba95700"
+      },
+      "specification": "Signed ordered candidate confirmation with conservative premise binding",
+      "test_evidence": "rc5/test_e439_e443.py"
+    },
+    {
+      "classification": "inherited_assurance_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E442-EVALUATION",
+      "implementation": "rc5/e442_runner.py",
+      "legacy_identifier": "SCL-E442-EVALUATION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "EVALUATION",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e442_runner.py": "d6e68b72dd848992b2d4c3c099eb01aabf8f2c371fab1067386aff86aa000ae8"
+      },
+      "specification": "Historical evaluation fixture interface; assurance only",
+      "test_evidence": "rc5/test_e439_e443.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E444-ENGLISH-BRIDGE",
+      "implementation": "rc5/integrated.py",
+      "legacy_identifier": "SCL-E444-ENGLISH-BRIDGE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "ENGLISH-BRIDGE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/integrated.py": "fc0ffd4983d5c046ab6227a01992159a6c53181f0dee5c6ee6723dd88fcc8116"
+      },
+      "specification": "Bounded English/native semantic gateway and explicit source amendments",
+      "test_evidence": "rc5/test_integrated.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E445-LARGE-PARTITION",
+      "implementation": "rc5/e445_clarification.py",
+      "legacy_identifier": "SCL-E445-LARGE-PARTITION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "LARGE-PARTITION",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e445_clarification.py": "a42876553ed88b543b5d99406f0009b757be96faf14e7c2efdd65b528aa757c9"
+      },
+      "specification": "Exact up to 16; balanced partition to 256; hold if indistinguishable or over budget",
+      "test_evidence": "rc5/test_e445_gateway.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E445-EXECUTION-GATE",
+      "implementation": "rc5/e445_gateway.py",
+      "legacy_identifier": "SCL-E445-EXECUTION-GATE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "EXECUTION-GATE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e445_gateway.py": "1d1e7cb471060848a6f2cae0666940e85b1006bb654919b2b16c95088f97a985"
+      },
+      "specification": "Prepare and independently authorize controlled English/native execution; no review-to-authority escalation",
+      "test_evidence": "rc5/test_e445_gateway.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-LOSSLESS-PROSE",
+      "implementation": "rc5/e446_hybrid.py",
+      "legacy_identifier": "SCL-E446-LOSSLESS-PROSE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "LOSSLESS-PROSE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390"
+      },
+      "specification": "Accept valid Unicode original source; retain all source text",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-LOCAL-HYPOTHESES",
+      "implementation": "rc5/e446_hybrid.py",
+      "legacy_identifier": "SCL-E446-LOCAL-HYPOTHESES",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "LOCAL-HYPOTHESES",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390"
+      },
+      "specification": "Linked supported sentence islands, never global scope guarantees",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-FALLBACK-PARITY",
+      "implementation": "rc5/e446_hybrid.py",
+      "legacy_identifier": "SCL-E446-FALLBACK-PARITY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "FALLBACK-PARITY",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390"
+      },
+      "specification": "No rules: same source/public context and empty annotations",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-ADVISORY-ISOLATION",
+      "implementation": "rc5/e446_hybrid.py",
+      "legacy_identifier": "SCL-E446-ADVISORY-ISOLATION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "ADVISORY-ISOLATION",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390"
+      },
+      "specification": "Ordinary model output advisory only; errors recorded as unavailable",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-SOURCE-REPLAY",
+      "implementation": "rc5/e446_hybrid.py",
+      "legacy_identifier": "SCL-E446-SOURCE-REPLAY",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "SOURCE-REPLAY",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390"
+      },
+      "specification": "Signed source, session, head and context-bound report reconstruction",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-EXECUTION-REFUSAL",
+      "implementation": "rc5/e446_hybrid.py",
+      "legacy_identifier": "SCL-E446-EXECUTION-REFUSAL",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "EXECUTION-REFUSAL",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390"
+      },
+      "specification": "Hybrid and ordinary routes cannot enter execution gateway",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "inherited_architectural_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-WHOLE-CONFIRMATION",
+      "implementation": "rc5/e446_hybrid.py",
+      "legacy_identifier": "SCL-E446-WHOLE-CONFIRMATION",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "WHOLE-CONFIRMATION",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390"
+      },
+      "specification": "Signed clarification only for full communication; mixed needs whole-context clarification",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "inherited_assurance_policy_group",
+      "dependencies": "Original RC3/RC4/RC5 implementation and evidence boundary",
+      "existing_identifier": "",
+      "id": "AL-LEG-SCL-E446-MATCHED-BASELINE",
+      "implementation": "rc5/e446_trial.py",
+      "legacy_identifier": "SCL-E446-MATCHED-BASELINE",
+      "limitations": "Inherited register row; not a newly implemented or independently certified rule.",
+      "name": "MATCHED-BASELINE",
+      "scope": "New stable documentation ID; implementation already present, not a new executable rule or independent proof.",
+      "source_hashes": {
+        "rc5/e446_trial.py": "07f2997fededc5866f3a1e1fc724f43d2ac2deb669329a565defdc50728db41c"
+      },
+      "specification": "Same source and facts; no SCL calls in baseline branch; account actual model tokens; assurance only",
+      "test_evidence": "rc5/test_e446_hybrid.py"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "Python Unicode offsets",
+      "existing_identifier": "",
+      "id": "AL-SRC-001",
+      "implementation": "rc6/alankar42.py::_partition",
+      "legacy_identifier": "",
+      "limitations": "not general sentence segmentation",
+      "name": "AL-SRC-001",
+      "scope": "bounded punctuation profile",
+      "source_hashes": {},
+      "specification": "Every accepted input character belongs to an exact source span or whitespace; reject nonconsumed suffix.",
+      "test_evidence": "test_exact_offsets;test_unparsed_source_and_bounds"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "existing clause profiles",
+      "existing_identifier": "",
+      "id": "AL-CL-001",
+      "implementation": "rc6/alankar42.py::analyze",
+      "legacy_identifier": "",
+      "limitations": "not unrestricted lexicon or morphology",
+      "name": "AL-CL-001",
+      "scope": "English C1/C3 and native G3/G4",
+      "source_hashes": {},
+      "specification": "A sentence candidate is defined only if every leaf has usable candidates; never drop blocked clauses.",
+      "test_evidence": "test_unresolved_clause_not_dropped;test_native_g3_g4_composition"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "source connector recognition",
+      "existing_identifier": "",
+      "id": "AL-SEN-001",
+      "implementation": "rc6/alankar42.py::_trees",
+      "legacy_identifier": "",
+      "limitations": "bounded hypotheses not exhaustive natural language parses",
+      "name": "AL-SEN-001",
+      "scope": "at most five leaves",
+      "source_hashes": {},
+      "specification": "For the declared connector chain retain all binary associations; never choose precedence by default.",
+      "test_evidence": "test_scope_and_disjunction"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-SEN-001",
+      "existing_identifier": "",
+      "id": "AL-SEN-002",
+      "implementation": "rc6/alankar42.py::_trees",
+      "legacy_identifier": "",
+      "limitations": "not universal interpretation of natural or",
+      "name": "AL-SEN-002",
+      "scope": "bounded disjunction",
+      "source_hashes": {},
+      "specification": "Unqualified or yields inclusive and exclusive alternatives; user must select if distinct.",
+      "test_evidence": "test_scope_and_disjunction"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-SRC-001",
+      "existing_identifier": "",
+      "id": "AL-SEN-003",
+      "implementation": "rc6/alankar42.py::_parse_sentence",
+      "legacy_identifier": "",
+      "limitations": "no truth evaluation",
+      "name": "AL-SEN-003",
+      "scope": "explicit connectors",
+      "source_hashes": {},
+      "specification": "If then; only if; unless preserve distinct directed operators without inferring converse or biconditional.",
+      "test_evidence": "test_conditions_and_direction"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-SEN-001",
+      "existing_identifier": "",
+      "id": "AL-SEN-004",
+      "implementation": "rc6/alankar42.py::_parse_sentence",
+      "legacy_identifier": "",
+      "limitations": "no actual-time inference",
+      "name": "AL-SEN-004",
+      "scope": "explicit connectors",
+      "source_hashes": {},
+      "specification": "Before and after preserve operand order and distinct temporal relation.",
+      "test_evidence": "test_conditions_and_direction"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-SRC-001",
+      "existing_identifier": "",
+      "id": "AL-PAR-001",
+      "implementation": "rc6/alankar42.py::analyze",
+      "legacy_identifier": "",
+      "limitations": "otherwise antecedent needs clarification",
+      "name": "AL-PAR-001",
+      "scope": "addition sequence contrast stated consequence otherwise",
+      "source_hashes": {},
+      "specification": "Explicit adjacent links preserve marker or premise provenance and never establish factual relation.",
+      "test_evidence": "test_discourse_markers;test_unmarked_relation_and_explicit_premise"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-PAR-001",
+      "existing_identifier": "",
+      "id": "AL-PAR-002",
+      "implementation": "rc6/alankar42.py::analyze",
+      "legacy_identifier": "",
+      "limitations": "not discourse completeness",
+      "name": "AL-PAR-002",
+      "scope": "adjacent sentence scope",
+      "source_hashes": {},
+      "specification": "Unmarked sentence adjacency is unspecified; ask for intended link instead of inferring sequence or causality.",
+      "test_evidence": "test_unmarked_relation_and_explicit_premise"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-CL-001",
+      "existing_identifier": "",
+      "id": "AL-PAR-003",
+      "implementation": "rc6/alankar42.py::_conflicts",
+      "legacy_identifier": "",
+      "limitations": "no general contradiction solver",
+      "name": "AL-PAR-003",
+      "scope": "exact matching meanings and TAM",
+      "source_hashes": {},
+      "specification": "Matching adjacent asserted propositions with opposite polarity trigger a context-conflict question; no truth claim.",
+      "test_evidence": "test_conflict_is_question_not_fact"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "host inventory",
+      "existing_identifier": "",
+      "id": "AL-PAR-004",
+      "implementation": "rc6/alankar42.py::analyze",
+      "legacy_identifier": "",
+      "limitations": "other pronouns ellipsis and unrestricted antecedents outstanding",
+      "name": "AL-PAR-004",
+      "scope": "selected English transitive patterns",
+      "source_hashes": {},
+      "specification": "A bounded object it requires explicit document identity; leaf-local projection must retain source and provenance; no global inventory narrowing.",
+      "test_evidence": "test_reference_scoped_and_provenance"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-CL-001",
+      "existing_identifier": "",
+      "id": "AL-CMP-001",
+      "implementation": "rc6/alankar42.py::_trees;analyze",
+      "legacy_identifier": "",
+      "limitations": "no completeness beyond declared bounds",
+      "name": "AL-CMP-001",
+      "scope": "512 candidates 12 sentences 5 leaves per sentence",
+      "source_hashes": {},
+      "specification": "Bounded candidate products must preserve every candidate or reject entire composition; never truncate.",
+      "test_evidence": "test_ambiguity_product_and_no_truncation;test_unparsed_source_and_bounds"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "host authentication",
+      "existing_identifier": "",
+      "id": "AL-CMP-002",
+      "implementation": "rc6/alankar42.py::resume",
+      "legacy_identifier": "",
+      "limitations": "not execution permit",
+      "name": "AL-CMP-002",
+      "scope": "review-only receipt replay",
+      "source_hashes": {},
+      "specification": "Only host lookup authenticates a full interpretation selection bound to source context and candidates; other questions require new evidence.",
+      "test_evidence": "test_receipt_binding"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "existing workflow analyzer",
+      "existing_identifier": "",
+      "id": "AL-WF-001",
+      "implementation": "rc6/alankar42.py::analyze_document",
+      "legacy_identifier": "",
+      "limitations": "no general plan compiler",
+      "name": "AL-WF-001",
+      "scope": "RC5/CERT31 coexistence",
+      "source_hashes": {},
+      "specification": "No grammar review authorizes execution; preserve inherited route; noncompiled context generates a clarification question.",
+      "test_evidence": "test_document_compatibility_workflow"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "rc6/clause_c3.py::_lift",
+      "existing_identifier": "",
+      "id": "AL-EN-001",
+      "implementation": "rc6/alankar42.py::_english42",
+      "legacy_identifier": "",
+      "limitations": "not unrestricted English auxiliary system",
+      "name": "AL-EN-001",
+      "scope": "closed transitive lexicon",
+      "source_hashes": {},
+      "specification": "Named singular person does-not and does question patterns preserve present tense polarity speech act and auxiliary evidence.",
+      "test_evidence": "test_english_do_support"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-SEN-001",
+      "existing_identifier": "",
+      "id": "AL-SEN-005",
+      "implementation": "rc6.alankar43.parse_sentence",
+      "legacy_identifier": "",
+      "limitations": "English ASCII bounded grammar; depth 8 and 5 leaves",
+      "name": "AL-SEN-005",
+      "scope": "sentence",
+      "source_hashes": {},
+      "specification": "Balanced parentheses fix grouping; ungrouped connectors retain all admitted binary associations.",
+      "test_evidence": "test_grouping;test_nested_offsets;test_bound"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-SEN-005",
+      "existing_identifier": "",
+      "id": "AL-SEN-006",
+      "implementation": "rc6.alankar43.parse_sentence",
+      "legacy_identifier": "",
+      "limitations": "No general negative polarity items or pragmatic negation",
+      "name": "AL-SEN-006",
+      "scope": "sentence",
+      "source_hashes": {},
+      "specification": "Not (P) denotes outer unary negation; Not every P negates the quantified proposition; reject ungrouped mixed scope.",
+      "test_evidence": "test_negation_scope;test_unsupported"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "C1;C3",
+      "existing_identifier": "",
+      "id": "AL-EN-002",
+      "implementation": "rc6.alankar43.english_leaf",
+      "legacy_identifier": "",
+      "limitations": "Five predicates; bounded nouns; not all English quantifiers",
+      "name": "AL-EN-002",
+      "scope": "clause",
+      "source_hashes": {},
+      "specification": "Every/some typed singular person/document map to forall/exists binders and C1 typed roles.",
+      "test_evidence": "test_plain_quantifier;test_context"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-EN-002;AL-CMP-002",
+      "existing_identifier": "",
+      "id": "AL-SEN-007",
+      "implementation": "rc6.alankar43.english_leaf;resume",
+      "legacy_identifier": "",
+      "limitations": "Not generalized quantifier semantics; no assumed preferred reading",
+      "name": "AL-SEN-007",
+      "scope": "sentence",
+      "source_hashes": {},
+      "specification": "For two mixed typed quantifiers preserve both outer-to-inner binder orders; require authenticated selection.",
+      "test_evidence": "test_mixed_scope;test_receipt_replay"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "C1;C3",
+      "existing_identifier": "",
+      "id": "AL-EN-003",
+      "implementation": "rc6.alankar43.english_leaf",
+      "legacy_identifier": "",
+      "limitations": "No agentless passive or arbitrary valency",
+      "name": "AL-EN-003",
+      "scope": "clause",
+      "source_hashes": {},
+      "specification": "Explicit by-passive singular present maps patient and agent to typed karman/karta while retaining passive TAM.",
+      "test_evidence": "test_passive;test_quantified_passive"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-EN-002",
+      "existing_identifier": "",
+      "id": "AL-EN-004",
+      "implementation": "rc6.alankar43.english_leaf;analyze",
+      "legacy_identifier": "",
+      "limitations": "Multiple quantifiers with no are blocked; not exhaustive negation",
+      "name": "AL-EN-004",
+      "scope": "clause",
+      "source_hashes": {},
+      "specification": "No + one typed noun maps to universal negative predicate; ambiguous every-does-not requests explicit restatement.",
+      "test_evidence": "test_negative_quantifier;test_unsupported"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-CMP-002;AL-WF-001",
+      "existing_identifier": "",
+      "id": "AL-CMP-003",
+      "implementation": "rc6.alankar43.compile_prose",
+      "legacy_identifier": "",
+      "limitations": "Review language extension; no action dispatch",
+      "name": "AL-CMP-003",
+      "scope": "document",
+      "source_hashes": {},
+      "specification": "Emit SCL-D1 only for fully bounded review with zero open questions and exactly one selected complete candidate.",
+      "test_evidence": "test_source_preserved;test_workflow_boundary;test_receipt_replay"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-CMP-003",
+      "existing_identifier": "",
+      "id": "AL-CMP-004",
+      "implementation": "rc6.alankar43.verify_document",
+      "legacy_identifier": "",
+      "limitations": "Not a signature or authority token; 262144-character wire cap",
+      "name": "AL-CMP-004",
+      "scope": "document",
+      "source_hashes": {},
+      "specification": "Canonical closed JSON grammar plus exact semantic re-analysis against trusted context and selection; reject mismatches.",
+      "test_evidence": "test_wire_tampering;test_receipt_replay;test_non_execution"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "rc5.runtime",
+      "existing_identifier": "",
+      "id": "AL-INT-001",
+      "implementation": "rc6/runtime.py",
+      "legacy_identifier": "",
+      "limitations": "No claim every historical component is accessible through new coordinator",
+      "name": "AL-INT-001",
+      "scope": "runtime",
+      "source_hashes": {},
+      "specification": "All RC5 public exports are identical imported objects, original signatures and contracts intact.",
+      "test_evidence": "test_exports"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "RC5 E4.45/E4.46",
+      "existing_identifier": "",
+      "id": "AL-INT-002",
+      "implementation": "rc6/alankar44.py::compile_legacy_document",
+      "legacy_identifier": "",
+      "limitations": "English legacy route only; review not authorization",
+      "name": "AL-INT-002",
+      "scope": "document",
+      "source_hashes": {},
+      "specification": "Serialize complete single RC5 candidate and native input without changing semantics; legacy D1 schema stays distinct.",
+      "test_evidence": "test_legacy_composition;test_native_operation"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-INT-002;AL-CMP-003",
+      "existing_identifier": "",
+      "id": "AL-INT-003",
+      "implementation": "rc6/alankar44.py::analyze_document",
+      "legacy_identifier": "",
+      "limitations": "No proven cross-profile equivalence",
+      "name": "AL-INT-003",
+      "scope": "paragraph",
+      "source_hashes": {},
+      "specification": "Keep both complete and partial profile results separately; withhold unified output on cross-profile conflict or hybrid scope.",
+      "test_evidence": "test_hybrid;test_cross_profile"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "RC5 E4.45;AL-INT-002",
+      "existing_identifier": "",
+      "id": "AL-INT-004",
+      "implementation": "rc6/alankar44.py::compile_legacy_document",
+      "legacy_identifier": "",
+      "limitations": "Authenticated controller and independently held current anchor required",
+      "name": "AL-INT-004",
+      "scope": "clarification",
+      "source_hashes": {},
+      "specification": "Use host-anchored original RC5 signed dialogue; emit only returned original candidate with history binding.",
+      "test_evidence": "test_signed_dialogue"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-CMP-003;CERT31",
+      "existing_identifier": "",
+      "id": "AL-INT-005",
+      "implementation": "rc6/alankar44.py::analyze_document",
+      "legacy_identifier": "",
+      "limitations": "No automatic context projection or workflow dispatch",
+      "name": "AL-INT-005",
+      "scope": "context",
+      "source_hashes": {},
+      "specification": "Nonempty context not compiled by D1 or competing workflow prevents D1 promotion.",
+      "test_evidence": "test_context;test_workflow"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-INT-002;AL-INT-004",
+      "existing_identifier": "",
+      "id": "AL-CMP-005",
+      "implementation": "rc6/alankar44.py::verify_document;verify_legacy_document",
+      "legacy_identifier": "",
+      "limitations": "Review transport only; not signature or authority itself",
+      "name": "AL-CMP-005",
+      "scope": "transport",
+      "source_hashes": {},
+      "specification": "Verify exact canonical document by replay on independently supplied packet, context, routing and current signed history.",
+      "test_evidence": "test_tamper;test_signed_dialogue"
+    }
+  ],
+  "legacy_register_sha256": "8f2c12a733a9ecaeae1aee97b4e853c7de0f2c52a2d6b7e15bea2ae3cfd5c45e",
+  "limitations": "Heterogeneous register rows; not a count of distinct linguistic laws or independent normative certifications. INT relationships are cross-references, not equivalence proofs.",
+  "schema": "scl.rc6.alankar-register/1",
+  "source_hashes": {
+    "language/rc3_rules.scl": "bcfcbf4954e44c8e9ec986b9bd875c6dc4f24589dcbc8562b3d6476f8bafd728",
+    "language/rc4_rules.scl": "ca0de005dfd799b59467e8b8f3a93f887e57669d0fe83fbd23c879eff8c1c25c",
+    "rc5/E210_E211_RULE_CATALOG.md": "2c7093fc51f974a22c15f4bf67b237ee01c2f6fa873e842f957b777226a011a5",
+    "rc5/E246_RULE_CATALOG.md": "68d561ed0ca311995778225dfb101438a477d785925320e716b108bc98f04c84",
+    "rc5/E3_E212_RULE_CATALOG.md": "24f79753923df955405ec85c33556ed86c06683f82fb50fd4d7d3cd0e118aeb5",
+    "rc5/RULE_CATALOG.md": "0e4ac6e4a1ebd2db6fa21cddc44bfa3ff6836d487688ae9edc51c8e0ca11a421",
+    "rc5/e410_graph.py": "304d561bdb808e34bd54c95d3e0fc2bfe2290bc8ba138ad38bfac09fd058e663",
+    "rc5/e411_paragraph.py": "5d41e183dcaab33a6f31cca71a83ab2e67af04ec9ad8eb69dca84a08651ffb28",
+    "rc5/e412_events.py": "b35941fda556778c3045b4871151483a65415f3583b59dfca7160e7b492d7fc3",
+    "rc5/e413_native.py": "02d49d62b9405e30b407aa81fbf907295d89e51db7124227651e35153ad8f1e7",
+    "rc5/e414_quantified.py": "1deee357497ab04e2fae62b85dd17f5fe266946c06d61620d1de7edf2eab8581",
+    "rc5/e415_connectives.py": "ffe19244fd0d55ff16783c96713d2fb2bf3b569135de4da222127d9f6655891b",
+    "rc5/e416_discourse.py": "1d83a89cf1f43c95fe6e723013f89867255e683d3a47abb725865eeabc371738",
+    "rc5/e417_unified.py": "623da08cc8896f54fe663104d7aea1d61fdda723f8f4c08b0ce2a12759d4f92a",
+    "rc5/e418_implicit.py": "95737bf5864c3211619b003f9aa48c67e75b88c30e5ae8d3f9593d385d9d7974",
+    "rc5/e419_subordinate.py": "bf5afe1c0d1b359bee4b416e2fac0591c525a3244887d929e4979af765ef4761",
+    "rc5/e420_productive.py": "9c6033de134884d6ebda09b73b51e6138a09b1795aa2c7dd884b1a2b426978e9",
+    "rc5/e421_compute.py": "6ca112703e4435550b1edf1e04748b60becafcd7655cdf60062123e7e424f0af",
+    "rc5/e422_expression.py": "21667c16cf3bf3bb11aac8cca296c3f9d11bc0a5f980d705609ab098ef3efe77",
+    "rc5/e423_workflow.py": "45aa9445557cf40d047a8225f73ba5e300ee4eaaa0d52856d010b14860f25bbd",
+    "rc5/e424_cache.py": "3208d06d2280f458fc7687e8a74c24684605a3991b7c8f30c8f0de2871930990",
+    "rc5/e425_parallel.py": "0bc8d017f863db4d5d5b8b19dc7d0402feba81efe62762694d460a1f200a5a9f",
+    "rc5/e426_control.py": "96820e563cfd62e99987511e80aec183b8b3f98ed3fec0d01a27799f2f2009a4",
+    "rc5/e427_authority.py": "4aa60ec27d2125da137f8f66a88699e8675799579b107f73024449c238c4eff1",
+    "rc5/e428_operations.py": "cdf448419bd4c98169b06e99e2c562e7e11313cc5c52810aefa1ff13ab2bd2ee",
+    "rc5/e429_workflow.py": "67861ded1a070d9fbcfc39f7fe763438be414d4da16628fc5e943f1719834e3b",
+    "rc5/e430_ambiguity.py": "e6e9a6e133811126f06c02fa6634f69965278828639a46c33b62a2326f307ebb",
+    "rc5/e431_source_control.py": "0e28199259cb569dab4f593506c8f55b6417d447e1251f8e688d6af9ed402c77",
+    "rc5/e432_delegation.py": "c3c89af6d5e754fa3c6152252f3b47668d92dc768855f7da9799ed1b2e122eca",
+    "rc5/e433_certification_intake.py": "df0a2f6ad9c814248313ddcd7db5637c7fa31737bdb23fa075601c59ac11e7c3",
+    "rc5/e434_integrated.py": "fd9da13589bfa0652474f3960622dc294d9660a9bcc88b4150b11b65362fa2a8",
+    "rc5/e435_adapters.py": "23578fb7d121c252468caa1ed1ccb5e31a87107dd5c43da89e0617f41b9c1dd1",
+    "rc5/e436_semantics.py": "35ffb83e1c97c78d987b96b9470bd8147ca3a07b41ed70a93bf9aaec9f19d5c2",
+    "rc5/e439_comparator.py": "d8b97f46717a2ee36b66a573000dc23a18cdf6a6ea3f23dd9af93682ef905caf",
+    "rc5/e440_review.py": "41c69555f257ccd7daa15b78f843f16fc706967b550f9e86c5c2e028a714f443",
+    "rc5/e441_dialogue.py": "e73382ccc53ef383d46f659bcce1f9e28955d20b4ddb2a1df295801b4ba95700",
+    "rc5/e442_runner.py": "d6e68b72dd848992b2d4c3c099eb01aabf8f2c371fab1067386aff86aa000ae8",
+    "rc5/e445_clarification.py": "a42876553ed88b543b5d99406f0009b757be96faf14e7c2efdd65b528aa757c9",
+    "rc5/e445_gateway.py": "1d1e7cb471060848a6f2cae0666940e85b1006bb654919b2b16c95088f97a985",
+    "rc5/e446_hybrid.py": "6545e963eaa09738268edd0e80997a3fcc080be99a970d7d3e480aee3578d390",
+    "rc5/e446_trial.py": "07f2997fededc5866f3a1e1fc724f43d2ac2deb669329a565defdc50728db41c",
+    "rc5/integrated.py": "fc0ffd4983d5c046ab6227a01992159a6c53181f0dee5c6ee6723dd88fcc8116"
+  }
+}

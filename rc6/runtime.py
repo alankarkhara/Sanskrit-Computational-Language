@@ -1,0 +1,11 @@
+"""RC6 additive facade: all RC5 entry points retain identical objects/contracts.
+
+The new document coordinator combines bounded review routes, never substitutes
+an incomplete local analysis for a whole-source review, and never executes.
+"""
+from rc5 import runtime as _rc5
+from rc5.runtime import *  # same public callables, not wrapped or reinterpreted
+from rc6.alankar44 import analyze_document, compile_document, verify_document
+from rc6.alankar44 import compile_legacy_document, verify_legacy_document
+__all__ = list(_rc5.__all__) + ['analyze_document','compile_document',
+    'verify_document','compile_legacy_document','verify_legacy_document']
