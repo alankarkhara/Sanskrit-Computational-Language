@@ -3,6 +3,7 @@
 mod relations37;
 mod licensing38;
 mod phonology39;
+mod context40;
 use serde::Deserialize;
 use serde_json::{json, Value};
 use std::io::{self, Read, BufRead, Write};
@@ -48,13 +49,13 @@ fn variants(ps: Vec<Prakriya>) -> Result<Vec<Value>, String> {
     }).collect())
 }
 fn derive(q: &Request) -> Result<Vec<Value>, String> {
-    if matches!(q.mode.as_str(),"typed_relation"|"typed_license"|"typed_phonology") {
+    if matches!(q.mode.as_str(),"typed_relation"|"typed_license"|"typed_phonology"|"typed_context") {
         if q.expression.is_some() || q.words.is_some() || q.dhatu_pada.is_some()
             || q.scl_context.is_some() || q.chandasi || q.svaras {
             return Err("closed typed relation request".into());
         }
         let frame=q.frame.as_ref().ok_or("explicit typed frame required")?;
-        return match q.mode.as_str() {"typed_license"=>licensing38::derive(frame),"typed_phonology"=>phonology39::derive(frame),_=>relations37::derive(frame)};
+        return match q.mode.as_str() {"typed_license"=>licensing38::derive(frame),"typed_phonology"=>phonology39::derive(frame),"typed_context"=>context40::derive(frame),_=>relations37::derive(frame)};
     }
     if q.frame.is_some() {return Err("frame is exclusive to typed grammar modes".into());}
 

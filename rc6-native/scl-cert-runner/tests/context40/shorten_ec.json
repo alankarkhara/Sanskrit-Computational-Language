@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.48","facts":{"shortening_licensed":true,"vowel":"E"},"negative":{},"expected":"i","expected_positive":[{"rule_id":"1.1.48","license":"i"}],"expected_negative":[]}]

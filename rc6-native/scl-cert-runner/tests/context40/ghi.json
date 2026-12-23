@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.4.9","facts":{"governed_case":6,"stem":"pati","vedic":true},"negative":{"governed_case":6,"stem":null,"vedic":true},"expected":["ghi","ordinary"],"expected_positive":[{"rule_id":"1.4.9","license":["ghi","ordinary"]}],"expected_negative":[]}]

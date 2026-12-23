@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.50","facts":{"candidates":["I","U"],"original":"i"},"negative":{"candidates":["I","U"],"original":null},"expected":["I"],"expected_positive":[{"rule_id":"1.1.50","license":["I"]}],"expected_negative":[]}]

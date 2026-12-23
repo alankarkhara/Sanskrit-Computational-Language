@@ -172,6 +172,13 @@ class Grammar:
             'pada82':p.derive,'pada83':p.derive,'pada84':p.derive,
             'compound':m.morph,'anga':m.morph,'sound':m.sound_change,'accent6':m.accent}.get(domain)
         return dict(fn(**f) if fn else result('unsupported_phonology_domain',f,None,[]),backend='compatibility')
+    def analyze_typed_context(self,domain,facts):
+        """Explicit typed grammar; previous compatibility methods remain unchanged."""
+        if hasattr(self.d,'analyze_typed_context'):
+            return self.d.analyze_typed_context(domain,facts)
+        from rc6.panini_primitives import result
+        return dict(result('native_context_unavailable',facts,None,[]),
+                    backend='compatibility',exhaustive=False)
     def derive_typed_nonfinite(self, context, *, root_id, sanadi=(), encoding="IAST"):
         """Only simple infinitives are sent to morphology. Contextually compounded
         suffixes or Vedic exceptions require a richer backend request."""

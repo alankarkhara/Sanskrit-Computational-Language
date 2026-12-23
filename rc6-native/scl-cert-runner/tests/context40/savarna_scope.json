@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.69","facts":{"designation":"an","sound":"i","suffix_part":false},"negative":{"designation":"an","sound":"i","suffix_part":null},"expected":{"accent_nasality_not_enumerated":true,"simple_vowels":["i","I"]},"expected_positive":[{"rule_id":"1.1.69","license":{"accent_nasality_not_enumerated":true,"simple_vowels":["i","I"]}}],"expected_negative":[]}]

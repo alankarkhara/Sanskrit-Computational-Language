@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.3.11","facts":{"teaching_accent":"svarita","term":"pratyaya"},"negative":{"teaching_accent":null,"term":"pratyaya"},"expected":{"governing_heading":"pratyaya","scope_end_unresolved":true},"expected_positive":[{"rule_id":"1.3.11","license":{"governing_heading":"pratyaya","scope_end_unresolved":true}}],"expected_negative":[]}]

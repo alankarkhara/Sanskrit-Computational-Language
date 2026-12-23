@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.49","facts":{"case":6,"explicit_relation":false,"term":"ik"},"negative":{},"expected":{"substitute_for":"ik"},"expected_positive":[{"rule_id":"1.1.49","license":{"substitute_for":"ik"}}],"expected_negative":[]}]

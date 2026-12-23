@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.1","facts":{"sound":"A"},"negative":{},"expected":"vrddhi","expected_positive":[{"rule_id":"1.1.1","license":"vrddhi"}],"expected_negative":[]},{"index":1,"id":"1.1.2","facts":{"sound":"e"},"negative":{},"expected":"guna","expected_positive":[{"rule_id":"1.1.2","license":"guna"}],"expected_negative":[]}]

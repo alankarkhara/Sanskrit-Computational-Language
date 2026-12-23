@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.54","facts":{"following":"kta","replacement":"t"},"negative":{},"expected":"tta","expected_positive":[{"rule_id":"1.1.54","license":"tta"}],"expected_negative":[]}]

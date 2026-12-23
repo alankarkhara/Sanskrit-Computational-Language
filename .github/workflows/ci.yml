@@ -122,6 +122,11 @@ jobs:
         run: |
           set -o pipefail
           cargo test --locked -p scl-cert-runner --test cert39 -- --test-threads=1 --nocapture 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert39.log"
+      - name: CERT40 native metagrammar, modality and compound operations
+        working-directory: rc6-native
+        run: |
+          set -o pipefail
+          cargo test --locked -p scl-cert-runner --test cert40 -- --test-threads=1 --nocapture 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert40.log"
       - name: Replay CERT33 source fixtures on freshly built native engine
         run: |
           set -euo pipefail

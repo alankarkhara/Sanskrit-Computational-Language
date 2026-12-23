@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.21","facts":{"items":["a"]},"negative":{"items":null},"expected":{"first":"a","last":"a"},"expected_positive":[{"rule_id":"1.1.21","license":{"first":"a","last":"a"}}],"expected_negative":[]}]

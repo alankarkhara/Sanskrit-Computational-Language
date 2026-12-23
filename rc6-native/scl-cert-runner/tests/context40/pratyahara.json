@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.71","facts":{"marker":"c","occurrence":1,"start":"a"},"negative":{"marker":"b","occurrence":1,"start":"a"},"expected":["a","i","u","f","x","e","o","E","O"],"expected_positive":[{"rule_id":"1.1.71","license":["a","i","u","f","x","e","o","E","O"]}],"expected_negative":[]}]

@@ -1,0 +1,1 @@
+[{"index":0,"id":"1.1.68","facts":{"technical_designation":false,"word":"go"},"negative":{},"expected":"go","expected_positive":[{"rule_id":"1.1.68","license":"go"}],"expected_negative":[]}]

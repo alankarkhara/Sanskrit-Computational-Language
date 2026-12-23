@@ -57,6 +57,17 @@ class NativeClauseDeriver:
         v=variants[0]
         return dict(v['analysis'],trace=[dict(h,rule_id=h['code']) for h in v['history']],
                     backend='native',evidence_kind=v['evidence_kind'],authorized=False,executed=False)
+    def analyze_typed_context(self,domain,facts):
+        """Native designation, compound and modality analysis on explicit premises."""
+        a=self.native.derive(dict(mode='typed_context',frame=dict(domain=domain,facts=dict(facts))))
+        variants=a['variants']
+        if len(variants)!=1 or 'analysis' not in variants[0]:
+            return dict(domain=domain,status=a['status'],value=[],missing=[],trace=[],
+                        exhaustive=False,backend='native',authorized=False,executed=False,
+                        reason=a.get('reason'))
+        v=variants[0]
+        return dict(v['analysis'],trace=[dict(h,rule_id=h['code']) for h in v['history']],
+                    backend='native',evidence_kind=v['evidence_kind'],authorized=False,executed=False)
     def role_to_cases(self,facts,case_context):
         roles=self.analyze_typed_relation('karaka',facts)
         branches=[dict(role=role,case=self.analyze_typed_relation('case',
