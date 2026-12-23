@@ -284,6 +284,16 @@ fn sutra_5_2_44() {
 }
 
 #[test]
+fn cert51_derived_ubhaya_pronoun_scope() {
+    let ubhaya = create_taddhitanta("uBaya", "uBa", T::tayap);
+    assert_has_sup_1s(&ubhaya, Pum, &["uBayaH"]);
+    assert_has_sup_1p(&ubhaya, Pum, &["uBaye"]);
+    // The alternate ayac on dvi does not turn dvaya into a pronoun.
+    let dvaya = create_taddhitanta("dvaya", "dvi", T::tayap);
+    assert_has_sup_1p(&dvaya, Pum, &["dvayAH"]);
+}
+
+#[test]
 fn sutra_5_2_47() {
     assert_has_artha_taddhita("dvi", Nimana, T::mayaw, &["dvimaya"]);
     assert_has_artha_taddhita("tri", Nimana, T::mayaw, &["trimaya"]);

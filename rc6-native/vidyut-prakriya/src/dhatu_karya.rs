@@ -338,8 +338,15 @@ pub fn try_add_prefixes(
                 Ok(u) => u.into(),
                 _ => Term::make_upadesha(prefix),
             };
-            // For now, assume all dhatu prefixes are gati.
-            t.add_tag(T::Gati);
+            // Preserve legacy prefix behavior except for the attested
+            // optional locative constructions with kf (1.4.76). Their
+            // optional rule must be able to decline the designation.
+            let optional_locative = prefixes.len() == 1
+                && matches!(prefix.as_str(), "maDye" | "pade" | "nivacane")
+                && p.has(i_offset, |t| t.has_u("qukf\\Y"));
+            if !optional_locative {
+                t.add_tag(T::Gati);
+            }
 
             p.insert(i_offset, t);
             samjna::try_nipata_rules(p, i_offset);

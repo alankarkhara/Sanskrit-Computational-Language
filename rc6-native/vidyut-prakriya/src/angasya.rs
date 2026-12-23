@@ -191,6 +191,15 @@ fn try_pratyaya_adesha_at_index(p: &mut Prakriya, i_anga: usize) -> Option<()> {
         if anga.is_u(Au::vida_2) && anga.has_gana(Adadi) && n.has_u("Satf~") {
             op::optional_adesha("7.1.36", p, i_n, "vasu~");
         } else if n.is(K::ktvA)
+            // A declined 1.4.76 optional designation leaves the locative
+            // and the absolutive separate, not a gati compound (7.1.37).
+            // Bound this to the single-prefix construction represented by
+            // the legacy Dhatu prefix API; explicit gatis and other
+            // samasa members retain their original behavior.
+            && !(i_anga == 2 && anga.has_u("qukf\\Y")
+                && p.has(0, |t| t.has_text_in(&["maDye", "pade", "nivacane"])
+                    && !t.has_tag(T::Gati))
+                && p.has(1, |t| t.is_sup() && t.is_lupta()))
             && ((p.terms().first()?.is_pratipadika() && !p.terms().first()?.has_u("naY"))
                 || p.terms().first()?.is_upasarga()
                 || follows_samasa_member(p, i_anga))

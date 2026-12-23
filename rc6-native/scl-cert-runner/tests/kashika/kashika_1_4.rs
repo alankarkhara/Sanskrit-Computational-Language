@@ -384,6 +384,19 @@ fn sutra_1_4_74() {
 }
 
 #[test]
+fn cert51_optional_locative_gati_and_lyap() {
+    let kr = d("qukf\\Y", Tanadi);
+    for locative in ["maDye", "pade", "nivacane"] {
+        let compound = format!("{}kftya", locative);
+        let separate = format!("{}kftvA", locative);
+        assert_has_krdanta(&[locative], &kr, Krt::ktvA, &[&compound, &separate]);
+    }
+    // Do not make the substitution optional for a real upasarga.
+    assert_has_krdanta(&["pra"], &kr, Krt::ktvA, &["prakftya"]);
+    assert_has_krdanta(&[], &kr, Krt::ktvA, &["kftvA"]);
+}
+
+#[test]
 fn sutra_1_4_80() {
     assert_has_lat(&["vi"], &d("liKa~", Tudadi), &["viliKati"]);
     assert_has_tip(

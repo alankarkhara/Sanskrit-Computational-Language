@@ -289,6 +289,11 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
                     op::optional_adesha("5.2.43", tp.p, i_t, "ayac");
                 } else if prati.has_text("uBa") {
                     op::adesha("5.2.44", tp.p, i_t, "ayac");
+                    // The resulting uBaya is itself in the sarvAdi list
+                    // (1.1.27). Preserve that designation on the final
+                    // constituent of this derived stem, as for other
+                    // derived sarvanAmas. dvi/tri + tayap do not inherit it.
+                    tp.p.add_tag_at("1.1.27", i_t, crate::core::Tag::Sarvanama);
                 }
             }
         }
