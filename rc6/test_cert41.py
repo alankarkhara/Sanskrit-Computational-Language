@@ -52,6 +52,17 @@ class NativeComposition(unittest.TestCase):
             self.assertEqual(r['branches'],[])
             self.assertFalse(r['complete'])
             self.assertEqual(d.calls,[('modality',{})])
+    def test_legacy_optional_flags_only_when_inapplicable(self):
+        d = Backend('licensed',[dict(rule_id='3.3.5',license=['law','ordinary_future'])])
+        facts=dict(time='future',particle='kadA',not_today=True,perceived=False,context='ordinary')
+        r=grammar(d).derive_typed_temporal(facts,**ARGS)
+        self.assertEqual(r['original_premises'],facts)
+        self.assertEqual(set(r['inapplicable_premises']),{'expects_clause','recent','interrogative','later_muhurta'})
+        self.assertEqual([b['status'] for b in r['branches']],['derived','unresolved'])
+        d = Backend('needs_evidence',[])
+        r=grammar(d).derive_typed_temporal(dict(facts,context='imperative_sense'),**ARGS)
+        self.assertNotIn('later_muhurta',d.calls[0][1])
+        self.assertFalse(r['branches'])
     def test_prohibition_unresolved(self):
         d = Backend('licensed',[dict(rule_id='3.3.175',license=['luN'])])
         r = grammar(d).derive_typed_modality(dict(BASE,sense='prohibition',particle='mA'),**ARGS)

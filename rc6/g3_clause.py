@@ -180,9 +180,31 @@ class Grammar:
         """Realize explicitly licensed finite forms; ordinary tense branches remain open."""
         finite={'law':'Lat','lfw':'Lrt','liw':'Lit','laN':'Lan','luN':'Lun','liN':'VidhiLin'}
         if hasattr(self.d,'analyze_typed_context'):
-            return self._realize_native_context('temporal',context,finite,
+            # Legacy temporal API did not require optional flags which cannot
+            # participate in the requested construction. Supply neutral values
+            # solely when their irrelevance follows from the explicit time and
+            # construction; retain the original premises and record every fill.
+            # Never default a flag that could alter the selected rule.
+            facts=dict(context)
+            time, construction = facts.get('time'), facts.get('context')
+            irrelevant=[]
+            if time in ('past','present','future') and isinstance(construction,str):
+                active={
+                    'expects_clause': time=='past' and construction=='remembering' and facts.get('particle')=='yad',
+                    'recent': time=='past' and construction=='question',
+                    'interrogative': time=='future' and construction=='wish_to_obtain',
+                    'later_muhurta': time=='future' and construction=='imperative_sense',
+                }
+                for flag, relevant in active.items():
+                    if not relevant and flag not in facts:
+                        facts[flag]=False
+                        irrelevant.append(flag)
+            result=self._realize_native_context('temporal',facts,finite,
                 root_id=root_id,number=number,person=person,prayoga=prayoga,
                 sanadi=sanadi,encoding=encoding)
+            result['original_premises']=dict(context)
+            result['inapplicable_premises']=irrelevant
+            return result
         from rc6.panini_predicate28 import temporal
         license=temporal(**context)
         branches=[]
