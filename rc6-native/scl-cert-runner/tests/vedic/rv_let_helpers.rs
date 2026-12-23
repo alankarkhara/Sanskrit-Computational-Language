@@ -105,6 +105,18 @@ pub fn match_keys(upadesha: &str) -> Vec<String> {
     let mut keys = std::collections::HashSet::new();
 
     let mut bases: Vec<String> = vec![cleaned.clone()];
+    // Index explicitly encoded initial it markers (1.3.2, 1.3.5,
+    // 1.3.9). Keep legacy keys as well; do not remove unmarked o/u or
+    // conflate short and long vocalic vowels.
+    let marker_stripped = upadesha.strip_prefix("Yi")
+        .or_else(|| upadesha.strip_prefix("o~"))
+        .or_else(|| upadesha.strip_prefix("u~"));
+    if let Some(rest) = marker_stripped {
+        if !rest.is_empty() {
+            // The same suffix handling applies to the remaining upadesha.
+            keys.extend(match_keys(rest));
+        }
+    }
     let trim_cons = |s: &str| -> String {
         s.trim_end_matches(|c: char| {
             matches!(
@@ -225,6 +237,24 @@ pub fn match_keys(upadesha: &str) -> Vec<String> {
         if changed {
             normalized.push(palatalized);
         }
+        // Corpus anusvāra spelling before a sibilant can index a dental
+        // nasal upadeśa (e.g. Sansu~ -> SaMs). This adds a candidate key,
+        // not a derivation or a replacement for the original spelling.
+        let mut anusvara = String::with_capacity(base.len());
+        let mut changed = false;
+        for i in 0..bytes.len() {
+            let c = bytes[i] as char;
+            let next = bytes.get(i + 1).map(|b| *b as char);
+            if c == 'n' && matches!(next, Some('s') | Some('S') | Some('z')) {
+                anusvara.push('M');
+                changed = true;
+            } else {
+                anusvara.push(c);
+            }
+        }
+        if changed {
+            normalized.push(anusvara);
+        }
     }
     bases.extend(normalized);
 
@@ -268,6 +298,33 @@ pub fn build_lemma_index() -> HashMap<String, Vec<Dhatu>> {
         }
     }
     by_lemma
+}
+
+/// Translate only the corpus's explicitly annotated single upasarga.
+fn corpus_prefix(prefix: &str) -> Option<String> {
+    match prefix {
+        "ā" => Some("AN".into()),
+        "ut" => Some("ud".into()),
+        "anu" | "vi" | "ni" | "pra" | "sam" | "upa" | "abhi" |
+        "apa" | "parā" | "pari" | "ava" => Some(iast_to_slp1(prefix)),
+        _ => None,
+    }
+}
+
+#[test]
+fn explicit_marker_and_prefix_candidates() {
+    assert!(match_keys("YiBI\\").contains(&"BI".to_string()));
+    assert!(match_keys("YiinDI~\\").contains(&"inD".to_string()));
+    assert!(match_keys("u~tfdi~^r").contains(&"tfd".to_string()));
+    assert!(match_keys("o~hA\\N").contains(&"hA".to_string()));
+    assert!(!match_keys("oKf~").contains(&"Kf".to_string()));
+    assert!(match_keys("Sansu~").contains(&"SaMs".to_string()));
+    assert!(match_keys("Sansu~").contains(&"Sans".to_string()));
+    assert!(!match_keys("tF").contains(&"tf".to_string()));
+    assert_eq!(corpus_prefix("ā").as_deref(), Some("AN"));
+    assert_eq!(corpus_prefix("ut").as_deref(), Some("ud"));
+    assert_eq!(corpus_prefix("parā").as_deref(), Some("parA"));
+    assert_eq!(corpus_prefix("unknown"), None);
 }
 
 /// Run a corpus regression test for a given TSV.
@@ -330,6 +387,23 @@ pub fn run_corpus_test(tsv: &str, description: &str, stem: Option<LetStem>) {
         if !root_slp.is_empty() && root_slp != lemma_slp {
             if let Some(v) = by_lemma.get(&root_slp) {
                 candidates.extend(v.iter().map(|d| (d.clone(), true)));
+            }
+        }
+        // The prefix column is explicit source evidence, not a guess from
+        // the expected surface form. Try the annotated root with that
+        // prefix, without inventing a causative for an ordinary prefixed
+        // verb. Preserve the legacy diagnostic candidate route above.
+        if let Some(prefix) = corpus_prefix(fields[6]) {
+            if let Some(roots) = by_lemma.get(&root_slp) {
+                if !root_slp.is_empty() {
+                    for root in roots {
+                        let prefixed = root.clone().with_prefixes(&[prefix.as_str()]);
+                        candidates.push((prefixed.clone(), false));
+                        if lemma_slp.ends_with("ay") {
+                            candidates.push((prefixed, true));
+                        }
+                    }
+                }
             }
         }
         if candidates.is_empty() {
@@ -412,7 +486,7 @@ pub fn run_corpus_test(tsv: &str, description: &str, stem: Option<LetStem>) {
         })
         .collect();
 
-    if !failures.is_empty() {
+    if !failures.is_empty() || matcher_gap != 0 {
         let preview = report_lines
             .iter()
             .take(30)
