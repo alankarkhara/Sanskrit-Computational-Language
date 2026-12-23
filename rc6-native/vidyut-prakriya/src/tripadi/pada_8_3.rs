@@ -805,6 +805,7 @@ fn run_shatva_rules_at_char_index(sp: &mut ShaPrakriya) -> Option<()> {
             sp.try_shatva("8.3.97");
         }
     } else if term.has_upadha(IK)
+        && term.upadha().is_some_and(al::is_hrasva)
         && term.has_antya('s')
         && sp.p.has(i_term + 1, |t| t.is_taddhita() && t.has_adi('t'))
     {
