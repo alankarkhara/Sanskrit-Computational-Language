@@ -15,7 +15,7 @@ revision; never remove earlier test identities to pass a gate.
 |---|---|---|
 | RG01 | Public RC5 preservation; 419 existing tests, 22 public interfaces | Immutable public CI and candidate integrity |
 | RG02 | Enabled Python and native regression; zero newly ignored cases | Pinned CI and source/test baseline |
-| RG03 | 2211+ forced Kāśikā and 3+ Vedic, zero failures, ignores, filters or timeouts; original failing IDs reconciled | Independent technical review |
+| RG03 | 2211+ forced Kāśikā and 3+ Vedic, zero failures, ignores, filters or timeouts; original failing IDs reconciled; all 1613 Vedic corpus forms matched with no matcher skips | Independent technical review |
 | RG04 | Exact 3983 selected IDs and per-ID evidence/trace provenance | Independent technical review |
 | RG05 | 3983 independently specified and reviewed rules, including interaction, exception and precedence treatment | Sanskrit scholarly reviewer |
 | RG06 | Zero native bridge gaps; all six kāraka families in required integration inventory | Independent technical review |
@@ -59,7 +59,9 @@ cannot verify GitHub authorship from offline bytes; the collector must check
 the live trusted source. RG01/RG02 passing means their machine checks pass.
 Native quiet logs cannot establish historical case identity; RG03 also requires
 independent signed reconciliation of all original failed cases and the test
-source diff. A forced suite with nonzero exit remains failed even if CI green.
+source diff. Group-level Vedic success is insufficient: all 1613 frozen
+corpus forms must match with zero matcher-skipped or mismatched forms.
+A forced suite with nonzero exit remains failed even if CI green.
 
 For review gates, use `--review-dir DIR`. Each `DIR/RGxx/packet.json` binds
 candidate, policy SHA-256, gate ID, exact nonnegative count (or finite pp)

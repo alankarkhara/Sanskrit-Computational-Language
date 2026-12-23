@@ -403,5 +403,38 @@
       "status": "open",
       "resolution": null
     }
-  ]
+  ],
+  "vedic_corpus_forms": [
+    {
+      "group": "rv_let_aorist_corpus",
+      "total": 605,
+      "testable": 587,
+      "matched": 240,
+      "mismatched": 347,
+      "matcher_skipped": 18
+    },
+    {
+      "group": "rv_let_corpus",
+      "total": 826,
+      "testable": 755,
+      "matched": 547,
+      "mismatched": 208,
+      "matcher_skipped": 71
+    },
+    {
+      "group": "rv_let_perfect_corpus",
+      "total": 182,
+      "testable": 160,
+      "matched": 36,
+      "mismatched": 124,
+      "matcher_skipped": 22
+    }
+  ],
+  "vedic_form_totals": {
+    "total": 1613,
+    "testable": 1502,
+    "matched": 823,
+    "mismatched": 679,
+    "matcher_skipped": 111
+  }
 }

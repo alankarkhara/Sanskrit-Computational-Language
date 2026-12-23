@@ -3,7 +3,7 @@
   "owner": "Alankar Sukhdev Singh Khara",
   "scope": "RC6 development; all gates required for official release",
   "ci_baseline_sha256": "e51cd2a6711bf8702b2797ee1766f3bf9528f2b484512a254d9cc6ae821e856e",
-  "forced_residual_sha256": "9a57601386ee278e58328902b97a4220ca81675364a357e6cade5c303bf68346",
+  "forced_residual_sha256": "035d4c7ad1db8776448bf3ab61e802e3128821477f5089c951194f274820619e",
   "change_control": "Freeze prior to held-out evaluation. Record and owner-approve versioned relaxation or threshold changes; invalidate affected results. No silent waivers.",
   "authority": "No automatic publication. Independent assessments require reviewer signatures against an owner-authenticated trust manifest; reviewer qualifications and independence are established externally.",
   "provisional_experiment_thresholds": true,
@@ -47,7 +47,7 @@
       "name": "Forced grammar and Vedic closure",
       "mode": "ci",
       "criteria": [
-        "At least 2211 Kāśikā and 3 Vedic forced tests execute; zero failed, ignored, filtered or timeouts; original 62 failures and three groups individually discharged, no test deletion, reclassification or relaxed expected results."
+        "At least 2211 Kāśikā and 3 Vedic forced tests execute; zero failed, ignored, filtered or timeouts; original 62 failures and three groups individually discharged, no test deletion, reclassification or relaxed expected results. All 1613 Vedic corpus forms must match with zero matcher-skipped forms; group-level success alone is insufficient."
       ],
       "required_reviewer_roles": [
         "technical_independent"
@@ -62,6 +62,22 @@
           "value": 3
         },
         "deleted_or_relaxed_tests": {
+          "op": "eq",
+          "value": 0
+        },
+        "vedic_corpus_forms": {
+          "op": "eq",
+          "value": 1613
+        },
+        "vedic_forms_matched": {
+          "op": "eq",
+          "value": 1613
+        },
+        "vedic_forms_mismatched": {
+          "op": "eq",
+          "value": 0
+        },
+        "vedic_forms_skipped": {
           "op": "eq",
           "value": 0
         }
