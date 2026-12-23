@@ -16,6 +16,9 @@ EXTENSION_SHA256='d4f085578ef459d9c73a7cc9ad009f97c35ea02d7ed0fad10422fec4f1fc83
 EXTENSION47=ROOT/'research/rc6/cert47/ALANKAR_CERT47_REGISTER.json'
 EXTENSION47_SHA256='709d9d5ddb374852a0151e26ff39ea9feb96f2ef02ade8b22928dee578adff4d'
 
+EXTENSION71=ROOT/'research/rc6/cert71/ALANKAR_CERT71_REGISTER.json'
+EXTENSION71_SHA256='0dfa5716a11d61f3bdf838d3ba8c4e3632ce73e695fcaf362111c5aa9ab39162'
+
 def _load():
     """Read the pinned originals; refuse missing/duplicate/mismatched records."""
     scope=json.loads(TAXONOMY.read_text(encoding='utf8'))
@@ -45,7 +48,7 @@ def _load():
     # Keep every historical register immutable; extend the active view
     # with individually pinned additions.
     fields=('taxonomy_id','register_id','family','subfamily','secondary_families','kind','paninian_links')
-    for path,digest in ((EXTENSION,EXTENSION_SHA256),(EXTENSION47,EXTENSION47_SHA256)):
+    for path,digest in ((EXTENSION,EXTENSION_SHA256),(EXTENSION47,EXTENSION47_SHA256),(EXTENSION71,EXTENSION71_SHA256)):
         extra=path.read_bytes()
         if hashlib.sha256(extra).hexdigest()!=digest:raise ValueError('extension register hash mismatch')
         x=json.loads(extra)

@@ -16,12 +16,12 @@ sūtra remains Pāṇinian. Assurance records are not grammatical transformation
 | Sentence | AL-SENTENCE-* | Clause composition, scope, connectives, focus, quantification, polarity, temporal conditions | 31 |
 | Paragraph | AL-PARAGRAPH-* | Discourse references, identity and context, cross-sentence scope, whole-document candidate composition | 21 |
 | Workflow | AL-WORKFLOW-* | Explicit action/state, ordering/dependency, guarded control, transaction and independent authority | 36 |
-| Special | AL-SPECIAL-* | Mathematics, clarification, canonical transport and replay, source/compatibility integration and assurance | 59 |
-| **Total** | | One primary assignment per existing record | **171** |
+| Special | AL-SPECIAL-* | Mathematics, clarification, canonical transport and replay, source/compatibility integration and assurance | 60 |
+| **Total** | | One primary assignment per existing record | **172** |
 
-Secondary scopes are lookup tags and do not increase totals. The 171 rows
-preserve 128 historical SCL rows and 43 RC6 extensions (five CERT46 and ten CERT47 additions). The origin/record-kind
-breakdown is 158 SCL extension records (including inherited native functions
+Secondary scopes are lookup tags and do not increase totals. The 172 rows
+preserve 128 historical SCL rows and 44 RC6 extensions (five CERT46, ten CERT47 and one CERT71 addition). The origin/record-kind
+breakdown is 159 SCL extension records (including inherited native functions
 and grouped policies), six classical-linked SCL adapter records and seven
 assurance records. This administrative classification is not a count of
 independent linguistic laws. An inherited grouped policy can overlap multiple

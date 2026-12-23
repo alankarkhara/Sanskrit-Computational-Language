@@ -1,0 +1,11 @@
+{
+  "scope":"Developer-level bounded source-profile interpretation, not independently approved.",
+  "sources":[
+    {"id":"kasika:8.4.63:two_named_examples","url":"https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.63.htm","finding":"Both named examples explicitly show aspirated palatal and retained dental. This is an exact citation inventory, not proof of exclusion."},
+    {"id":"siddhanta-kaumudi:120-121","url":"https://vishvasa.github.io/sanskrit/vyAkaraNam/pANinIyam/mUlAni/siddhAnta-kaumudI/sarva-prastutiH/01/","finding":"Source text directly illustrates tat + śiva with prior palatalization and either optional aspiration or its absence."},
+    {"id":"laghu-siddhanta-kaumudi:76","url":"https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.63.htm","finding":"Laghu states the same pair and the prior ścutva and cartva derivation."},
+    {"id":"whitney:203","url":"https://vishvasa.github.io/sanskrit/vyAkaraNam/whitney/07_Chapter_III_EUPHONIC_COMBINATION/","finding":"General final t to c before ś, with subsequent optional conversion of ś to ch, is described in section 203. Different authorities vary in optionality; no direct lexical attestation of the two new inferred forms is claimed."},
+    {"id":"ashtadhyayi:8.4.40","url":"https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.40.htm","finding":"General dental to palatal assimilation; Kāśikā gives aspirated examples. Selected edition identifiers maintained."},
+    {"id":"ashtadhyayi:8.2.39;8.4.55;8.4.63","url":"https://www.premabase.com/siddhanta-kaumudi/p05/textbook/index.html","finding":"Learner edition corroborates explicitly ordered voicing, palatalization, devoicing, and optional aspiration. The am-extension is kept outside this bounded model."}
+  ]
+}

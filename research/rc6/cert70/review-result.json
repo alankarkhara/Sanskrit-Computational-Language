@@ -1,0 +1,180 @@
+{
+  "prior_open": 14,
+  "new_bounded_support": 9,
+  "still_open": 5,
+  "total_bounded_support": 42,
+  "total_proposals": 47,
+  "probe_counts": {
+    "bounded_diagnostic_pass": 35,
+    "held_source_scope": 7,
+    "blocked_discrepancy": 4
+  },
+  "independent_approvals": 0,
+  "historical_score_adjusted": false,
+  "normative_gate_authorized": false,
+  "release_authorized": false,
+  "rows": [
+    {
+      "historical_id": "kashika_2_1::sutra_2_1_6",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "neuter_sa",
+        "neuter_prati",
+        "neuter_upa"
+      ],
+      "reason": "5.4.109 explicitly makes the neuter -an avyayibhava ending optional. Both source control compounds and sabrahma/m pass exact sets with acceptance/absence of the rule. All original CERT66 examples preserved; broader semantic classes not certified.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_3_4::sutra_3_4_96",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "vedic_dha"
+      ],
+      "reason": "7.3.70 independently licenses optional deletion in le\u1e6d; the two binary choices cross to exactly the four dh\u0101 variants, with distinct traces. Vedic attestations do not by themselves exhaust all productive combinations.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_1::sutra_6_1_109",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "vocative_vAyu",
+        "vocative_BAnu"
+      ],
+      "reason": "1.1.16 with 6.1.125 gives retained o, 6.1.78 gives av, and optional late 8.3.19 gives vA-y-a-i sequence with v deleted. Both vocatives return exact three paths. The latter is not a new single ai vowel substitution.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_11",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "ap_neuter_compound",
+        "ap_simple_plural"
+      ],
+      "reason": "6.4.11 explicitly discusses optional nonapplication of compound ending; 5.4.154 licenses kap for remaining bahuvrihis. Explicit U\u1e47\u0101di kvip (not ordinary K\u1e5bt kvip) produces exact original corrected two forms, each with its own trace.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_149",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "feminine_matsya",
+        "feminine_sUrya"
+      ],
+      "reason": "Exact single matsI feminine result and sUrI positive, complementing CERT67 nested suffix/meaning/trace controls. Scope of all feminine lexical entries is not certified.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_62",
+      "developer_disposition": "open_scope",
+      "probe_ids": [
+        "cinvat_Lrt",
+        "cinvat_Lrn",
+        "cinvat_Lun",
+        "cinvat_AshirLin",
+        "cinvat_Lut"
+      ],
+      "reason": "All five tense/affix cases produce four legacy outputs. The long retained-Ric branch carries Dhatupatha 01.0938 \u015bamo dar\u015bane, a semantic qualifier not established by input. A typed darshana/non-darshana distinction is required before treating a result as a resolved meaning.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_7_2::sutra_7_2_53",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "worship_kta",
+        "motion_kta",
+        "worship_ktvA",
+        "motion_ktvA",
+        "worship_ktavatu",
+        "motion_ktavatu"
+      ],
+      "reason": "7.2.56 supplies optional i\u1e6d in ktv\u0101, 7.2.15 blocks it in nishtha outside worship; 8.2.48 supplies non-apadana n substitution. Six exact case/trace tests pass. The motion context is a union of unresolved apadana and non-apadana senses, not a single fully typed interpretation.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_33",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "radha_dru\\ha~",
+        "radha_mu\\ha~",
+        "radha_zRu\\ha~",
+        "radha_zRi\\ha~"
+      ],
+      "reason": "7.2.45 explicitly illustrates the third i\u1e6d alternative for all four roots. Four root-specific probes reproduce all three branches with distinct traces. Existing commented-out muh kvip assertion is not claimed to have been executed.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_36",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "flush_o~vrascU~_tfc",
+        "flush_o~vrascU~_tumun",
+        "flush_o~vrascU~_tavya",
+        "flush_Bra\\sja~^_tfc",
+        "flush_Bra\\sja~^_tumun",
+        "flush_Bra\\sja~^_tavya",
+        "flush_mfjU~_tfc",
+        "flush_mfjU~_tumun",
+        "flush_mfjU~_tavya"
+      ],
+      "reason": "7.2.44 and 7.2.35 account for optional i\u1e6d paths; 6.4.47 explicitly gives bhrasj alternatives across all three suffixes; 7.2.114 supports mrj vrddhi. Nine new exact branch probes pass alongside original full group.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_37",
+      "developer_disposition": "supported_bounded",
+      "probe_ids": [
+        "guh_aorist",
+        "duh_aorist"
+      ],
+      "reason": "7.3.73 explicitly licenses optional ksa disappearance in dental Atmanepada for duh/guh; 8.3.79 licenses optional retroflexion after i\u1e6d and 8.2.41 accounts for k before s. Exact 4/2 aorist inventories and trace constraints pass.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_47",
+      "developer_disposition": "open_scope",
+      "probe_ids": [
+        "shyai_noncontact",
+        "shyai_contact",
+        "shyai_unspecified"
+      ],
+      "reason": "Typed prati paths reproduce source 6.1.25 and 8.2.47; untyped input produces pratiSyAna and misses both typed candidates. This is not safely resolved; require explicit meaning and a source-correct ambiguity-preserving fallback.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_58",
+      "developer_disposition": "open_scope",
+      "probe_ids": [
+        "vid_ordinary",
+        "vid_wealth",
+        "vid_unspecified"
+      ],
+      "reason": "Typed vitta and vinna both exact. Legacy untyped input gives vidita and vinna, omitting vitta. General i\u1e6d trace is not sufficient to equate meanings. Require precise source sense or preserve uncertainty rather than promote this union.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_4::sutra_8_4_63",
+      "developer_disposition": "open_scope",
+      "probe_ids": [
+        "sha_legacy_agnicit",
+        "sha_source_examples_agnicit",
+        "sha_legacy_somasut",
+        "sha_source_examples_somasut"
+      ],
+      "reason": "Cited K\u0101\u015bik\u0101 examples contain dental-retained and aspirated forms; research profile also derives palatal nonaspirated via accept 8.4.40 and decline 8.4.63. This third form is not demonstrated invalid, but source exact-set equality is not established. Preserve all outputs and require an authoritative profile choice.",
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_4::cert59_review_8_4_63_attested_membership",
+      "developer_disposition": "open_scope",
+      "probe_ids": [
+        "sha_legacy_agnicit",
+        "sha_source_examples_agnicit",
+        "sha_legacy_somasut",
+        "sha_source_examples_somasut"
+      ],
+      "reason": "Same unresolved profile as 8.4.63; membership alone is insufficient. Raw legacy and opt-in research profiles remain separated.",
+      "independent_approval": false
+    }
+  ]
+}

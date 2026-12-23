@@ -32,3 +32,11 @@ from rc6.alankar48 import (analyze_composed, compile_composed, verify_composed,
                             compile_document_v2, verify_document_v2)
 __all__ += ['analyze_composed','compile_composed','verify_composed',
             'compile_document_v2','verify_document_v2']
+
+# CERT71: opt-in source-bound native alternative review; no action authorization.
+from rc6.source_variants import analyze_source_variants, verify_source_variants
+__all__ += ['analyze_source_variants','verify_source_variants']
+
+# CERT72: source-separated dental sandhi profiles, implementing AL-71-SOURCE-VARIANT.
+from rc6.sandhi_profiles import analyze_sandhi_profiles, verify_sandhi_profiles
+__all__ += ['analyze_sandhi_profiles','verify_sandhi_profiles']

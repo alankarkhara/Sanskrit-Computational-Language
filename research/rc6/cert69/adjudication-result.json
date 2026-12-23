@@ -1,0 +1,1455 @@
+{
+  "developer_source_reviewed": 47,
+  "supported_bounded": 33,
+  "open_scope": 14,
+  "direct_primary_pages": 42,
+  "independent_approvals": 0,
+  "normative_gate_authorized": false,
+  "historical_score_adjusted": false,
+  "release_authorized": false,
+  "rows": [
+    {
+      "historical_id": "kashika_1_3::sutra_1_3_89",
+      "selected_rule": "1.3.89",
+      "selected_rule_slp1": "na pAdamyANyamANyasaparimuharucinftivadavasaH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "1.3.89",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.89.htm",
+          "retrieved_ref": "turn499484455view0",
+          "commentary_location": [
+            14,
+            15
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Prohibition of the preceding causative parasmaipada exception for listed roots in the relevant semantic context.",
+      "fixture_assessment": "Nine typed causative cases retain original outputs; unspecified input remains ambiguous.",
+      "remaining_question": "Confirm every lexical sense, agent-benefit condition and competing pada provision independently.",
+      "passing_diagnostics": [
+        "kashika_1_3::cert64_1_3_89"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_1_3::sutra_1_3_89_v1",
+      "selected_rule": "1.3.89",
+      "selected_rule_slp1": "na pAdamyANyamANyasaparimuharucinftivadavasaH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "1.3.89",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.89.htm",
+          "retrieved_ref": "turn499484455view0",
+          "commentary_location": [
+            14,
+            15
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "The commentary includes an extension for dheṭ in the drinking/suckling sense.",
+      "fixture_assessment": "Typed causative preserves the extension and contrasts unspecified context.",
+      "remaining_question": "Confirm the vārttika attribution and exact verbal number.",
+      "passing_diagnostics": [
+        "kashika_1_3::cert64_1_3_89_v1"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_1_4::sutra_1_4_61",
+      "selected_rule": "1.4.61",
+      "selected_rule_slp1": "UryAdicviqAcaSca",
+      "numbering_note": "Local selected register and Kāśikā heading 1.4.61; website primary heading 1.4.60.",
+      "sources": [
+        {
+          "page": "1.4.60",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.60.htm",
+          "retrieved_ref": "turn499484455view1",
+          "commentary_location": [
+            14,
+            15,
+            16
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Gati applies to the ūrī group and cvi/ḍāc in verbal combination.",
+      "fixture_assessment": "Correct the long vowel of sajūs; keep the registered historical 1.4.61 identity.",
+      "remaining_question": "Confirm all lexical spellings and compound boundaries in the selected edition.",
+      "passing_diagnostics": [
+        "kashika_1_4::cert64_1_4_61"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_1_4::sutra_1_4_63",
+      "selected_rule": "1.4.63",
+      "selected_rule_slp1": "AdarAnAdarayoH sadasatI",
+      "numbering_note": "Local selected register and Kāśikā heading 1.4.63; website primary heading 1.4.62.",
+      "sources": [
+        {
+          "page": "1.4.62",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.62.htm",
+          "retrieved_ref": "turn499484455view2",
+          "commentary_location": [
+            14,
+            16
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Sat and asat are gati in regard/disregard senses, not merely any juxtaposition.",
+      "fixture_assessment": "Gati path distinguished from separate words; present tense replaces inconsistent perfect request.",
+      "remaining_question": "Confirm semantic typing rather than treating all sat/asat as gati.",
+      "passing_diagnostics": [
+        "kashika_1_4::cert64_1_4_63"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_2_1::sutra_2_1_6",
+      "selected_rule": "2.1.6",
+      "selected_rule_slp1": "avyayaM viBaktisamIpasamfdDivyfdDyarTABAvAtyayAsampratiSabdaprAdurBAvapaScAdyaTAnupUrvyayOgapadyasAdfSyasampattisAkalyAntavacanezu",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "2.1.6",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.6.htm",
+          "retrieved_ref": "turn499484455view3",
+          "commentary_location": [
+            14,
+            15
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Avyayībhāva covers multiple explicitly enumerated relations; sabrahma is an example.",
+      "fixture_assessment": "Neuter brahman corrects lexical gender; optional samāsānta variant added.",
+      "remaining_question": "Verify optional sabrahmam against 5.4.109 and test the full enumerated relations.",
+      "passing_diagnostics": [
+        "kashika_2_1::cert66_2_1_6_neuter_brahman"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_2_4::sutra_2_4_35",
+      "selected_rule": "2.4.35",
+      "selected_rule_slp1": "ArDaDAtuke",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "2.4.35",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.35.htm",
+          "retrieved_ref": "turn499484455view4",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Ārdhadhātuka is an anticipatory governing condition for subsequent root substitutions.",
+      "fixture_assessment": "Original han, as and aj contrasts preserved; cakṣ replacement includes both source variants.",
+      "remaining_question": "Confirm substitution and affix ordering under 2.4.54 in exact contexts.",
+      "passing_diagnostics": [
+        "kashika_2_4::cert64_2_4_35"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_2_4::sutra_2_4_47",
+      "selected_rule": "2.4.47",
+      "selected_rule_slp1": "sani ca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "2.4.47",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.47.htm",
+          "retrieved_ref": "turn499484455view5",
+          "commentary_location": [
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Gam substitutes for i in non-cognition sense before san; ik is also mentioned.",
+      "fixture_assessment": "Correct aDijigamizati to a san derivation, not Ric; contrast actual causative.",
+      "remaining_question": "Confirm cognition boundary and distinction of iṅ, iṇ and ik root entries.",
+      "passing_diagnostics": [
+        "kashika_2_4::cert59_review_2_4_47"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_2_4::sutra_2_4_54",
+      "selected_rule": "2.4.54",
+      "selected_rule_slp1": "cakziNaH KyAY",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "2.4.54",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.54.htm",
+          "retrieved_ref": "turn499484455view6",
+          "commentary_location": [
+            12,
+            13,
+            15
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Ārdhadhātuka cakṣiṅ has khyā and acknowledged kśā alternatives, with exclusions.",
+      "fixture_assessment": "Tests preserve all previously requested forms and include second substitution branch.",
+      "remaining_question": "Confirm both outputs in every affix and the exclusion conditions.",
+      "passing_diagnostics": [
+        "kashika_2_4::cert64_2_4_54"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_3_2::sutra_3_2_130",
+      "selected_rule": "3.2.130",
+      "selected_rule_slp1": "iNDAryoH SatrakfcCriRi",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "3.2.130",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.2.130.htm",
+          "retrieved_ref": "turn499484455view7",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Śatṛ after iṅ and dhāri when the agent performs effortlessly.",
+      "fixture_assessment": "CERT69 bridge probes establish exact sets for both roots and no 3.2.130 trace without explicit context; prior native test was membership-only.",
+      "remaining_question": "Confirm an explicit difficult-agent interpretation and broader lexical scope independently.",
+      "passing_diagnostics": [
+        "kashika_3_2::cert66_3_2_130_effortless_agent"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_3_2::sutra_3_2_27",
+      "selected_rule": "3.2.27",
+      "selected_rule_slp1": "Candasi vanasanarakzimaTAm",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "3.2.27",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.2.27.htm",
+          "retrieved_ref": "turn499484455view8",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Vedic in-affix for listed roots with object upapada, including gosani.",
+      "fixture_assessment": "Correct retroflex transcription of gosani under Vedic test profile.",
+      "remaining_question": "Verify stem versus inflected example and non-Vedic denial.",
+      "passing_diagnostics": [
+        "kashika_3_2::cert65_3_2_27_vedic_source"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_3_4::sutra_3_4_96",
+      "selected_rule": "3.4.96",
+      "selected_rule_slp1": "vEto'nyatra",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "3.4.96",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.96.htm",
+          "retrieved_ref": "turn499484455view9",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Vedic leṭ e may become ai except in the prior rule's domain.",
+      "fixture_assessment": "Blank root placeholders replaced with plausible roots and person-number requests; several variants added.",
+      "remaining_question": "Adjudicate the extra dhā variants and exact lexical identities against Vedic attestations.",
+      "passing_diagnostics": [
+        "kashika_3_4::cert66_3_4_96_source_roots"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_4_2::sutra_4_2_115",
+      "selected_rule": "4.2.115",
+      "selected_rule_slp1": "BavatazWakCasO",
+      "numbering_note": "Local selected register and commentary both identify bhavat ṭhak/chas as 4.2.115; prior CERT64 alias note 4.2.114 is not supported by these texts. Preserve historical ID.",
+      "sources": [
+        {
+          "page": "4.2.115",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.2.115.htm",
+          "retrieved_ref": "turn765650846view1",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Vṛddha bhavat takes ṭhak and chas in residual senses; non-vṛddha participle differs.",
+      "fixture_assessment": "Typed residual meaning separates chas from unrelated cha; 4.2.115 is correct in both sources.",
+      "remaining_question": "Confirm vṛddha versus non-vṛddha homograph and 5.1.1 dependency.",
+      "passing_diagnostics": [
+        "kashika_4_2::cert64_4_2_115"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_4_2::sutra_4_2_87",
+      "selected_rule": "4.2.87",
+      "selected_rule_slp1": "kumudanaqavetaseByo qmatup",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "4.2.87",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.2.87.htm",
+          "retrieved_ref": "turn765650846view2",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Ḍmatup applies to kumuda, naḍa and vetasa in four senses.",
+      "fixture_assessment": "Correct naḍvat rather than maḍvat; inflection differs from cited masculine nominative.",
+      "remaining_question": "Confirm all four semantic relations and mahisa extension separately.",
+      "passing_diagnostics": [
+        "kashika_4_2::cert58_review_4_2_87"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_4_2::sutra_4_2_92",
+      "selected_rule": "4.2.92",
+      "selected_rule_slp1": "Seze",
+      "numbering_note": "Local selected register and Kāśikā heading 4.2.92; website primary heading 4.2.91.",
+      "sources": [
+        {
+          "page": "4.2.92",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.2.92.htm",
+          "retrieved_ref": "turn765650846view3",
+          "commentary_location": [
+            18
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Śeṣe governs remaining taddhita meanings; website primary numbering 4.2.91, Kāśikā 4.2.92.",
+      "fixture_assessment": "Correct ulūkhala lexical transcription while preserving other original cases.",
+      "remaining_question": "Verify every lexical example and successor rule; source passage establishes governing domain, not all expected strings.",
+      "passing_diagnostics": [
+        "kashika_4_2::cert59_review_4_2_92"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_4_3::sutra_4_3_108",
+      "selected_rule": "4.3.108",
+      "selected_rule_slp1": "kalApino'R",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "4.3.108",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.3.108.htm",
+          "retrieved_ref": "turn765650846view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Aṇ after kalāpin in taught-by sense, with deletion of final ṭi.",
+      "fixture_assessment": "Replace kAlApina with kAlApa, matching the derivational direction of the cited example.",
+      "remaining_question": "Confirm other listed ṭi-lopa bases and optional reading where relevant.",
+      "passing_diagnostics": [
+        "kashika_4_3::cert58_review_4_3_108"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_4_3::sutra_4_3_15",
+      "selected_rule": "4.3.15",
+      "selected_rule_slp1": "Svasastuw ca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "4.3.15",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.3.15.htm",
+          "retrieved_ref": "turn991569152view0",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "4.3.15-vasu",
+          "url": "https://ashtadhyayi.github.io/sutra-details/?sutra=4.3.15",
+          "retrieved_ref": "turn359560527search2",
+          "commentary_location": [],
+          "retrieval_status": "search_excerpt_only"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Optional ṭhañ with tuṭ, also tyap and ṭyu/ṭyul; Vasu independently gives śauvastika.",
+      "fixture_assessment": "Correct ṭyu and ṭyul affix identities; secondary commentary supports SOvastika despite Sanskrit Documents spelling.",
+      "remaining_question": "Resolve print/transcription discrepancy in the selected edition.",
+      "passing_diagnostics": [
+        "kashika_4_3::cert57_svas_temporal_affix_routing"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_4_3::sutra_4_3_8",
+      "selected_rule": "4.3.8",
+      "selected_rule_slp1": "maDyAnmaH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "4.3.8",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.3.8.htm",
+          "retrieved_ref": "turn991569152view1",
+          "commentary_location": [
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Ma after madhya is an exception to aṇ, with related extensions.",
+      "fixture_assessment": "Affix correction and explicit negative aṇ check.",
+      "remaining_question": "Confirm residual meaning and extensions independently.",
+      "passing_diagnostics": [
+        "kashika_4_3::cert58_review_4_3_8"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_5_2::sutra_5_2_1",
+      "selected_rule": "5.2.1",
+      "selected_rule_slp1": "DAnyAnAM Bavane kzetre KaY",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "5.2.1",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.2.1.htm",
+          "retrieved_ref": "turn991569152view2",
+          "commentary_location": [
+            12,
+            14,
+            15
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Khañ denotes field of growth of grain, including mudga and kodrava.",
+      "fixture_assessment": "Correct mudra to mudga and retroflex ending in kaudravīṇa.",
+      "remaining_question": "Confirm that non-grain and non-field inputs are excluded.",
+      "passing_diagnostics": [
+        "kashika_5_2::cert59_review_5_2_1"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_5_4::sutra_5_4_19",
+      "selected_rule": "5.4.19",
+      "selected_rule_slp1": "ekasya sakfcca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "5.4.19",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.19.htm",
+          "retrieved_ref": "turn991569152view3",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Eka is replaced by sakṛt in action counting with suc.",
+      "fixture_assessment": "Separate underlying form and sentence-position sandhi before voiced/unvoiced sounds.",
+      "remaining_question": "Confirm both final alternants using the final-pada general rules and exclude nominal counting.",
+      "passing_diagnostics": [
+        "kashika_5_4::cert61_5_4_19_context",
+        "kashika_5_4::cert64_5_4_19_final_pada"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_5_4::sutra_5_4_43",
+      "selected_rule": "5.4.43",
+      "selected_rule_slp1": "saMKyEkavacanAcca vIpsAyAm",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "5.4.43",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.43.htm",
+          "retrieved_ref": "turn991569152view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Optional śas marks distributive numeral or unit in kāraka relation.",
+      "fixture_assessment": "Typed distributive derivation separates stem ending from actual visarga at pada boundary.",
+      "remaining_question": "Verify optional non-śas expressions and separate 5.4.42 bahu branch.",
+      "passing_diagnostics": [
+        "kashika_5_4::cert63_5_4_43"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_1::sutra_6_1_109",
+      "selected_rule": "6.1.109",
+      "selected_rule_slp1": "eNaH padAntAdati",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.1.109",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.109.htm",
+          "retrieved_ref": "turn991569152view5",
+          "commentary_location": [
+            22,
+            23,
+            25
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "1.1.16",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.1.16.htm",
+          "retrieved_ref": "turn653553391view3",
+          "commentary_location": [
+            17,
+            21,
+            25,
+            26
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Word-final e/o before short a retain prior vowel; vocative o before iti is governed by a distinct optional rule.",
+      "fixture_assessment": "Typed vocative/nipāta distinction and absence of 6.1.109 trace are correct in principle.",
+      "remaining_question": "Source 1.1.16 names retained-o and av variants; candidate also permits ai, which needs independent derivation.",
+      "passing_diagnostics": [
+        "kashika_6_1::cert66_6_1_109_typed_vocative"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_2::sutra_6_2_179",
+      "selected_rule": "6.2.179",
+      "selected_rule_slp1": "antaH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.2.179",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.179.htm",
+          "retrieved_ref": "turn991569152view6",
+          "commentary_location": [
+            14
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "5.4.154",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.154.htm",
+          "retrieved_ref": "turn653553391view1",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Final accent on vana after antar; optional kap in residual bahuvrīhi from 5.4.154.",
+      "fixture_assessment": "Typed compound yields both bare and kap forms and checks relevant traces.",
+      "remaining_question": "Confirm whether accent and optional kap combine exactly as tested.",
+      "passing_diagnostics": [
+        "kashika_6_2::cert65_6_2_179_180_typed_compound"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_2::sutra_6_2_180",
+      "selected_rule": "6.2.180",
+      "selected_rule_slp1": "antaSca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.2.180",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.180.htm",
+          "retrieved_ref": "turn991569152view7",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Final accent on anta after upasarga, including prānta and paryanta.",
+      "fixture_assessment": "Use anta not antar and prādi compound; same combined diagnostic as 6.2.179.",
+      "remaining_question": "Confirm both permitted compound analyses and accent representation.",
+      "passing_diagnostics": [
+        "kashika_6_2::cert65_6_2_179_180_typed_compound"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_11",
+      "selected_rule": "6.4.11",
+      "selected_rule_slp1": "aptfntfcsvasfnaptfnezwftvazwfkzattfhotfpotfpraSAstFRAm",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.4.11",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.11.htm",
+          "retrieved_ref": "turn991569152view8",
+          "commentary_location": [
+            12,
+            13,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Lengthening before sarvanāmasthāna outside vocative; optional non-applied samāsānta discussed for bahvām pi.",
+      "fixture_assessment": "Original exact ap form retained; bahvapkAni added as alternative.",
+      "remaining_question": "Derive the additional compound branch independently and verify exception cases.",
+      "passing_diagnostics": [
+        "kashika_6_4::cert66_6_4_11_elided_unadi"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_130",
+      "selected_rule": "6.4.130",
+      "selected_rule_slp1": "pAdaH pat",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.4.130",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.130.htm",
+          "retrieved_ref": "turn991569152view9",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Substitute pat for weakened pād of bha; examples include dvipadikā, tripadikā and vaiyāghrapadya.",
+      "fixture_assessment": "Correct feminine distributive and lineage/resemblance derivations; preserve case examples.",
+      "remaining_question": "Validate derivation identities rather than only final forms.",
+      "passing_diagnostics": [
+        "kashika_6_4::cert66_6_4_130_typed_distributive"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_147",
+      "selected_rule": "6.4.147",
+      "selected_rule_slp1": "Qe lopo'kadrvAH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.4.147",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.147.htm",
+          "retrieved_ref": "turn400847473view0",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Delete final u before ḍh suffix in bha, except kadrū; named madrabāhu context.",
+      "fixture_assessment": "Typed naming and feminine context preserve expected forms and kadrū exception.",
+      "remaining_question": "Confirm each source base as proper lexical entry and inheritance.",
+      "passing_diagnostics": [
+        "kashika_6_4::cert66_6_4_147_named_feminine"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_149",
+      "selected_rule": "6.4.149",
+      "selected_rule_slp1": "sUryatizyAgastyamatsyAnAM ya upaDAyAH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.4.149",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.149.htm",
+          "retrieved_ref": "turn400847473view1",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Scope restricted by base and suffix: solar/Agastya before cha/feminine, tiṣya/puṣya star-time, matsya feminine.",
+      "fixture_assessment": "Correct false unconditional deletion and test nested derivations, negatives and trace.",
+      "remaining_question": "Membership for matsī alone is not exact; check all feminine outputs and meaning/precedence boundaries.",
+      "passing_diagnostics": [
+        "kashika_6_4::cert66_6_4_149_source_scope",
+        "kashika_6_4::cert67_6_4_149_nested_source"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_62",
+      "selected_rule": "6.4.62",
+      "selected_rule_slp1": "syasicsIyuwtAsizu BAvakarmaRorupadeSe'jJanagrahadfSAM vA ciRvadiw ca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.4.62",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.62.htm",
+          "retrieved_ref": "turn400847473view2",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Optional ciṇ-like transformation and iṭ in specified passive/impersonal suffix contexts, with exceptional root substitutions excluded.",
+      "fixture_assessment": "Many tense and affix test branches preserved; source has narrower example lists than some proposed exact variants.",
+      "remaining_question": "Verify every additional causative śam variant and all four trigger affix families.",
+      "passing_diagnostics": [
+        "kashika_6_4::cert65_6_4_62_cinvat_precedence"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_97",
+      "selected_rule": "6.4.97",
+      "selected_rule_slp1": "ismantrankvizu ca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "6.4.97",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.97.htm",
+          "retrieved_ref": "turn400847473view3",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Chad shortens before is, man, tran, kvi; examples include cover and prefixed forms.",
+      "fixture_assessment": "Distinguish Uṇādi manin from Kṛt manin; retain stem and separate inflected final form.",
+      "remaining_question": "Confirm affix equivalence mapping and 8.2.2/6.1.73 precedence independently.",
+      "passing_diagnostics": [
+        "kashika_6_4::cert59_review_6_4_97_affix_identity",
+        "kashika_6_4::cert60_6_4_97_zwran_root_boundary",
+        "kashika_6_4::cert60_full_6_4_97",
+        "kashika_6_4::cert61_6_4_97_upapada_and_prefix"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_7_2::sutra_7_2_53",
+      "selected_rule": "7.2.53",
+      "selected_rule_slp1": "aYceH pUjAyAm",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "7.2.53",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.53.htm",
+          "retrieved_ref": "turn400847473view4",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Añc in worship takes iṭ before ktvā and niṣṭhā, distinct from motion.",
+      "fixture_assessment": "Explicit worship and motion contexts checked, including wrong-root negative.",
+      "remaining_question": "Additional motion akna and añcitvā require exact source justification outside 7.2.53.",
+      "passing_diagnostics": [
+        "kashika_7_2::cert62_7_2_53_explicit_worship",
+        "kashika_7_2::cert65_7_2_53_motion"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_7_2::sutra_7_2_78",
+      "selected_rule": "7.2.78",
+      "selected_rule_slp1": "IqajanorDve ca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "7.2.78",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.78.htm",
+          "retrieved_ref": "turn446670152view0",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Iṭ before dhve/se of specified roots; reciprocal jan and īś extensions discussed.",
+      "fixture_assessment": "Explicit reciprocal context produces the four jan outputs; normal īḍ/īś tests retained.",
+      "remaining_question": "Confirm transmitted variant and rule-numbered extension attribution.",
+      "passing_diagnostics": [
+        "kashika_7_2::cert66_7_2_78_reciprocal_jan"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_29",
+      "selected_rule": "8.2.29",
+      "selected_rule_slp1": "skoH saMyogAdyorante ca",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.29",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.29.htm",
+          "retrieved_ref": "turn446670152view1",
+          "commentary_location": [
+            12,
+            13,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "S/k deletion at cluster onset before specified consonants or word end, not ordinary vowel environments.",
+      "fixture_assessment": "Distinct roots and term-stage boundaries are tested.",
+      "remaining_question": "Confirm all dictionary root distinctions and later sound-rule order.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert63_8_2_29"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_33",
+      "selected_rule": "8.2.33",
+      "selected_rule_slp1": "vA druhamuhazRuhazRihAm",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.33",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.33.htm",
+          "retrieved_ref": "turn446670152view2",
+          "commentary_location": [
+            12,
+            14,
+            15
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Optional gh substitution for listed h-final roots before jhal or at pada end.",
+      "fixture_assessment": "Separate kvip stem from actual inflected word and retain root cases.",
+      "remaining_question": "Some iṭ-derived alternatives exceed Kāśikā examples; verify exact inventory through interacting rules.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert60_full_8_2_33",
+        "kashika_8_2::cert60_review_8_2_33_pada"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_36",
+      "selected_rule": "8.2.36",
+      "selected_rule_slp1": "vraScaBrasjasfjamfjayajarAjaBrAjacCaSAM zaH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.36",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.36.htm",
+          "retrieved_ref": "turn446670152view3",
+          "commentary_location": [
+            12,
+            13,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Ṣ substitutes in listed roots and ch/ś finals at specified boundary.",
+      "fixture_assessment": "Inflect kvip to obtain final sound; wider alternatives preserved.",
+      "remaining_question": "Verify exact variant sets for root and suffix intersections.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert60_full_8_2_36",
+        "kashika_8_2::cert60_review_8_2_36_pada"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_37",
+      "selected_rule": "8.2.37",
+      "selected_rule_slp1": "ekAco baSo Baz Jazantasya sDvoH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.37",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.37.htm",
+          "retrieved_ref": "turn446670152view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "3.1.8",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.8.htm",
+          "retrieved_ref": "turn653553391view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Baś changes to bhaṣ within eligible single-vowel root portion before s/dhv or pada end.",
+      "fixture_assessment": "Inflected boundary tests preserve negative contexts and original examples.",
+      "remaining_question": "Verify additional guh and duh aorist variants and all exception pathways.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert60_full_8_2_37",
+        "kashika_8_2::cert60_review_8_2_37_pada"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+      "selected_rule": "8.2.37",
+      "selected_rule_slp1": "ekAco baSo Baz Jazantasya sDvoH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.37",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.37.htm",
+          "retrieved_ref": "turn446670152view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "3.1.8",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.8.htm",
+          "retrieved_ref": "turn653553391view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Source explicitly excludes nominal desiderative dāmalih as polysyllabic boundary case.",
+      "fixture_assessment": "Consonant-final dAmalih with kyac produces finite and singular/dual forms; excludes 8.2.32/37 trace.",
+      "remaining_question": "Verify derivation of the zero suffix and relation to 3.1.8 independently.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert67_8_2_37_consonant_stem_kyac"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_46",
+      "selected_rule": "8.2.46",
+      "selected_rule_slp1": "kziyo dIrGAt",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.46",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.46.htm",
+          "retrieved_ref": "turn446670152view5",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Long kṣi has niṣṭhā t-to-n, with lengthening from 6.4.60/61.",
+      "fixture_assessment": "Contextual non-ṇyat and curse/wretchedness tests preserve alternatives; wrong-root negative.",
+      "remaining_question": "Review semantic contexts and 6.4.60/61 exact form sets.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert63_8_2_46"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_47",
+      "selected_rule": "8.2.47",
+      "selected_rule_slp1": "Syo'sparSe",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.47",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.47.htm",
+          "retrieved_ref": "turn446670152view6",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "6.1.25",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.25.htm",
+          "retrieved_ref": "turn680562269view0",
+          "commentary_location": [
+            12,
+            14,
+            22,
+            24
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Śyai niṣṭhā n in non-contact sense; contact excludes it, disease may still permit it.",
+      "fixture_assessment": "Solidification and contact are separated; unspecified output retains legacy form.",
+      "remaining_question": "CERT69 confirms typed pratiSIna with 6.1.25 then 8.2.47; 8.2.47 page has conflicting spelling pratizIna while 6.1.25 explicitly gives pratiSIna. Unspecified pratiSyAna still lacks 6.1.25. Resolve source variant and legacy fallback, and test broader disease/sensory contexts.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert63_8_2_47"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_58",
+      "selected_rule": "8.2.58",
+      "selected_rule_slp1": "vitto BogapratyayayoH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.58",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.58.htm",
+          "retrieved_ref": "turn446670152view7",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Vi d in gaining sense has vitta for wealth or recognition, otherwise vinna.",
+      "fixture_assessment": "Typed senses yield bounded exact forms; unspecified legacy includes vidita.",
+      "remaining_question": "Verify ambiguity preservation and whether legacy vidita comes from applicable root/affix distinction.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert64_8_2_58"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_59",
+      "selected_rule": "8.2.59",
+      "selected_rule_slp1": "BittaM Sakalam",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.59",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.59.htm",
+          "retrieved_ref": "turn446670152view8",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Bhitta lexical shard versus verbal splitting expressed by bhinna.",
+      "fixture_assessment": "Typed lexical shard and negative cross-context guard.",
+      "remaining_question": "Confirm the distinction of lexical sense and syntactic event context.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert63_8_2_59"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_60",
+      "selected_rule": "8.2.60",
+      "selected_rule_slp1": "fRamADamarRye",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.60",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.60.htm",
+          "retrieved_ref": "turn446670152view9",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Ṛṇa lexical debt or delayed repayment versus ṛta in other meanings.",
+      "fixture_assessment": "Typed debt and unrelated-context guard.",
+      "remaining_question": "Verify related debtor/creditor compound cases and all senses.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert63_8_2_60"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_66",
+      "selected_rule": "8.2.66",
+      "selected_rule_slp1": "sasajuzo ruH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.66",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.66.htm",
+          "retrieved_ref": "turn513390114view0",
+          "commentary_location": [
+            26,
+            27,
+            29
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "6.3.78",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.78.htm",
+          "retrieved_ref": "turn653553391view2",
+          "commentary_location": [
+            12,
+            14,
+            18,
+            19
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Ru replaces final s and sajus; source describes jush with sa and kvip.",
+      "fixture_assessment": "Root-derived upapada from saha/juṣ; correct deveBiH rather than misspelling.",
+      "remaining_question": "Confirm lexical sa substitution pathway and distinguish ordinary compounds.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert61_8_2_66_upapada"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_3::sutra_8_3_6",
+      "selected_rule": "8.3.6",
+      "selected_rule_slp1": "pumaH Kayyampare",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.3.6",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.6.htm",
+          "retrieved_ref": "turn513390114view1",
+          "commentary_location": [
+            12
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "8.3.6-commentary",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.6.htm",
+          "retrieved_ref": "turn757758361view0",
+          "commentary_location": [
+            12,
+            14,
+            24,
+            25,
+            28,
+            29
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Pum before khay followed by am, with other boundaries excluded; commentaries give examples and variants.",
+      "fixture_assessment": "Correct repeated second argument and preserve nasal variants; include feminine kāmā and negative contexts.",
+      "remaining_question": "Confirm compound versus external-junction applicability and sound-sequence conditions.",
+      "passing_diagnostics": [
+        "kashika_8_3::cert58_review_8_3_6_positive",
+        "kashika_8_3::cert58_review_8_3_6_negative_boundaries",
+        "kashika_8_3::cert64_8_3_6"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_4::sutra_8_4_63",
+      "selected_rule": "8.4.63",
+      "selected_rule_slp1": "SaSCo'wi",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.4.63",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.63.htm",
+          "retrieved_ref": "turn513390114view3",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "8.4.40",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.40.htm",
+          "retrieved_ref": "turn513390114view2",
+          "commentary_location": [
+            24,
+            25,
+            26,
+            28
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Optionally change ś to ch after jhay before aṭ; commentary lists dental-retained and aspirated variants.",
+      "fixture_assessment": "Research profile adds dental alternatives without altering legacy behavior.",
+      "remaining_question": "Source list does not by itself establish additional palatal-unaspirated variant; derive with 8.4.40 and verify exact scope.",
+      "passing_diagnostics": [
+        "kashika_8_4::cert62_8_4_63_scoped_inventory",
+        "kashika_8_4::cert62_8_4_63_complete_adjudication"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::cert66_8_2_37_desiderative_nama",
+      "selected_rule": "8.2.37",
+      "selected_rule_slp1": "ekAco baSo Baz Jazantasya sDvoH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.37",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.37.htm",
+          "retrieved_ref": "turn446670152view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "3.1.8",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.1.8.htm",
+          "retrieved_ref": "turn653553391view4",
+          "commentary_location": [
+            12,
+            13
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Same polysyllabic exclusion cited for dāmalih.",
+      "fixture_assessment": "Older vowel-final stem is superseded by consonant-final kyac derivation; failed test retained.",
+      "remaining_question": "Verify lexical base and zero-suffix derivation independently.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert67_8_2_37_consonant_stem_kyac"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_2::cert59_review_8_2_66",
+      "selected_rule": "8.2.66",
+      "selected_rule_slp1": "sasajuzo ruH",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.2.66",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.66.htm",
+          "retrieved_ref": "turn513390114view0",
+          "commentary_location": [
+            26,
+            27,
+            29
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "6.3.78",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.78.htm",
+          "retrieved_ref": "turn653553391view2",
+          "commentary_location": [
+            12,
+            14,
+            18,
+            19
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "supported_bounded",
+      "source_scope": "Source uses sa-prefixed jush with kvip, not generic bahuvrīhi.",
+      "fixture_assessment": "Typed upapada plus generic saha negative tests provide bounded evidence.",
+      "remaining_question": "Verify lexical sa pathway and sāmānya versus named compound boundaries.",
+      "passing_diagnostics": [
+        "kashika_8_2::cert61_8_2_66_upapada",
+        "kashika_6_3::cert61_6_3_78_lexical_boundary"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    },
+    {
+      "historical_id": "kashika_8_4::cert59_review_8_4_63_attested_membership",
+      "selected_rule": "8.4.63",
+      "selected_rule_slp1": "SaSCo'wi",
+      "numbering_note": null,
+      "sources": [
+        {
+          "page": "8.4.63",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.63.htm",
+          "retrieved_ref": "turn513390114view3",
+          "commentary_location": [
+            12,
+            14
+          ],
+          "retrieval_status": "read"
+        },
+        {
+          "page": "8.4.40",
+          "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.40.htm",
+          "retrieved_ref": "turn513390114view2",
+          "commentary_location": [
+            24,
+            25,
+            26,
+            28
+          ],
+          "retrieval_status": "read"
+        }
+      ],
+      "developer_disposition": "open_scope",
+      "source_scope": "Dental-retained variants are attested, while scope of third alternative needs precedence justification.",
+      "fixture_assessment": "Superseding exact research profile is explicit and does not change legacy fixture.",
+      "remaining_question": "Resolve extra palatal-unaspirated variant and determine correct normative profile.",
+      "passing_diagnostics": [
+        "kashika_8_4::cert62_8_4_63_scoped_inventory",
+        "kashika_8_4::cert62_8_4_63_complete_adjudication"
+      ],
+      "independent_approval": false,
+      "normative_status": "pending_independent_review"
+    }
+  ],
+  "forced_replay": {
+    "historical_original_observed_failures": 47,
+    "historical_original_now_passing": 3,
+    "historical_raw_open": 44,
+    "staged_raw_open": 3,
+    "raw_forced_passed": 2244,
+    "raw_forced_failed": 47,
+    "raw_forced_total": 2291,
+    "enabled_passed": 2210,
+    "enabled_ignored": 81,
+    "developer_reconciled_failure_ids": 47,
+    "developer_reconciled_historical_ids": 44,
+    "developer_reconciled_staged_ids": 3,
+    "unique_passing_replacement_tests": 56,
+    "independent_approvals": 0,
+    "historical_score_adjusted": false,
+    "normative_gate_authorized": false,
+    "release_authorized": false
+  },
+  "selected_sutrapatha_sha256": "f2ff798707e8b8ea20dd5cf20a7bbcc4b849f0ab4d726a0a4af890ef87b7e87c",
+  "enabled_transcript_sha256": "31277b90143d84bfc5ee8893be05c01472880b4d301840854ac7387463ff0884",
+  "forced_transcript_sha256": "c1f0d7c32fdae174888f3db9a5ac4e29dc4069355f325f27e25b84a5357fbdb7"
+}

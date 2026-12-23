@@ -9,7 +9,7 @@ GROUPS={
 'Clause analyzer and bounded profiles':
 'clause clause_c3 clause_c4 clause_c5 clause_cli g3_clause g3_cli g4_ground g4_cli sanskrit_clause c3_catalog c3_cli c4_catalog c4_cli c5_catalog c5_cli',
 'Sentence, paragraph and document analysis':'alankar42 alankar43 alankar44 alankar46 alankar47 alankar48 analyzer31',
-'Workflow and special-rule services':'workflow workflow_cli plan32 review workplace',
+'Workflow and special-rule services':'workflow workflow_cli plan32 review workplace source_variants sandhi_profiles',
 'Research tools and evidence processing':
 'accent_translate33 audit_analyzer31 release_gates fixture_review bridge_translate32 bridge_translate33 cert26_profile certification code_docs33 gap_index33 kashika_cert kashika_cert3 native_audit32 native_audit33 vedic_probe',
 }

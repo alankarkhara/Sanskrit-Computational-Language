@@ -138,6 +138,20 @@ jobs:
         run: |
           set -euo pipefail
           python -B -m unittest discover -s rc6 -p 'test*.py' -v 2>&1 | tee "$RUNNER_TEMP/scl-rc6/rc6-regression.log"
+      - name: Verify CERT71 source-conditioned native alternatives
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/scl-rc6/cert71"
+          PYTHONPATH=. python -B research/rc6/cert71/run_native.py rc6-native/target/debug/scl-cert-runner > "$RUNNER_TEMP/scl-rc6/cert71/native-review.json"
+          CERT71_NATIVE_EVIDENCE="$RUNNER_TEMP/scl-rc6/cert71/native-review.json" python -B -m unittest discover -s research/rc6/cert71 -p test_closure_ledger.py -v 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert71/ledger-tests.log"
+          python -B research/rc6/cert71/closure_ledger.py "$RUNNER_TEMP/scl-rc6/cert71/native-review.json" > "$RUNNER_TEMP/scl-rc6/cert71/closure-result.json"
+      - name: Verify CERT72 source-separated sandhi profiles
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/scl-rc6/cert72"
+          PYTHONPATH=. python -B research/rc6/cert72/run_native.py rc6-native/target/debug/scl-cert-runner > "$RUNNER_TEMP/scl-rc6/cert72/native-profile-review.json"
+          CERT72_NATIVE_EVIDENCE="$RUNNER_TEMP/scl-rc6/cert72/native-profile-review.json" python -B -m unittest discover -s research/rc6/cert72 -p test_closure_ledger.py -v 2>&1 | tee "$RUNNER_TEMP/scl-rc6/cert72/ledger-tests.log"
+          python -B research/rc6/cert72/closure_ledger.py "$RUNNER_TEMP/scl-rc6/cert72/native-profile-review.json" > "$RUNNER_TEMP/scl-rc6/cert72/closure-result.json"
       - name: Run CERT24 and CERT25 native tests
         working-directory: rc6-native
         run: |

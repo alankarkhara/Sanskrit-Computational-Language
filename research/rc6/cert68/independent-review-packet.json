@@ -1,0 +1,2282 @@
+{
+  "status": "unreviewed",
+  "rows": [
+    {
+      "id": "kashika_1_3::sutra_1_3_89",
+      "original_fixture": {
+        "id": "kashika_1_3::sutra_1_3_89",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_3.rs",
+        "line": 745,
+        "file_sha256": "6d57793d7de4b7aa2eb52cb16a4f54f1d122316363c6e4e3ec62bc6d4a47f884"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_1_3::cert64_1_3_89",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_3.rs",
+          "line": 807,
+          "file_sha256": "6d57793d7de4b7aa2eb52cb16a4f54f1d122316363c6e4e3ec62bc6d4a47f884"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_1_3::sutra_1_3_89",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"pAyayate\"]",
+        "observed": "[\"pAyayate\", \"pAyayati\"]",
+        "trace_excerpt": [
+          "---- kashika_1_3::sutra_1_3_89 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [pA\\]",
+          "3.1.26 --> [pA] + Ric",
+          "3.1.32 --> pA + [Ric]",
+          "",
+          "thread 'kashika_1_3::sutra_1_3_89' (14050) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"pAyayate\"]",
+          " right: [\"pAyayate\", \"pAyayati\"]",
+          "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_1_3::sutra_1_3_89_v1",
+      "original_fixture": {
+        "id": "kashika_1_3::sutra_1_3_89_v1",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_3.rs",
+        "line": 759,
+        "file_sha256": "6d57793d7de4b7aa2eb52cb16a4f54f1d122316363c6e4e3ec62bc6d4a47f884"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_1_3::cert64_1_3_89_v1",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_3.rs",
+          "line": 822,
+          "file_sha256": "6d57793d7de4b7aa2eb52cb16a4f54f1d122316363c6e4e3ec62bc6d4a47f884"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_1_3::sutra_1_3_89_v1",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"DApayate\"]",
+        "observed": "[\"DApayate\", \"DApayati\"]",
+        "trace_excerpt": [
+          "---- kashika_1_3::sutra_1_3_89_v1 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [De\\w]",
+          "1.3.3 --> [De\\w]",
+          "1.3.9 --> [De]",
+          "",
+          "",
+          "thread 'kashika_1_3::sutra_1_3_89_v1' (14051) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"DApayate\"]",
+          " right: [\"DApayate\", \"DApayati\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_1_4::sutra_1_4_61",
+      "original_fixture": {
+        "id": "kashika_1_4::sutra_1_4_61",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_4.rs",
+        "line": 269,
+        "file_sha256": "79c87c13d615763b14162268f06cf8b04db1c17c3832e3e445b323bc2922a7dd"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_1_4::cert64_1_4_61",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_4.rs",
+          "line": 453,
+          "file_sha256": "79c87c13d615763b14162268f06cf8b04db1c17c3832e3e445b323bc2922a7dd"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_1_4::sutra_1_4_61",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"sajUHkftya\"]",
+        "observed": "[\"sajuzkftya\"]",
+        "trace_excerpt": [
+          "---- kashika_1_4::sutra_1_4_61 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [qukf\\Y]",
+          "1.3.3 --> [qukf\\Y]",
+          "1.3.5 --> [qukf\\Y]",
+          "",
+          "",
+          "thread 'kashika_1_4::sutra_1_4_61' (14083) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"sajUHkftya\"]",
+          " right: [\"sajuzkftya\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_1_4::sutra_1_4_63",
+      "original_fixture": {
+        "id": "kashika_1_4::sutra_1_4_63",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_4.rs",
+        "line": 319,
+        "file_sha256": "79c87c13d615763b14162268f06cf8b04db1c17c3832e3e445b323bc2922a7dd"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_1_4::cert64_1_4_63",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_1_4.rs",
+          "line": 494,
+          "file_sha256": "79c87c13d615763b14162268f06cf8b04db1c17c3832e3e445b323bc2922a7dd"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_1_4::sutra_1_4_63",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"satkftvA\", \"satkftya\"]",
+        "observed": "[\"satkftya\"]",
+        "trace_excerpt": [
+          "---- kashika_1_4::sutra_1_4_63 stdout ----",
+          "1.2.45 --> [sat]",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> sat +  + [qukf\\Y]",
+          "1.3.3 --> sat +  + [qukf\\Y]",
+          "",
+          "",
+          "thread 'kashika_1_4::sutra_1_4_63' (14085) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"satkftvA\", \"satkftya\"]",
+          " right: [\"satkftya\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_2_1::sutra_2_1_6",
+      "original_fixture": {
+        "id": "kashika_2_1::sutra_2_1_6",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_1.rs",
+        "line": 54,
+        "file_sha256": "54864ac3e2dee57d12919f5ca071261522905863a2d8d9003e91a5df6ee71144"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_2_1::cert66_2_1_6_neuter_brahman",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_1.rs",
+          "line": 373,
+          "file_sha256": "54864ac3e2dee57d12919f5ca071261522905863a2d8d9003e91a5df6ee71144"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_2_1::sutra_2_1_6",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"sabrahma\"]",
+        "observed": "[\"sabrahmam\"]",
+        "trace_excerpt": [
+          "---- kashika_2_1::sutra_2_1_6 stdout ----",
+          "1.2.45 --> [sa]",
+          "4.1.2 --> [sa] + su~",
+          "1.2.45 --> sa + su~ + [brahman]",
+          "4.1.2 --> sa + su~ + [brahman] + su~",
+          "",
+          "",
+          "thread 'kashika_2_1::sutra_2_1_6' (14126) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"sabrahma\"]",
+          " right: [\"sabrahmam\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_2_4::sutra_2_4_35",
+      "original_fixture": {
+        "id": "kashika_2_4::sutra_2_4_35",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs",
+        "line": 12,
+        "file_sha256": "38d05aa1f86b20461200fce97f0bbdbff55273387dcc87e3c665cb94bf93d358"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_2_4::cert64_2_4_35",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs",
+          "line": 416,
+          "file_sha256": "38d05aa1f86b20461200fce97f0bbdbff55273387dcc87e3c665cb94bf93d358"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_2_4::sutra_2_4_35",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"Bavya\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_2_4::sutra_2_4_35 stdout ----",
+          "",
+          "thread 'kashika_2_4::sutra_2_4_35' (14153) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Bavya\"]",
+          "---- kashika_2_4::sutra_2_4_35 stdout ----",
+          "",
+          "thread 'kashika_2_4::sutra_2_4_35' (14153) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Bavya\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_2_4::sutra_2_4_47",
+      "original_fixture": {
+        "id": "kashika_2_4::sutra_2_4_47",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs",
+        "line": 139,
+        "file_sha256": "38d05aa1f86b20461200fce97f0bbdbff55273387dcc87e3c665cb94bf93d358"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_2_4::cert59_review_2_4_47",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs",
+          "line": 398,
+          "file_sha256": "38d05aa1f86b20461200fce97f0bbdbff55273387dcc87e3c665cb94bf93d358"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_2_4::sutra_2_4_47",
+        "category": "candidate_fixture_discrepancy",
+        "prior_observed_failure": true,
+        "expected": "[\"aDijigamizati\"]",
+        "observed": "[\"aDigamayati\"]",
+        "trace_excerpt": [
+          "---- kashika_2_4::sutra_2_4_47 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [i\\k]",
+          "1.3.3 --> [i\\k]",
+          "1.3.9 --> [i]",
+          "",
+          "",
+          "thread 'kashika_2_4::sutra_2_4_47' (14166) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"aDijigamizati\"]",
+          " right: [\"aDigamayati\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_2_4::sutra_2_4_54",
+      "original_fixture": {
+        "id": "kashika_2_4::sutra_2_4_54",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs",
+        "line": 214,
+        "file_sha256": "38d05aa1f86b20461200fce97f0bbdbff55273387dcc87e3c665cb94bf93d358"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_2_4::cert64_2_4_54",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs",
+          "line": 425,
+          "file_sha256": "38d05aa1f86b20461200fce97f0bbdbff55273387dcc87e3c665cb94bf93d358"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_2_4::sutra_2_4_54",
+        "category": "candidate_implementation_gap",
+        "prior_observed_failure": true,
+        "expected": "[\"AKyAtf\"]",
+        "observed": "[\"Acazwf\"]",
+        "trace_excerpt": [
+          "---- kashika_2_4::sutra_2_4_54 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [ca\\kzi~\\N]",
+          "1.3.2 --> [ca\\kzi~\\N]",
+          "1.3.3 --> [ca\\kzi~\\N]",
+          "",
+          "",
+          "thread 'kashika_2_4::sutra_2_4_54' (14173) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"AKyAtf\"]",
+          " right: [\"Acazwf\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_3_2::sutra_3_2_130",
+      "original_fixture": {
+        "id": "kashika_3_2::sutra_3_2_130",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_3_2.rs",
+        "line": 1294,
+        "file_sha256": "06ce02cd249f09c32f49d5e1d676643d8f9d0ec7a1bb9474443aff875659d521"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_3_2::cert66_3_2_130_effortless_agent",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_3_2.rs",
+          "line": 1726,
+          "file_sha256": "06ce02cd249f09c32f49d5e1d676643d8f9d0ec7a1bb9474443aff875659d521"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_3_2::sutra_3_2_130",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"aDIyat\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_3_2::sutra_3_2_130 stdout ----",
+          "",
+          "thread 'kashika_3_2::sutra_3_2_130' (14343) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"aDIyat\"]",
+          "---- kashika_3_2::sutra_3_2_130 stdout ----",
+          "",
+          "thread 'kashika_3_2::sutra_3_2_130' (14343) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"aDIyat\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_3_2::sutra_3_2_27",
+      "original_fixture": {
+        "id": "kashika_3_2::sutra_3_2_27",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_3_2.rs",
+        "line": 360,
+        "file_sha256": "06ce02cd249f09c32f49d5e1d676643d8f9d0ec7a1bb9474443aff875659d521"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_3_2::cert65_3_2_27_vedic_source",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_3_2.rs",
+          "line": 1717,
+          "file_sha256": "06ce02cd249f09c32f49d5e1d676643d8f9d0ec7a1bb9474443aff875659d521"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_3_2::sutra_3_2_27",
+        "category": "candidate_implementation_gap",
+        "prior_observed_failure": true,
+        "expected": "[\"brahmavani\"]",
+        "observed": "[\"brahmavaRi\"]",
+        "trace_excerpt": [
+          "---- kashika_3_2::sutra_3_2_27 stdout ----",
+          "1.2.45 --> [brahman]",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> brahman +  + [vanu~\\]",
+          "1.3.2 --> brahman +  + [vanu~\\]",
+          "",
+          "",
+          "thread 'kashika_3_2::sutra_3_2_27' (14400) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"brahmavani\"]",
+          " right: [\"brahmavaRi\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_3_4::sutra_3_4_96",
+      "original_fixture": {
+        "id": "kashika_3_4::sutra_3_4_96",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_3_4.rs",
+        "line": 288,
+        "file_sha256": "a19bff481889b771af3ce5a876b250fd835c490e89ac34eea88fffed5aa4a809"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_3_4::cert66_3_4_96_source_roots",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_3_4.rs",
+          "line": 518,
+          "file_sha256": "a19bff481889b771af3ce5a876b250fd835c490e89ac34eea88fffed5aa4a809"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_3_4::sutra_3_4_96",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"SAsE\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_3_4::sutra_3_4_96 stdout ----",
+          "",
+          "thread 'kashika_3_4::sutra_3_4_96' (14616) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"SAsE\"]",
+          "---- kashika_3_4::sutra_3_4_96 stdout ----",
+          "",
+          "thread 'kashika_3_4::sutra_3_4_96' (14616) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"SAsE\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_4_2::sutra_4_2_115",
+      "original_fixture": {
+        "id": "kashika_4_2::sutra_4_2_115",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs",
+        "line": 500,
+        "file_sha256": "3653cdf780723a8ede8cff65a44612eadf9aa6d8fac51fca852683cbb537b0dd"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_4_2::cert64_4_2_115",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs",
+          "line": 608,
+          "file_sha256": "3653cdf780723a8ede8cff65a44612eadf9aa6d8fac51fca852683cbb537b0dd"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_4_2::sutra_4_2_115",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[]",
+        "observed": "[\"BavatIya\"]",
+        "trace_excerpt": [
+          "---- kashika_4_2::sutra_4_2_115 stdout ----",
+          "1.2.45 --> [Bavat]",
+          "     --> Try 4.1.92: Bavat + aR",
+          "     --> Try 4.1.170: Bavat + aR",
+          "     --> Try 4.2.1: Bavat + aR",
+          "",
+          "",
+          "thread 'kashika_4_2::sutra_4_2_115' (14723) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: []",
+          " right: [\"BavatIya\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_4_2::sutra_4_2_87",
+      "original_fixture": {
+        "id": "kashika_4_2::sutra_4_2_87",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs",
+        "line": 370,
+        "file_sha256": "3653cdf780723a8ede8cff65a44612eadf9aa6d8fac51fca852683cbb537b0dd"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_4_2::cert58_review_4_2_87",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs",
+          "line": 587,
+          "file_sha256": "3653cdf780723a8ede8cff65a44612eadf9aa6d8fac51fca852683cbb537b0dd"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_4_2::sutra_4_2_87",
+        "category": "literal_contract_conflict",
+        "prior_observed_failure": true,
+        "expected": "[\"maqvat\"]",
+        "observed": "[\"naqvat\"]",
+        "trace_excerpt": [
+          "---- kashika_4_2::sutra_4_2_87 stdout ----",
+          "1.2.45 --> [naqa]",
+          "     --> Try 4.1.99: naqa + Pak",
+          "     --> Try 4.1.95: naqa + iY",
+          "     --> Try 4.1.172: naqa + Rya",
+          "",
+          "",
+          "thread 'kashika_4_2::sutra_4_2_87' (14780) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"maqvat\"]",
+          " right: [\"naqvat\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_4_2::sutra_4_2_92",
+      "original_fixture": {
+        "id": "kashika_4_2::sutra_4_2_92",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs",
+        "line": 382,
+        "file_sha256": "3653cdf780723a8ede8cff65a44612eadf9aa6d8fac51fca852683cbb537b0dd"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_4_2::cert59_review_4_2_92",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs",
+          "line": 595,
+          "file_sha256": "3653cdf780723a8ede8cff65a44612eadf9aa6d8fac51fca852683cbb537b0dd"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_4_2::sutra_4_2_92",
+        "category": "candidate_fixture_discrepancy",
+        "prior_observed_failure": true,
+        "expected": "[\"OlUKala\"]",
+        "observed": "[\"OlUkala\"]",
+        "trace_excerpt": [
+          "---- kashika_4_2::sutra_4_2_92 stdout ----",
+          "1.2.45 --> [ulUkala]",
+          "     --> Try 4.1.95: ulUkala + iY",
+          "     --> Try 4.1.168: ulUkala + aY",
+          "     --> Try 4.2.1: ulUkala + aR",
+          "",
+          "",
+          "thread 'kashika_4_2::sutra_4_2_92' (14781) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"OlUKala\"]",
+          " right: [\"OlUkala\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_4_3::sutra_4_3_108",
+      "original_fixture": {
+        "id": "kashika_4_3::sutra_4_3_108",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs",
+        "line": 387,
+        "file_sha256": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_4_3::cert58_review_4_3_108",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs",
+          "line": 622,
+          "file_sha256": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_4_3::sutra_4_3_108",
+        "category": "candidate_fixture_discrepancy",
+        "prior_observed_failure": true,
+        "expected": "[\"kAlApina\"]",
+        "observed": "[\"kAlApa\"]",
+        "trace_excerpt": [
+          "---- kashika_4_3::sutra_4_3_108 stdout ----",
+          "1.2.45 --> [kalApin]",
+          "     --> Try 4.3.108: kalApin + aR",
+          "4.3.108 --> kalApin + [aR]",
+          "1.3.3 --> kalApin + [aR]",
+          "",
+          "",
+          "thread 'kashika_4_3::sutra_4_3_108' (14796) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"kAlApina\"]",
+          " right: [\"kAlApa\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_4_3::sutra_4_3_15",
+      "original_fixture": {
+        "id": "kashika_4_3::sutra_4_3_15",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs",
+        "line": 56,
+        "file_sha256": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_4_3::cert57_svas_temporal_affix_routing",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs",
+          "line": 606,
+          "file_sha256": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_4_3::sutra_4_3_15",
+        "category": "candidate_implementation_gap",
+        "prior_observed_failure": true,
+        "expected": "[\"Svastana\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_4_3::sutra_4_3_15 stdout ----",
+          "",
+          "thread 'kashika_4_3::sutra_4_3_15' (14820) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Svastana\"]",
+          "---- kashika_4_3::sutra_4_3_15 stdout ----",
+          "",
+          "thread 'kashika_4_3::sutra_4_3_15' (14820) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Svastana\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_4_3::sutra_4_3_8",
+      "original_fixture": {
+        "id": "kashika_4_3::sutra_4_3_8",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs",
+        "line": 42,
+        "file_sha256": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_4_3::cert58_review_4_3_8",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs",
+          "line": 615,
+          "file_sha256": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_4_3::sutra_4_3_8",
+        "category": "candidate_fixture_discrepancy",
+        "prior_observed_failure": true,
+        "expected": "[\"maDyama\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_4_3::sutra_4_3_8 stdout ----",
+          "",
+          "thread 'kashika_4_3::sutra_4_3_8' (14862) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"maDyama\"]",
+          "---- kashika_4_3::sutra_4_3_8 stdout ----",
+          "",
+          "thread 'kashika_4_3::sutra_4_3_8' (14862) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"maDyama\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_5_2::sutra_5_2_1",
+      "original_fixture": {
+        "id": "kashika_5_2::sutra_5_2_1",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_5_2.rs",
+        "line": 16,
+        "file_sha256": "25906583ac90bf5edcb4a7877efec2c0e93918e148c90f579fd1bfd31f756492"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_5_2::cert59_review_5_2_1",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_5_2.rs",
+          "line": 653,
+          "file_sha256": "25906583ac90bf5edcb4a7877efec2c0e93918e148c90f579fd1bfd31f756492"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_5_2::sutra_5_2_1",
+        "category": "candidate_fixture_discrepancy",
+        "prior_observed_failure": true,
+        "expected": "[\"mOdrIna\"]",
+        "observed": "[\"mOdrIRa\"]",
+        "trace_excerpt": [
+          "---- kashika_5_2::sutra_5_2_1 stdout ----",
+          "1.2.45 --> [mudra]",
+          "     --> Try 5.2.1: mudra + KaY",
+          "5.2.1 --> mudra + [KaY]",
+          "1.3.3 --> mudra + [KaY]",
+          "",
+          "",
+          "thread 'kashika_5_2::sutra_5_2_1' (15059) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"mOdrIna\"]",
+          " right: [\"mOdrIRa\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_5_4::sutra_5_4_19",
+      "original_fixture": {
+        "id": "kashika_5_4::sutra_5_4_19",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_5_4.rs",
+        "line": 63,
+        "file_sha256": "045c6f61649101c0233a2e8b8eac4f7d1923086fa034897c67203033ef2b0ea6"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_5_4::cert61_5_4_19_context",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_5_4.rs",
+          "line": 581,
+          "file_sha256": "045c6f61649101c0233a2e8b8eac4f7d1923086fa034897c67203033ef2b0ea6"
+        },
+        {
+          "id": "kashika_5_4::cert64_5_4_19_final_pada",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_5_4.rs",
+          "line": 613,
+          "file_sha256": "045c6f61649101c0233a2e8b8eac4f7d1923086fa034897c67203033ef2b0ea6"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_5_4::sutra_5_4_19",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"sakft\"]",
+        "observed": "[\"sakfd\", \"sakft\"]",
+        "trace_excerpt": [
+          "---- kashika_5_4::sutra_5_4_19 stdout ----",
+          "1.2.45 --> [eka]",
+          "1.1.74 --> [eka]",
+          "1.1.23 --> [eka]",
+          "1.1.27 --> [eka]",
+          "",
+          "",
+          "thread 'kashika_5_4::sutra_5_4_19' (15226) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"sakft\"]",
+          " right: [\"sakfd\", \"sakft\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_5_4::sutra_5_4_43",
+      "original_fixture": {
+        "id": "kashika_5_4::sutra_5_4_43",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_5_4.rs",
+        "line": 133,
+        "file_sha256": "045c6f61649101c0233a2e8b8eac4f7d1923086fa034897c67203033ef2b0ea6"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_5_4::cert63_5_4_43",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_5_4.rs",
+          "line": 594,
+          "file_sha256": "045c6f61649101c0233a2e8b8eac4f7d1923086fa034897c67203033ef2b0ea6"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_5_4::sutra_5_4_43",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"dviSaH\"]",
+        "observed": "[\"dviSa\"]",
+        "trace_excerpt": [
+          "---- kashika_5_4::sutra_5_4_43 stdout ----",
+          "1.2.45 --> [dvi]",
+          "1.1.74 --> [dvi]",
+          "1.1.23 --> [dvi]",
+          "1.1.27 --> [dvi]",
+          "",
+          "",
+          "thread 'kashika_5_4::sutra_5_4_43' (15240) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"dviSaH\"]",
+          " right: [\"dviSa\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_1::sutra_6_1_109",
+      "original_fixture": {
+        "id": "kashika_6_1::sutra_6_1_109",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_1.rs",
+        "line": 1006,
+        "file_sha256": "315b9a7b73ca84530e48ad3a4ef7e89a6444a73e7eef1b289d22f4a925707bdc"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_1::cert66_6_1_109_typed_vocative",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_1.rs",
+          "line": 1411,
+          "file_sha256": "315b9a7b73ca84530e48ad3a4ef7e89a6444a73e7eef1b289d22f4a925707bdc"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_1::sutra_6_1_109",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"vAyoiti\"]",
+        "observed": "[\"vAyaiti\", \"vAyaviti\"]",
+        "trace_excerpt": [
+          "---- kashika_6_1::sutra_6_1_109 stdout ----",
+          "6.1.78 --> [vAyav] + [iti]",
+          "8.3.19 --> [vAya] + iti",
+          "8.4.68 --> vAya + iti",
+          "[RuleChoice { rule: Ashtadhyayi(\"8.3.19\"), decision: Accept }]",
+          "",
+          "",
+          "thread 'kashika_6_1::sutra_6_1_109' (15274) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"vAyoiti\"]",
+          " right: [\"vAyaiti\", \"vAyaviti\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_2::sutra_6_2_179",
+      "original_fixture": {
+        "id": "kashika_6_2::sutra_6_2_179",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_2.rs",
+        "line": 34,
+        "file_sha256": "b0c0c9d0e96730671a1d7ed57599354670ef8830876c2516a87c214fc4b8804e"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_2::cert65_6_2_179_180_typed_compound",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_2.rs",
+          "line": 74,
+          "file_sha256": "b0c0c9d0e96730671a1d7ed57599354670ef8830876c2516a87c214fc4b8804e"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_2::sutra_6_2_179",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"antarvaRa/\"]",
+        "observed": "[\"antarvana/\", \"antarvana/ka\"]",
+        "trace_excerpt": [
+          "---- kashika_6_2::sutra_6_2_179 stdout ----",
+          "1.2.45 --> [antar]",
+          "4.1.2 --> [antar] + jas",
+          "1.2.45 --> antar + jas + [vana]",
+          "4.1.2 --> antar + jas + [vana] + jas",
+          "",
+          "",
+          "thread 'kashika_6_2::sutra_6_2_179' (15374) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"antarvaRa/\"]",
+          " right: [\"antarvana/\", \"antarvana/ka\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_2::sutra_6_2_180",
+      "original_fixture": {
+        "id": "kashika_6_2::sutra_6_2_180",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_2.rs",
+        "line": 41,
+        "file_sha256": "b0c0c9d0e96730671a1d7ed57599354670ef8830876c2516a87c214fc4b8804e"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_2::cert65_6_2_179_180_typed_compound",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_2.rs",
+          "line": 74,
+          "file_sha256": "b0c0c9d0e96730671a1d7ed57599354670ef8830876c2516a87c214fc4b8804e"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_2::sutra_6_2_180",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"prAnta/r\"]",
+        "observed": "[\"prA/nta/r\", \"prA/ntaHka\"]",
+        "trace_excerpt": [
+          "---- kashika_6_2::sutra_6_2_180 stdout ----",
+          "1.2.45 --> [pra]",
+          "4.1.2 --> [pra] + jas",
+          "1.2.45 --> pra + jas + [antar]",
+          "4.1.2 --> pra + jas + [antar] + jas",
+          "",
+          "",
+          "thread 'kashika_6_2::sutra_6_2_180' (15375) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"prAnta/r\"]",
+          " right: [\"prA/nta/r\", \"prA/ntaHka\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_11",
+      "original_fixture": {
+        "id": "kashika_6_4::sutra_6_4_11",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+        "line": 154,
+        "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_4::cert66_6_4_11_elided_unadi",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2660,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_4::sutra_6_4_11",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"bahvAmpi\"]",
+        "observed": "[\"bahvApi\", \"bahvapkAni\"]",
+        "trace_excerpt": [
+          "---- kashika_6_4::sutra_6_4_11 stdout ----",
+          "1.2.45 --> [bahu]",
+          "4.1.2 --> [bahu] + jas",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [A\\px~]",
+          "",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_11' (15458) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"bahvAmpi\"]",
+          " right: [\"bahvApi\", \"bahvapkAni\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_130",
+      "original_fixture": {
+        "id": "kashika_6_4::sutra_6_4_130",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+        "line": 2078,
+        "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_4::cert66_6_4_130_typed_distributive",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2668,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_4::sutra_6_4_130",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"dvipadika\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_6_4::sutra_6_4_130 stdout ----",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_130' (15478) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"dvipadika\"]",
+          "---- kashika_6_4::sutra_6_4_130 stdout ----",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_130' (15478) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"dvipadika\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_147",
+      "original_fixture": {
+        "id": "kashika_6_4::sutra_6_4_147",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+        "line": 2305,
+        "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_4::cert66_6_4_147_named_feminine",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2682,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_4::sutra_6_4_147",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"mAdrabAheya\"]",
+        "observed": "[\"mAdrabAhukeya\", \"mAdrabAhveya\"]",
+        "trace_excerpt": [
+          "---- kashika_6_4::sutra_6_4_147 stdout ----",
+          "1.2.45 --> [madra]",
+          "4.1.2 --> [madra] + jas",
+          "1.2.45 --> madra + jas + [bAhu]",
+          "4.1.2 --> madra + jas + [bAhu] + jas",
+          "",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_147' (15495) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"mAdrabAheya\"]",
+          " right: [\"mAdrabAhukeya\", \"mAdrabAhveya\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_149",
+      "original_fixture": {
+        "id": "kashika_6_4::sutra_6_4_149",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+        "line": 2320,
+        "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_4::cert66_6_4_149_source_scope",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2692,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        },
+        {
+          "id": "kashika_6_4::cert67_6_4_149_nested_source",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2703,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_4::sutra_6_4_149",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"sOra\"]",
+        "observed": "[\"sOrya\"]",
+        "trace_excerpt": [
+          "---- kashika_6_4::sutra_6_4_149 stdout ----",
+          "1.2.45 --> [sUrya]",
+          "     --> Try 4.1.95: sUrya + iY",
+          "     --> Try 4.1.170: sUrya + aR",
+          "4.1.170 --> sUrya + [aR]",
+          "",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_149' (15496) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"sOra\"]",
+          " right: [\"sOrya\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_62",
+      "original_fixture": {
+        "id": "kashika_6_4::sutra_6_4_62",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+        "line": 879,
+        "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_4::cert65_6_4_62_cinvat_precedence",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2574,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_4::sutra_6_4_62",
+        "category": "candidate_implementation_gap",
+        "prior_observed_failure": true,
+        "expected": "[\"GAnizIzwa\", \"vaDizIzwa\"]",
+        "observed": "[\"vaDizIzwa\"]",
+        "trace_excerpt": [
+          "---- kashika_6_4::sutra_6_4_62 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [ha\\na~]",
+          "1.3.2 --> [ha\\na~]",
+          "1.3.9 --> [han]",
+          "",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_62' (15551) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"GAnizIzwa\", \"vaDizIzwa\"]",
+          " right: [\"vaDizIzwa\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_97",
+      "original_fixture": {
+        "id": "kashika_6_4::sutra_6_4_97",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+        "line": 1546,
+        "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_6_4::cert59_review_6_4_97_affix_identity",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2535,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        },
+        {
+          "id": "kashika_6_4::cert60_6_4_97_zwran_root_boundary",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2555,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        },
+        {
+          "id": "kashika_6_4::cert60_full_6_4_97",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2545,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        },
+        {
+          "id": "kashika_6_4::cert61_6_4_97_upapada_and_prefix",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs",
+          "line": 2564,
+          "file_sha256": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_6_4::sutra_6_4_97",
+        "category": "fixture_affix_provenance_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"Cadman\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_6_4::sutra_6_4_97 stdout ----",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_97' (15584) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Cadman\"]",
+          "---- kashika_6_4::sutra_6_4_97 stdout ----",
+          "",
+          "thread 'kashika_6_4::sutra_6_4_97' (15584) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Cadman\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_7_2::sutra_7_2_53",
+      "original_fixture": {
+        "id": "kashika_7_2::sutra_7_2_53",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_7_2.rs",
+        "line": 1011,
+        "file_sha256": "971958bf141f0c2771efe2b3c178b2a9851cca00004ae4d9edf6deec29e92c72"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_7_2::cert62_7_2_53_explicit_worship",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_7_2.rs",
+          "line": 1814,
+          "file_sha256": "971958bf141f0c2771efe2b3c178b2a9851cca00004ae4d9edf6deec29e92c72"
+        },
+        {
+          "id": "kashika_7_2::cert65_7_2_53_motion",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_7_2.rs",
+          "line": 1836,
+          "file_sha256": "971958bf141f0c2771efe2b3c178b2a9851cca00004ae4d9edf6deec29e92c72"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_7_2::sutra_7_2_53",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"aYcitvA\", \"aktvA\"]",
+        "observed": "[\"aNktvA\", \"aYcitvA\", \"aktvA\"]",
+        "trace_excerpt": [
+          "---- kashika_7_2::sutra_7_2_53 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [ancu~]",
+          "1.3.2 --> [ancu~]",
+          "1.3.9 --> [anc]",
+          "",
+          "",
+          "thread 'kashika_7_2::sutra_7_2_53' (15743) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"aYcitvA\", \"aktvA\"]",
+          " right: [\"aNktvA\", \"aYcitvA\", \"aktvA\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_7_2::sutra_7_2_78",
+      "original_fixture": {
+        "id": "kashika_7_2::sutra_7_2_78",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_7_2.rs",
+        "line": 1372,
+        "file_sha256": "971958bf141f0c2771efe2b3c178b2a9851cca00004ae4d9edf6deec29e92c72"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_7_2::cert66_7_2_78_reciprocal_jan",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_7_2.rs",
+          "line": 1851,
+          "file_sha256": "971958bf141f0c2771efe2b3c178b2a9851cca00004ae4d9edf6deec29e92c72"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_7_2::sutra_7_2_78",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"vyatijajYize\"]",
+        "observed": "[]",
+        "trace_excerpt": [
+          "---- kashika_7_2::sutra_7_2_78 stdout ----",
+          "",
+          "thread 'kashika_7_2::sutra_7_2_78' (15768) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"vyatijajYize\"]",
+          "---- kashika_7_2::sutra_7_2_78 stdout ----",
+          "",
+          "thread 'kashika_7_2::sutra_7_2_78' (15768) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"vyatijajYize\"]",
+          " right: []",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_29",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_29",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 246,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert63_8_2_29",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1193,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_29",
+        "category": "candidate_implementation_gap",
+        "prior_observed_failure": true,
+        "expected": "[\"tazwa\"]",
+        "observed": "[\"takzita\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_29 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [takza~]",
+          "1.3.2 --> [takza~]",
+          "1.3.9 --> [takz]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_29' (15981) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"tazwa\"]",
+          " right: [\"takzita\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_33",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_33",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 309,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert60_full_8_2_33",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1051,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        },
+        {
+          "id": "kashika_8_2::cert60_review_8_2_33_pada",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1032,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_33",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"Druk\", \"Druw\"]",
+        "observed": "[\"druh\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_33 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [dru\\ha~]",
+          "1.3.2 --> [dru\\ha~]",
+          "1.3.9 --> [druh]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_33' (15985) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Druk\", \"Druw\"]",
+          " right: [\"druh\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_36",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_36",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 351,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert60_full_8_2_36",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1074,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        },
+        {
+          "id": "kashika_8_2::cert60_review_8_2_36_pada",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1038,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_36",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"vfw\"]",
+        "observed": "[\"vfSc\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_36 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [o~vrascU~]",
+          "1.3.2 --> [o~vrascU~]",
+          "1.3.9 --> [vrasc]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_36' (15988) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"vfw\"]",
+          " right: [\"vfSc\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_37",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_37",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 409,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert60_full_8_2_37",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1132,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        },
+        {
+          "id": "kashika_8_2::cert60_review_8_2_37_pada",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1044,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_37",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"But\"]",
+        "observed": "[\"buD\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_37 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [bu\\Da~\\]",
+          "1.3.2 --> [bu\\Da~\\]",
+          "1.3.9 --> [buD]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_37' (15989) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"But\"]",
+          " right: [\"buD\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 470,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert67_8_2_37_consonant_stem_kyac",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1275,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+        "category": "not_yet_adjudicated",
+        "prior_observed_failure": true,
+        "expected": "[\"dAmaliw\"]",
+        "observed": "[\"dAmalik\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "DA 10.0502 --> [dAmaliha] + [] + [Ric]",
+          "3.1.32 --> dAmaliha +  + [Ric]",
+          "1.3.3 --> dAmaliha +  + [Ric]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw' (15992) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"dAmaliw\"]",
+          " right: [\"dAmalik\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_46",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_46",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 682,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert63_8_2_46",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1213,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_46",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"kzIRa\"]",
+        "observed": "[\"kzita\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_46 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [kzi\\]",
+          "     --> == End: Prepare Dhatu  ==",
+          "3.2.102 --> [kzi] + kta",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_46' (16001) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"kzIRa\"]",
+          " right: [\"kzita\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_47",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_47",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 690,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert63_8_2_47",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1224,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_47",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"SIna\", \"SIta\"]",
+        "observed": "[\"SyAna\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_47 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [SyE\\N]",
+          "1.3.3 --> [SyE\\N]",
+          "1.3.9 --> [SyE]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_47' (16002) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"SIna\", \"SIta\"]",
+          " right: [\"SyAna\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_58",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_58",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 790,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert64_8_2_58",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1256,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_58",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"vinna\", \"vitta\"]",
+        "observed": "[\"vidita\", \"vinna\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_58 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [vi\\dx~^]",
+          "1.3.2 --> [vi\\dx~^]",
+          "1.3.9 --> [vid]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_58' (16010) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"vinna\", \"vitta\"]",
+          " right: [\"vidita\", \"vinna\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_59",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_59",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 796,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert63_8_2_59",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1232,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_59",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"Binna\", \"Bitta\"]",
+        "observed": "[\"Binna\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_59 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [Bi\\di~^r]",
+          "vA 1.3.3.1 --> [Bi\\di~^r]",
+          "1.3.9 --> [Bid]",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_59' (16011) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"Binna\", \"Bitta\"]",
+          " right: [\"Binna\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_60",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_60",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 802,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert63_8_2_60",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1240,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_60",
+        "category": "context_sensitive_fixture_requires_review",
+        "prior_observed_failure": true,
+        "expected": "[\"fRa\", \"fta\"]",
+        "observed": "[\"fta\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_60 stdout ----",
+          "     --> == Begin: Prepare Dhatu ==",
+          "1.3.1 --> [f\\]",
+          "     --> == End: Prepare Dhatu  ==",
+          "3.2.102 --> [f] + kta",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_60' (16012) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"fRa\", \"fta\"]",
+          " right: [\"fta\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_66",
+      "original_fixture": {
+        "id": "kashika_8_2::sutra_8_2_66",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 844,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert61_8_2_66_upapada",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1169,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_2::sutra_8_2_66",
+        "category": "candidate_fixture_discrepancy",
+        "prior_observed_failure": true,
+        "expected": "[\"sajUrftuBiH\"]",
+        "observed": "[\"sajUrftuBiH\", \"sajUskartuBiH\"]",
+        "trace_excerpt": [
+          "---- kashika_8_2::sutra_8_2_66 stdout ----",
+          "6.1.87 --> [sa] + [] + [jUs] + [] + [k] + [] + [] + [artuBis]",
+          "8.2.66 --> sa +  + [jUru~] +  + k +  +  + artuBis",
+          "1.3.2 --> sa +  + jUru~ +  + k +  +  + artuBis",
+          "1.3.9 --> sa +  + [jUr] +  + k +  +  + artuBis",
+          "",
+          "",
+          "thread 'kashika_8_2::sutra_8_2_66' (16015) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"sajUrftuBiH\"]",
+          " right: [\"sajUrftuBiH\", \"sajUskartuBiH\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_3::sutra_8_3_6",
+      "original_fixture": {
+        "id": "kashika_8_3::sutra_8_3_6",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_3.rs",
+        "line": 23,
+        "file_sha256": "ef9a7a3b2209a38b891988ebbd2c583902cdd800c93d476b61ab3a980efe35c1"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_3::cert58_review_8_3_6_positive",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_3.rs",
+          "line": 1118,
+          "file_sha256": "ef9a7a3b2209a38b891988ebbd2c583902cdd800c93d476b61ab3a980efe35c1"
+        },
+        {
+          "id": "kashika_8_3::cert58_review_8_3_6_negative_boundaries",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_3.rs",
+          "line": 1127,
+          "file_sha256": "ef9a7a3b2209a38b891988ebbd2c583902cdd800c93d476b61ab3a980efe35c1"
+        },
+        {
+          "id": "kashika_8_3::cert64_8_3_6",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_3.rs",
+          "line": 1139,
+          "file_sha256": "ef9a7a3b2209a38b891988ebbd2c583902cdd800c93d476b61ab3a980efe35c1"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_3::sutra_8_3_6",
+        "category": "literal_contract_conflict",
+        "prior_observed_failure": true,
+        "expected": "[\"puMsPalam\", \"pu~sPalam\"]",
+        "observed": "[\"puMsputraH\", \"pu~sputraH\"]",
+        "trace_excerpt": [
+          "---- kashika_8_3::sutra_8_3_6 stdout ----",
+          "8.3.6 --> [puru~] + [putraH]",
+          "1.3.2 --> [puru~] + putraH",
+          "1.3.9 --> [pur] + putraH",
+          "8.3.4 --> [puMr] + putraH",
+          "",
+          "",
+          "thread 'kashika_8_3::sutra_8_3_6' (16070) panicked at vidyut-prakriya/test_utils/src/lib.rs:1438:5:",
+          "assertion `left == right` failed",
+          "  left: [\"puMsPalam\", \"pu~sPalam\"]",
+          " right: [\"puMsputraH\", \"pu~sputraH\"]",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_4::sutra_8_4_63",
+      "original_fixture": {
+        "id": "kashika_8_4::sutra_8_4_63",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs",
+        "line": 785,
+        "file_sha256": "cad826334e128d58052e2a141b95a44913433831246f8d0087682b0905823ca0"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_4::cert62_8_4_63_scoped_inventory",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs",
+          "line": 825,
+          "file_sha256": "cad826334e128d58052e2a141b95a44913433831246f8d0087682b0905823ca0"
+        },
+        {
+          "id": "kashika_8_4::cert62_8_4_63_complete_adjudication",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs",
+          "line": 856,
+          "file_sha256": "cad826334e128d58052e2a141b95a44913433831246f8d0087682b0905823ca0"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null,
+      "original_CI_observation": {
+        "id": "kashika_8_4::sutra_8_4_63",
+        "category": "literal_contract_conflict",
+        "prior_observed_failure": true,
+        "expected": "[\"agnicicCete\", \"agnicicSete\", \"agnicitSete\"]",
+        "observed": "[\"agnicicCete\", \"agnicicSete\"]",
+        "trace_excerpt": [
+          "---- kashika_8_4::sutra_8_4_63 stdout ----",
+          "8.2.39 --> [agnicid] + [Sete]",
+          "8.4.40 --> [agnicij] + Sete",
+          "8.4.55 --> [agnicic] + Sete",
+          "8.4.63 --> agnicic + [Cete]",
+          "rv_let_aorist_corpus::rv_let_aorist_corpus_all_forms_match --- FAILED",
+          "rv_let_corpus::rv_let_corpus_all_forms_match --- FAILED",
+          ". 3/4",
+          "rv_let_perfect_corpus::rv_let_perfect_corpus_all_forms_match --- FAILED",
+          "",
+          "failures:",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "kashika_8_2::cert66_8_2_37_desiderative_nama",
+      "original_fixture": {
+        "id": "kashika_8_2::cert66_8_2_37_desiderative_nama",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 1267,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert67_8_2_37_consonant_stem_kyac",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1275,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null
+    },
+    {
+      "id": "kashika_8_2::cert59_review_8_2_66",
+      "original_fixture": {
+        "id": "kashika_8_2::cert59_review_8_2_66",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+        "line": 1018,
+        "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_2::cert61_8_2_66_upapada",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs",
+          "line": 1169,
+          "file_sha256": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3"
+        },
+        {
+          "id": "kashika_6_3::cert61_6_3_78_lexical_boundary",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_6_3.rs",
+          "line": 749,
+          "file_sha256": "20908a4ad28eeeb4353d3d5d31856b6ba9ac49f333b7c0327e93419f2814c365"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null
+    },
+    {
+      "id": "kashika_8_4::cert59_review_8_4_63_attested_membership",
+      "original_fixture": {
+        "id": "kashika_8_4::cert59_review_8_4_63_attested_membership",
+        "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs",
+        "line": 809,
+        "file_sha256": "cad826334e128d58052e2a141b95a44913433831246f8d0087682b0905823ca0"
+      },
+      "candidate_fixtures": [
+        {
+          "id": "kashika_8_4::cert62_8_4_63_scoped_inventory",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs",
+          "line": 825,
+          "file_sha256": "cad826334e128d58052e2a141b95a44913433831246f8d0087682b0905823ca0"
+        },
+        {
+          "id": "kashika_8_4::cert62_8_4_63_complete_adjudication",
+          "path": "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs",
+          "line": 856,
+          "file_sha256": "cad826334e128d58052e2a141b95a44913433831246f8d0087682b0905823ca0"
+        }
+      ],
+      "review_questions": [
+        "Are input identities and grammatical context licensed by the selected edition?",
+        "Do expected exact forms include all and only permitted alternatives for this context?",
+        "Are exception, interaction, and precedence assertions sufficient for this original group?",
+        "If changed from historical fixture, is the difference a justified correction, a narrower context, or an unresolved engine limitation?"
+      ],
+      "decision": "pending_independent_review",
+      "reviewer": null,
+      "source_passages": [],
+      "reasoned_decision": null
+    }
+  ]
+}

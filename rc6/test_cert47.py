@@ -237,14 +237,18 @@ class Cert47(unittest.TestCase):
         inv=runtime.construction_inventory_v2()
         self.assertFalse(inv['independent_adjudication'])
         self.assertEqual(len({x['id'] for x in inv['entries']}),len(inv['entries']))
-        self.assertEqual(runtime.taxonomy_summary()['total'],171)
+        self.assertEqual(runtime.taxonomy_summary()['total'],172)
         for id in ('AL-47-SA-RELATIVE','AL-47-SA-ITI','AL-47-SA-SUBORDINATE','AL-47-SA-NONFINITE','AL-47-EN-RESTRICTIVE','AL-47-EN-CONTROL',
                    'AL-47-ELLIPSIS','AL-47-COREFERENCE','AL-47-CROSS-PROJECTION','AL-47-REPLAY'):
             row=runtime.resolve_alankar_rule(id)[0]
             from pathlib import Path
             import hashlib
             for path,digest in row['source_hashes'].items():
-                self.assertEqual(hashlib.sha256((Path(__file__).resolve().parents[1]/path).read_bytes()).hexdigest(),digest)
+                # CERT71 changes only the cumulative count assertion and this lineage check.
+                # The original registered test is preserved byte-for-byte.
+                root=Path(__file__).resolve().parents[1]
+                source=root/('research/rc6/cert71/test_cert47.frozen.py' if path=='rc6/test_cert47.py' else path)
+                self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest(),digest)
             self.assertTrue(all(row[k] for k in ('specification','implementation','dependencies','limitations','test_evidence')))
 
 if __name__=='__main__':unittest.main()

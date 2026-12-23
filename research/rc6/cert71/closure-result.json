@@ -1,0 +1,434 @@
+{
+  "total": 47,
+  "bounded_substantive": 45,
+  "safe_operational_dispositions": 47,
+  "normative_inventory_open": 2,
+  "independent_approvals": 0,
+  "historical_scores_adjusted": false,
+  "release_authorized": false,
+  "rows": [
+    {
+      "historical_id": "kashika_1_3::sutra_1_3_89",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_1_3::sutra_1_3_89_v1",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_1_4::sutra_1_4_61",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_1_4::sutra_1_4_63",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_2_1::sutra_2_1_6",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_2_4::sutra_2_4_35",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_2_4::sutra_2_4_47",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_2_4::sutra_2_4_54",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_3_2::sutra_3_2_130",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_3_2::sutra_3_2_27",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_3_4::sutra_3_4_96",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_4_2::sutra_4_2_115",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_4_2::sutra_4_2_87",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_4_2::sutra_4_2_92",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_4_3::sutra_4_3_108",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_4_3::sutra_4_3_15",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_4_3::sutra_4_3_8",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_5_2::sutra_5_2_1",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_5_4::sutra_5_4_19",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_5_4::sutra_5_4_43",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_1::sutra_6_1_109",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_2::sutra_6_2_179",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_2::sutra_6_2_180",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_11",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_130",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_147",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_149",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_62",
+      "cert70": "open_scope",
+      "cert71": "bounded_contextual",
+      "safe_handling": true,
+      "case_ids": [
+        "AshirLin_None",
+        "AshirLin_darshana",
+        "AshirLin_non_darshana",
+        "Lrn_None",
+        "Lrn_darshana",
+        "Lrn_non_darshana",
+        "Lrt_None",
+        "Lrt_darshana",
+        "Lrt_non_darshana",
+        "Lun_None",
+        "Lun_darshana",
+        "Lun_non_darshana",
+        "Lut_None",
+        "Lut_darshana",
+        "Lut_non_darshana"
+      ],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_6_4::sutra_6_4_97",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_7_2::sutra_7_2_53",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_7_2::sutra_7_2_78",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_29",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_33",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_36",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_37",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_46",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_47",
+      "cert70": "open_scope",
+      "cert71": "bounded_contextual",
+      "safe_handling": true,
+      "case_ids": [
+        "(kft (:DAtu (SyE\\N BvAdi)) kta)_None",
+        "(kft (:DAtu (SyE\\N BvAdi)) kta)_solidification",
+        "(kft (:DAtu (SyE\\N BvAdi)) kta)_contact",
+        "(kft (:DAtu (SyE\\N BvAdi)) ktavatu)_None",
+        "(kft (:DAtu (SyE\\N BvAdi)) ktavatu)_solidification",
+        "(kft (:DAtu (SyE\\N BvAdi)) ktavatu)_contact",
+        "(kft (:DAtu (SyE\\N BvAdi) (upasarga prati)) kta)_None",
+        "(kft (:DAtu (SyE\\N BvAdi) (upasarga prati)) kta)_disease",
+        "(kft (:DAtu (SyE\\N BvAdi) (upasarga prati)) kta)_invalid_contact",
+        "(kft (:DAtu (SyE\\N BvAdi) (upasarga prati)) ktavatu)_None",
+        "(kft (:DAtu (SyE\\N BvAdi) (upasarga prati)) ktavatu)_disease",
+        "(kft (:DAtu (SyE\\N BvAdi) (upasarga prati)) ktavatu)_invalid_contact"
+      ],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_58",
+      "cert70": "open_scope",
+      "cert71": "bounded_contextual",
+      "safe_handling": true,
+      "case_ids": [
+        "vid_None",
+        "vid_ordinary_gain",
+        "vid_wealth_or_recognition"
+      ],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_59",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_60",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::sutra_8_2_66",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_3::sutra_8_3_6",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_4::sutra_8_4_63",
+      "cert70": "open_scope",
+      "cert71": "held_normative_inventory",
+      "safe_handling": true,
+      "case_ids": [
+        "agnicit_None",
+        "agnicit_kasika_attested_examples",
+        "agnicit_research_generated",
+        "somasut_None",
+        "somasut_kasika_attested_examples",
+        "somasut_research_generated"
+      ],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::cert66_8_2_37_desiderative_nama",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_2::cert59_review_8_2_66",
+      "cert70": "supported_bounded",
+      "cert71": "preserved_bounded",
+      "safe_handling": true,
+      "case_ids": [],
+      "independent_approval": false
+    },
+    {
+      "historical_id": "kashika_8_4::cert59_review_8_4_63_attested_membership",
+      "cert70": "open_scope",
+      "cert71": "held_normative_inventory",
+      "safe_handling": true,
+      "case_ids": [
+        "agnicit_None",
+        "agnicit_kasika_attested_examples",
+        "agnicit_research_generated",
+        "somasut_None",
+        "somasut_kasika_attested_examples",
+        "somasut_research_generated"
+      ],
+      "independent_approval": false
+    }
+  ]
+}

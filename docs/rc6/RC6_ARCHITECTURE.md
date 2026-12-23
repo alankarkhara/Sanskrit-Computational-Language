@@ -74,3 +74,17 @@ interaction, precedence and independent adjudication remain separate.
 Detailed implementation contracts and limitations remain in module
 docstrings and original historical research records. See [file map](RC6_FILE_MAP.md)
 and [verification](RC6_VERIFICATION.md).
+
+### Source-conditioned native variant review (CERT71)
+The additive `rc6.runtime.analyze_source_variants` interface composes bounded
+native derivation reports with explicit caller-asserted meaning and source
+trace checks. The legacy report is preserved; typed, held and cited-example
+subsets remain distinct. Missing meaning requires clarification, not selection.
+`verify_source_variants` replays against an independently supplied request and
+context. These routines are not normative certification or execution authority.
+See [CERT71 evidence and scope](../../research/rc6/cert71/README.md).
+
+CERT72 adds `analyze_sandhi_profiles` and `verify_sandhi_profiles` under the
+same source-conditioned rule. Kāśikā cited-example inventories and Kaumudī
+compositional inferences are explicitly separated and compared against native
+intermediate states and optional decisions. See [CERT72 scope](../../research/rc6/cert72/README.md).

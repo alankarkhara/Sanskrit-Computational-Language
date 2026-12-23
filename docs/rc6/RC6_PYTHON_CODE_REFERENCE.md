@@ -1070,7 +1070,7 @@ RC6 additive facade: all RC5 entry points retain identical objects/contracts.
 The new document coordinator combines bounded review routes, never substitutes
 an incomplete local analysis for a whole-source review, and never executes.
 
-Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.taxonomy`
+Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.sandhi_profiles`, `rc6.source_variants`, `rc6.taxonomy`
 
 
 ## `rc6/sandhi_c4.py`
@@ -1085,6 +1085,27 @@ Internal dependencies: `rc6.morphology_c3`, `rc6.review`
 - `_witness(previous, right, prefix, tail, rules, mode)` (line 40)
 - `analyze(source, vocabulary)` (line 42)
 
+## `rc6/sandhi_profiles.py`
+
+CERT72: source-separated external dental + ś sandhi, bounded replay.
+
+A Kāśikā cited-example inventory is not a universal exclusion rule. The
+Kaumudī composition is independently modeled at the sound boundary and
+verified against every native history, including optional decisions.
+
+Internal dependencies: `rc6.native_backend`, `rc6.source_variants`
+
+- `_in_scope(words)` (line 25)
+- `expected_paths(words, profile)` (line 32)
+  - Independent finite boundary relation. Does not consult native output.
+- `_match(report, expected, *, research)` (line 50)
+  - Exact set and every required intermediate state/decision, no truncation.
+- `_review(n, words, profile=None)` (line 69)
+- `analyze_sandhi_profiles(words, *, binary, profile=None)` (line 106)
+  - Return source-specific finite inventories; never infer a source choice.
+- `verify_sandhi_profiles(report, *, binary, expected_words, profile=None)` (line 110)
+  - Replay with independently supplied input and profile.
+
 ## `rc6/sanskrit_clause.py`
 
 Opt-in bridge from inherited controlled Sanskrit reading to C1.
@@ -1095,6 +1116,32 @@ Internal dependencies: `rc6.clause`, `rc6.panini_case`
 
 - `analyze_sanskrit(source, entities, *, session, snapshot)` (line 14)
 
+## `rc6/source_variants.py`
+
+Bounded source-aware native candidate review; raw derivations remain immutable.
+
+This implements source-bound branching and clarification, not independent
+classical certification or authority. Exact input scopes are intentionally small.
+
+Internal dependencies: `rc6.native_backend`, `rc6.review`
+
+- `_scope(q)` (line 32)
+  - Match the complete request, never an embedded root substring.
+- `_codes(v, source='Ashtadhyayi')` (line 45)
+- `_native(n, q)` (line 48)
+  - A failed or alien result blocks the entire composed review.
+- `_branch(label, report, *, variants=None, status='conditional', source=None)` (line 63)
+- `_typed(n, q, ctx, label, required, forbidden=(), *, precedes=())` (line 69)
+- `_sam(raw)` (line 80)
+- `_shyai(n, q)` (line 95)
+- `_vid(n, q)` (line 104)
+- `_sha(n, q)` (line 108)
+- `_review(n, q, context=None, profile=None)` (line 133)
+- `analyze_source_variants(request, *, binary, context=None, profile=None)` (line 169)
+  - Review source-conditioned paths without mutating native or RC5 interfaces.
+- `verify_source_variants(report, *, binary, expected_request, context=None, profile=None)` (line 173)
+  - Replay against independently supplied request/context, not report assertions.
+
 ## `rc6/taxonomy.py`
 
 Read-only Alankar taxonomy and original rule provenance.
@@ -1102,14 +1149,14 @@ Read-only Alankar taxonomy and original rule provenance.
 Taxonomy scope is not grammar coverage, normative certification, or a dispatch
 table. Historical aliases resolve to original evidence, never execute a rule.
 
-- `_load()` (line 19)
+- `_load()` (line 22)
   - Read the pinned originals; refuse missing/duplicate/mismatched records.
-- `_entry(i, original, rows)` (line 66)
-- `list_alankar_rules(family=None, *, include_secondary=False, kind=None)` (line 69)
+- `_entry(i, original, rows)` (line 69)
+- `list_alankar_rules(family=None, *, include_secondary=False, kind=None)` (line 72)
   - Return original evidence and one primary family per row.
-- `resolve_alankar_rule(identifier)` (line 82)
+- `resolve_alankar_rule(identifier)` (line 85)
   - Return every matching record, including historical multi-target labels.
-- `taxonomy_summary()` (line 92)
+- `taxonomy_summary()` (line 95)
   - Report inventory counts, not a claim of independent grammatical laws.
 
 ## `rc6/test_analyzer31.py`
@@ -1665,6 +1712,63 @@ Internal dependencies: `rc5.test_integrated`, `rc6`, `rc6.alankar48`, `rc6.claus
   - `Cert48.test_two_option_scopes_distinct(self)` (line 162)
   - `Cert48.test_profile_interaction_grid(self)` (line 169)
   - `Cert48.test_runtime_exports_and_no_new_rules(self)` (line 187)
+
+## `rc6/test_cert71.py`
+
+CERT71 source review invariants, independent of optional native executable.
+
+Internal dependencies: `rc5`, `rc6`, `rc6.native_backend`, `rc6.review`, `rc6.source_variants`
+
+- `v(surface, *rules)` (line 10)
+- `report(q, vs)` (line 13)
+- `branchset(r, label)` (line 16)
+- Class `SourceReview` (line 19)
+  - `SourceReview.setUp(self)` (line 20)
+  - `SourceReview.derive(self, q)` (line 27)
+  - `SourceReview.test_source_scope_exact(self)` (line 42)
+  - `SourceReview.test_sam_partition(self)` (line 45)
+  - `SourceReview.test_sam_explicit(self)` (line 52)
+  - `SourceReview.test_sam_missing_dp(self)` (line 58)
+  - `SourceReview.test_sam_missing_option(self)` (line 62)
+  - `SourceReview.test_shyai_disease(self)` (line 66)
+  - `SourceReview.test_shyai_prefixed_contact_not_promoted(self)` (line 72)
+  - `SourceReview.test_shyai_precedence(self)` (line 75)
+  - `SourceReview.test_vid_union_and_legacy(self)` (line 79)
+  - `SourceReview.test_vid_commentary_provenance(self)` (line 85)
+  - `SourceReview.test_sha_profiles(self)` (line 89)
+  - `SourceReview.test_sha_missing_source_form(self)` (line 95)
+  - `SourceReview.test_bad_native_envelope(self)` (line 98)
+  - `SourceReview.test_tampered_candidate(self)` (line 102)
+  - `SourceReview.test_no_escalation(self)` (line 106)
+  - `SourceReview.test_invalid_context_and_wrong_profile(self)` (line 110)
+  - `SourceReview.test_public_exports(self)` (line 114)
+
+## `rc6/test_cert72.py`
+
+Source-profile separation, exact path and negative controls.
+
+Internal dependencies: `rc5`, `rc6`, `rc6.native_backend`, `rc6.review`, `rc6.sandhi_profiles`
+
+- `report(q)` (line 10)
+- `surfaces(vs)` (line 22)
+- Class `Profiles` (line 23)
+  - `Profiles.setUp(self)` (line 24)
+  - `Profiles.test_independent_model_exact(self)` (line 26)
+  - `Profiles.test_two_profiles_union(self)` (line 29)
+  - `Profiles.test_explicit_selection_preserves_other(self)` (line 36)
+  - `Profiles.test_no_overgeneralized_kasika(self)` (line 43)
+  - `Profiles.test_productive_kaumudi(self)` (line 46)
+  - `Profiles.test_scope_guards(self)` (line 49)
+  - `Profiles.mutate(self, action)` (line 53)
+  - `Profiles.test_missing_variant(self)` (line 62)
+  - `Profiles.test_duplicate_variant(self)` (line 63)
+  - `Profiles.test_state_disagreement(self)` (line 64)
+  - `Profiles.test_precedence(self)` (line 65)
+  - `Profiles.test_decision_disagreement(self)` (line 66)
+  - `Profiles.test_source_disagreement(self)` (line 67)
+  - `Profiles.test_research_report_missing_third(self)` (line 68)
+  - `Profiles.test_no_authority(self)` (line 72)
+  - `Profiles.test_legacy_api_identity(self)` (line 75)
 
 ## `rc6/test_certification.py`
 

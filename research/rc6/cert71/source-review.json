@@ -1,0 +1,57 @@
+{
+  "scope": "developer review, selected edition; not independent adjudication",
+  "sources": [
+    {
+      "id": "6.4.62",
+      "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.62.htm",
+      "finding": "Optional ciNvat and iṭ; commentary lists three śam variants for its examples. Fourth retained-Ric path is treated conditionally, not represented as explicitly attested by this list."
+    },
+    {
+      "id": "DP.01.0938",
+      "path": "docs/rc6/g1-source/dhatupatha-ganasutras.tsv",
+      "finding": "Seeing sense is the exception; 01.0934 is the general mittva assignment. Further corroboration in indexed Dixit Dhatupatha page 23, not an independent review."
+    },
+    {
+      "id": "DP-supplement",
+      "url": "https://sanskritfromhome.in/wp-content/uploads/tinantaprakriya/Dhaatupaatha/DrPushpaDixit-DhaatuPaatha_new.pdf#page=23",
+      "access": "search excerpt only",
+      "finding": "Describes different vowel-length behavior for seeing and pacification."
+    },
+    {
+      "id": "6.1.24",
+      "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.24.htm",
+      "access": "dependency discussed in Nyāsa 8.2.47; see CERT70 source index"
+    },
+    {
+      "id": "6.1.25",
+      "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.25.htm",
+      "finding": "prati-prefixed śyai undergoes samprasarana in niṣṭhā, including outside liquid-solidification and touch."
+    },
+    {
+      "id": "8.2.47",
+      "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.47.htm",
+      "finding": "The Nyāsa distinguishes contact as quality from disease; in its stated scope the prati-prefixed verb is disease-related. The 6.1.25 and Nyāsa spelling support pratiSIna; retain CERT69 observation about alternative spelling in Kāśikā text."
+    },
+    {
+      "id": "8.2.58",
+      "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.58.htm",
+      "finding": "Wealth/recognition vitta versus ordinary gain vinna; unscoped vidita is preserved rather than declared invalid."
+    },
+    {
+      "id": "8.4.40",
+      "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.40.htm",
+      "finding": "Palatal assimilation rule; selected identifiers retained despite alternate header numbering."
+    },
+    {
+      "id": "8.4.63",
+      "url": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.63.htm",
+      "finding": "Kāśikā cites aspirated palatal and retained dental for the two tested examples; Kaumudī illustrates different optional output with another lexical example. Does not demonstrate an exhaustive inventory for the tested pair; additional palatal path remains held."
+    },
+    {
+      "id": "8.4.63-Vasu",
+      "url": "https://ashtadhyayi.com/vasu_english/33?scroll=vasu_english-84004",
+      "access": "search excerpt only",
+      "finding": "Vasu also reports the aspirated versus dental-retained pair for agnicit; corroborates the attested subset but is not a proof excluding the third output."
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "schema": "SCL-CERT68-reconciliation-v1",
+  "source_checkpoint": "CERT67",
+  "source_commit": "9e5c201b83c6aeeba28d624e09bb4948828ec780",
+  "historical_baseline_commit": "ff1f26a1e66813a527cfd6b43d5f1c761db0b71c",
+  "frozen_prefixes": {
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_1.rs": {
+      "bytes": 25710,
+      "sha256": "dd9f01e1ebcc2b8af635978143be28c443a431c7f879ef85fb97f6311fcb6e7b"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_2.rs": {
+      "bytes": 18284,
+      "sha256": "66337743512f77e07ce3ad4ab107729a5e04c58b993071c38beaf115481ea459"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_3.rs": {
+      "bytes": 22484,
+      "sha256": "5021fdcd976d29beebb3266294f978251ca1a7ebb64d04d0815166bb1e0a51df"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_4.rs": {
+      "bytes": 15187,
+      "sha256": "0a462c2b7326cd0d9f6d972b6176ee9eeb15fc3aedfb68bc32f2cef900d54e4b"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_1.rs": {
+      "bytes": 14299,
+      "sha256": "f523334d5fc004dfbb35e74d2a6e52ec4926876707c66560a2b2703189f2d8c4"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_2.rs": {
+      "bytes": 9737,
+      "sha256": "eea2c68cdf0e1e93ea194cf0fe8b1d2e73d8af5f840030699f2d22e96cba7453"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_3.rs": {
+      "bytes": 1174,
+      "sha256": "f0c7448965be02e7e61805bebe284fde7c7458cc68224a1c04e43918018f7e94"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs": {
+      "bytes": 12071,
+      "sha256": "61bb560d0847b8fbe90d1a724c12a9c38b759e0a9b5bddd6f160814f54efb821"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_1.rs": {
+      "bytes": 46917,
+      "sha256": "e51d6384f3e27c96dfa3e195b7dc4d4b0f1c69804bada524cf4b40ea2edd88f4"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_2.rs": {
+      "bytes": 60931,
+      "sha256": "c3dafda4038f1de026828519bab18373f0bf2a2123b13eaa866c087ff5811a97"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_3.rs": {
+      "bytes": 32903,
+      "sha256": "e134cd854a3afd100e88e24ca10ce3d7494691d72fc66c5bf85e6132e632addd"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_4.rs": {
+      "bytes": 18071,
+      "sha256": "aa1198d9132768c7b19a4fe89c89ccabb5e7f2095b7b4ba25f526633271dc377"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_1.rs": {
+      "bytes": 41707,
+      "sha256": "9585376ede817bb4a45c64e9ed0b43748ab032bd095d5a70bb01348b041226b9"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs": {
+      "bytes": 18998,
+      "sha256": "3508f86a66e880ec8205766a4ef8b7728a67f36d9a131a25af56fb524319d290"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs": {
+      "bytes": 21748,
+      "sha256": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_4.rs": {
+      "bytes": 23956,
+      "sha256": "d0fab782b3fe4992fc6416f0cc3c47a0ea86bc8c8e7d774843a33f21e66fd7a4"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_1.rs": {
+      "bytes": 27896,
+      "sha256": "3e984b966e8d9a49d1378d8d66bb50a1a359986b380c6c51f24b0af532a2b7de"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_2.rs": {
+      "bytes": 21416,
+      "sha256": "5341e1e5527d605da14e9c033a492de5d1b6a19415b683cb7a2500b342a8e8a9"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_3.rs": {
+      "bytes": 12370,
+      "sha256": "6f5b23bdd5061228b719835f2b8208c2250df2955dce7c9361334e987b5c7269"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_4.rs": {
+      "bytes": 18892,
+      "sha256": "3e0d47094f9fd853133089a44e1328d4c6db5649f87925e30152d8624b9a905d"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_1.rs": {
+      "bytes": 47177,
+      "sha256": "a6f6aca9b30962d6260a84fe47a9292183f28d7af6c51db31d3b12a7fe3e313e"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_2.rs": {
+      "bytes": 2016,
+      "sha256": "6d6b4151de34006152cf6403f9a4ee0efa924dde1bf2e8e71833a435e0d342d3"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_3.rs": {
+      "bytes": 28890,
+      "sha256": "4a7f8f79844f558fa9e51826d227542cb8064f4ef891a0e62958f186f6716498"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs": {
+      "bytes": 88071,
+      "sha256": "2312fe0e3bea8c9ef6f86820f14fc4dc3d42bb397d6c6a78bad32f4c73f617cc"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_1.rs": {
+      "bytes": 38568,
+      "sha256": "37a05ddbfd694c1f5fedd5b295d8a65406f0a6ce76535d8f8d121a267594d1ab"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_2.rs": {
+      "bytes": 65124,
+      "sha256": "924c5b57a817b24dd106ac73caf2998cc9fb30c0426eab64726a6c7ef45a5c49"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_3.rs": {
+      "bytes": 47262,
+      "sha256": "2d8f8a35bddf16c8389d35f161a7b10a553ea61c5f73429f2f303aa9a7823392"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_4.rs": {
+      "bytes": 40805,
+      "sha256": "bc598550faef623e923417db55a5aa42fef0adbc6ee193ba825ae1a39d525090"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_1.rs": {
+      "bytes": 1426,
+      "sha256": "d35fd3ae8250cd2854a37f6e6238ee32e9f98d395eabfafd5b7d517801b0fb68"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs": {
+      "bytes": 35695,
+      "sha256": "d92992439f586dd438701c7dbd0d5823dd8dcb8772fccebc7ca804a1ca930ec3"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_3.rs": {
+      "bytes": 38790,
+      "sha256": "2e1fff1f809deee9521714dcf64354c745a9bd5b694b726fb007e3f2dd26aaa2"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs": {
+      "bytes": 30129,
+      "sha256": "5048bd1ea54ee51aa83fe993e51fc57328377671ba80a7396ec3ed334ff0a5bd"
+    },
+    "rc6-native/scl-cert-runner/tests/kashika.rs": {
+      "bytes": 1664,
+      "sha256": "754c238b22970bfc5804693afefeb98764387bb3f28c704e3ca4895254f3f641"
+    }
+  },
+  "historical_observed_ids": [
+    "kashika_1_3::sutra_1_3_89",
+    "kashika_1_3::sutra_1_3_89_v1",
+    "kashika_1_4::sutra_1_4_61",
+    "kashika_1_4::sutra_1_4_63",
+    "kashika_2_1::sutra_2_1_6",
+    "kashika_2_4::sutra_2_4_35",
+    "kashika_2_4::sutra_2_4_47",
+    "kashika_2_4::sutra_2_4_54",
+    "kashika_2_4::sutra_2_4_74",
+    "kashika_3_2::sutra_3_2_130",
+    "kashika_3_2::sutra_3_2_27",
+    "kashika_3_4::sutra_3_4_96",
+    "kashika_4_2::sutra_4_2_115",
+    "kashika_4_2::sutra_4_2_87",
+    "kashika_4_2::sutra_4_2_92",
+    "kashika_4_3::sutra_4_3_108",
+    "kashika_4_3::sutra_4_3_15",
+    "kashika_4_3::sutra_4_3_8",
+    "kashika_5_2::sutra_5_2_1",
+    "kashika_5_4::sutra_5_4_19",
+    "kashika_5_4::sutra_5_4_43",
+    "kashika_6_1::sutra_6_1_109",
+    "kashika_6_1::sutra_6_1_162",
+    "kashika_6_2::sutra_6_2_179",
+    "kashika_6_2::sutra_6_2_180",
+    "kashika_6_4::sutra_6_4_11",
+    "kashika_6_4::sutra_6_4_130",
+    "kashika_6_4::sutra_6_4_147",
+    "kashika_6_4::sutra_6_4_149",
+    "kashika_6_4::sutra_6_4_62",
+    "kashika_6_4::sutra_6_4_97",
+    "kashika_7_2::sutra_7_2_53",
+    "kashika_7_2::sutra_7_2_78",
+    "kashika_8_2::sutra_8_2_29",
+    "kashika_8_2::sutra_8_2_33",
+    "kashika_8_2::sutra_8_2_36",
+    "kashika_8_2::sutra_8_2_37",
+    "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+    "kashika_8_2::sutra_8_2_46",
+    "kashika_8_2::sutra_8_2_47",
+    "kashika_8_2::sutra_8_2_58",
+    "kashika_8_2::sutra_8_2_59",
+    "kashika_8_2::sutra_8_2_60",
+    "kashika_8_2::sutra_8_2_66",
+    "kashika_8_3::sutra_8_3_101",
+    "kashika_8_3::sutra_8_3_6",
+    "kashika_8_4::sutra_8_4_63"
+  ],
+  "rows": [
+    {
+      "id": "kashika_1_3::sutra_1_3_89",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_1_3::cert64_1_3_89"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_1_3::sutra_1_3_89_v1",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_1_3::cert64_1_3_89_v1"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_1_4::sutra_1_4_61",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_1_4::cert64_1_4_61"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_1_4::sutra_1_4_63",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_1_4::cert64_1_4_63"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_2_1::sutra_2_1_6",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_2_1::cert66_2_1_6_neuter_brahman"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_2_4::sutra_2_4_35",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_2_4::cert64_2_4_35"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_2_4::sutra_2_4_47",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_2_4::cert59_review_2_4_47"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_fixture_discrepancy"
+    },
+    {
+      "id": "kashika_2_4::sutra_2_4_54",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_2_4::cert64_2_4_54"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_implementation_gap"
+    },
+    {
+      "id": "kashika_3_2::sutra_3_2_130",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_3_2::cert66_3_2_130_effortless_agent"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_3_2::sutra_3_2_27",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_3_2::cert65_3_2_27_vedic_source"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_implementation_gap"
+    },
+    {
+      "id": "kashika_3_4::sutra_3_4_96",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_3_4::cert66_3_4_96_source_roots"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_4_2::sutra_4_2_115",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_4_2::cert64_4_2_115"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_4_2::sutra_4_2_87",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_4_2::cert58_review_4_2_87"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT58 fixture proposals",
+      "original_observation": "literal_contract_conflict"
+    },
+    {
+      "id": "kashika_4_2::sutra_4_2_92",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_4_2::cert59_review_4_2_92"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_fixture_discrepancy"
+    },
+    {
+      "id": "kashika_4_3::sutra_4_3_108",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_4_3::cert58_review_4_3_108"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT58 fixture proposals",
+      "original_observation": "candidate_fixture_discrepancy"
+    },
+    {
+      "id": "kashika_4_3::sutra_4_3_15",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_4_3::cert57_svas_temporal_affix_routing"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT58 fixture proposals",
+      "original_observation": "candidate_implementation_gap"
+    },
+    {
+      "id": "kashika_4_3::sutra_4_3_8",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_4_3::cert58_review_4_3_8"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT58 fixture proposals",
+      "original_observation": "candidate_fixture_discrepancy"
+    },
+    {
+      "id": "kashika_5_2::sutra_5_2_1",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_5_2::cert59_review_5_2_1"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_fixture_discrepancy"
+    },
+    {
+      "id": "kashika_5_4::sutra_5_4_19",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_5_4::cert61_5_4_19_context",
+        "kashika_5_4::cert64_5_4_19_final_pada"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_5_4::sutra_5_4_43",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_5_4::cert63_5_4_43"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_6_1::sutra_6_1_109",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_1::cert66_6_1_109_typed_vocative"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_6_2::sutra_6_2_179",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_2::cert65_6_2_179_180_typed_compound"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_6_2::sutra_6_2_180",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_2::cert65_6_2_179_180_typed_compound"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_11",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_4::cert66_6_4_11_elided_unadi"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_130",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_4::cert66_6_4_130_typed_distributive"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_147",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_4::cert66_6_4_147_named_feminine"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_149",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_4::cert66_6_4_149_source_scope",
+        "kashika_6_4::cert67_6_4_149_nested_source"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_62",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_4::cert65_6_4_62_cinvat_precedence"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_implementation_gap"
+    },
+    {
+      "id": "kashika_6_4::sutra_6_4_97",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_6_4::cert59_review_6_4_97_affix_identity",
+        "kashika_6_4::cert60_6_4_97_zwran_root_boundary",
+        "kashika_6_4::cert60_full_6_4_97",
+        "kashika_6_4::cert61_6_4_97_upapada_and_prefix"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "fixture_affix_provenance_requires_review"
+    },
+    {
+      "id": "kashika_7_2::sutra_7_2_53",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_7_2::cert62_7_2_53_explicit_worship",
+        "kashika_7_2::cert65_7_2_53_motion"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_7_2::sutra_7_2_78",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_7_2::cert66_7_2_78_reciprocal_jan"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_29",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert63_8_2_29"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_implementation_gap"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_33",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert60_full_8_2_33",
+        "kashika_8_2::cert60_review_8_2_33_pada"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_36",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert60_full_8_2_36",
+        "kashika_8_2::cert60_review_8_2_36_pada"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_37",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert60_full_8_2_37",
+        "kashika_8_2::cert60_review_8_2_37_pada"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert67_8_2_37_consonant_stem_kyac"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "not_yet_adjudicated"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_46",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert63_8_2_46"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_47",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert63_8_2_47"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_58",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert64_8_2_58"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_59",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert63_8_2_59"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_60",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert63_8_2_60"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "context_sensitive_fixture_requires_review"
+    },
+    {
+      "id": "kashika_8_2::sutra_8_2_66",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_2::cert61_8_2_66_upapada"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "candidate_fixture_discrepancy"
+    },
+    {
+      "id": "kashika_8_3::sutra_8_3_6",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_3::cert58_review_8_3_6_positive",
+        "kashika_8_3::cert58_review_8_3_6_negative_boundaries",
+        "kashika_8_3::cert64_8_3_6"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT58 fixture proposals",
+      "original_observation": "literal_contract_conflict"
+    },
+    {
+      "id": "kashika_8_4::sutra_8_4_63",
+      "classification": "historical_open",
+      "replacement_tests": [
+        "kashika_8_4::cert62_8_4_63_scoped_inventory",
+        "kashika_8_4::cert62_8_4_63_complete_adjudication"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "CERT59\u201367 correction evidence",
+      "original_observation": "literal_contract_conflict"
+    },
+    {
+      "id": "kashika_8_2::cert66_8_2_37_desiderative_nama",
+      "classification": "staged_open",
+      "replacement_tests": [
+        "kashika_8_2::cert67_8_2_37_consonant_stem_kyac"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "Earlier vowel-final input differs from corrected consonant-final stem with kyac."
+    },
+    {
+      "id": "kashika_8_2::cert59_review_8_2_66",
+      "classification": "staged_open",
+      "replacement_tests": [
+        "kashika_8_2::cert61_8_2_66_upapada",
+        "kashika_6_3::cert61_6_3_78_lexical_boundary"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "Earlier bahuvrihi input differs from source-constrained upapada derivation."
+    },
+    {
+      "id": "kashika_8_4::cert59_review_8_4_63_attested_membership",
+      "classification": "staged_open",
+      "replacement_tests": [
+        "kashika_8_4::cert62_8_4_63_scoped_inventory",
+        "kashika_8_4::cert62_8_4_63_complete_adjudication"
+      ],
+      "review_status": "pending_independent_review",
+      "scope": "developer_diagnostic_only",
+      "provenance": "Research profile explicitly separates dental alternatives from the frozen legacy profile."
+    }
+  ],
+  "manifest_sha256": "d1f3825dce987378b41b2a9caee82e2bf085698151c5fe36d9a438d3a6b8a6f9",
+  "replay_file_hashes": {
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_1.rs": "dd9f01e1ebcc2b8af635978143be28c443a431c7f879ef85fb97f6311fcb6e7b",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_2.rs": "66337743512f77e07ce3ad4ab107729a5e04c58b993071c38beaf115481ea459",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_3.rs": "6d57793d7de4b7aa2eb52cb16a4f54f1d122316363c6e4e3ec62bc6d4a47f884",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_1_4.rs": "79c87c13d615763b14162268f06cf8b04db1c17c3832e3e445b323bc2922a7dd",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_1.rs": "54864ac3e2dee57d12919f5ca071261522905863a2d8d9003e91a5df6ee71144",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_2.rs": "eea2c68cdf0e1e93ea194cf0fe8b1d2e73d8af5f840030699f2d22e96cba7453",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_3.rs": "f0c7448965be02e7e61805bebe284fde7c7458cc68224a1c04e43918018f7e94",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_2_4.rs": "38d05aa1f86b20461200fce97f0bbdbff55273387dcc87e3c665cb94bf93d358",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_1.rs": "e51d6384f3e27c96dfa3e195b7dc4d4b0f1c69804bada524cf4b40ea2edd88f4",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_2.rs": "06ce02cd249f09c32f49d5e1d676643d8f9d0ec7a1bb9474443aff875659d521",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_3.rs": "e134cd854a3afd100e88e24ca10ce3d7494691d72fc66c5bf85e6132e632addd",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_3_4.rs": "a19bff481889b771af3ce5a876b250fd835c490e89ac34eea88fffed5aa4a809",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_1.rs": "9585376ede817bb4a45c64e9ed0b43748ab032bd095d5a70bb01348b041226b9",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs": "3653cdf780723a8ede8cff65a44612eadf9aa6d8fac51fca852683cbb537b0dd",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs": "8ec39724126dd8e6ff929dfbd0d3c75201ee157f8309809cbb538eaec6c50514",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_4.rs": "d0fab782b3fe4992fc6416f0cc3c47a0ea86bc8c8e7d774843a33f21e66fd7a4",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_1.rs": "3e984b966e8d9a49d1378d8d66bb50a1a359986b380c6c51f24b0af532a2b7de",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_2.rs": "25906583ac90bf5edcb4a7877efec2c0e93918e148c90f579fd1bfd31f756492",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_3.rs": "6f5b23bdd5061228b719835f2b8208c2250df2955dce7c9361334e987b5c7269",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_5_4.rs": "045c6f61649101c0233a2e8b8eac4f7d1923086fa034897c67203033ef2b0ea6",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_1.rs": "315b9a7b73ca84530e48ad3a4ef7e89a6444a73e7eef1b289d22f4a925707bdc",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_2.rs": "b0c0c9d0e96730671a1d7ed57599354670ef8830876c2516a87c214fc4b8804e",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_3.rs": "20908a4ad28eeeb4353d3d5d31856b6ba9ac49f333b7c0327e93419f2814c365",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_6_4.rs": "69295f90b7c205fee418314812bdeee45b1a3cf74da4b20c38174b1e4d07f055",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_1.rs": "37a05ddbfd694c1f5fedd5b295d8a65406f0a6ce76535d8f8d121a267594d1ab",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_2.rs": "971958bf141f0c2771efe2b3c178b2a9851cca00004ae4d9edf6deec29e92c72",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_3.rs": "2d8f8a35bddf16c8389d35f161a7b10a553ea61c5f73429f2f303aa9a7823392",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_7_4.rs": "bc598550faef623e923417db55a5aa42fef0adbc6ee193ba825ae1a39d525090",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_1.rs": "d35fd3ae8250cd2854a37f6e6238ee32e9f98d395eabfafd5b7d517801b0fb68",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_2.rs": "5c7f25e09702523fd7e05b089cd7e8cb7c90967a2dc7523446182e17f071dae3",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_3.rs": "ef9a7a3b2209a38b891988ebbd2c583902cdd800c93d476b61ab3a980efe35c1",
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_4.rs": "cad826334e128d58052e2a141b95a44913433831246f8d0087682b0905823ca0",
+    "rc6-native/scl-cert-runner/tests/kashika.rs": "754c238b22970bfc5804693afefeb98764387bb3f28c704e3ca4895254f3f641"
+  }
+}

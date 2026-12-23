@@ -187,6 +187,6 @@ class Cert48(unittest.TestCase):
     def test_runtime_exports_and_no_new_rules(self):
         self.assertIs(runtime.compile_composed,compile_composed)
         self.assertIs(runtime.verify_document_v2,verify_document_v2)
-        self.assertEqual(runtime.taxonomy_summary()['total'],171)
+        self.assertEqual(runtime.taxonomy_summary()['total'],172)
 
 if __name__=='__main__':unittest.main()

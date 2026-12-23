@@ -1,0 +1,45 @@
+{
+  "schema": "scl.rc6.alankar-extension/1",
+  "entries": [
+    {
+      "id": "AL-71-SOURCE-VARIANT",
+      "register_id": "AL-71-SOURCE-VARIANT",
+      "taxonomy_id": "AL-SPECIAL-71-SOURCE-VARIANT",
+      "family": "special",
+      "secondary_families": [
+        "clause"
+      ],
+      "subfamily": "source_conditioned_review",
+      "kind": "SCL_extension",
+      "classification": "original_rc6_extension",
+      "existing_identifier": "",
+      "legacy_identifier": "",
+      "name": "Source-conditioned native variant review",
+      "scope": "special",
+      "paninian_links": [
+        "6.1.24",
+        "6.1.25",
+        "6.4.62",
+        "6.4.92",
+        "6.4.93",
+        "7.2.10",
+        "7.2.15",
+        "7.2.35",
+        "8.2.47",
+        "8.2.58",
+        "8.4.40",
+        "8.4.63"
+      ],
+      "dependencies": "AL-CMP-001; AL-LEG-RC5-W-INDEPENDENT-CONTEXT; NativeBackend; selected Dhatupatha 01.0934, 01.0938",
+      "specification": "For a closed, source-linked input scope, preserve the entire untyped native report and all typed derivation paths with trace provenance. Only a caller-asserted, locally licensed meaning may expose its conditional candidate subset; unresolved semantics require clarification, never a default. Distinguish a cited example subset from additional generated alternatives; neither completeness nor exclusion follows from example membership. Block mismatched requests, evidence, rule provenance or precedence; independent authorization always false.",
+      "implementation": "rc6/source_variants.py::analyze_source_variants;verify_source_variants;_review",
+      "limitations": "Five \u015bam inflection frames, four \u015byai root/prefix/affix frames, one vid gain kta frame and two dental sandhi examples only. Caller premises are not independently verified. Raw Rust grammar unchanged; example-set normative completeness and other meanings remain open.",
+      "test_evidence": "rc6/test_cert71.py; research/rc6/cert71/run_native.py (36 exact real bridge comparisons plus replay and context mismatch)",
+      "source_hashes": {
+        "rc6/source_variants.py": "62da6a29db2d254f51b3aa6b0247825192b7a2eab10bb25577f8a88481cb70c6",
+        "rc6/test_cert71.py": "5abc90c62acbeec0c1a3f5b02f951472cf225a96e2e1c9d70fe0bdcd8256827b",
+        "research/rc6/cert71/run_native.py": "65316430581d2ab07b950b2419e2bb341a4b67631fe43986696bf9c0ee426de1"
+      }
+    }
+  ]
+}
