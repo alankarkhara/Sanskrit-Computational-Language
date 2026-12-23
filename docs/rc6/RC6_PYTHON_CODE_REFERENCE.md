@@ -426,6 +426,16 @@ Generate a deterministic API inventory from RC6 Python source, without imports.
   - Emit file-level docs, internal imports and module/class/function signatures.
 - `main()` (line 34)
 
+## `rc6/fixture_review.py`
+
+CERT58 proposal audit; never substitutes candidate results in RG03.
+
+Source-backed developer proposals and independently approved normative fixtures
+are distinct. This module does not issue approval or authorize release.
+
+- `audit(register, source_root, transcript)` (line 16)
+- `main()` (line 60)
+
 ## `rc6/g1_registry.py`
 
 Pinned textual/lexical inventory, independent from claims of coded rules.
@@ -1672,6 +1682,17 @@ Internal dependencies: `rc6.clause`, `rc6.review`, `rc6.workflow`, `rc6.workplac
   - `ClauseTests.test_input_mutation_cannot_change_resolved_meaning(self)` (line 100)
   - `ClauseTests.test_scl_iast_role_tagged_roundtrip(self)` (line 105)
   - `ClauseTests.test_workplace_integration(self)` (line 113)
+
+## `rc6/test_fixture_review.py`
+
+Internal dependencies: `rc6.fixture_review`
+
+- Class `FixtureReviewTests` (line 7)
+  - `FixtureReviewTests.setUp(self)` (line 8)
+  - `FixtureReviewTests.test_pass_never_grants_approval(self)` (line 22)
+  - `FixtureReviewTests.test_missing_and_conflicting_results_fail(self)` (line 27)
+  - `FixtureReviewTests.test_mutated_frozen_source_rejected(self)` (line 30)
+  - `FixtureReviewTests.test_duplicate_and_fabricated_approval_rejected(self)` (line 34)
 
 ## `rc6/test_g1_g2.py`
 
