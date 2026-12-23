@@ -155,7 +155,12 @@ fn try_pratyaya_adesha_at_index(p: &mut Prakriya, i_anga: usize) -> Option<()> {
         p.run_at("7.1.2", i_n, op::adi(sub));
     } else if n.has_adi('W') && !n.is_unadi() {
         // Run 7.3.50 and 7.3.51 because they have no clear place otherwise.
-        if anga.has_suffix_in(&["is", "us", "t"]) || anga.has_antya(UK) {
+        if anga.has_text("Svas") && n.is(D::WaY) {
+            // In 4.3.15 tut attaches to ika *after* its substitution.
+            // Adding t to Svas first wrongly triggers 7.3.51.
+            p.run_at("7.3.50", i_n, |t| t.set_adi("ik"));
+            p.run_at("4.3.15", i_n, |t| t.text.insert(0, 't'));
+        } else if anga.has_suffix_in(&["is", "us", "t"]) || anga.has_antya(UK) {
             p.run_at("7.3.51", i_n, |t| t.set_adi("k"));
         } else {
             p.run_at("7.3.50", i_n, |t| t.set_adi("ik"));

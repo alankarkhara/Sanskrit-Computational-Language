@@ -21,8 +21,12 @@ fn try_base_cases(tp: &mut TaddhitaPrakriya, rule: &'static str) {
     let prati = tp.prati();
     // The Kashika on 5.1.4–5 explicitly distinguishes havis itself
     // (mandatory yat, GAVADI) from the optional names of kinds of havis.
+    let is_havis = prati.has_text("havis")
+        || (tp.i_prati == 1
+            && tp.p.has(0, |t| t.has_u("hu\\"))
+            && tp.p.has(1, |t| t.is(crate::args::Unadi::isi)));
     if prati.has_antya('u') || prati.has_antya('U') || prati.has_text_in(gana::GAVADI)
-        || prati.has_text("havis")
+        || is_havis
     {
         tp.try_add("5.1.2", yat);
     } else {

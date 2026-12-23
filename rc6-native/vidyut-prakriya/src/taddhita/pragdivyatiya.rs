@@ -158,9 +158,9 @@ fn try_shaishika_rules(tp: &mut TaddhitaPrakriya, rule: &'static str) {
         // 4.3.15 was unreachable behind the general temporal tyap branch.
         // Preserve both affix licenses and the named augment.
         tp.optional_try_add("4.2.105", tyap);
-        tp.optional_try_add_with("4.3.15", WaY, |p| {
-            p.set(i_prati, |t| t.text += "t");
-        });
+        // tut attaches to ika after 7.3.50, not to the base before
+        // the 7.3.51 phonological choice.
+        tp.optional_try_add("4.3.15", WaY);
         // The commentary identifies the retroflex-initial wyu and wyul,
         // not the distinct dental-initial tyu/tyul.
         tp.try_add_with("4.3.23", wyu, |p| {
