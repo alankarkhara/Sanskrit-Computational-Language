@@ -31,7 +31,7 @@ fn primitive(d:&str,f:&F)->R{
  let (id,vs)=match gr{"guna"=>("1.1.2",["e","e","o","o","ar","ar","al","al"]),"vrddhi"=>("1.1.1",["E","E","O","O","Ar","Ar","Al","Al"]),_=>return vec![]};out(&["1.1.3",id],json!(vs[j]))}else{vec![]}},
  "cluster" if a("sounds").len()>=2&&chars(a("sounds"),C)=>o("1.1.7",json!("samyoga")),
  "nasality" if b(f,"oral")&&b(f,"nasal")=>o("1.1.8",json!("anunasika")),
- "homorganic" if b(f,"place_equal")&&b(f,"effort_equal")&&a("first").len()==1&&a("second").len()==1&&word(a("first"))&&word(a("second"))=>{let v=V.contains(a("first"))==V.contains(a("second"));o(if v{"1.1.9"}else{"1.1.10"},json!(v))},
+ "homorganic" if b(f,"place_equal")&&b(f,"effort_equal")&&a("first").len()==1&&a("second").len()==1&&(V.contains(a("first"))||C.contains(a("first")))&&(V.contains(a("second"))||C.contains(a("second")))=>{let v=V.contains(a("first"))==V.contains(a("second"));o(if v{"1.1.9"}else{"1.1.10"},json!(v))},
  "optional" if eq(f,"operator","vibhasa")=>o("1.1.44",json!(["apply","omit"])),
  "samprasarana"=>{let y=match a("semivowel"){"y"=>"i","v"=>"u","r"=>"f","l"=>"x",_=>return vec![]};o("1.1.45",json!(y))},
  "shorten_ec" if b(f,"shortening_licensed")&&sound(a("vowel"),"eEoO")=>o("1.1.48",json!(if sound(a("vowel"),"eE"){"i"}else{"u"})),
@@ -164,7 +164,7 @@ fn compound(f:&F)->R{
  let mut hits=vec![];let mut blocked=vec![];let mut unknown=false;
  for r in &rows{if r.frame!=fr{continue}let mut missing=false;let mut mismatch=false;for(k,v)in &r.requires{let x=g(f,k);if x.is_null(){missing=true}else if !v.as_array().map_or(x==v,|a|a.contains(x)){mismatch=true}}
  if !mismatch{if missing{unknown=true}else if r.block{blocked.push(r)}else{hits.push(r)}}}
- if fr=="genitive"{if i(f,"case")!=Some(6){return vec![]}if let Some(x)=hits.iter().find(|x|x.id=="2.2.17"){return o(&x.id,json!(["tatpurusha"]))}if let Some(x)=blocked.first(){return o(&x.id,json!(["uncompounded"]))}}
+ if fr=="genitive"{if i(f,"case")!=Some(6){return vec![]}if let Some(x)=hits.iter().find(|x|x.id=="2.2.17"){return out(&["2.1.1","2.1.3","2.1.22",&x.id],json!(["tatpurusha"]))}if let Some(x)=blocked.first(){return o(&x.id,json!(["uncompounded"]))}}
  if unknown||hits.is_empty(){return vec![]}let mut vals=BTreeSet::new();let mut ids=BTreeSet::from(["2.1.1","2.1.3"]);for r in &hits{vals.insert(r.kind.as_str());ids.insert(r.id.as_str());if r.optional{vals.insert("uncompounded");ids.insert("2.1.11");}}
  for k in &vals{match *k{"avyayibhava"=>{ids.insert("2.1.5");},"tatpurusha"=>{ids.insert("2.1.22");},"bahuvrihi"=>{ids.insert("2.2.23");},_=>()}}
  if ids.contains("2.1.52"){vals.remove("tatpurusha");vals.insert("dvigu_tatpurusha");ids.insert("2.1.23");}
@@ -291,7 +291,7 @@ pub fn derive(frame:&Value)->Result<Vec<Value>,String>{
  let values:Vec<_>=hits.iter().map(|(id,v)|json!({"rule_id":id,"license":v})).collect();
  let hist:Vec<_>=hits.iter().map(|(id,v)|json!({"source":"Ashtadhyayi","code":id,"operation":"typed_context","result":v,"source_url":format!("https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/{}/{}.htm",&id[..1],id)})).collect();
  let unknown=f.values().any(Value::is_null)||!missing.is_empty();
- let status=if !hits.is_empty(){if unknown&&!closed{"provisional"}else{"licensed"}}else if unknown{"needs_evidence"}else{"unsupported"};
+ let status=if !hits.is_empty(){if unknown{"provisional"}else{"licensed"}}else if unknown{"needs_evidence"}else{"unsupported"};
  Ok(vec![json!({"analysis":{"domain":d,"status":status,"value":values,"missing":missing,"exhaustive":false},"history":hist,"rule_choices":[],"evidence_kind":"native_typed_context"})])
 }
 

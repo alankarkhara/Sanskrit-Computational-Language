@@ -31,3 +31,9 @@ fn paired_context_operations(){
  let a=run("augment",&json!({"base":"gam","augment":"n","marker":"m"}));assert_eq!(branches(&a)[0]["license"],"ganm");
  let a=run("augment",&json!({"base":"gam","augment":"s","marker":"k"}));assert_eq!(branches(&a)[0]["license"],"gams");
 }
+#[test]fn compound_exception_and_unknown(){
+ let f=json!({"frame":"genitive","connected":true,"case":6,"right_class":"noun","right_affix":"aka","meaning":"game"});
+ let a=run("compound",&f);assert_eq!(hist(&a,"2.2.17").len(),1);assert_eq!(hist(&a,"2.2.8").len(),0);assert_eq!(hist(&a,"2.1.11").len(),0);
+ let a=run("compound",&json!({"frame":"genitive","connected":true,"case":6,"right_class":"noun","right_affix":"aka","meaning":null}));assert!(branches(&a).is_empty());assert_eq!(var(&a)["analysis"]["status"],"needs_evidence");
+ let a=run("suffix_roles",&json!({"affix":"kta","root":"vas","transitive":true}));assert_eq!(hist(&a,"3.4.72").len(),1);
+}
