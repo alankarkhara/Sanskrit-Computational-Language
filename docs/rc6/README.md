@@ -11,6 +11,8 @@ not an official release. RC5 public specification and API remain unchanged.
 4. [Verification](RC6_VERIFICATION.md) — reproducible tests and release gates.
 5. [Python code reference](RC6_PYTHON_CODE_REFERENCE.md) — detailed generated inventory, not a public API guarantee.
 
+6. [Construction inventory and bounded embedding](RC6_CONSTRUCTIONS.md) — CERT46 grammar and replay profile.
+
 ## Machine-readable provenance
 
 - [Alankar taxonomy](ALANKAR_TAXONOMY.json) is the canonical scope index.

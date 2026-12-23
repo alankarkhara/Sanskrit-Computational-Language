@@ -13,3 +13,9 @@ __all__ = list(_rc5.__all__) + ['analyze_document','compile_document',
 # Canonical RC6 taxonomy/provenance query APIs; independent of execution.
 from rc6.taxonomy import list_alankar_rules, resolve_alankar_rule, taxonomy_summary
 __all__ += ['list_alankar_rules','resolve_alankar_rule','taxonomy_summary']
+
+# CERT46 construction review is an explicit, non-authorizing bounded profile.
+from rc6.alankar46 import (analyze_constructions, compile_constructions,
+                           verify_constructions, construction_inventory)
+__all__ += ['analyze_constructions','compile_constructions',
+            'verify_constructions','construction_inventory']

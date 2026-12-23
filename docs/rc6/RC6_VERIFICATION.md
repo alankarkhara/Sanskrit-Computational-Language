@@ -61,3 +61,9 @@ public objects. They are not new grammar derivations.
 
 No unsupported claim of absolute unambiguous language, complete grammar,
 or independent accuracy should be made from this inventory.
+
+## CERT46 bounded construction tests
+
+    python -B -m unittest rc6.test_cert46 -v
+
+Developer-designed grammar diagnostics, not independent Sanskrit or English coverage certification. See [construction specification](RC6_CONSTRUCTIONS.md). Native code and evidence counts are unchanged.

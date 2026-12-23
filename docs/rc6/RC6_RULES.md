@@ -13,15 +13,15 @@ sūtra remains Pāṇinian. Assurance records are not grammatical transformation
 | Primary family | Taxonomy namespace | Definition | Register entries |
 |---|---|---|---:|
 | Clause | AL-CLAUSE-* | Typed role binding, local agreement/attachment, predicates, speech force, quantifier binding, local candidate preservation | 24 |
-| Sentence | AL-SENTENCE-* | Clause composition, scope, connectives, focus, quantification, polarity, temporal conditions | 21 |
+| Sentence | AL-SENTENCE-* | Clause composition, scope, connectives, focus, quantification, polarity, temporal conditions | 25 |
 | Paragraph | AL-PARAGRAPH-* | Discourse references, identity and context, cross-sentence scope, whole-document candidate composition | 19 |
 | Workflow | AL-WORKFLOW-* | Explicit action/state, ordering/dependency, guarded control, transaction and independent authority | 36 |
-| Special | AL-SPECIAL-* | Mathematics, clarification, canonical transport and replay, source/compatibility integration and assurance | 56 |
-| **Total** | | One primary assignment per existing record | **156** |
+| Special | AL-SPECIAL-* | Mathematics, clarification, canonical transport and replay, source/compatibility integration and assurance | 57 |
+| **Total** | | One primary assignment per existing record | **161** |
 
-Secondary scopes are lookup tags and do not increase totals. The 156 rows
-preserve 128 historical SCL rows and 28 RC6 extensions. The origin/record-kind
-breakdown is 144 SCL extension records (including inherited native functions
+Secondary scopes are lookup tags and do not increase totals. The 161 rows
+preserve 128 historical SCL rows and 33 RC6 extensions (five CERT46 additions). The origin/record-kind
+breakdown is 149 SCL extension records (including inherited native functions
 and grouped policies), five classical-linked SCL adapter records and seven
 assurance records. This administrative classification is not a count of
 independent linguistic laws. An inherited grouped policy can overlap multiple
@@ -60,3 +60,5 @@ Run python -B research/rc6/cert45/build_taxonomy.py from project root.
 All records need explicit assignment when the register changes. New
 grammar operations require separately tested implementation and evidence;
 taxonomy edits never increase execution evidence.
+
+CERT46 preserves the frozen 156-row taxonomy and extends the active runtime view with the separately pinned [five-rule register](../../research/rc6/cert46/ALANKAR_CERT46_REGISTER.json). Both canonical and original new IDs resolve.

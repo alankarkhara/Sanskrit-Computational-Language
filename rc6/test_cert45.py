@@ -14,11 +14,12 @@ def module(name):
 class Cert45(unittest.TestCase):
     def test_partition(self):
         rows=runtime.list_alankar_rules();s=runtime.taxonomy_summary()
-        self.assertEqual(s['total'],156)
-        self.assertEqual(s['families'],dict(clause=24,sentence=21,paragraph=19,workflow=36,special=56))
+        self.assertEqual(s['total'],161)
+        self.assertEqual(len(json.loads(taxonomy.TAXONOMY.read_text())['entries']),156)
+        self.assertEqual(s['families'],dict(clause=24,sentence=25,paragraph=19,workflow=36,special=57))
         self.assertEqual(sum(s['families'].values()),len(rows))
-        self.assertEqual(len({r['id'] for r in rows}),156)
-        self.assertEqual(len({r['taxonomy_id'] for r in rows}),156)
+        self.assertEqual(len({r['id'] for r in rows}),161)
+        self.assertEqual(len({r['taxonomy_id'] for r in rows}),161)
         self.assertEqual(sum(bool(r['legacy_identifier']) for r in rows),128)
         self.assertFalse(s['normative_certified'])
     def test_all_aliases(self):

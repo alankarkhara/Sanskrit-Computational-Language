@@ -14,6 +14,7 @@ from rc6.analyzer31 import analyze as workflow_review
 from rc6.clause import _no_duplicates, Entity
 from rc6.review import Document, label_safe, fingerprint
 from rc6.workflow import Person
+from rc6.alankar46 import analyze_constructions
 
 SCHEMA='scl.rc6.alankar44/1'
 PREFIX='SCL-L1 '
@@ -129,6 +130,9 @@ def analyze_document(packet, documents=(), people=(), *, session,snapshot,
            legacy=None,extended=new,wire=None,route=None,
            questions=[],rules=list(RULE.values()),authorized=False,executed=False,
            execution_eligible=False,status='needs_clarification')
+    # Supplemental bounded construction review is not an equivalence crosswalk.
+    b['construction_review']=None if packet['context'] else analyze_constructions(
+        packet['source'],language=packet['language'],session=session,snapshot=snapshot,entities=es)
     if packet['language']=='english':
         try:lr=compile_legacy_document(packet,session=session,snapshot=snapshot,
                           history=history,anchor=anchor,controller_pub=controller_pub)

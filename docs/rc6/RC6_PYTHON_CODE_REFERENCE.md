@@ -91,19 +91,49 @@ for complete RC5 candidate data, not a conversion to C1 or execution permit.
 SCL-D1 remains the independent CERT43 language. No unsupported semantic
 crosswalk or automatic promotion of fallback is asserted.
 
-Internal dependencies: `rc5`, `rc5.e436_semantics`, `rc6`, `rc6.analyzer31`, `rc6.clause`, `rc6.review`, `rc6.workflow`
+Internal dependencies: `rc5`, `rc5.e436_semantics`, `rc6`, `rc6.alankar46`, `rc6.analyzer31`, `rc6.clause`, `rc6.review`, `rc6.workflow`
 
-- `_validate(packet, session, snapshot)` (line 24)
-- `_canonical(value)` (line 29)
-- `compile_legacy_document(packet, *, session, snapshot, history=None, anchor=None, controller_pub=None)` (line 32)
+- `_validate(packet, session, snapshot)` (line 25)
+- `_canonical(value)` (line 30)
+- `compile_legacy_document(packet, *, session, snapshot, history=None, anchor=None, controller_pub=None)` (line 33)
   - Exact RC5 whole-source candidate, including native/semantic details.
-- `verify_legacy_document(wire, packet, *, session, snapshot, history=None, anchor=None, controller_pub=None)` (line 87)
+- `verify_legacy_document(wire, packet, *, session, snapshot, history=None, anchor=None, controller_pub=None)` (line 88)
   - Independent packet and trusted session/history required at receiver.
-- `analyze_document(packet, documents=(), people=(), *, session, snapshot, entities=(), grammar=None, catalog=None, encoding='IAST', participants=None, antecedents=None, vocabulary=None, relation_premises=None, reference_premises=None, receipts=(), trusted_lookup=None, history=None, anchor=None, controller_pub=None)` (line 100)
+- `analyze_document(packet, documents=(), people=(), *, session, snapshot, entities=(), grammar=None, catalog=None, encoding='IAST', participants=None, antecedents=None, vocabulary=None, relation_premises=None, reference_premises=None, receipts=(), trusted_lookup=None, history=None, anchor=None, controller_pub=None)` (line 101)
   - Inspect all four layers, keep both profiles and their original evidence.
-- `compile_document(packet, documents=(), people=(), **context)` (line 156)
-- `verify_document(wire, packet, documents=(), people=(), **context)` (line 159)
+- `compile_document(packet, documents=(), people=(), **context)` (line 160)
+- `verify_document(wire, packet, documents=(), people=(), **context)` (line 163)
   - Replay the unified routing decision, not just inner wire syntax.
+
+## `rc6/alankar46.py`
+
+CERT46 bounded embedded-clause review. Source-preserving, non-executable.
+
+Only the declared English constructions are parsed here. Sanskrit inventory
+entries are hypotheses for future independently adjudicated construction tests.
+No candidate implies truth, authorization, or a complete unrestricted parse.
+
+Internal dependencies: `rc6.alankar43`, `rc6.clause_c3`, `rc6.review`
+
+- Class `Block` (line 29)
+- `construction_inventory()` (line 32)
+  - Return the versioned construction inventory, not a coverage percentage.
+- `_canonical(x)` (line 36)
+- `_combine(op, children, **fields)` (line 39)
+- `_top(text)` (line 45)
+  - Return depth-zero character positions; reject unmatched punctuation.
+- `_entity_options(alias, kind, es)` (line 57)
+- `_leaf(text, es, session, snapshot)` (line 65)
+- `_relative(t, es, session, snapshot)` (line 78)
+  - Nonrestrictive subject relatives with commas and typed shared head.
+- `_parse(t, es, session, snapshot, depth=0)` (line 107)
+- `_rules(tree)` (line 159)
+- `analyze_constructions(source, *, language, session, snapshot, entities=())` (line 171)
+  - Review a single explicitly bounded English sentence; no guessed context.
+- `compile_constructions(source, **context)` (line 198)
+  - Standalone bounded review transport; not the unified workflow compiler.
+- `verify_constructions(wire, source, **context)` (line 207)
+  - Recompute on independent source and catalog; reject any nonexact wire.
 
 ## `rc6/analyzer31.py`
 
@@ -942,7 +972,7 @@ RC6 additive facade: all RC5 entry points retain identical objects/contracts.
 The new document coordinator combines bounded review routes, never substitutes
 an incomplete local analysis for a whole-source review, and never executes.
 
-Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.taxonomy`
+Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.taxonomy`
 
 
 ## `rc6/sandhi_c4.py`
@@ -974,14 +1004,14 @@ Read-only Alankar taxonomy and original rule provenance.
 Taxonomy scope is not grammar coverage, normative certification, or a dispatch
 table. Historical aliases resolve to original evidence, never execute a rule.
 
-- `_load()` (line 15)
+- `_load()` (line 17)
   - Read the pinned originals; refuse missing/duplicate/mismatched records.
-- `_entry(i, original, rows)` (line 43)
-- `list_alankar_rules(family=None, *, include_secondary=False, kind=None)` (line 46)
+- `_entry(i, original, rows)` (line 60)
+- `list_alankar_rules(family=None, *, include_secondary=False, kind=None)` (line 63)
   - Return original evidence and one primary family per row.
-- `resolve_alankar_rule(identifier)` (line 59)
+- `resolve_alankar_rule(identifier)` (line 76)
   - Return every matching record, including historical multi-target labels.
-- `taxonomy_summary()` (line 69)
+- `taxonomy_summary()` (line 86)
   - Report inventory counts, not a claim of independent grammatical laws.
 
 ## `rc6/test_analyzer31.py`
@@ -1392,15 +1422,43 @@ Internal dependencies: `rc5`, `rc6`, `rc6.code_docs33`
 - `module(name)` (line 9)
 - Class `Cert45` (line 14)
   - `Cert45.test_partition(self)` (line 15)
-  - `Cert45.test_all_aliases(self)` (line 24)
-  - `Cert45.test_original_fields(self)` (line 31)
-  - `Cert45.test_family_filters(self)` (line 36)
-  - `Cert45.test_classical_boundary(self)` (line 43)
-  - `Cert45.test_validation(self)` (line 49)
-  - `Cert45.test_reproducibility(self)` (line 54)
-  - `Cert45.test_api_reference(self)` (line 57)
-  - `Cert45.test_runtime_identity(self)` (line 60)
-  - `Cert45.test_architecture_links(self)` (line 65)
+  - `Cert45.test_all_aliases(self)` (line 25)
+  - `Cert45.test_original_fields(self)` (line 32)
+  - `Cert45.test_family_filters(self)` (line 37)
+  - `Cert45.test_classical_boundary(self)` (line 44)
+  - `Cert45.test_validation(self)` (line 50)
+  - `Cert45.test_reproducibility(self)` (line 55)
+  - `Cert45.test_api_reference(self)` (line 58)
+  - `Cert45.test_runtime_identity(self)` (line 61)
+  - `Cert45.test_architecture_links(self)` (line 66)
+
+## `rc6/test_cert46.py`
+
+Developer-designed construction tests, not independent language adjudication.
+
+Internal dependencies: `rc6`, `rc6.alankar46`, `rc6.clause`, `rc6.test_cert42`
+
+- Class `Cert46` (line 10)
+  - `Cert46.a(self, s, **kw)` (line 11)
+  - `Cert46.c(self, s, **kw)` (line 12)
+  - `Cert46.tree(self, s)` (line 13)
+  - `Cert46.test_productive_complement(self)` (line 17)
+  - `Cert46.test_nested_complement(self)` (line 26)
+  - `Cert46.test_subject_relative(self)` (line 30)
+  - `Cert46.test_object_relative(self)` (line 34)
+  - `Cert46.test_relative_ambiguous_identity_not_crossed(self)` (line 39)
+  - `Cert46.test_subordinate_direction(self)` (line 45)
+  - `Cert46.test_grouped_nested_precedence(self)` (line 52)
+  - `Cert46.test_mixed_nested(self)` (line 58)
+  - `Cert46.test_disjunction(self)` (line 62)
+  - `Cert46.test_quantifier_scope_preserved(self)` (line 66)
+  - `Cert46.test_unsupported_exception_and_attachment(self)` (line 69)
+  - `Cert46.test_missing_catalog_and_invalid_language(self)` (line 79)
+  - `Cert46.test_bounds(self)` (line 83)
+  - `Cert46.test_replay_and_non_execution(self)` (line 86)
+  - `Cert46.test_runtime_and_unified_boundary(self)` (line 93)
+  - `Cert46.test_inventory(self)` (line 99)
+  - `Cert46.test_rule_extension(self)` (line 106)
 
 ## `rc6/test_certification.py`
 

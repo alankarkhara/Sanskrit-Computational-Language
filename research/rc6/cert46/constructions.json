@@ -1,0 +1,315 @@
+{
+  "schema": "scl.rc6.construction-inventory/1",
+  "independent_adjudication": false,
+  "limitations": "Seed inventory, neither exhaustive nor independently reviewed. Status denotes bounded evidence; examples may be proposed construction forms, not certified translations. No language-subset claim.",
+  "entries": [
+    {
+      "id": "GCI-01",
+      "semantic_target": "propositional attitude; content not ascribed as world truth",
+      "english": {
+        "status": "new_bounded_CERT46",
+        "evidence": "rc6.test_cert46.Cert46.test_productive_complement",
+        "example": "Maya says that Jon reads the packet."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "Requires iti and finite complement tests",
+        "example": "rāmaḥ vadati iti (candidate construction, not validated)"
+      }
+    },
+    {
+      "id": "GCI-02",
+      "semantic_target": "nested proposition scope",
+      "english": {
+        "status": "new_bounded_CERT46",
+        "evidence": "rc6.test_cert46.Cert46.test_nested_complement",
+        "example": "Maya says that Jon believes that Maya reads the packet."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "Nested iti/relative-correlative review pending",
+        "example": "Nested iti construction"
+      }
+    },
+    {
+      "id": "GCI-03",
+      "semantic_target": "supplemental subject relative, shared head",
+      "english": {
+        "status": "new_bounded_CERT46",
+        "evidence": "rc6.test_cert46.Cert46.test_subject_relative",
+        "example": "Maya, who reads the packet, reviews the packet."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "Relative-correlative yaḥ/saḥ; not an English surface equivalent",
+        "example": "yaḥ ... saḥ ..."
+      }
+    },
+    {
+      "id": "GCI-04",
+      "semantic_target": "supplemental object relative, shared head",
+      "english": {
+        "status": "new_bounded_CERT46",
+        "evidence": "rc6.test_cert46.Cert46.test_object_relative",
+        "example": "The packet, which Maya reads, is available."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "Inflected relative pronoun object and head binding pending",
+        "example": "yam ... tam ..."
+      }
+    },
+    {
+      "id": "GCI-05",
+      "semantic_target": "restrictive relative reference",
+      "english": {
+        "status": "pending",
+        "evidence": "Restrictive head selection not certified",
+        "example": "The document that Maya reads is available."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "ya- relative restriction needs scholarly adjudication",
+        "example": "yat ... tat ..."
+      }
+    },
+    {
+      "id": "GCI-06",
+      "semantic_target": "condition, temporal, reason and concession scope",
+      "english": {
+        "status": "new_bounded_CERT46",
+        "evidence": "rc6.test_cert46.Cert46.test_subordinate_direction",
+        "example": "Before Maya reads the packet, Jon reviews the packet."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "yadi/tarhi, yadā/tadā, yasmāt/tasmāt, yadyapi/tathāpi pending",
+        "example": "yadi ... tarhi ..."
+      }
+    },
+    {
+      "id": "GCI-07",
+      "semantic_target": "coordination and disjunction scope",
+      "english": {
+        "status": "new_bounded_CERT46",
+        "evidence": "rc6.test_cert46.Cert46.test_grouped_nested_precedence; rc6.test_cert46.Cert46.test_disjunction",
+        "example": "(Maya reads the packet) or (Jon reviews the packet)."
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_c5.test_group_scope_and_agreement; test_group_distribution_not_equated",
+        "example": "ca group; vā disjunction not certified by this anchor"
+      }
+    },
+    {
+      "id": "GCI-08",
+      "semantic_target": "karta local typed actor",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.clause.PREDICATES; rc6.test_clause (closed role frames)",
+        "example": "actor slot"
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_case_witnesses",
+        "example": "karta case witness; not equivalent to case universally"
+      }
+    },
+    {
+      "id": "GCI-09",
+      "semantic_target": "karman local typed object",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.clause.PREDICATES; rc6.test_clause (closed role frames)",
+        "example": "object slot"
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_case_witnesses",
+        "example": "karman case witness; not equivalent to case universally"
+      }
+    },
+    {
+      "id": "GCI-10",
+      "semantic_target": "sampradana local typed recipient",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.clause.PREDICATES; rc6.test_clause (closed role frames)",
+        "example": "recipient slot"
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_case_witnesses",
+        "example": "sampradana case witness; not equivalent to case universally"
+      }
+    },
+    {
+      "id": "GCI-11",
+      "semantic_target": "karana local typed instrument",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.clause.PREDICATES; rc6.test_clause (closed role frames)",
+        "example": "instrument slot"
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_case_witnesses",
+        "example": "karana case witness; not equivalent to case universally"
+      }
+    },
+    {
+      "id": "GCI-12",
+      "semantic_target": "apadana local typed source",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.clause.PREDICATES; rc6.test_clause (closed role frames)",
+        "example": "source slot"
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_case_witnesses",
+        "example": "apadana case witness; not equivalent to case universally"
+      }
+    },
+    {
+      "id": "GCI-13",
+      "semantic_target": "adhikarana local typed location",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.clause.PREDICATES; rc6.test_clause (closed role frames)",
+        "example": "location slot"
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_case_witnesses",
+        "example": "adhikarana case witness; not equivalent to case universally"
+      }
+    },
+    {
+      "id": "GCI-14",
+      "semantic_target": "action and non-action predicates",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_c3.test_english_tense_state_move",
+        "example": "The packet is available."
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_non_action",
+        "example": "bounded state and relation predicates"
+      }
+    },
+    {
+      "id": "GCI-15",
+      "semantic_target": "pronoun and coreference",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_cert44.test_legacy_composition",
+        "example": "Rama gives book to Sita. She reads it."
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_c3.test_first_and_second_person_grounding; rc6.test_g3.test_pronoun_not_guessed",
+        "example": "aham / tvam with evidence"
+      }
+    },
+    {
+      "id": "GCI-16",
+      "semantic_target": "ellipsis and contextual inheritance",
+      "english": {
+        "status": "pending",
+        "evidence": "Full embedded/discourse ellipsis remains open",
+        "example": "Maya reads the packet and Jon does too."
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_ellipsis_and_passive",
+        "example": "bounded omission and passive"
+      }
+    },
+    {
+      "id": "GCI-17",
+      "semantic_target": "negation and quantifier scope",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_cert43.test_mixed_scope; test_negation_scope; rc6.test_cert46.Cert46.test_quantifier_scope_preserved",
+        "example": "Every person reads some document."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "Unrestricted quantified Sanskrit scope not demonstrated",
+        "example": "sarva / kaścit scope"
+      }
+    },
+    {
+      "id": "GCI-18",
+      "semantic_target": "modality/tense/voice/aspect",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_cert43.test_passive; rc6.test_c3.test_english_tense_state_move",
+        "example": "The packet is read by Maya."
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_tam; rc6.test_c3.test_active_passive_voice_not_erased",
+        "example": "bounded TAM; aspect coverage pending"
+      }
+    },
+    {
+      "id": "GCI-19",
+      "semantic_target": "lexical and structural ambiguity",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_cert43.test_mixed_scope; rc6.test_cert46.Cert46.test_unsupported_exception_and_attachment",
+        "example": "Maya says that Jon reads the packet and Maya drafts the packet."
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_g3.test_explicit_lexical_ambiguity",
+        "example": "bounded lexical alternatives"
+      }
+    },
+    {
+      "id": "GCI-20",
+      "semantic_target": "discourse relations",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_cert42; rc6.test_cert44.test_legacy_composition",
+        "example": "Then ..."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "Discourse-level context crosswalk pending",
+        "example": "tataḥ / ataḥ discourse"
+      }
+    },
+    {
+      "id": "GCI-21",
+      "semantic_target": "workflow semantics and execution authority",
+      "english": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_cert44.test_workflow; test_signed_dialogue",
+        "example": "Send the packet to Jon."
+      },
+      "sanskrit": {
+        "status": "pending",
+        "evidence": "General Sanskrit workflow surface compilation pending",
+        "example": "Explicit guard, task and authority"
+      }
+    },
+    {
+      "id": "GCI-22",
+      "semantic_target": "nonfinite constructions",
+      "english": {
+        "status": "pending",
+        "evidence": "Productive English infinitival attachment pending",
+        "example": "Maya asks Jon to read the packet."
+      },
+      "sanskrit": {
+        "status": "inherited_bounded",
+        "evidence": "rc6.test_c5.test_participle; test_locative_absolute",
+        "example": "bounded participle and locative absolute"
+      }
+    }
+  ]
+}
