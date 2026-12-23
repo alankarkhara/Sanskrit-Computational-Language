@@ -1,0 +1,407 @@
+{
+  "schema": "scl.rc6.forced-residual/1",
+  "source_commit": "a21638c6075d081f161a2affd9aaf5414e2a38e8",
+  "run": 51231668071,
+  "closed": 0,
+  "kashika_chapters": {
+    "1": 5,
+    "2": 7,
+    "3": 5,
+    "4": 8,
+    "5": 8,
+    "6": 12,
+    "7": 3,
+    "8": 14
+  },
+  "kashika": [
+    {
+      "test_id": "kashika_1_3::sutra_1_3_89",
+      "chapter": 1,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_1_3::sutra_1_3_89_v1",
+      "chapter": 1,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_1_4::sutra_1_4_61",
+      "chapter": 1,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_1_4::sutra_1_4_63",
+      "chapter": 1,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_1_4::sutra_1_4_74",
+      "chapter": 1,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_2_1::sutra_2_1_6",
+      "chapter": 2,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_2_1::sutra_2_1_64",
+      "chapter": 2,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_2_4::sutra_2_4_35",
+      "chapter": 2,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_2_4::sutra_2_4_37_v1",
+      "chapter": 2,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_2_4::sutra_2_4_47",
+      "chapter": 2,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_2_4::sutra_2_4_54",
+      "chapter": 2,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_2_4::sutra_2_4_74",
+      "chapter": 2,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_3_2::sutra_3_2_130",
+      "chapter": 3,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_3_2::sutra_3_2_27",
+      "chapter": 3,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_3_2::sutra_3_2_76",
+      "chapter": 3,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_3_3::sutra_3_3_126",
+      "chapter": 3,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_3_4::sutra_3_4_96",
+      "chapter": 3,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_2::sutra_4_2_114",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_2::sutra_4_2_115",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_2::sutra_4_2_87",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_2::sutra_4_2_92",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_3::sutra_4_3_108",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_3::sutra_4_3_110",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_3::sutra_4_3_15",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_4_3::sutra_4_3_8",
+      "chapter": 4,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_1::sutra_5_1_13",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_1::sutra_5_1_5",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_2::sutra_5_2_1",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_2::sutra_5_2_32",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_2::sutra_5_2_44",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_4::sutra_5_4_134",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_4::sutra_5_4_19",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_5_4::sutra_5_4_43",
+      "chapter": 5,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_1::sutra_6_1_109",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_1::sutra_6_1_162",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_2::sutra_6_2_179",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_2::sutra_6_2_180",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_3::sutra_6_3_68",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_4::sutra_6_4_11",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_4::sutra_6_4_130",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_4::sutra_6_4_147",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_4::sutra_6_4_149",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_4::sutra_6_4_62",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_4::sutra_6_4_83",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_6_4::sutra_6_4_97",
+      "chapter": 6,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_7_2::sutra_7_2_53",
+      "chapter": 7,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_7_2::sutra_7_2_78",
+      "chapter": 7,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_7_3::sutra_7_3_2",
+      "chapter": 7,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_29",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_33",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_36",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_37",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_46",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_47",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_58",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_59",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_60",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_2::sutra_8_2_66",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_3::sutra_8_3_101",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_3::sutra_8_3_6",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "kashika_8_4::sutra_8_4_63",
+      "chapter": 8,
+      "status": "open",
+      "resolution": null
+    }
+  ],
+  "vedic": [
+    {
+      "test_id": "rv_let_aorist_corpus::rv_let_aorist_corpus_all_forms_match",
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "rv_let_corpus::rv_let_corpus_all_forms_match",
+      "status": "open",
+      "resolution": null
+    },
+    {
+      "test_id": "rv_let_perfect_corpus::rv_let_perfect_corpus_all_forms_match",
+      "status": "open",
+      "resolution": null
+    }
+  ]
+}

@@ -42,25 +42,14 @@ verify exact historical aliases and complete scope assignments, original
 register hash, reproducible file map and API inventory, and unchanged RC5
 public objects. They are not new grammar derivations.
 
-## RC6 release gate checklist
+## RC6 release gates
 
-- Preserve RC5 public immutable release and historical source/attributions.
-- All enabled old and new regression tests pass on pinned environments.
-- Close corpus, bridge, normative specification/exception/precedence and
-  independent certification gaps; maintain source licensing and attribution.
-- Define and independently adjudicate English and Sanskrit construction
-  inventories; report actual grammar coverage against those denominators.
-- Expand unrestricted clause, sentence, paragraph and workflow review;
-  preserve ambiguity and clarify rather than manufacture a unique meaning.
-- Verify context-bound clarification, handoff, source preservation and separate
-  authorization. No review output is an execution permit.
-- Re-run original 40 workplace prompts and 1000-point matched comparison,
-  with independently adjudicated results separate from developer diagnostics.
-- Only after agreed gates, publish RC6 release notes, website/wiki, Zenodo and
-  revised comparative manuscript. No RC6 tag or release from this checkpoint.
-
-No unsupported claim of absolute unambiguous language, complete grammar,
-or independent accuracy should be made from this inventory.
+The [CERT49 release acceptance contract](RC6_RELEASE_GATES.md) supersedes
+the earlier informal checklist without waiving any release requirement.
+Its machine-readable criteria, pinned test baseline and review verifier
+separate development CI from release acceptance. All twelve gates are
+mandatory; independent review and owner authorization cannot be inferred
+from diagnostic tests.
 
 ## CERT46 bounded construction tests
 

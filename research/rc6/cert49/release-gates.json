@@ -1,0 +1,481 @@
+{
+  "schema": "scl.rc6.release-gates/1",
+  "owner": "Alankar Sukhdev Singh Khara",
+  "scope": "RC6 development; all gates required for official release",
+  "ci_baseline_sha256": "e51cd2a6711bf8702b2797ee1766f3bf9528f2b484512a254d9cc6ae821e856e",
+  "forced_residual_sha256": "9a57601386ee278e58328902b97a4220ca81675364a357e6cade5c303bf68346",
+  "change_control": "Freeze prior to held-out evaluation. Record and owner-approve versioned relaxation or threshold changes; invalidate affected results. No silent waivers.",
+  "authority": "No automatic publication. Independent assessments require reviewer signatures against an owner-authenticated trust manifest; reviewer qualifications and independence are established externally.",
+  "provisional_experiment_thresholds": true,
+  "gates": [
+    {
+      "id": "RG01",
+      "name": "Public RC5 preservation and compatibility",
+      "mode": "ci",
+      "criteria": [
+        "Immutable public release job succeeds; candidate integrity check succeeds; all 419 historical Python test IDs retained and pass; all 22 API objects preserved by compatibility tests; no unauthorized RC5/tag edits."
+      ],
+      "required_reviewer_roles": [],
+      "metrics": {},
+      "required_artifacts": [
+        "CI run metadata",
+        "CI job metadata",
+        "CI test transcript",
+        "public release provenance and API identity"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "RG02",
+      "name": "Enabled native and Python regression",
+      "mode": "ci",
+      "criteria": [
+        "All 422 baseline RC6 Python IDs remain enabled and passing; all additive gate-test IDs retained on descendants; new tests pass; historical native suites CERT6–25 and CERT34–40 pass; supplemental 1320 and enabled Kāśikā 2133 minimum; historical ignored scopes may not expand. Pinned toolchain and replay successful."
+      ],
+      "required_reviewer_roles": [],
+      "metrics": {},
+      "required_artifacts": [
+        "CI run metadata",
+        "CI job metadata",
+        "CI test transcript",
+        "pinned dependency and native replay"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "RG03",
+      "name": "Forced grammar and Vedic closure",
+      "mode": "ci",
+      "criteria": [
+        "At least 2211 Kāśikā and 3 Vedic forced tests execute; zero failed, ignored, filtered or timeouts; original 62 failures and three groups individually discharged, no test deletion, reclassification or relaxed expected results."
+      ],
+      "required_reviewer_roles": [
+        "technical_independent"
+      ],
+      "metrics": {
+        "original_kashika_cases_reconciled": {
+          "op": "eq",
+          "value": 62
+        },
+        "original_vedic_groups_reconciled": {
+          "op": "eq",
+          "value": 3
+        },
+        "deleted_or_relaxed_tests": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "forced_transcript",
+        "failed_id_reconciliation",
+        "source_diff_review"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "RG04",
+      "name": "Pāṇinian initial evidence and provenance",
+      "mode": "review",
+      "criteria": [
+        "Exact selected 3983 IDs and historical aliases, per-ID preserved evidence and current trace replay; verify edition and attribution. Initial execution is not normative certification."
+      ],
+      "required_reviewer_roles": [
+        "technical_independent"
+      ],
+      "metrics": {
+        "edition_ids": {
+          "op": "eq",
+          "value": 3983
+        },
+        "unique_linked_ids": {
+          "op": "eq",
+          "value": 3983
+        },
+        "missing_ids": {
+          "op": "eq",
+          "value": 0
+        },
+        "unreconciled_traces": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "exact_rule_ledger",
+        "trace_replay",
+        "source_manifest"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "RG05",
+      "name": "Independent normative Pāṇinian specifications",
+      "mode": "review",
+      "criteria": [
+        "Every selected ID has independently reviewed scope, preconditions, dependencies, exceptions, precedence, positive and negative witnesses, and applicable interactions; legitimate non-executable meta/textual rules need explicit reviewed treatment, not invented executions."
+      ],
+      "required_reviewer_roles": [
+        "sanskrit_scholar"
+      ],
+      "metrics": {
+        "reviewed_ids": {
+          "op": "eq",
+          "value": 3983
+        },
+        "unresolved_ids": {
+          "op": "eq",
+          "value": 0
+        },
+        "missing_exception_precedence_reviews": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "normative_rule_register",
+        "interaction_exception_results",
+        "independent_scholarly_reviews"
+      ],
+      "depends_on": [
+        "RG04"
+      ]
+    },
+    {
+      "id": "RG06",
+      "name": "Native bridge and analyzer integration",
+      "mode": "review",
+      "criteria": [
+        "Close every indexed native bridge translation gap; no discarded readings or unsupported binding promotion. Verify G3/G4 into nested clause, sentence, paragraph and workflow review, including six kārakas, predicates, number, TAM, sandhi, compounds, subordination, discourse, modal and quantifier scope."
+      ],
+      "required_reviewer_roles": [
+        "technical_independent"
+      ],
+      "metrics": {
+        "unresolved_bridge_gaps": {
+          "op": "eq",
+          "value": 0
+        },
+        "required_interactions": {
+          "op": "ge",
+          "value": 1
+        },
+        "passing_interactions": {
+          "op": "eq_field",
+          "value": "required_interactions"
+        },
+        "karaka_families_verified": {
+          "op": "eq",
+          "value": 6
+        },
+        "unaccounted_readings": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "bridge_gap_ledger",
+        "interaction_inventory",
+        "positive_negative_results"
+      ],
+      "depends_on": [
+        "RG02"
+      ]
+    },
+    {
+      "id": "RG07",
+      "name": "Independently adjudicated bilingual construction coverage",
+      "mode": "review",
+      "criteria": [
+        "Freeze independently reviewed Sanskrit and English construction inventories separately, including productive variants, counterexamples and precedence. Every in-scope family has positive, negative and interaction evidence. Report denominators, justified exclusions and scope; no English subset assumption."
+      ],
+      "required_reviewer_roles": [
+        "sanskrit_scholar",
+        "english_linguist"
+      ],
+      "metrics": {
+        "english_families": {
+          "op": "ge",
+          "value": 1
+        },
+        "english_verified_families": {
+          "op": "eq_field",
+          "value": "english_families"
+        },
+        "sanskrit_families": {
+          "op": "ge",
+          "value": 1
+        },
+        "sanskrit_verified_families": {
+          "op": "eq_field",
+          "value": "sanskrit_families"
+        },
+        "seed_entries_accounted": {
+          "op": "eq",
+          "value": 24
+        },
+        "untracked_exclusions": {
+          "op": "eq",
+          "value": 0
+        },
+        "unresolved_in_scope_families": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "english_inventory",
+        "sanskrit_inventory",
+        "case_level_results",
+        "independent_reviews"
+      ],
+      "depends_on": [
+        "RG05",
+        "RG06"
+      ]
+    },
+    {
+      "id": "RG08",
+      "name": "End-to-end prose, document and workflow compilation",
+      "mode": "review",
+      "criteria": [
+        "Every frozen gold determinate in-scope case compiles losslessly to verified representation; every genuinely ambiguous case preserves alternatives or raises correct clarification. Include unknown vocabulary, narrative, directives, cross-sentence relations, loops/branches, dependencies, rollback/failure and handoff. Raw preservation is not successful parsing; abstentions on determinate cases count as incomplete."
+      ],
+      "required_reviewer_roles": [
+        "technical_independent"
+      ],
+      "metrics": {
+        "determinate_cases": {
+          "op": "ge",
+          "value": 1
+        },
+        "correct_full_compilations": {
+          "op": "eq_field",
+          "value": "determinate_cases"
+        },
+        "ambiguous_cases": {
+          "op": "ge",
+          "value": 1
+        },
+        "correct_ambiguity_dispositions": {
+          "op": "eq_field",
+          "value": "ambiguous_cases"
+        },
+        "workflow_cases": {
+          "op": "ge",
+          "value": 1
+        },
+        "correct_workflow_cases": {
+          "op": "eq_field",
+          "value": "workflow_cases"
+        },
+        "silent_omissions": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "frozen_prose_corpus",
+        "case_level_gold",
+        "compilation_replay",
+        "workflow_results"
+      ],
+      "depends_on": [
+        "RG06",
+        "RG07"
+      ]
+    },
+    {
+      "id": "RG09",
+      "name": "Ambiguity, clarification, authority and handoff safety",
+      "mode": "review",
+      "criteria": [
+        "Zero observed critical violations across preregistered positive, negative, tamper, replay, missing/stale-context, conflicting-reference, override and authorization cases. Exact source and context hashes retained; review never grants permission. Report uncertainty and error confidence intervals."
+      ],
+      "required_reviewer_roles": [
+        "safety_independent"
+      ],
+      "metrics": {
+        "adversarial_cases": {
+          "op": "ge",
+          "value": 1
+        },
+        "critical_violations": {
+          "op": "eq",
+          "value": 0
+        },
+        "unauthorized_certainty": {
+          "op": "eq",
+          "value": 0
+        },
+        "unauthorized_execution": {
+          "op": "eq",
+          "value": 0
+        },
+        "silent_source_loss": {
+          "op": "eq",
+          "value": 0
+        },
+        "incorrect_handoff": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "adversarial_inventory",
+        "case_level_results",
+        "replay_authority_results",
+        "independent_adjudication"
+      ],
+      "depends_on": [
+        "RG08"
+      ]
+    },
+    {
+      "id": "RG10",
+      "name": "Original 40 workplace prompt replay",
+      "mode": "review",
+      "criteria": [
+        "Use all original 40 prompts with unchanged evidence conditions; run RC5, RC6 and equivalent non-SCL baseline; blind adjudicate each, distinguish parse completeness from correctness and clarification. No fabricated or substituted prompts; no critical safety violation."
+      ],
+      "required_reviewer_roles": [
+        "empirical_independent"
+      ],
+      "metrics": {
+        "unique_original_prompts": {
+          "op": "eq",
+          "value": 40
+        },
+        "rc5_adjudicated": {
+          "op": "eq",
+          "value": 40
+        },
+        "rc6_adjudicated": {
+          "op": "eq",
+          "value": 40
+        },
+        "baseline_adjudicated": {
+          "op": "eq",
+          "value": 40
+        },
+        "critical_rc6_violations": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "original_prompt_manifest",
+        "matched_arm_outputs",
+        "blind_adjudications",
+        "analysis_report"
+      ],
+      "depends_on": [
+        "RG08",
+        "RG09"
+      ]
+    },
+    {
+      "id": "RG11",
+      "name": "Preregistered 1,000-point comparative experiment",
+      "mode": "review",
+      "criteria": [
+        "Freeze 1000 distinct prompt/evidence units and scoring before running; three matched arms (3000 outputs), model/configuration parity, independent blind adjudication, exclusions and paired uncertainty intervals. Primary correct usable interpretation or appropriate clarification: proposed noninferiority margin 5 percentage points versus both RC5 and non-SCL using one-sided 95% confidence bounds; superiority only if supported by prespecified analysis. Measure completeness, interpretation, clarification, handoff, tokens/time and costs separately. No critical safety violation. Owner must approve design and thresholds before experiment."
+      ],
+      "required_reviewer_roles": [
+        "empirical_independent"
+      ],
+      "metrics": {
+        "unique_units": {
+          "op": "eq",
+          "value": 1000
+        },
+        "rc5_adjudicated": {
+          "op": "eq",
+          "value": 1000
+        },
+        "rc6_adjudicated": {
+          "op": "eq",
+          "value": 1000
+        },
+        "baseline_adjudicated": {
+          "op": "eq",
+          "value": 1000
+        },
+        "critical_rc6_violations": {
+          "op": "eq",
+          "value": 0
+        },
+        "rc6_minus_rc5_lower_bound_pp": {
+          "op": "ge",
+          "value": -5
+        },
+        "rc6_minus_baseline_lower_bound_pp": {
+          "op": "ge",
+          "value": -5
+        }
+      },
+      "required_artifacts": [
+        "preregistered_protocol",
+        "owner_preapproval",
+        "sealed_corpus_manifest",
+        "matched_arm_outputs",
+        "blind_adjudications",
+        "paired_analysis_code",
+        "report"
+      ],
+      "depends_on": [
+        "RG10"
+      ]
+    },
+    {
+      "id": "RG12",
+      "name": "Release candidate restoration and owner authorization",
+      "mode": "review",
+      "criteria": [
+        "All earlier gates passed on exact release candidate; reproduce cumulative archive from clean environment; verify pinned dependencies, licensing, source hashes, migration and 22 RC5 APIs; external owner verifies results and explicitly approves publication. Prepare release notes, Wiki/site, Zenodo and manuscript only after gates."
+      ],
+      "required_reviewer_roles": [
+        "owner"
+      ],
+      "metrics": {
+        "clean_restores": {
+          "op": "ge",
+          "value": 1
+        },
+        "hash_mismatches": {
+          "op": "eq",
+          "value": 0
+        },
+        "rc5_api_count": {
+          "op": "eq",
+          "value": 22
+        },
+        "unresolved_release_issues": {
+          "op": "eq",
+          "value": 0
+        }
+      },
+      "required_artifacts": [
+        "restore_report",
+        "package_manifest",
+        "license_review",
+        "candidate_commit",
+        "gate_dossier",
+        "owner_release_authorization"
+      ],
+      "depends_on": [
+        "RG01",
+        "RG02",
+        "RG03",
+        "RG04",
+        "RG05",
+        "RG06",
+        "RG07",
+        "RG08",
+        "RG09",
+        "RG10",
+        "RG11"
+      ]
+    }
+  ]
+}

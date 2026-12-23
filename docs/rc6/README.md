@@ -9,6 +9,7 @@ not an official release. RC5 public specification and API remain unchanged.
 2. [Rule taxonomy](RC6_RULES.md) — five Alankar scopes, identifiers, historical aliases, origin and limitations.
 3. [File map](RC6_FILE_MAP.md) — runtime, compatibility code, research and data.
 4. [Verification](RC6_VERIFICATION.md) — reproducible tests and release gates.
+   [Release acceptance contract](RC6_RELEASE_GATES.md) — mandatory CERT49 gate criteria and evidence review.
 5. [Python code reference](RC6_PYTHON_CODE_REFERENCE.md) — detailed generated inventory, not a public API guarantee.
 
 6. [Construction inventory and bounded embedding](RC6_CONSTRUCTIONS.md) — current CERT48 composition and CERT47 grammar and replay profile, with CERT46 compatibility.

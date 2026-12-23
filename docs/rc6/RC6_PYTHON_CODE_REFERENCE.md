@@ -1006,6 +1006,39 @@ Internal dependencies: `rc6.analyzer31`, `rc6.review`
 - `execute_read_fixture(packet, documents=(), people=(), *, session, snapshot, receipts=(), trusted_lookup, permit, permit_lookup, approval_lookup, clock, contents, run_id, ledger)` (line 70)
   - Atomic read-only execution over host-owned in-memory fixture snapshot.
 
+## `rc6/release_gates.py`
+
+Release acceptance audit, separate from runtime and execution authority.
+
+Consumes a trusted-collector CI transcript, metadata, frozen baseline and
+optional hash-checked review packets. Requires externally established reviewer independence and pinned public keys;
+does not authorize publication. Missing/stale/malformed evidence fails closed.
+
+Internal dependencies: `rc6.g1_registry`
+
+- `sha(path)` (line 26)
+- `read(path)` (line 27)
+- `require(value, message)` (line 28)
+- `clean_ci(raw)` (line 30)
+  - Normalize a GitHub Actions log; keep complete test identities and summaries.
+- `parse_ci(transcript)` (line 40)
+- `success_step(job, prefix)` (line 68)
+- `verify_run(candidate, run, jobs)` (line 71)
+- `python_ok(observed, baseline)` (line 80)
+- `native_ok(observed, baseline)` (line 83)
+- `forced_ok(observed, exits, baseline)` (line 87)
+- `check_metrics(metrics, criteria)` (line 92)
+- `check_review(packet, gate, candidate, policy_digest, folder)` (line 107)
+  - Hash-check named review evidence. Passing metrics never proves authorship
+- `canonical(value)` (line 120)
+- `load_trust(path, anchor)` (line 122)
+  - Anchor supplied independently by the owner, never taken from a packet.
+- `verify_review_signatures(packet, gate, reviewers)` (line 134)
+- `evaluate(candidate, transcript, run, jobs, review_dir=None, policy_path=POLICY, baseline_path=BASELINE, reviewers=None)` (line 148)
+- `audit_initial_ledger(path)` (line 190)
+  - Reconcile historical per-ID evidence with the pinned selected edition.
+- `main(argv=None)` (line 215)
+
 ## `rc6/review.py`
 
 Bounded document-reference clarification. No action or authority API.
@@ -1812,6 +1845,42 @@ Internal dependencies: `rc6.analyzer31`, `rc6.plan32`, `rc6.review`, `rc6.workfl
   - `Plan32.test_approval_and_time(self)` (line 40)
   - `Plan32.test_explicit_reference_and_independence(self)` (line 50)
   - `Plan32.test_explicit_local_guard(self)` (line 57)
+
+## `rc6/test_release_gates.py`
+
+Release-gate mechanism tests, using synthetic signed packets, no actual approval.
+
+Internal dependencies: `rc6`, `rc6.g1_registry`
+
+- `transcript(close=False, missing=False, skip=False)` (line 9)
+- `ci()` (line 24)
+- `status(r)` (line 28)
+- `keys()` (line 29)
+- `packet(root, gate, priv, change=None)` (line 34)
+- Class `ReleaseGates` (line 48)
+  - `ReleaseGates.ev(self, t=None, **kw)` (line 49)
+  - `ReleaseGates.test_baseline_identities(self)` (line 51)
+  - `ReleaseGates.test_deleted_python_test(self)` (line 56)
+  - `ReleaseGates.test_skipped_test(self)` (line 58)
+  - `ReleaseGates.test_missing_result(self)` (line 60)
+  - `ReleaseGates.test_duplicate_test(self)` (line 63)
+  - `ReleaseGates.test_forced_green_counts_not_enough(self)` (line 66)
+  - `ReleaseGates.test_forced_timeout(self)` (line 68)
+  - `ReleaseGates.test_native_count_drop(self)` (line 71)
+  - `ReleaseGates.test_stale_run(self)` (line 74)
+  - `ReleaseGates.test_wrong_run_job(self)` (line 77)
+  - `ReleaseGates.test_missing_ci_step(self)` (line 80)
+  - `ReleaseGates.test_hash_and_signature(self)` (line 83)
+  - `ReleaseGates.test_bad_signature(self)` (line 91)
+  - `ReleaseGates.test_failed_metrics_even_signed(self)` (line 97)
+  - `ReleaseGates.test_wrong_candidate_packet(self)` (line 101)
+  - `ReleaseGates.test_dependency_cannot_be_bypassed(self)` (line 106)
+  - `ReleaseGates.test_distinct_independent_roles(self)` (line 110)
+  - `ReleaseGates.test_anchored_trust(self)` (line 115)
+  - `ReleaseGates.test_synthetic_all_gates_and_no_publication(self)` (line 120)
+  - `ReleaseGates.test_counts_not_boolean(self)` (line 128)
+  - `ReleaseGates.test_initial_ledger_exact_and_duplicate(self)` (line 130)
+  - `ReleaseGates.test_clean_ci(self)` (line 146)
 
 ## `rc6/test_review.py`
 
