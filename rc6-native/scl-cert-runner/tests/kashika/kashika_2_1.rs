@@ -361,3 +361,10 @@ fn sutra_2_1_67() {
     assert_has_karmadharaya("yuvan", "jarati", &["yuvajarati"]);
     // TODO: stri
 }
+
+
+#[test]
+fn cert55_kim_karmadharaya_samasanta_exception() {
+    assert_has_karmadharaya("kim", "rAjan", &["kiMrAjan"]);
+    assert_has_karmadharaya("kim", "saKi", &["kiMsaKi"]);
+}

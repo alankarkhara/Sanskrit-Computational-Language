@@ -174,7 +174,14 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
     } else if !p.is_bahuvrihi() && praise && purva.has_text_in(&["su","ati"])
         && uttara.has_text_in(&["rAjan","go","saKi"]) {
         p.step("5.4.69");
-    } else if !p.is_bahuvrihi() && derision && purva.has_text("kim") && uttara.has_text_in(&["rAjan","go","saKi"]) {
+    } else if !p.is_bahuvrihi()
+        && (derision || (p.artha().is_none() && p.has_tag(PT::Karmadharaya)))
+        && purva.has_text("kim")
+        && uttara.has_text_in(&["rAjan","go","saKi"])
+    {
+        // The explicit kim-karmadharaya construction is selected by 2.1.64.
+        // Its conventional derisive reading licenses this local exception;
+        // do not attach a semantic tag or override a supplied other sense.
         p.step("5.4.70");
     } else if p.is_tatpurusha() && (purva.has_u("naY") || purva.has_text("a"))
         && uttara.has_text_in(&["rAjan","go","saKi","paTin"]) {

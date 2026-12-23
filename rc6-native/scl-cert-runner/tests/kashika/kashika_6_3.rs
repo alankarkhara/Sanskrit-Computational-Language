@@ -733,3 +733,13 @@ fn sutra_6_3_138() {
     assert_has_sup_3s(&madhvac, Pum, &["maDUcA"]);
     assert_has_sup_4s(&madhvac, Pum, &["maDUce"]);
 }
+
+
+#[test]
+fn cert55_retained_am_iyan_interaction() {
+    let man = d("ma\\na~\\", Divadi);
+    assert_has_upapada_krdanta("go", &[], &man, Krt::KaS, &["gAmmanya"]);
+    assert_has_upapada_krdanta("strI", &[], &man, Krt::KaS, &["strImmanya", "striyammanya"]);
+    assert_has_upapada_krdanta("SrI", &[], &man, Krt::KaS, &["Sriyammanya"]);
+    assert_has_upapada_krdanta("BrU", &[], &man, Krt::KaS, &["Bruvammanya"]);
+}

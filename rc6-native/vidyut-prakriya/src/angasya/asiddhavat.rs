@@ -848,8 +848,11 @@ fn run_for_final_i_or_u(p: &mut Prakriya, i_anga: usize) -> Option<()> {
         {
             p.run_at("6.4.87", i_anga, op::antya("v"));
         } else if anga.is_dhatu() || is_kvibanta || anga.is(V::Snu) || anga.has_text("BrU")
+            || (anga.has_text("SrI") && p.has(i_n, |t| t.is(Sup::am) && t.has_tag(T::Aluk)))
             || (n.last().is_sup() && !is_asamyogapurva && anga.has_text("kawaprU"))
         {
+            // Flat SrI before retained am (6.3.68) also keeps the documented
+            // iyaN behavior. Ordinary nominal stems are not generalized.
             // The documented flattened kvibanta kawaprU is samyogapurva:
             // 6.4.83 does not override the ordinary 6.4.77 uvaN substitution.
             // Do not infer dhatu provenance for arbitrary -U stems.
