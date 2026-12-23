@@ -69,3 +69,18 @@ fn sutra_6_2_187() {
 
     // TODO: apahala, etc.
 }
+
+#[test]
+fn cert65_6_2_179_180_typed_compound() {
+    use vidyut_prakriya::args::{Linga::Pum,SamasaType::Bahuvrihi,Vacana::Eka,Vibhakti::Prathama};
+    use vidyut_prakriya::Vyakarana;
+    let v=Vyakarana::builder().use_svaras(true).build();
+    let a=samasa(Bahuvrihi,vec![pada_avyaya("antar"),pada("vana",Pum,Prathama,Eka)]);
+    let ps=v.derive_samasas(&a);
+    let forms=ps.iter().map(|p|p.text()).collect::<std::collections::BTreeSet<_>>();
+    assert_eq!(forms,["antarvaRa/".to_string(),"antarvaRa/ka".to_string()].into_iter().collect());
+    assert!(ps.iter().filter(|p|p.text()=="antarvaRa/ka").all(|p|p.history().iter().any(|s|s.rule().code()=="5.4.154")));
+    assert!(ps.iter().all(|p|p.history().iter().any(|s|s.rule().code()=="8.4.5")));
+    assert_has_pradi_tatpurusha(get_tester(),"pra","anta",&["prAnta/"]);
+    assert_has_pradi_tatpurusha(get_tester(),"pari","anta",&["paryanta/"]);
+}

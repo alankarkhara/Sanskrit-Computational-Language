@@ -190,6 +190,13 @@ fn run_at(sp: &mut SvaraPrakriya, i_x: usize) -> Option<SvaraState> {
     } else if x.has_tag(T::cit) {
         // BaNgura/m
         sp.mark_antya_udatta("6.1.163", i_x);
+    } else if x.has_u("gupU~") && next.has_u("Aya") && next.has_text("Ay")
+        && sp.p.has(i_next? + 1, |t| t.is(crate::args::Vikarana::Sap) && t.has_text("a"))
+    {
+        // Final a of the derived root Aya survives in the fused Sap term.
+        // DhatoH (Kashika 6.1.162; native rule numbering 6.1.159).
+        sp.reset_svaras("6.1.159", i_next? + 1, set_antya_udatta);
+        return Some(SvaraState::Break);
     } else if x.is_dhatu() {
         // pa/cati
         // (This is a general case superseded by the rules above.)
@@ -219,6 +226,20 @@ fn run_for_samasa(sp: &mut SvaraPrakriya) -> Option<()> {
         uttara.num_vowels()>0 && sp.p.terms().iter().filter(|t|t.is_samasa()).count()==1 {
         sp.reset_svaras("6.2.181",i_uttara,set_adi_udatta);
         sp.p.run_at("8.2.4",i_uttara,|t|t.set_svara(Svarita(0)));
+        return Some(());
+    }
+
+    // In the source prAnta/paryanta constructions the prefix's vowel
+    // can already be fused by 6.1.101 or 6.1.77. Recover the member
+    // identity from the explicit two-member tatpurusha, not surface alone.
+    if sp.p.has_tag(PT::Tatpurusha)
+        && ((purva.has_text("prA") && uttara.has_text("nta"))
+            || (purva.has_text("pary") && uttara.has_text("anta"))
+            || (purva.has_u_in(&["pra","pari"]) && uttara.has_u("anta")))
+        && uttara.num_vowels()>0
+        && sp.p.terms().iter().filter(|t|t.is_samasa()).count()==1
+    {
+        sp.reset_svaras("6.2.180", i_uttara, set_antya_udatta);
         return Some(());
     }
 
@@ -584,7 +605,7 @@ fn run_for_samasa(sp: &mut SvaraPrakriya) -> Option<()> {
         sp.mark_antya_udatta("6.2.178", i_uttara);
     } else if purva.has_u("antar") && uttara.has_u("vana") {
         // antarvaRa/H
-        sp.mark_antya_udatta("6.2.179", i_uttara);
+        sp.reset_svaras("6.2.179", i_uttara, set_antya_udatta);
     } else if purva.is_upasarga() && uttara.has_u("antar") {
         if purva.is_any_upasarga(&[U::ni, U::vi]) {
             sp.p.step("6.2.181");

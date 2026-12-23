@@ -1711,3 +1711,26 @@ fn sutra_3_2_187() {
     assert_has_krdanta(&[], &d("YikzvidA~", Divadi), Krt::kta, &["kzviRRa"]);
     assert_has_krdanta(&[], &d("YiDfzA~", Svadi), Krt::kta, &["Dfzwa", "Darzita"]);
 }
+
+// CERT65: Vedic source has dental n; the affix in is retained.
+#[test]
+fn cert65_3_2_27_vedic_source() {
+    let t=Tester::with_chaandasa();
+    t.assert_has_upapada_krdanta("brahman",&[],&d("vanu~\\",Tanadi),Krt::in_, &["brahmavani"]);
+    t.assert_has_upapada_krdanta("go",&[],&d("zaRa~",Bhvadi),Krt::in_, &["gosani"]);
+    t.assert_has_upapada_krdanta("paTin",&[],&d("rakza~",Bhvadi),Krt::in_, &["paTirakzi"]);
+    t.assert_has_upapada_krdanta("havis",&[],&d("maTe~",Bhvadi),Krt::in_, &["havirmaTi"]);
+}
+
+#[test]
+fn cert66_3_2_130_effortless_agent() {
+    use vidyut_prakriya::{Vyakarana,SclContext};
+    let v=Vyakarana::builder().scl_context(SclContext::EffortlessAgent).build();
+    for (root,prefix,gold) in [(d("i\\N",Adadi),vec!["aDi"],"aDIyat"),(nic(&d("Df\\N",Tudadi)),vec![],"DArayat")] {
+        let a=krdanta(&prefix,&root,Krt::Satf);
+        let ps=v.derive_krdantas(&a);
+        eprintln!("{gold}: {:?}",ps.iter().map(|p|p.text()).collect::<Vec<_>>());
+        assert!(ps.iter().any(|p|p.text()==gold));
+        assert!(ps.iter().all(|p|p.history().iter().any(|s|s.rule().code()=="3.2.130")));
+    }
+}

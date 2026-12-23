@@ -75,7 +75,12 @@ pub fn maybe_do_jha_adesha(p: &mut Prakriya) -> Option<()> {
     let i = p.terms().len() - 1;
     let tin = p.get_if(i, |t| t.has_adi('J') && t.is_pratyaya())?;
 
-    let i_base = p.prev_not_empty(i)?;
+    let mut i_base = p.prev_not_empty(i)?;
+    // leT augment Aw is not the a-final anga of 7.1.5. For the
+    // passive ya construction, inspect the actual vikarana.
+    if p.has(i_base, |t| t.is_agama() && t.has_text("A"))
+        && i_base>0 && p.has(i_base-1, |t| t.has_text("ya") && t.is_pratyaya())
+    {i_base-=1;}
     let base = p.get(i_base)?;
 
     if base.is_abhyasta() {
@@ -1187,7 +1192,16 @@ fn try_do_dirgha(p: &mut Prakriya) {
 
         let jhal_knit = || n.has_adi(JHAL) && n.last().is_knit();
 
-        if anga.is_hrasva() && anga.has_upadha(HAL) && anga.has_tag(T::FlagSamprasarana) {
+        if anga.has_u("kzi\\") && anga.has_gana(Bhvadi) && anga.has_text("kzi")
+            && n.last().is_nistha()
+            && matches!(p.config.scl_context, crate::SclContext::KshiNonNyat | crate::SclContext::KshiCurseOrWretchedness)
+        {
+            if p.config.scl_context == crate::SclContext::KshiNonNyat {
+                p.run_at("6.4.60", i_anga, |t| t.set_antya("I"));
+            } else {
+                p.optional_run_at("6.4.61", i_anga, |t| t.set_antya("I"));
+            }
+        } else if anga.is_hrasva() && anga.has_upadha(HAL) && anga.has_tag(T::FlagSamprasarana) {
             // hUta, jIna, ...
             let sub = al::to_dirgha(anga.antya()?)?;
             p.run_at("6.4.2", i_anga, |t| t.set_antya_char(sub));

@@ -124,3 +124,196 @@ class ContextualNipatanas(unittest.TestCase):
                 self.assertEqual(wrong['status'],'unsupported_request')
                 wrong_affix = n.derive(dict(request,expression=request['expression'].replace(' kta)',' ktavatu)'),scl_context=context))
                 self.assertEqual(wrong_affix['status'],'unsupported_request')
+
+@unittest.skipUnless(os.getenv('SCL_NATIVE_BINARY'),'native binary not available')
+class Cert62ExplicitResearchContexts(unittest.TestCase):
+    def setUp(self):
+        from rc6.native_backend import NativeBackend
+        self.native = NativeBackend(os.environ['SCL_NATIVE_BINARY'])
+
+    def test_sandhi_profile_is_opt_in_and_fail_closed(self):
+        request = dict(mode='sandhi', words=['agnicit','Sete'])
+        normal = self.native.derive(request)
+        research = self.native.derive(dict(request,scl_context='kasika_dental_sha_variants'))
+        self.assertEqual(normal['status'],'derived',normal)
+        self.assertEqual(research['status'],'derived',research)
+        self.assertEqual({v['surface_slp1'] for v in normal['variants']},
+                         {'agnicicCete','agnicicSete'})
+        self.assertEqual({v['surface_slp1'] for v in research['variants']},
+                         {'agnicicCete','agnicicSete','agnicitSete'})
+        for words in [['vAk','Sete'], ['agnicit','cinoti']]:
+            neg = self.native.derive(dict(request,words=words,scl_context='kasika_dental_sha_variants'))
+            self.assertEqual(neg['status'],'unsupported_request',neg)
+            self.assertFalse(neg['variants'])
+        self.assertFalse(research['authorized'])
+        self.assertFalse(research['executed'])
+
+    def test_worship_context_and_wrong_root(self):
+        for affix,form in [('kta','aYcita'),('ktvA','aYcitvA')]:
+            request=dict(mode='krdanta',expression=f'(kft (:DAtu (ancu~ BvAdi)) {affix})',
+                         scl_context='anc_worship')
+            result=self.native.derive(request)
+            self.assertEqual(result['status'],'derived',result)
+            self.assertEqual({v['surface_slp1'] for v in result['variants']},{form})
+            self.assertFalse(result['authorized'])
+            self.assertFalse(result['executed'])
+        wrong=self.native.derive(dict(mode='krdanta',expression='(kft (:DAtu (BU BvAdi)) kta)',
+                                     scl_context='anc_worship'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+        self.assertFalse(wrong['variants'])
+
+
+@unittest.skipUnless(os.getenv('SCL_NATIVE_BINARY'),'native binary not available')
+class Cert63ExplicitGrammar(unittest.TestCase):
+    def setUp(self):
+        from rc6.native_backend import NativeBackend
+        self.native = NativeBackend(os.environ['SCL_NATIVE_BINARY'])
+
+    def test_kshi_contexts_and_precedence(self):
+        request = dict(mode='krdanta',expression=r'(kft (:DAtu (kzi\ BvAdi)) kta)')
+        for ctx, expected in [(None,{'kzita'}),('kshi_non_nyat',{'kzIRa'}),
+                              ('kshi_curse_or_wretchedness',{'kzIRa','kzita'})]:
+            query = dict(request)
+            if ctx:
+                query['scl_context'] = ctx
+            result = self.native.derive(query)
+            self.assertEqual(result['status'],'derived',result)
+            self.assertEqual({v['surface_slp1'] for v in result['variants']},expected)
+            for variant in result['variants']:
+                if variant['surface_slp1']=='kzIRa':
+                    rules = [h['code'] for h in variant['history']]
+                    self.assertLess(rules.index('6.4.60' if ctx=='kshi_non_nyat' else '6.4.61'),
+                                    rules.index('8.2.46'))
+            self.assertFalse(result['authorized'])
+            self.assertFalse(result['executed'])
+        wrong = self.native.derive(dict(request,expression='(kft (:DAtu (BU BvAdi)) kta)',
+                                       scl_context='kshi_non_nyat'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+        self.assertFalse(wrong['variants'])
+
+    def test_distributive_karaka_typed_derivation(self):
+        for base,expected in [('dvi',{'dviSas'}), ('mAza',{'mAzaSas'}),('go',set())]:
+            result = self.native.derive(dict(mode='taddhita',
+                expression=f'(tadDita (:prAtipadika {base}) Sas (arTa distributive-karaka))'))
+            self.assertEqual({v['surface_slp1'] for v in result['variants']},expected,result)
+            self.assertFalse(result['authorized'])
+            self.assertFalse(result['executed'])
+            for variant in result['variants']:
+                self.assertTrue(any(h['code']=='5.4.43' for h in variant['history']))
+
+
+@unittest.skipUnless(os.getenv('SCL_NATIVE_BINARY'),'native binary not available')
+class Cert64ExplicitGrammar(unittest.TestCase):
+    def setUp(self):
+        from rc6.native_backend import NativeBackend
+        self.native = NativeBackend(os.environ['SCL_NATIVE_BINARY'])
+
+    def test_causative_scope_and_trace(self):
+        expr = r'(tiN (:DAtu (pA\ BvAdi) (sanAdi Ric)) (Lat kartari Prathama Eka))'
+        result = self.native.derive(dict(mode='tinanta',expression=expr,scl_context='causative_agent_benefit'))
+        self.assertEqual(result['status'],'derived',result)
+        self.assertEqual({v['surface_slp1'] for v in result['variants']},{'pAyayate'})
+        for variant in result['variants']:
+            rules = [h['code'] for h in variant['history']]
+            self.assertLess(rules.index('1.3.89'),rules.index('1.3.74'))
+        self.assertFalse(result['authorized'])
+        self.assertFalse(result['executed'])
+        wrong = self.native.derive(dict(mode='tinanta',expression=expr.replace('pA'+chr(92),'BU'),
+                                       scl_context='causative_agent_benefit'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+
+    def test_caksh_early_substitution(self):
+        expr = r'(kft (:DAtu (ca\kzi~\N adAdi) (upasarga AN)) yat)'
+        result = self.native.derive(dict(mode='krdanta',expression=expr,scl_context='caksh_ardhadhatuka'))
+        self.assertEqual(result['status'],'derived',result)
+        self.assertEqual({v['surface_slp1'] for v in result['variants']},{'AKyeya','AkSeya'})
+        for variant in result['variants']:
+            rules = [h['code'] for h in variant['history']]
+            rule = '2.4.54' if '2.4.54' in rules else '2.4.54.1'
+            self.assertLess(rules.index(rule),rules.index('3.1.97'))
+        self.assertFalse(result['authorized'])
+        self.assertFalse(result['executed'])
+        wrong = self.native.derive(dict(mode='krdanta',expression='(kft (:DAtu (BU BvAdi)) yat)',
+                                       scl_context='caksh_ardhadhatuka'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+
+    def test_vid_gain_scope(self):
+        expr = r'(kft (:DAtu (vi\dx~^ tudAdi)) kta)'
+        result = self.native.derive(dict(mode='krdanta',expression=expr,scl_context='vitta_ordinary_gain'))
+        self.assertEqual(result['status'],'derived',result)
+        self.assertEqual({v['surface_slp1'] for v in result['variants']},{'vinna'})
+        self.assertFalse(result['authorized'])
+        self.assertFalse(result['executed'])
+        wrong = self.native.derive(dict(mode='krdanta',expression='(kft (:DAtu (BU BvAdi)) kta)',
+                                       scl_context='vitta_ordinary_gain'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+
+
+@unittest.skipUnless(os.getenv('SCL_NATIVE_BINARY'),'native binary not available')
+class Cert65ExplicitMotion(unittest.TestCase):
+    def test_motion_scope_and_wrong_root(self):
+        from rc6.native_backend import NativeBackend
+        native=NativeBackend(os.environ['SCL_NATIVE_BINARY'])
+        for affix,forms in [('kta',{'akta','akna'}),('ktvA',{'aktvA','aYcitvA'})]:
+            request=dict(mode='krdanta',expression=f'(kft (:DAtu (ancu~ BvAdi)) {affix})',
+                         scl_context='anc_motion')
+            result=native.derive(request)
+            self.assertEqual(result['status'],'derived',result)
+            self.assertEqual({v['surface_slp1'] for v in result['variants']},forms)
+            self.assertFalse(result['authorized'])
+            self.assertFalse(result['executed'])
+            self.assertTrue(all(h['code'] not in {'7.2.53','6.4.30'}
+                                for v in result['variants'] for h in v['history']))
+        wrong=native.derive(dict(mode='krdanta',expression='(kft (:DAtu (BU BvAdi)) kta)',
+                                 scl_context='anc_motion'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+        self.assertFalse(wrong['variants'])
+
+
+@unittest.skipUnless(os.getenv('SCL_NATIVE_BINARY'),'native binary not available')
+class Cert66ExplicitGrammar(unittest.TestCase):
+    def test_effortless_agent_scope(self):
+        from rc6.native_backend import NativeBackend
+        native=NativeBackend(os.environ['SCL_NATIVE_BINARY'])
+        expr=r'(kft (:DAtu (i\N adAdi) (upasarga aDi)) Satf)'
+        result=native.derive(dict(mode='krdanta',expression=expr,scl_context='effortless_agent'))
+        self.assertEqual(result['status'],'derived',result)
+        self.assertEqual({v['surface_slp1'] for v in result['variants']},{'aDIyat'})
+        self.assertTrue(all(any(h['code']=='3.2.130' for h in v['history']) for v in result['variants']))
+        self.assertFalse(result['authorized'])
+        self.assertFalse(result['executed'])
+        wrong=native.derive(dict(mode='krdanta',expression='(kft (:DAtu (BU BvAdi)) Satf)',scl_context='effortless_agent'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+        self.assertFalse(wrong['variants'])
+
+    def test_reciprocal_jan_scope(self):
+        from rc6.native_backend import NativeBackend
+        native=NativeBackend(os.environ['SCL_NATIVE_BINARY'])
+        expr='(tiN (:DAtu (jana~ juhotyAdi) (upasarga vi ati)) (Lat kartari Madhyama Eka))'
+        result=native.derive(dict(mode='tinanta',expression=expr,scl_context='reciprocal_jan'))
+        self.assertEqual(result['status'],'derived',result)
+        self.assertEqual({v['surface_slp1'] for v in result['variants']},{'vyatijajYize'})
+        self.assertFalse(result['authorized'])
+        self.assertFalse(result['executed'])
+        wrong=native.derive(dict(mode='tinanta',expression=expr.replace('vi ati','pra'),scl_context='reciprocal_jan'))
+        self.assertEqual(wrong['status'],'unsupported_request',wrong)
+        self.assertFalse(wrong['variants'])
+
+
+@unittest.skipUnless(os.getenv('SCL_NATIVE_BINARY'),'native binary not available')
+class Cert67ConstellationTime(unittest.TestCase):
+    def test_explicit_constellation_time(self):
+        from rc6.native_backend import NativeBackend
+        native=NativeBackend(os.environ['SCL_NATIVE_BINARY'])
+        for base,form in [('tizya','tEza'),('puzya','pOza')]:
+            expr=f'(tadDita (:prAtipadika {base}) aR (arTa nakshatra-time))'
+            r=native.derive(dict(mode='taddhita',expression=expr))
+            self.assertEqual(r['status'],'derived',r)
+            self.assertEqual({v['surface_slp1'] for v in r['variants']},{form})
+            self.assertTrue(all({'4.2.3','6.4.149'}<={h['code'] for h in v['history']} for v in r['variants']))
+            self.assertFalse(r['authorized'])
+            self.assertFalse(r['executed'])
+        r=native.derive(dict(mode='taddhita',expression='(tadDita (:prAtipadika go) aR (arTa nakshatra-time))'))
+        self.assertFalse(r['variants'],r)
+        self.assertFalse(r['authorized'])
+        self.assertFalse(r['executed'])

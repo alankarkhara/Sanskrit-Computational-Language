@@ -391,6 +391,11 @@ fn try_visarjaniyasya(p: &mut Prakriya) -> Option<()> {
             && y.has_at(1, AM)
         {
             p.run_at("8.3.34", i_x, |t| t.set_antya("s"));
+        } else if x.has_tag(T::Ru) && (x.is(Unadi::isi) || x.is(Unadi::usi)) && y.is(D::sAti) {
+            // Kāśikā 8.3.101 explicitly contrasts sarpissāt with t-initial taddhita.
+            // In this licensed -is/-us stem + sā ti boundary retain dental s.
+            p.step(Rule::Kashika("8.3.101"));
+            p.run_at("8.3.34", i_x, |t| t.set_antya("s"));
         } else if y.has_adi(SHAR) {
             p.optional_run_at("8.3.36", i_x, |t| t.set_antya("s"));
         } else if y.has_at(1, SHAR) {
@@ -532,6 +537,14 @@ fn run_shatva_rules_at_char_index(sp: &mut ShaPrakriya) -> Option<()> {
         return Some(());
     }
 
+    // Kāśikā 8.3.101: t-initial taddhitas trigger ṣ, unlike sAti.
+    if (t.is(Unadi::isi) || t.is(Unadi::usi)) && t.has_tag(T::Ru)
+        && i_char + 1 == t.len()
+        && sp.p.next_not_empty(i_term).is_some_and(|j| sp.p.has(j, |n| n.is(D::sAti)))
+    {
+        sp.try_block(Rule::Kashika("8.3.101"));
+        return Some(());
+    }
     // Various niyamas on shatva
     // -------------------------
     let maybe_i_upasarga = sp.p.find_prev_where(i_term, |t| t.is_upasarga());

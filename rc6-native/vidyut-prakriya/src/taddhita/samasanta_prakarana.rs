@@ -297,7 +297,11 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
             optional_add("5.4.112", p, wac);
         }
     } else if p.is_bahuvrihi() {
-        if ordinal && uttara.has_text_in(&["pramARI","paYcamI","daSamI"]) {
+        if female && meaning(Samjnayam) && uttara.has_text("bAhu") {
+            // Named feminine bAhu compound: retain its obligatory ūṅ path
+            // (4.1.67), rather than inserting residual kap first.
+            p.step("4.1.67");
+        } else if ordinal && uttara.has_text_in(&["pramARI","paYcamI","daSamI"]) {
             add("5.4.116",p,ap);
         } else if wound && purva.has_text("dakziRa") && uttara.has_text("Irma") {
             p.run_at("5.4.126",i_uttara,|t| t.set_text("Irman"));

@@ -870,6 +870,7 @@ fn try_change_final_s_and_others(p: &mut Prakriya) -> Option<()> {
                 p.run_at("8.2.72", i, |t| t.set_antya("d"));
             } else if is_sa_sajush
                 && !t.has_tag(T::FlagNoRutva)
+                && !t.has_tag(T::FlagAntyaAcSandhi)
                 && !(p.nlp_mode() && p.next_not_empty(i).is_none())
             {
                 // agnir atra, sajUr ftuBiH, ...

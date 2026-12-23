@@ -167,7 +167,12 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
 
     let dhatu = pp.p.get(i)?;
 
-    if dhatu.has_u("vada~") && pp.p.config.scl_context == crate::SclContext::CollectiveHumanSpeech
+    if dhatu.has_u("jana~") && dhatu.has_gana(Gana::Juhotyadi)
+        && pp.p.config.scl_context == crate::SclContext::ReciprocalJan
+        && pp.p.terms()[..i].iter().filter(|t|!t.is_empty()).map(|t|t.text.as_str()).eq(["vi","ati"])
+    {
+        pp.atma("1.3.14");
+    } else if dhatu.has_u("vada~") && pp.p.config.scl_context == crate::SclContext::CollectiveHumanSpeech
         && pp.p.terms()[..i].iter().filter(|t|t.is_upasarga()).map(|t|t.u.as_deref().unwrap_or("")).eq(["sam","pra"])
     {
         pp.atma("1.3.48");
@@ -396,29 +401,28 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
 
         let default = "1.3.74";
         let mula = pp.p.get(i - 1)?;
-        // -3 since list is [upasarga, sup-luk, dhatu, nic].
-        // let has_aa = i >= 3 && pp.p.has(i - 3, |t| t.has_u(U::AN));
-        // let has_pari = i >= 3 && pp.p.has(i - 3, |t| t.has_u(U::pari));
+        // An explicitly scoped semantic exception, not an inference from Ric alone.
+        let ctx = pp.p.config.scl_context == crate::SclContext::CausativeAgentBenefit;
+        let prefix = pp.p.terms()[..i-1].iter().filter(|t| t.is_upasarga()).last();
+        let has_aa = prefix.is_some_and(|t| t.is(U::AN));
+        let has_pari = prefix.is_some_and(|t| t.is(U::pari));
         if mula.has_u_in(BUDH_ADI) {
-            // boDayati, ...
             pp.para("1.3.86");
-        // TODO: "akartraBiprAye SezAd iti parasmEpadaM syAdeva" -- so, how should we even model
-        // this rule?
-        /*
-        } else if (mula.has_u("pA\\") && mula.has_gana(Gana::Bhvadi))
-            || mula.has_u("damu~")
-            || (has_aa && mula.has_u("yama~"))
-            || (has_aa && mula.has_u("yasu~"))
-            || (has_pari && mula.has_u("mu\\ha~"))
-            || mula.has_u_in(&["ruca~\\", "nftI~", "vada~", "va\\sa~"])
+        } else if ctx && (
+            (mula.has_u("pA\\") && mula.has_gana(Gana::Bhvadi))
+            || (mula.has_u("damu~") && mula.has_gana(Gana::Divadi))
+            || (has_aa && mula.has_u("yama~") && mula.has_gana(Gana::Bhvadi))
+            || (has_aa && mula.has_u("yasu~") && mula.has_gana(Gana::Divadi))
+            || (has_pari && mula.has_u("mu\\ha~") && mula.has_gana(Gana::Divadi))
+            || (mula.has_u("ruca~\\") && mula.has_gana(Gana::Bhvadi))
+            || (mula.has_u("nftI~") && mula.has_gana(Gana::Divadi))
+            || (mula.has_u_in(&["vada~", "va\\sa~"]) && mula.has_gana(Gana::Bhvadi)))
         {
-            // pAyayate, ...
             pp.p.step("1.3.89");
             pp.atma(default);
-        } else if mula.has_u("De\\w") {
+        } else if ctx && mula.has_u("De\\w") && mula.has_gana(Gana::Bhvadi) {
             pp.p.step(Varttika("1.3.89.1"));
             pp.atma(default);
-        */
         } else {
             // corayati, corayate
             pp.optional_atma(default);

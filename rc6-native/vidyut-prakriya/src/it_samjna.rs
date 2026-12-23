@@ -223,7 +223,8 @@ pub fn run(p: &mut Prakriya, i_term: usize) -> Result<()> {
         };
 
         if HAL.contains(antya) && !irit {
-            let quantity_shas = t.is(D::Sas) && p.has_artha(crate::args::Artha::Taddhita(crate::args::TaddhitaArtha::QuantityKaraka));
+            let quantity_shas = t.is(D::Sas) && (p.has_artha(crate::args::Artha::Taddhita(crate::args::TaddhitaArtha::QuantityKaraka))
+                || p.has_artha(crate::args::Artha::Taddhita(crate::args::TaddhitaArtha::DistributiveKaraka)));
             let vibhaktau_tusmah = (t.is_vibhakti() || quantity_shas) && TUSMA.contains(antya);
 
             // Not sure how this is supposed to work:

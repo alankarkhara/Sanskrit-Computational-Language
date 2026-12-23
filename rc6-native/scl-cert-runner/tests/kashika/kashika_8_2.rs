@@ -1010,3 +1010,283 @@ fn sutra_8_2_81() {
     assert_has_sup_6p("adas", Pum, &["amIzAm"]);
     assert_has_sup_7p("adas", Pum, &["amIzu"]);
 }
+
+// CERT59 local diagnostic: fix the source transcription typo in the second
+// expected result. Do not admit the unrelated extra candidate seen at CERT58.
+#[ignore = "known engine overgeneration; forced diagnostic"]
+#[test]
+fn cert59_review_8_2_66() {
+    let pada = Pada::from_text;
+    assert_has_vakya(&pada("agnis"), &pada("atra"), &["agnir atra"]);
+    assert_has_vakya(&pada("vAyus"), &pada("atra"), &["vAyur atra"]);
+    let jush = krdanta(&[], &d("juzI~\\", Tudadi), Krt::kvip);
+    let sajush = bahuvrihi("sa", jush, false);
+    let sajuh = Subanta::new(&sajush, Stri, Vibhakti::Prathama, Vacana::Eka).into();
+    assert_has_vakya(&sajuh, &pada("ftuBis"), &["sajUr ftuBiH"]);
+    assert_has_vakya(&sajuh, &pada("deveBiH"), &["sajUr deveBiH"]);
+}
+
+// CERT60: distinguish the uninflected krt base from the completed pada.
+// These focused tests retain the historical fixtures independently.
+#[test]
+fn cert60_review_8_2_33_pada() {
+    let base = krdanta(&[], &d("dru\\ha~", Divadi), Krt::kvip);
+    assert_has_sup_1s(&base, Pum, &["Druk", "Druw"]);
+}
+
+#[test]
+fn cert60_review_8_2_36_pada() {
+    let base = krdanta(&[], &d("o~vrascU~", Tudadi), Krt::kvip);
+    assert_has_sup_1s(&base, Pum, &["vfw"]);
+}
+
+#[test]
+fn cert60_review_8_2_37_pada() {
+    let base = krdanta(&[], &d("bu\\Da~\\", Divadi), Krt::kvip);
+    assert_has_sup_1s(&base, Pum, &["But"]);
+}
+
+// CERT60 candidate replacement of the complete historical group; not independent approval.
+#[test]
+fn cert60_full_8_2_33() {
+    let druh = d("dru\\ha~", Divadi);
+    assert_has_krdanta(&[], &druh, Krt::tfc, &["drogDf", "droQf", "drohitf"]);
+    assert_has_sup_1s(&krdanta(&[], &druh, Krt::kvip), Pum, &["Druk", "Druw"]);
+    let muh = d("mu\\ha~", Divadi);
+    assert_has_krdanta(&["ud"], &muh, Krt::tfc, &["unmogDf", "unmoQf", "unmohitf"]);
+    // TODO: why muN?
+    // assert_has_krdanta(&[], &muh, Krt::kvip, &["muk", "muN"]);
+    let snuh = d("zRu\\ha~", Divadi);
+    assert_has_krdanta(
+        &["ud"],
+        &snuh,
+        Krt::tfc,
+        &["utsnogDf", "utsnoQf", "utsnohitf"],
+    );
+    assert_has_sup_1s(&krdanta(&["ud"], &snuh, Krt::kvip), Pum, &["utsnuk", "utsnuw"]);
+    let snih = d("zRi\\ha~", Divadi);
+    assert_has_krdanta(&[], &snih, Krt::tfc, &["snegDf", "sneQf", "snehitf"]);
+    assert_has_sup_1s(&krdanta(&[], &snih, Krt::kvip), Pum, &["snik", "sniw"]);
+}
+
+// CERT60 candidate replacement of the complete historical group; not independent approval.
+#[test]
+fn cert60_full_8_2_36() {
+    let vrasc = d("o~vrascU~", Tudadi);
+    assert_has_krdanta(&[], &vrasc, Krt::tfc, &["vrazwf", "vraScitf"]);
+    assert_has_krdanta(&[], &vrasc, Krt::tumun, &["vrazwum", "vraScitum"]);
+    assert_has_krdanta(&[], &vrasc, Krt::tavya, &["vrazwavya", "vraScitavya"]);
+    assert_has_sup_1s(&krdanta(&[], &vrasc, Krt::kvip), Pum, &["vfw"]);
+
+    let bhrasj = d("Bra\\sja~^", Tudadi);
+    assert_has_krdanta(&[], &bhrasj, Krt::tfc, &["Brazwf", "Barzwf"]);
+    assert_has_krdanta(&[], &bhrasj, Krt::tumun, &["Brazwum", "Barzwum"]);
+    assert_has_krdanta(&[], &bhrasj, Krt::tavya, &["Brazwavya", "Barzwavya"]);
+    assert_has_sup_1s(&krdanta(&[], &bhrasj, Krt::kvip), Pum, &["Bfw"]);
+
+    let sfj = d("sf\\ja~\\", Tudadi);
+    assert_has_krdanta(&[], &sfj, Krt::tfc, &["srazwf"]);
+    assert_has_krdanta(&[], &sfj, Krt::tumun, &["srazwum"]);
+    assert_has_krdanta(&[], &sfj, Krt::tavya, &["srazwavya"]);
+    assert_has_sup_1s(&krdanta(&[], &sfj, Krt::kvip), Pum, &["sfw"]);
+
+    let mfj = d("mfjU~", Adadi);
+    assert_has_krdanta(&[], &mfj, Krt::tfc, &["mArzwf", "mArjitf"]);
+    assert_has_krdanta(&[], &mfj, Krt::tumun, &["mArzwum", "mArjitum"]);
+    assert_has_krdanta(&[], &mfj, Krt::tavya, &["mArzwavya", "mArjitavya"]);
+    assert_has_sup_1s(&krdanta(&[], &mfj, Krt::kvip), Pum, &["mfw"]);
+
+    let yaj = d("ya\\ja~^", Bhvadi);
+    assert_has_krdanta(&[], &yaj, Krt::tfc, &["yazwf"]);
+    assert_has_krdanta(&[], &yaj, Krt::tumun, &["yazwum"]);
+    assert_has_krdanta(&[], &yaj, Krt::tavya, &["yazwavya"]);
+
+    let raj = d("rAjf~^", Bhvadi);
+    assert_has_sup_1s(&krdanta(&[], &raj, Krt::kvip), Pum, &["rAw"]);
+
+    let bhraj = d("BrAjf~\\", Bhvadi);
+    assert_has_sup_1s(&krdanta(&[], &bhraj, Krt::kvip), Pum, &["BrAw"]);
+
+    let prach = d("pra\\Ca~", Tudadi);
+    assert_has_krdanta(&[], &prach, Krt::tfc, &["prazwf"]);
+    assert_has_krdanta(&[], &prach, Krt::tumun, &["prazwum"]);
+    assert_has_krdanta(&[], &prach, Krt::tavya, &["prazwavya"]);
+
+    let lish = d("li\\Sa~", Tudadi);
+    assert_has_krdanta(&[], &lish, Krt::tfc, &["lezwf"]);
+    assert_has_krdanta(&[], &lish, Krt::tumun, &["lezwum"]);
+    assert_has_krdanta(&[], &lish, Krt::tavya, &["lezwavya"]);
+    assert_has_sup_1s(&krdanta(&[], &lish, Krt::kvip), Pum, &["liw"]);
+
+    let vish = d("vi\\Sa~", Tudadi);
+    assert_has_krdanta(&[], &vish, Krt::tfc, &["vezwf"]);
+    assert_has_krdanta(&[], &vish, Krt::tumun, &["vezwum"]);
+    assert_has_krdanta(&[], &vish, Krt::tavya, &["vezwavya"]);
+    assert_has_sup_1s(&krdanta(&[], &vish, Krt::kvip), Pum, &["viw"]);
+
+    // TODO: others
+}
+
+// CERT60 candidate replacement of the complete historical group; not independent approval.
+#[test]
+fn cert60_full_8_2_37() {
+    let budh = d("bu\\Da~\\", Divadi);
+    assert_has_lrt(&[], &budh, &["Botsyate"]);
+    assert_has_dhvam(&[], &budh, Lun, &["aBudDvam"]);
+    assert_has_sup_1s(&krdanta(&[], &budh, Krt::kvip), Pum, &["But"]);
+
+    let guh = d("guhU~^", Bhvadi);
+    assert_has_ta(&["ni"], &guh, Lrt, &["niGokzyate", "nigUhizyate"]);
+    assert_has_dhvam(
+        &["ni"],
+        &guh,
+        Lun,
+        &["nyaGUQvam", "nyaGukzaDvam", "nyagUhiDvam", "nyagUhiQvam"],
+    );
+    assert_has_sup_1s(&krdanta(&[], &guh, Krt::kvip), Pum, &["Guw"]);
+
+    let duh = d("du\\ha~^", Adadi);
+    assert_has_ta(&[], &duh, Lrt, &["Dokzyate"]);
+    assert_has_dhvam(&[], &duh, Lun, &["aDugDvam", "aDukzaDvam"]);
+    assert_has_sup_1s(&krdanta(&[], &duh, Krt::kvip), Pum, &["Duk"]);
+
+    // baS?
+    assert_has_lrt(&[], &d("kru\\Da~", Divadi), &["krotsyati"]);
+
+    // Jazantasya?
+    assert_has_tip(&[], &d("qudA\\Y", Juhotyadi), Lrt, &["dAsyati"]);
+
+    // sDvoH?
+    assert_has_krdanta(&[], &budh, Krt::tfc, &["bodDf"]);
+    assert_has_krdanta(&[], &budh, Krt::tumun, &["bodDum"]);
+    assert_has_krdanta(&[], &budh, Krt::tavya, &["bodDavya"]);
+
+    // TODO: others
+}
+
+// CERT61: Nyasa identifies an upapada compound, not a bahuvrihi.
+#[test]
+fn cert61_8_2_66_upapada() {
+    let pada = Pada::from_text;
+    let juz = d("juzI~\\", Tudadi);
+    let sajuz = upapada_krdanta("saha", &[], &juz, Krt::kvip);
+    let sajuh = Subanta::new(&sajuz, Stri, Vibhakti::Prathama, Vacana::Eka).into();
+    assert_has_vakya(&pada("agnis"), &pada("atra"), &["agnir atra"]);
+    assert_has_vakya(&pada("vAyus"), &pada("atra"), &["vAyur atra"]);
+    assert_has_vakya(&sajuh, &pada("ftuBis"), &["sajUr ftuBiH"]);
+    assert_has_vakya(&sajuh, &pada("deveBiH"), &["sajUr deveBiH"]);
+}
+
+// 8.2.2: ordinary ch-sandhi can see n-lopa; pit-krt augmentation cannot.
+#[test]
+fn cert61_8_2_2_tuk_boundary() {
+    let vftrahan = upapada_krdanta("vftra", &[], &d("ha\\na~", Adadi), Krt::kvip);
+    assert_has_sup_3d(&vftrahan, Pum, &["vftrahaByAm"]);
+    // The Kashika explicitly gives vftrahacCatram.
+    assert_has_sasthi_tatpurusha(&vftrahan, "Catra", &["vftrahacCatra"]);
+    // An n-lopa before a vowel retains the established ordinary sandhi.
+    assert_has_sasthi_tatpurusha("rAjan", "indra", &["rAjendra"]);
+}
+
+// CERT63: distinct homographic dhatupatha entries, not a global it override.
+#[test]
+fn cert63_8_2_29() {
+    let lasj = d("o~lasjI~\\", Tudadi);
+    assert_has_krdanta(&[], &lasj, Krt::kta, &["lagna"]);
+    assert_has_krdanta(&[], &lasj, Krt::ktavatu, &["lagnavat"]);
+    assert_has_krdanta(&[], &d("wuma\\sjo~", Tudadi), Krt::kta, &["magna"]);
+    assert_has_krdanta(&[], &d("takzU~", Bhvadi), Krt::kta, &["tazwa"]);
+    assert_has_krdanta(&[], &d("takzU~", Bhvadi), Krt::ktavatu, &["tazwavat"]);
+    assert_has_krdanta(&[], &d("takza~", Bhvadi), Krt::kta, &["takzita"]);
+    assert_has_krdanta(&[], &d("takza~", Bhvadi), Krt::ktavatu, &["takzitavat"]);
+}
+
+fn cert63_forms(dhatu: &vidyut_prakriya::args::Dhatu, krt: Krt,
+    context: vidyut_prakriya::SclContext) -> Vec<String> {
+    let v = vidyut_prakriya::Vyakarana::builder().scl_context(context).build();
+    let mut texts: Vec<_> = v.derive_krdantas(&krdanta(&[], dhatu, krt)).iter()
+        .map(|p| p.text()).collect();
+    texts.sort(); texts.dedup(); texts
+}
+
+#[test]
+fn cert63_8_2_46() {
+    use vidyut_prakriya::SclContext as C;
+    let kshi = d("kzi\\", Bhvadi);
+    assert_eq!(cert63_forms(&kshi, Krt::kta, C::KshiNonNyat), ["kzIRa"]);
+    assert_eq!(cert63_forms(&kshi, Krt::kta, C::KshiCurseOrWretchedness), ["kzIRa","kzita"]);
+    assert_has_krdanta(&[], &kshi, Krt::kta, &["kzita"]);
+    assert_eq!(cert63_forms(&kshi, Krt::ktavatu, C::KshiNonNyat), ["kzIRavat"]);
+    assert_eq!(cert63_forms(&d("Bi\\di~^r",Rudhadi), Krt::kta, C::KshiNonNyat), ["Binna"]);
+}
+
+#[test]
+fn cert63_8_2_47() {
+    use vidyut_prakriya::SclContext as C;
+    let shyai = d("SyE\\N", Bhvadi);
+    assert_eq!(cert63_forms(&shyai, Krt::kta, C::ShyaiSolidification), ["SIna"]);
+    assert_eq!(cert63_forms(&shyai, Krt::kta, C::ShyaiContact), ["SIta"]);
+    assert_has_krdanta(&[], &shyai, Krt::kta, &["SyAna"]);
+}
+#[test]
+fn cert63_8_2_59() {
+    use vidyut_prakriya::SclContext as C;
+    let bhid = d("Bi\\di~^r", Rudhadi);
+    assert_eq!(cert63_forms(&bhid, Krt::kta, C::BittaShard), ["Bitta"]);
+    assert_has_krdanta(&[], &bhid, Krt::kta, &["Binna"]);
+    assert_eq!(cert63_forms(&bhid, Krt::kta, C::RnaDebt), ["Binna"]);
+}
+#[test]
+fn cert63_8_2_60() {
+    use vidyut_prakriya::SclContext as C;
+    let r = d("f\\", Juhotyadi);
+    assert_eq!(cert63_forms(&r, Krt::kta, C::RnaDebt), ["fRa"]);
+    assert_has_krdanta(&[], &r, Krt::kta, &["fta"]);
+    assert_eq!(cert63_forms(&r, Krt::kta, C::BittaShard), ["fta"]);
+}
+#[test]
+fn cert63_8_2_58_partial() {
+    use vidyut_prakriya::SclContext as C;
+    let vid = d("vi\\dx~^", Tudadi);
+    assert_eq!(cert63_forms(&vid, Krt::kta, C::VittaWealthOrRecognition), ["vitta"]);
+    assert_has_krdanta(&[], &vid, Krt::kta, &["vidita","vinna"]);
+}
+
+#[test]
+fn cert64_8_2_58() {
+    use vidyut_prakriya::SclContext as C;
+    let vid=d("vi\\dx~^",Tudadi);
+    assert_eq!(cert63_forms(&vid,Krt::kta,C::VittaOrdinaryGain),["vinna"]);
+    assert_eq!(cert63_forms(&vid,Krt::kta,C::VittaWealthOrRecognition),["vitta"]);
+    assert_has_krdanta(&[],&vid,Krt::kta,&["vidita","vinna"]);
+    assert_eq!(cert63_forms(&d("Bi\\di~^r",Rudhadi),Krt::kta,C::VittaOrdinaryGain),["Binna"]);
+}
+
+#[ignore = "native denominative zero-affix interaction unresolved"]
+#[test]
+fn cert66_8_2_37_desiderative_nama() {
+    use vidyut_prakriya::args::{Dhatu,Sanadi};
+    let a=Dhatu::nama(phit("dAmaliha"),Some(Sanadi::kyac));
+    let derived=krdanta(&[],&a,Krt::kvip);
+    assert_has_sup_1s(&derived,Pum,&["dAmaliw"]);
+}
+
+#[test]
+fn cert67_8_2_37_consonant_stem_kyac() {
+    use vidyut_prakriya::args::{Dhatu, Sanadi};
+    let a=Dhatu::nama(phit("dAmalih"),Some(Sanadi::kyac));
+    assert_has_tip(&[],&a,Lat,&["dAmalihyati"]);
+    let derived=krdanta(&[],&a,Krt::kvip);
+    assert_has_sup_1s(&derived,Pum,&["dAmaliw"]);
+    assert_has_sup_1d(&derived,Pum,&["dAmalihO"]);
+    let v=vidyut_prakriya::Vyakarana::new();
+    let spec=pada(&derived,Pum,vidyut_prakriya::args::Vibhakti::Prathama,vidyut_prakriya::args::Vacana::Eka);
+    let ps=v.derive_subantas(&spec);
+    assert!(!ps.is_empty());
+    for p in ps {
+        let rules=p.history().iter().map(|s|s.rule().code()).collect::<Vec<_>>();
+        assert!(rules.contains(&"3.1.8"),"{rules:?}");
+        assert!(rules.contains(&"8.2.31"),"{rules:?}");
+        assert!(!rules.contains(&"8.2.32") && !rules.contains(&"8.2.37"),"{rules:?}");
+    }
+}

@@ -368,3 +368,34 @@ fn cert55_kim_karmadharaya_samasanta_exception() {
     assert_has_karmadharaya("kim", "rAjan", &["kiMrAjan"]);
     assert_has_karmadharaya("kim", "saKi", &["kiMsaKi"]);
 }
+
+#[test]
+fn cert66_2_1_6_neuter_brahman() {
+    use vidyut_prakriya::args::{SamasaType,Linga,Vibhakti,Vacana};
+    assert_has_avyayibhava("aDi", "strI", &["aDistri"]);
+    assert_has_avyayibhava("aDi", "kumArI", &["aDikumAri"]);
+    assert_has_avyayibhava("upa", "kumBa", &["upakumBam"]);
+    assert_has_avyayibhava("upa", "maRika", &["upamaRikam"]);
+    assert_has_avyayibhava("su", "madra", &["sumadram"]);
+    assert_has_avyayibhava("su", "magaDa", &["sumagaDam"]);
+    assert_has_avyayibhava("dur", "gavadika", &["durgavadikam"]);
+    assert_has_avyayibhava("dur", "yavana", &["duryavanam"]);
+    assert_has_avyayibhava("nir", "makzika", &["nirmakzikam"]);
+    assert_has_avyayibhava("nir", "maSaka", &["nirmaSakam"]);
+    assert_has_avyayibhava("ati", "hima", &["atihimam"]);
+    assert_has_avyayibhava("nir", "hima", &["nirhimam"]);
+    assert_has_avyayibhava("nir", "SIta", &["niHSItam", "niSSItam"]);
+    assert_has_avyayibhava("ati", "tEsfka", &["atitEsfkam"]);
+    assert_has_avyayibhava("tad", "pARini", &["tatpARini"]);
+    assert_has_avyayibhava("anu", "raTa", &["anuraTam"]);
+    assert_has_avyayibhava("prati", "arTa", &["pratyarTam"]);
+    assert_has_avyayibhava("yaTA", "Sakti", &["yaTASakti"]);
+    assert_has_avyayibhava("anu", "jyezWa", &["anujyezWam"]);
+    assert_has_avyayibhava("sa", "cakra", &["sacakram"]);
+    let a=samasa(SamasaType::Avyayibhava,vec![pada_avyaya("sa"),pada("brahman",Linga::Napumsaka,Vibhakti::Prathama,Vacana::Eka)]);
+    assert_has_samasas(&a,&["sabrahma","sabrahmam"]);
+    assert_has_avyayibhava("sa","kzatra",&["sakzatram"]);
+    assert_has_avyayibhava("sa","busa",&["sabusam"]);
+    assert_has_avyayibhava("sa","agni",&["sAgni"]);
+    assert_has_avyayibhava("sa","izwi",&["sezwi"]);
+}

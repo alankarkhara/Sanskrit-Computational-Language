@@ -1133,3 +1133,53 @@ fn cert58_review_8_3_6_negative_boundaries() {
     assert_has_sandhi("pum", "AKyaH", &["pum AKyaH"]);
     assert_has_sandhi("pum", "AcAraH", &["pum AcAraH"]);
 }
+
+// The historical group accidentally repeats putraH for three distinct inputs.
+#[test]
+fn cert64_8_3_6() {
+    assert_has_sandhi("pum", "putraH", &["pu~s putraH", "puMs putraH"]);
+    assert_has_sandhi("pum", "Palam", &["pu~s Palam", "puMs Palam"]);
+    assert_has_sandhi("pum", "calI", &["pu~S calI", "puMS calI"]);
+    assert_has_sandhi("pum", "kAma", &["pu~s kAma", "puMs kAma"]);
+    assert_has_sandhi("pum", "dAsaH", &["puM dAsaH", "pun dAsaH"]);
+    assert_has_sandhi("pum", "gavaH", &["puM gavaH", "puN gavaH"]);
+    assert_has_sandhi("pum", "kzIram", &["puM kzIram", "puN kzIram"]);
+    assert_has_sandhi("pum", "kzuram", &["puM kzuram", "puN kzuram"]);
+    assert_has_sandhi("pum", "AKyaH", &["pum AKyaH"]);
+    assert_has_sandhi("pum", "AcAraH", &["pum AcAraH"]);
+}
+
+#[test]
+fn cert64_8_3_101() {
+    let sarpis = create_krdanta("sarpis", &[], &d("sf\\px~", Bhvadi), Unadi::isi);
+    let yajus = create_krdanta("yajus", &[], &d("ya\\ja~^", Bhvadi), Unadi::usi);
+
+    assert_has_taddhita(&sarpis, T::tarap, &["sarpizwara"]);
+    assert_has_taddhita(&yajus, T::tarap, &["yajuzwara"]);
+
+    assert_has_taddhita(&sarpis, T::tamap, &["sarpizwama"]);
+    assert_has_taddhita(&yajus, T::tamap, &["yajuzwama"]);
+
+    assert_has_artha_taddhita("catur", Avasana, T::tayap, &["catuzwaya"]);
+
+    assert_has_taddhita(&sarpis, T::tva, &["sarpizwva"]);
+    assert_has_taddhita(&yajus, T::tva, &["yajuzwva"]);
+
+    assert_has_taddhita(&sarpis, T::tal, &["sarpizwA"]);
+    assert_has_taddhita(&yajus, T::tal, &["yajuzwA"]);
+
+    assert_has_taddhita(&sarpis, T::tasi, &["sarpizwas"]);
+    assert_has_taddhita(&yajus, T::tasi, &["yajuzwas"]);
+
+    // let _avis = SamasaPada::avyaya(Pratipadika::basic("Avis").into());
+    // assert_has_taddhita(&avis, T::tyap, &["Avizwya"]);
+
+    // hrasva?
+    assert_has_taddhita("gir", T::tarap, &["gIstara"]);
+    assert_has_taddhita("Dur", T::tarap, &["DUstara"]);
+
+    // tAdau?
+    assert_has_taddhita(&sarpis, T::sAti, &["sarpissAt"]);
+    assert_has_taddhita(&yajus, T::sAti, &["yajussAt"]);
+    assert_has_taddhita("agni",T::sAti,&["agnisAt"]);
+}

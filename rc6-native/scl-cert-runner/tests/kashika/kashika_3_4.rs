@@ -513,3 +513,14 @@ fn sutra_3_4_116() {
 }
 
 // 3.4.117 is chAndasa.
+
+#[test]
+fn cert66_3_4_96_source_roots() {
+    assert_has_iw(&[],&d("SAsu~\\",Adadi),Let,&["SAse","SAsE"]);
+    assert_has_iw(&[],&d("ISa~\\",Adadi),Let,&["ISe","ISE"]);
+    assert_has_jha_k(&[],&d("graha~^",Kryadi),Let,&["gfhyAnte","gfhyAntE"]);
+    assert_has_jha_k(&[],&d("va\\ca~",Adadi),Let,&["ucyAnte","ucyAntE"]);
+    assert_has_thaas(&[],&d("quDA\\Y",Juhotyadi),Let,&["daDase","daDasE","daDAse","daDAsE"]);
+    assert_has_aataam(&[],&d("matri~",Curadi),Let,&["mantrayEte"]);
+    assert_has_aathaam(&[],&d("matri~",Curadi),Let,&["mantrayETe"]);
+}

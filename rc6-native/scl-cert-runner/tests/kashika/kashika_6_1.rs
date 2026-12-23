@@ -1406,3 +1406,27 @@ fn sutra_6_1_222() {
     s.assert_has_sup_3s(&madhvac, Pum, &["maDU/cA"]);
     s.assert_has_sup_4s(&madhvac, Pum, &["maDU/ce"]);
 }
+
+#[test]
+fn cert66_6_1_109_typed_vocative() {
+    use vidyut_prakriya::{Vyakarana,args::{Pada,Linga,Vibhakti,Vacana}};
+    use std::collections::BTreeSet;
+    let v=Vyakarana::new();
+    assert_has_sandhi("agne","atra",&["agne tra"]);
+    assert_has_sandhi("vAyo","atra",&["vAyo tra"]);
+    assert_has_sandhi("daDi","atra",&["daDyatra"]);
+    assert_has_sandhi("maDu","atra",&["maDvatra"]);
+    assert_has_krdanta(&[],&d("ci\\Y",Svadi),Krt::lyuw,&["cayana"]);
+    assert_has_krdanta(&[],&d("lUY",Kryadi),Krt::lyuw,&["lavana"]);
+    for (base,stem) in [("vAyu","vAyo"),("BAnu","BAno")] {
+        let padas=[Pada::from(pada(base,Linga::Pum,Vibhakti::Sambodhana,Vacana::Eka)),Pada::nipata("iti")];
+        let ps=v.derive_vakyas(&padas);
+        let forms=ps.iter().map(|p|p.text()).collect::<BTreeSet<_>>();
+        eprintln!("{stem}: {forms:?}");
+        assert_eq!(forms,[format!("{stem}iti"),format!("{}aiti",&stem[..stem.len()-1]),format!("{}aviti",&stem[..stem.len()-1])].into_iter().collect());
+        assert!(ps.iter().any(|p|p.history().iter().any(|s|s.rule().code()=="1.1.16")));
+        assert!(ps.iter().all(|p|p.history().iter().all(|s|s.rule().code()!="6.1.109")));
+        let raw=v.derive_vakyas(&[Pada::from_text(stem),Pada::nipata("iti")]);
+        assert!(raw.iter().all(|p|p.history().iter().all(|s|s.rule().code()!="1.1.16")));
+    }
+}

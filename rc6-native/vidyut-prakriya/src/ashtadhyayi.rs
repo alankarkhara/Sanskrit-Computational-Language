@@ -280,7 +280,19 @@ fn prepare_krdanta(p: &mut Prakriya, args: &Krdanta) -> Result<()> {
         main_args.needs_dhatu_pada = false;
         let prayoga = args.prayoga().unwrap_or(Prayoga::Kartari);
         p.add_tag(prayoga.as_tag());
-        prepare_dhatu(p, args.dhatu(), main_args)?;
+        // 2.4.74: ac-conditioned yaN-luk must precede the nasal-lopa
+        // of 6.4.24. The two source-attested nasal roots otherwise lose
+        // their nasal during cached dhatu preparation, irreversibly.
+        if krt == Krt::Base(BaseKrt::ac)
+            && matches!(args.dhatu(), Dhatu::Mula(m)
+                if m.sanadi() == [Sanadi::yaN]
+                && matches!(m.aupadeshika(), "sransu~\\" | "Dvansu~\\"))
+        {
+            let luk = args.dhatu().clone().with_sanadi(&[Sanadi::yaNluk]);
+            prepare_dhatu(p, &luk, main_args)?;
+        } else {
+            prepare_dhatu(p, args.dhatu(), main_args)?;
+        }
     }
 
     if let Some(la) = args.lakara() {
@@ -294,7 +306,21 @@ fn prepare_krdanta(p: &mut Prakriya, args: &Krdanta) -> Result<()> {
                 _ => {}
             }
         }
+        if p.config.scl_context == crate::SclContext::EffortlessAgent
+            && krt == Krt::Base(BaseKrt::Satf) && la == Lakara::Lat
+            && (p.terms().iter().any(|t|t.has_u("i\\N"))
+                || p.terms().iter().any(|t|t.has_u("Df\\N"))
+                    && p.terms().iter().any(|t|t.is_ni_pratyaya()))
+        {
+            p.add_tag(PT::Parasmaipada);
+        }
         add_lakara_and_decide_pada(p, la);
+    }
+
+    if args.dhatu().sanadi().is_empty() && args.lakara().is_none() {
+        if let Krt::Base(base) = krt {
+            ardhadhatuka::direct_krt_base_adesha(p, base);
+        }
     }
 
     let added = match args.krt() {
@@ -922,7 +948,36 @@ fn run_main_rules(p: &mut Prakriya, dhatu_args: Option<&Dhatu>, args: MainArgs) 
                 // The `n` of an n-stem member of a samasa is deleted by 8.2.7 before vowel sandhi,
                 // as if the rule were siddha: rAjan + indra -> rAjendra, not *rAjaindra.
                 // (Otherwise, the `n` would stand between the two vowels until the tripadi.)
+                // Remember only the nasal-final compound members that can
+                // expose a vowel immediately before a non-affix ch.
+                // 8.2.2 blocks the pit-krt tuk caused by n-lopa, not the
+                // ordinary ch-triggered tuk (Kashika: vrtrahacchatram).
+                let nasal_boundaries: Vec<_> = (0..p.terms().len())
+                    .filter_map(|i| {
+                        // Match the nasal-lopa eligibility of pada_8_2:
+                        // a kvip base can retain its dhatu plus an empty krt.
+                        let prati = p.get(i)?;
+                        let is_kvip_prati = prati.is_dhatu()
+                            && p.has(i + 1, |t| t.is_krt() && t.is_empty());
+                        if !prati.has_antya('n') || !(prati.is_pratipadika() || is_kvip_prati) {
+                            return None;
+                        }
+                        let j = p.next_not_empty(i)?;
+                        if p.has(j, |t| t.has_adi('C') && !t.is_krt() && !t.is_abhyasa()) {
+                            Some((i, j))
+                        } else {
+                            None
+                        }
+                    })
+                    .collect();
                 tripadi::try_na_lopa(p);
+                for (i, j) in nasal_boundaries {
+                    if p.has(i, |t| t.antya().is_some_and(crate::sounds::is_hrasva))
+                        && p.has(j, |t| t.has_adi('C'))
+                    {
+                        p.run_at("6.1.73", j, |t| t.set_adi("tC"));
+                    }
+                }
             }
             ac_sandhi::try_sup_sandhi_after_angasya(p);
             ac_sandhi::run_common(p);

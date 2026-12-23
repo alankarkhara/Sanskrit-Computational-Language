@@ -589,3 +589,26 @@ fn cert58_review_4_2_87() {
     assert_has_taddhita("naqa", T::qmatup, &["naqvat"]);
     assert_has_taddhita("vetasa", T::qmatup, &["vetasvat"]);
 }
+
+// CERT59 local proposal: source attests ulUKala (aspirated K), not ulUkala.
+#[test]
+fn cert59_review_4_2_92() {
+    assert_has_taddhita("rAzwra", T::Ga, &["rAzwriya"]);
+    assert_has_taddhita("avArapAra", T::Ka, &["avArapArIRa"]);
+    assert_has_taddhita("cakzus", T::aR, &["cAkzuza"]);
+    assert_has_taddhita("SravaRa", T::aR, &["SrAvaRa"]);
+    assert_has_taddhita("dfzad", T::aR, &["dArzada"]);
+    assert_has_taddhita("ulUKala", T::aR, &["OlUKala"]);
+    assert_has_taddhita("aSva", T::aR, &["ASva"]);
+    assert_has_taddhita("catur", T::aR, &["cAtura"]);
+    assert_has_taddhita("caturdaSI", T::aR, &["cAturdaSa"]);
+}
+
+#[test]
+fn cert64_4_2_115() {
+    // Śaiṣika scope, not an untyped request that also licenses 5.1.1.
+    assert_has_artha_taddhita("Bavat",TatraJata,T::Wak,&["BAvatka"]);
+    assert_has_artha_taddhita("Bavat",TatraJata,T::Cas,&["BavadIya"]);
+    assert_has_artha_taddhita("Bavat",TatraJata,T::Ca,&[]);
+    assert_has_taddhita("Bavat",T::Ca,&["BavatIya"]); // separate 5.1.1 contract
+}

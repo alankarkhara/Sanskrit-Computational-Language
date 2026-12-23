@@ -91,10 +91,31 @@ pub enum SclContext {
     BittaShard,
     /// Explicit debt or deferred obligation (8.2.60).
     RnaDebt,
+    /// Explicit non-bhava/karman sense of kṣi (6.4.60).
+    KshiNonNyat,
+    /// Explicit curse or wretchedness, optional lengthening (6.4.61).
+    KshiCurseOrWretchedness,
+    /// Explicit agent-benefit causative in the listed 1.3.89 scope.
+    CausativeAgentBenefit,
+    /// Explicit ordinary (non-exclusion) cakṣ meaning in tested ārdhadhātuka krt forms.
+    CakshArdhadhatuka,
+    /// Explicit ordinary gain (not wealth or recognition) of Tudadi vid.
+    VittaOrdinaryGain,
     /// Resident at the same school or tīrtha.
     SameSchool,
     /// Shared womb (bounded samānodara derivative).
     SameWomb,
+    /// Research-only Kāśikā 8.4.63 dental retention at explicit pada boundaries.
+    /// Does not alter the default 8.4.40 contract.
+    KasikaDentalShaVariants,
+    /// Explicit worship sense of ancu (7.2.53; 6.4.30).
+    AncWorship,
+    /// Explicit motion sense of ancu; worship-specific exceptions are excluded.
+    AncMotion,
+    /// Explicit reciprocal action (1.3.14), bounded to the source-attested jan construction.
+    ReciprocalJan,
+    /// Easily accomplished action (3.2.130).
+    EffortlessAgent,
 }
 
 /// An interface to the Ashtadhyayi and its related works.

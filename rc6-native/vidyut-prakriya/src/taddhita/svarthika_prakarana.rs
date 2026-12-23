@@ -27,11 +27,11 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
     if tp.p.artha().is_some() {
         for (context, rule) in [(DistributiveUnits,"5.4.1"),(FineOrGrant,"5.4.2")] {
             tp.with_context(context, |tp| {
-                let units = tp.p.get(i_prati).is_some_and(|t| t.has_text_in(&["pAda","Sata"]));
+                let units = tp.p.get(i_prati).is_some_and(|t| t.has_text_in(&["pAda","Sata","pAd"]));
                 let number = tp.p.terms()[..i_prati].iter().any(|t| t.is_sankhya());
                 if units && number && tp.p.terms().iter().any(|t| t.is_samasa()) {
                     tp.try_add_with(rule, vun, |p| {
-                        p.set(i_prati, |t| t.set_antya(""));
+                        p.set(i_prati, |t| {if t.has_antya('a') {t.set_antya("");}});
                         p.add_tag(PT::Stri);
                     });
                 }
@@ -40,6 +40,11 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
         tp.with_context(NonDirectionFeminine, |tp| {
             if tp.p.terms().iter().any(|t| t.is_dhatu() && t.has_u_in(&["ancu~","ancu~^"])) {
                 tp.try_add("5.4.8", Ka);
+            }
+        });
+        tp.with_context(DistributiveKaraka, |tp| {
+            if tp.prati().is_sankhya() || tp.prati().has_text_in(&["eka","dvi","tri","catur","kArzApaRa","karzApaRa","mAza","pAda"]) {
+                tp.try_add("5.4.43", Sas);
             }
         });
         tp.with_context(QuantityKaraka, |tp| {

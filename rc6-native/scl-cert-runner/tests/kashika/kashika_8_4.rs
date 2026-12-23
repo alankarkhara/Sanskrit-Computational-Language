@@ -800,3 +800,73 @@ fn sutra_8_4_63() {
 
 #[test]
 fn skip_sutra_8_4_68() {}
+
+// CERT59 research diagnostic: source-attested membership only, not an exact-set
+// claim. The old 8.4.40 and 8.4.63 contracts conflict; do not promote without
+// independent reconciliation of full versus rule-local derivations.
+#[ignore = "unresolved precedence conflict; forced diagnostic"]
+#[test]
+fn cert59_review_8_4_63_attested_membership() {
+    let v = Vyakarana::new();
+    for (left, aspirated, dental) in [
+        ("agnicit", "agnicicCete", "agnicitSete"),
+        ("somasut", "somasucCete", "somasutSete"),
+    ] {
+        let padas = [Pada::from_text(left), Pada::from_text("Sete")];
+        let actual: Vec<String> = v.derive_vakyas(&padas).iter().map(|p| p.text()).collect();
+        assert!(actual.iter().any(|s| s == aspirated), "missing attested aspirated output: {:?}", actual);
+        assert!(actual.iter().any(|s| s == dental), "missing attested dental output: {:?}", actual);
+    }
+}
+
+// CERT62: separately declared source variant inventory. Do not change the
+// original two incompatible unqualified contracts.
+#[test]
+fn cert62_8_4_63_scoped_inventory() {
+    use std::collections::BTreeSet;
+    use vidyut_prakriya::SclContext;
+    let legacy = Vyakarana::new();
+    let research = Vyakarana::builder().scl_context(SclContext::KasikaDentalShaVariants).build();
+    let forms = |v: &Vyakarana, l, r| -> BTreeSet<String> {
+        v.derive_vakyas(&[Pada::from_text(l), Pada::from_text(r)])
+            .iter().map(|p| p.text()).collect()
+    };
+    for (l, palatal, aspirated, dental) in [
+        ("agnicit", "agnicicSete", "agnicicCete", "agnicitSete"),
+        ("somasut", "somasucSete", "somasucCete", "somasutSete"),
+    ] {
+        assert_eq!(forms(&legacy, l, "Sete"), [palatal, aspirated].map(str::to_string).into_iter().collect());
+        assert_eq!(forms(&research, l, "Sete"), [palatal, aspirated, dental].map(str::to_string).into_iter().collect());
+    }
+    for (l, r) in [("vAk","Sete"), ("svaliw","Sete"), ("trizWup","Sete"),
+        ("agnicit","cinoti"), ("agnicit","CAdayati"), ("agnicit","jayati"),
+        ("agnicit","S"), ("agnicitSete",""), ("agnicit","Sma") ] {
+        assert_eq!(forms(&legacy,l,r), forms(&research,l,r), "scope {l}+{r}");
+    }
+    let paths = research.derive_vakyas(&[Pada::from_text("agnicit"), Pada::from_text("Sete")]);
+    let dental = paths.iter().find(|p|p.text()=="agnicitSete").unwrap();
+    assert!(dental.rule_choices().iter().any(|c|c.rule()==Rule::Ashtadhyayi("8.4.40") && c.decision()==Decision::Decline));
+    assert!(!dental.history().iter().any(|s|s.rule()==Rule::Ashtadhyayi("8.4.63")));
+}
+
+// Full five-example adjudication of the frozen 8.4.63 group. Correct the
+// śvaliṭ transliteration in the candidate only, and use the legacy context
+// for the three examples that have no dental-retention conflict.
+#[test]
+fn cert62_8_4_63_complete_adjudication() {
+    use std::collections::BTreeSet;
+    use vidyut_prakriya::SclContext;
+    let v=Vyakarana::new();
+    let research=Vyakarana::builder().scl_context(SclContext::KasikaDentalShaVariants).build();
+    for (engine,l,expected) in [
+        (&v,"vAk",vec!["vAkCete","vAkSete"]),
+        (&research,"agnicit",vec!["agnicicCete","agnicicSete","agnicitSete"]),
+        (&research,"somasut",vec!["somasucCete","somasucSete","somasutSete"]),
+        (&v,"Svaliw",vec!["SvaliwCete","SvaliwSete"]),
+        (&v,"trizWup",vec!["trizWupCete","trizWupSete"]),
+    ] {
+        let actual=engine.derive_vakyas(&[Pada::from_text(l),Pada::from_text("Sete")])
+            .iter().map(|p|p.text()).collect::<BTreeSet<_>>();
+        assert_eq!(actual,expected.into_iter().map(str::to_string).collect(),"input {l}");
+    }
+}

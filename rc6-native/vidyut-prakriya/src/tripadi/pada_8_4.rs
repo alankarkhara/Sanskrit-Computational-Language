@@ -127,6 +127,12 @@ fn try_natva_for_span(
     } else if is_last {
         // akurvan, caran, ...
         ip.p.step("8.4.37");
+    } else if i_x != i_y && ip.p.stage != Stage::Vakya
+        && x.has_u_in(&["pra", "nir", "antar", "Sara", "ikzu", "plakza", "Amra", "kArzya", "Kadira", "pIyUkza"])
+        && y.has_u("vana") && y.is_samasa()
+    {
+        // 8.4.5 applies to the compound member vana independently of naming.
+        ip.run_for_char("8.4.5", i_n, "R");
     } else if x.is_upasarga() || x.has_u("antar") {
         // Allow "antar" per 1.4.65.v1.
         // Check !is_pratyaya to allow nirvAna -> nirvARa
@@ -293,6 +299,13 @@ fn try_natva_for_span(
                 let i_z = ip.p.find_prev_where(i_y, |t| !t.is_empty())?;
                 let z = ip.p.get(i_z)?;
 
+                // Root-final n before the separately retained Vedic in
+                // affix is not a nominal-stem-final n, num, or vibhakti.
+                if ip.p.is_chandasi() && y.has_u_in(&["vanu~\\", "zaRa~"])
+                    && ip.p.has(i_y + 1, |t| t.is(crate::args::BaseKrt::in_))
+                {
+                    return None;
+                }
                 if is_ekac_uttarapada(ip.p, i_x, i_y) && i_z == i_x
                     || (z.text.len() == 1
                         && (y.is_vibhakti() || y.is_pratyaya() || y.has_tag(T::FlagNum))
@@ -432,6 +445,18 @@ fn stu_to_swu(c: char) -> Option<&'static str> {
     Some(res)
 }
 
+// CERT62: source-bound research profile. Only a final dental stop at a pada
+// boundary before sh + aT can take the additional unassimilated branch.
+// The default engine retains its historical behavior.
+fn kasika_dental_sha_boundary(ip: &IndexPrakriya, x: &CharIndex, y: &CharIndex) -> bool {
+    ip.p.config.scl_context == crate::SclContext::KasikaDentalShaVariants
+        && matches!(ip.char_at(x), 't' | 'd')
+        && ip.char_at(y) == 'S'
+        && x.i_term != y.i_term && y.i_char == 0
+        && ip.p.is_pada(x.i_term)
+        && ip.next(y).is_some_and(|z| z.i_term == y.i_term && AT.contains(ip.char_at(&z)))
+}
+
 fn try_change_stu_to_parasavarna(ip: &mut IndexPrakriya) {
     const SCU: Set = s(&["S", "cu~"]);
     const SWU: Set = s(&["z", "wu~"]);
@@ -444,6 +469,15 @@ fn try_change_stu_to_parasavarna(ip: &mut IndexPrakriya) {
         let i_y = ip.next(i_x)?;
         let y = ip.char_at(&i_y);
 
+        if kasika_dental_sha_boundary(ip, i_x, &i_y) {
+            // The alternative leaves the dental unchanged. Record the actual
+            // decision, not a fictitious substitution step.
+            if ip.p.decide("8.4.40") == Some(crate::Decision::Decline) {
+                ip.p.log_declined("8.4.40");
+                return Some(i_y);
+            }
+            ip.p.log_accepted("8.4.40");
+        }
         let stu_x = STU.contains(x);
         if (stu_x && SCU.contains(y)) || (SCU.contains(x) && STU.contains(y)) {
             if x == 'S' {
@@ -734,6 +768,11 @@ fn try_to_savarna(ip: &mut IndexPrakriya) {
         };
         let z = ip.char_at(&i_z);
 
+        if kasika_dental_sha_boundary(ip, i_x, &i_y) {
+            // An unassimilated dental branch is paired with unchanged ś,
+            // never with a newly aspirated palatal (t + ch).
+            return Some(i_y);
+        }
         if JHAY.contains(x) && y == 'S' && AT.contains(z) {
             let term = ip.term_at(i_x);
             // Exception for akSAsIt, etc

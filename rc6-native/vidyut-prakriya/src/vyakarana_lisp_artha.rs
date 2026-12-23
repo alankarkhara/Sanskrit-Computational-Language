@@ -355,6 +355,7 @@ pub const TADDHITA_ARTHA_LABELS: &[(TaddhitaArtha, &str)] = &[
     (FineOrGrant, "fine-or-grant"),
     (NonDirectionFeminine, "non-direction-feminine"),
     (QuantityKaraka, "quantity-karaka"),
+    (DistributiveKaraka, "distributive-karaka"),
     (SourceExceptLeaveDescend, "source-except-leave-descend"),
     (NonAgentConduct, "non-agent-conduct"),
     (NonAgentLossOrFault, "non-agent-loss-or-fault"),
@@ -393,6 +394,7 @@ pub const TADDHITA_ARTHA_LABELS: &[(TaddhitaArtha, &str)] = &[
     (EasternSettlementResidence, "eastern-settlement-residence"),
     (NonfutureYearDuration, "nonfuture-year-duration"),
     (HalfMeasurePurchase, "half-measure-purchase"),
+    (NakshatraTime, "nakshatra-time"),
 
 
 

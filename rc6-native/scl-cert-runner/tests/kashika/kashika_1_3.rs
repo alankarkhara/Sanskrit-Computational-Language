@@ -796,3 +796,31 @@ fn sutra_1_3_93() {
     assert_has_lrn(&[], &vfdh, &["avartsyat", "avarDizyata"]);
     assert_has_lat(&[], &san(&vfdh), &["vivftsati", "vivarDizate"]);
 }
+
+fn cert64_causative(dhatu: Dhatu, prefixes: &[&str], ctx: vidyut_prakriya::SclContext) -> Vec<String> {
+    let v = vidyut_prakriya::Vyakarana::builder().scl_context(ctx).build();
+    let t = Tinanta::new(nic(&dhatu).with_prefixes(prefixes), Prayoga::Kartari, Lat, Purusha::Prathama, Vacana::Eka);
+    let mut forms: Vec<_> = v.derive_tinantas(&t).iter().map(|p|p.text()).collect();
+    forms.sort(); forms.dedup(); forms
+}
+#[test]
+fn cert64_1_3_89() {
+    use vidyut_prakriya::SclContext as C;
+    for (root,gana,prefixes,expected) in [
+        ("pA\\",Bhvadi,vec![],"pAyayate"),("damu~",Divadi,vec![],"damayate"),
+        ("yama~",Bhvadi,vec!["AN"],"AyAmayate"),("yasu~",Divadi,vec!["AN"],"AyAsayate"),
+        ("mu\\ha~",Divadi,vec!["pari"],"parimohayate"),("ruca~\\",Bhvadi,vec![],"rocayate"),
+        ("nftI~",Divadi,vec![],"nartayate"),("vada~",Bhvadi,vec![],"vAdayate"),
+        ("va\\sa~",Bhvadi,vec![],"vAsayate")
+    ] {
+        assert_eq!(cert64_causative(d(root,gana),&prefixes,C::CausativeAgentBenefit),[expected],"{root}");
+    }
+    assert_eq!(cert64_causative(d("pA\\",Bhvadi),&[],C::Unspecified),["pAyayate","pAyayati"]);
+    assert_eq!(cert64_causative(d("bu\\Da~\\",Divadi),&[],C::CausativeAgentBenefit),["boDayati"]);
+}
+#[test]
+fn cert64_1_3_89_v1() {
+    use vidyut_prakriya::SclContext as C;
+    assert_eq!(cert64_causative(d("De\\w",Bhvadi),&[],C::CausativeAgentBenefit),["DApayate"]);
+    assert_eq!(cert64_causative(d("De\\w",Bhvadi),&[],C::Unspecified),["DApayate","DApayati"]);
+}

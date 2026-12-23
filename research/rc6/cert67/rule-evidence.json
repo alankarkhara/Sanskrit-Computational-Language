@@ -1,0 +1,47 @@
+{
+  "checkpoint": "CERT67",
+  "author": "Alankar Sukhdev Singh Khara",
+  "new_alankar_rules": 0,
+  "independent_approvals": 0,
+  "initial_native_paninian_evidence": "3983/3983; not independent normative certification",
+  "rules": [
+    {
+      "historical": "6.4.149",
+      "dependencies": [
+        "4.2.3",
+        "4.2.114",
+        "6.4.148"
+      ],
+      "sources": [
+        "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.149.htm",
+        "https://sanskritdocuments.org/~sanskrit/learning_tools/ashtadhyayi/vyakhya/4/4.2.3.htm"
+      ],
+      "implementation": "args/taddhita.rs; taddhita/pragdivyatiya.rs; angasya/asiddhavat.rs; vyakarana_lisp_artha.rs; vyakarana_lisp_vocab.rs",
+      "scope": "For explicit NakshatraTime with tizya/puzya, license aR and delete y under 6.4.149. For retained solar/Agastya aR terms before Ca or feminine, delete underlying y and suffix a, preserving the preceding stem identity. Recognize source-attested split vrddha bases for 4.2.114. Test ordinary taddhita without y-lopa, unrelated go rejected, typed matsyacarI upapada, and inherited CERT66 controls.",
+      "tests": [
+        "cert67_6_4_149_nested_source",
+        "Cert67ConstellationTime",
+        "cert66_6_4_149_source_scope"
+      ],
+      "limits": "Bounded source groups and cases; not general lunar-mansion lexicon, full directional semantics, general nested vrddha or complete normative certification. New enum variant can affect downstream exhaustive Rust matches."
+    },
+    {
+      "historical": "8.2.37",
+      "dependencies": [
+        "3.1.8",
+        "8.2.31",
+        "8.2.32"
+      ],
+      "sources": [
+        "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.37.htm",
+        "https://akshara.ru/sutraani/8/2/32"
+      ],
+      "implementation": "No engine change required: corrected consonant-final dAmalih input and kyac rather than historical dAmaliha Ric.",
+      "scope": "Source-attested denominative finite dAmalihyati, kvip nominative singular dAmaliw and dual dAmalihO. Trace confirms 3.1.8 and 8.2.31, excludes 8.2.32 and 8.2.37.",
+      "tests": [
+        "cert67_8_2_37_consonant_stem_kyac"
+      ],
+      "limits": "Older malformed probes retained unchanged as forced failures; this is fixture correction, not a new normative rule or claim that those tests pass."
+    }
+  ]
+}

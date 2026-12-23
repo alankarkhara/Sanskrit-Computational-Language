@@ -1219,6 +1219,8 @@ pub enum TaddhitaArtha {
     NonDirectionFeminine,
     /// Explicit context for 5.4.42.
     QuantityKaraka,
+    /// Distributive numerals and attested units in kāraka relation (5.4.43).
+    DistributiveKaraka,
     /// Explicit context for 5.4.45.
     SourceExceptLeaveDescend,
     /// Explicit context for 5.4.46.
@@ -1295,6 +1297,8 @@ pub enum TaddhitaArtha {
     NonfutureYearDuration,
     /// Explicit grammatical context for 7.3.26.
     HalfMeasurePurchase,
+    /// Time associated with a named lunar mansion (4.2.3).
+    NakshatraTime,
 
 
 
@@ -1536,6 +1540,7 @@ impl TaddhitaArtha {
             TaddhitaArtha::FineOrGrant,
             TaddhitaArtha::NonDirectionFeminine,
             TaddhitaArtha::QuantityKaraka,
+            TaddhitaArtha::DistributiveKaraka,
             TaddhitaArtha::SourceExceptLeaveDescend,
             TaddhitaArtha::NonAgentConduct,
             TaddhitaArtha::NonAgentLossOrFault,
@@ -1574,6 +1579,7 @@ impl TaddhitaArtha {
             TaddhitaArtha::EasternSettlementResidence,
             TaddhitaArtha::NonfutureYearDuration,
             TaddhitaArtha::HalfMeasurePurchase,
+            TaddhitaArtha::NakshatraTime,
 
 
 
@@ -1821,6 +1827,7 @@ impl TaddhitaArtha {
             FineOrGrant => Some("5.4.2"),
             NonDirectionFeminine => Some("5.4.8"),
             QuantityKaraka => Some("5.4.42"),
+            DistributiveKaraka => Some("5.4.43"),
             SourceExceptLeaveDescend => Some("5.4.45"),
             NonAgentConduct => Some("5.4.46"),
             NonAgentLossOrFault => Some("5.4.47"),
@@ -1859,6 +1866,7 @@ impl TaddhitaArtha {
             EasternSettlementResidence => Some("7.3.14"),
             NonfutureYearDuration => Some("7.3.16"),
             HalfMeasurePurchase => Some("7.3.26"),
+            NakshatraTime => Some("4.2.3"),
 
 
 

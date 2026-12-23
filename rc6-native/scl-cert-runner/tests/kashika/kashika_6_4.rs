@@ -2528,3 +2528,207 @@ fn sutra_6_4_169() {
     assert_has_artha_taddhita("Atman", TasmaiHitam, T::Ka, &["AtmanIna"]);
     assert_has_artha_taddhita("aDvan", AlamGami, T::Ka, &["aDvanIna"]);
 }
+
+// CERT59 focused proposal: the source identifies manin as an Unadi affix.
+// This is not a complete substitute for the original multi-assertion fixture.
+#[test]
+fn cert59_review_6_4_97_affix_identity() {
+    let chad = d("Cada~", Curadi);
+    assert_has_krdanta(&[], &chad, Unadi::isi, &["Cadis"]);
+    assert_has_krdanta(&[], &chad, Unadi::manin, &["Cadman"]);
+    assert_has_krdanta(&[], &chad, Krt::manin, &[]);
+}
+
+// CERT60: test the complete historical group with its source-identified affix.
+// All other expectations are retained, including the known 8.2.2 question.
+#[test]
+fn cert60_full_6_4_97() {
+    let chad = d("Cada~", Curadi);
+    assert_has_krdanta(&[], &chad, Unadi::isi, &["Cadis"]);
+    assert_has_krdanta(&[], &chad, Unadi::manin, &["Cadman"]);
+    assert_has_krdanta(&[], &chad, Unadi::zwran, &["Cattra"]);
+    assert_has_upapada_krdanta("dAman", &[], &chad, Krt::kvip, &["dAmacCad"]);
+    assert_has_krdanta(&["upa"], &chad, Krt::kvip, &["upacCad"]);
+}
+
+#[test]
+fn cert60_6_4_97_zwran_root_boundary() {
+    let chad = d("Cada~", Curadi);
+    assert_has_krdanta(&[], &chad, Unadi::zwran, &["Cattra"]);
+    // Same suffix, different root: retain the established long vowel.
+    assert_has_krdanta(&[], &d("Kanu~^", Bhvadi), Unadi::zwran, &["KAtra"]);
+}
+
+// CERT61: source-attested pada forms, separately from the frozen stem fixture.
+#[test]
+fn cert61_6_4_97_upapada_and_prefix() {
+    let chad = d("Cada~", Curadi);
+    let damacchad = upapada_krdanta("dAman", &[], &chad, Krt::kvip);
+    assert_has_sup_1s(&damacchad, Pum, &["dAmacCat"]);
+    let upacchad = krdanta(&["upa"], &chad, Krt::kvip);
+    assert_has_sup_1s(&upacchad, Pum, &["upacCat"]);
+}
+
+// CERT65: retain optional mittva in the source-consistent full replay.
+#[test]
+fn cert65_6_4_62_cinvat_precedence() {
+    let ci = d("ci\\Y", Svadi);
+    let daa = d("qudA\\Y", Juhotyadi);
+    let sham = nic(&d("Samo~", Bhvadi));
+    let han = d("ha\\na~", Adadi);
+    let grah = d("graha~^", Kryadi);
+    let drsh = d("df\\Si~r", Bhvadi);
+
+    // sya
+    assert_has_ta_k(&[], &ci, Lrt, &["cAyizyate", "cezyate"]);
+    assert_has_ta_k(&[], &ci, Lrn, &["acAyizyata", "acezyata"]);
+    assert_has_ta_k(&[], &daa, Lrt, &["dAyizyate", "dAsyate"]);
+    assert_has_ta_k(&[], &daa, Lrn, &["adAyizyata", "adAsyata"]);
+    // SAmayizyate is allowed here because mittva is optional by Dhatupatha 1.0934
+    assert_has_ta_k(
+        &[],
+        &sham,
+        Lrt,
+        &["SAmizyate", "Samizyate", "Samayizyate", "SAmayizyate"],
+    );
+    // aSAmayizyata is allowed per DP 1.0934.
+    assert_has_ta_k(
+        &[],
+        &sham,
+        Lrn,
+        &["aSAmizyata", "aSamizyata", "aSamayizyata", "aSAmayizyata"],
+    );
+    assert_has_ta_k(&[], &han, Lrt, &["GAnizyate", "hanizyate"]);
+    assert_has_ta_k(&[], &han, Lrn, &["aGAnizyata", "ahanizyata"]);
+    assert_has_ta_k(&[], &grah, Lrt, &["grAhizyate", "grahIzyate"]);
+    assert_has_ta_k(&[], &grah, Lrn, &["agrAhizyata", "agrahIzyata"]);
+    assert_has_ta_k(&[], &drsh, Lrt, &["darSizyate", "drakzyate"]);
+    assert_has_ta_k(&[], &drsh, Lrn, &["adarSizyata", "adrakzyata"]);
+
+    // sic
+    assert_has_aataam_k(&[], &ci, Lun, &["acAyizAtAm", "acezAtAm"]);
+    assert_has_aataam_k(&[], &daa, Lun, &["adAyizAtAm", "adizAtAm"]);
+    // aSAmayizAtAm is allowed per DP 1.0934.
+    assert_has_aataam_k(
+        &[],
+        &sham,
+        Lun,
+        &["aSAmizAtAm", "aSamizAtAm", "aSamayizAtAm", "aSAmayizAtAm"],
+    );
+    assert_has_aataam_k(&[], &han, Lun, &["aGAnizAtAm", "avaDizAtAm", "ahasAtAm"]);
+    assert_has_aataam_k(&[], &grah, Lun, &["agrAhizAtAm", "agrahIzAtAm"]);
+
+    // sIyut
+    assert_has_ta_k(&[], &ci, AshirLin, &["cAyizIzwa", "cezIzwa"]);
+    assert_has_ta_k(&[], &daa, AshirLin, &["dAyizIzwa", "dAsIzwa"]);
+    // SAmayizIzwa is allowed per DP 1.0934.
+    assert_has_ta_k(
+        &[],
+        &sham,
+        AshirLin,
+        &["SAmizIzwa", "SamizIzwa", "SamayizIzwa", "SAmayizIzwa"],
+    );
+    // TODO: broken below this line.
+    assert_has_ta_k(&[], &han, AshirLin, &["GAnizIzwa", "vaDizIzwa"]);
+    assert_has_ta_k(&[], &grah, AshirLin, &["grAhizIzwa", "grahIzIzwa"]);
+    assert_has_ta_k(&[], &drsh, AshirLin, &["darSizIzwa", "dfkzIzwa"]);
+
+    // tAsi
+    assert_has_ta_k(&[], &ci, Lut, &["cAyitA", "cetA"]);
+    assert_has_ta_k(&[], &daa, Lut, &["dAyitA", "dAtA"]);
+    assert_has_ta_k(&[], &sham, Lut, &["SAmitA", "SamitA", "SamayitA", "SAmayitA"]);
+    assert_has_ta_k(&[], &han, Lut, &["GAnitA", "hantA"]);
+    assert_has_ta_k(&[], &grah, Lut, &["grAhitA", "grahItA"]);
+    assert_has_ta_k(&[], &drsh, Lut, &["darSitA", "drazwA"]);
+
+    // sya-sic-sIyut-tAsi?
+    assert_has_krdanta(&[], &ci, Krt::tavya, &["cetavya"]);
+    assert_has_krdanta(&[], &daa, Krt::tavya, &["dAtavya"]);
+
+    // bhAvakarmaNoH?
+    assert_has_tip(&[], &ci, Lrt, &["cezyati"]);
+    assert_has_tip(&[], &daa, Lrt, &["dAsyati"]);
+
+    // upadeSe?
+    assert_has_ta_k(&[], &d("qukf\\Y", Tanadi), Lrt, &["kArizyate", "karizyate"]);
+
+    // ac-hana-graha-dRSAm?
+    assert_has_ta_k(&[], &d("paWa~", Bhvadi), Lrt, &["paWizyate"]);
+}
+
+#[test]
+fn cert66_6_4_11_elided_unadi() {
+    assert_has_sup_1p("ap",Stri,&["ApaH"]);
+    let ap=krdanta(&[],&d("A\\px~",Svadi),Unadi::kvip);
+    let bahvap=create_bahuvrihi("bahvap","bahu",ap);
+    assert_has_sup_1p(&bahvap,Napumsaka,&["bahvAmpi","bahvapkAni"]);
+}
+
+#[test]
+fn cert66_6_4_130_typed_distributive() {
+    let dvipad=create_bahuvrihi("","dvi","pAda");
+    assert_has_sup_2p(&dvipad,Pum,&["dvipadaH"]);
+    assert_has_sup_3s(&dvipad,Pum,&["dvipadA"]);
+    assert_has_sup_4s(&dvipad,Pum,&["dvipade"]);
+    for (number,gold) in [("dvi","dvipadikA"),("tri","tripadikA")] {
+        let base=create_bahuvrihi("",number,"pAda");
+        assert_has_artha_taddhita(&base,DistributiveUnits,T::vun,&[gold]);
+    }
+    let tiger=create_bahuvrihi("","vyAGra","pAda").with_artha(SamasaArtha::Resemblance);
+    assert_has_artha_taddhita(&tiger,Gotra,T::yaY,&["vEyAGrapadya"]);
+}
+
+#[test]
+fn cert66_6_4_147_named_feminine() {
+    assert_has_taddhita("kamaRqalu",T::QaY,&["kAmaRqaleya"]);
+    assert_has_taddhita("SItabAhu",T::QaY,&["SEtabAheya"]);
+    assert_has_taddhita("jambu",T::QaY,&["jAmbeya"]);
+    let madrabahu=create_bahuvrihi("","madra","bAhu").with_stri(true).with_artha(SamasaArtha::Samjnayam);
+    assert_has_taddhita(&madrabahu,T::Qak,&["mAdrabAheya"]);
+    assert_has_taddhita(&nyap("kadrU"),T::Qak,&["kAdraveya"]);
+}
+
+#[test]
+fn cert66_6_4_149_source_scope() {
+    assert_has_artha_taddhita("sUrya",SaAsyaDevata,T::aR,&["sOrya"]);
+    assert_has_artha_taddhita("agastya",TasyaApatyam,T::aR,&["Agastya"]);
+    assert_has_artha_taddhita("matsya",TasyaIdam,T::aR,&["mAtsya"]);
+    let v=Vyakarana::new();
+    let ps=v.derive_stryantas(phit("matsya"));
+    eprintln!("matsya feminine: {:?}",ps.iter().map(|p|p.text()).collect::<Vec<_>>());
+    assert!(ps.iter().any(|p|p.text()=="matsI"));
+}
+
+#[test]
+fn cert67_6_4_149_nested_source() {
+    assert_taddhita_uses_rule("tizya",Some(NakshatraTime),"6.4.149","tEza");
+    assert_taddhita_uses_rule("puzya",Some(NakshatraTime),"6.4.149","pOza");
+    let v=Vyakarana::new();
+    for (base,gold) in [("tizya","tEzI"),("puzya","pOzI")] {
+        let a=artha_taddhitanta(base,NakshatraTime,T::aR);
+        let ps=v.derive_stryantas(Pratipadika::from(a));
+        assert_eq!(ps.iter().map(|p|p.text()).collect::<std::collections::BTreeSet<_>>(),[gold.to_string()].into_iter().collect());
+        let ordinary=artha_taddhitanta(base,TasyaIdam,T::aR);
+        let ps=v.derive_taddhitantas(&ordinary);
+        assert!(!ps.is_empty());
+        assert!(ps.iter().all(|p| !p.history().iter().any(|s|s.rule().code()=="6.4.149")));
+    }
+    let unrelated=artha_taddhitanta("go",NakshatraTime,T::aR);
+    assert!(v.derive_taddhitantas(&unrelated).is_empty());
+    let stem=upapada_krdanta("matsya",&[],&d("cara~",Bhvadi),Krt::wa);
+    let ps=v.derive_stryantas(Pratipadika::from(stem));
+    assert!(ps.iter().any(|p|p.text()=="matsyacarI"));
+    assert!(ps.iter().all(|p| !p.history().iter().any(|s|s.rule().code()=="6.4.149")));
+
+    for (base,artha,fem,ca) in [("sUrya",SaAsyaDevata,"sOrI","sOrIya"),("agastya",TasyaApatyam,"AgastI","AgastIya")] {
+        let a=artha_taddhitanta(base,artha,T::aR);
+        let derived=Pratipadika::from(a);
+        let ps=v.derive_stryantas(derived.clone());
+        assert_eq!(ps.iter().map(|p|p.text()).collect::<std::collections::BTreeSet<_>>(),[fem.to_string()].into_iter().collect());
+        assert!(ps.iter().all(|p|p.history().iter().any(|s|s.rule().code()=="6.4.149")));
+        let c=artha_taddhitanta(derived,TatraBhava,T::Ca);
+        let ps=v.derive_taddhitantas(&c);
+        assert_eq!(ps.iter().map(|p|p.text()).collect::<std::collections::BTreeSet<_>>(),[ca.to_string()].into_iter().collect());
+        assert!(ps.iter().all(|p|p.history().iter().any(|s|s.rule().code()=="6.4.149")));
+    }
+}

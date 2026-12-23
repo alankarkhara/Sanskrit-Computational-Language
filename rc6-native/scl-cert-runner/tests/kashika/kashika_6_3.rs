@@ -743,3 +743,12 @@ fn cert55_retained_am_iyan_interaction() {
     assert_has_upapada_krdanta("SrI", &[], &man, Krt::KaS, &["Sriyammanya"]);
     assert_has_upapada_krdanta("BrU", &[], &man, Krt::KaS, &["Bruvammanya"]);
 }
+
+// The lexical substitution is limited to the attested saha+juz+kvip.
+#[test]
+fn cert61_6_3_78_lexical_boundary() {
+    let yudh = d("yu\\Da~\\", Divadi);
+    assert_has_upapada_krdanta("saha", &[], &yudh, Krt::kvanip, &["sahayuDvan"]);
+    let kf = d("qukf\\Y", Tanadi);
+    assert_has_upapada_krdanta("saha", &[], &kf, Krt::kvanip, &["sahakftvan"]);
+}

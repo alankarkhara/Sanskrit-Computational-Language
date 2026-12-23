@@ -132,6 +132,10 @@ fn is_upadesha_ac_anta(t: &Term) -> bool {
 }
 
 pub fn try_cinvat_for_bhave_and_karmani_prayoga(p: &mut Prakriya) -> Option<()> {
+    // The han/ashirlin precedence decision can already have been made.
+    if p.rule_choices().iter().any(|c| c.rule().code() == "6.4.62") {
+        return None;
+    }
     let i_anga = p.find_last_with_tag(T::Dhatu)?;
     let i_n = p.find_next_where(i_anga, |t| !t.is_empty())?;
     let anga = p.get(i_anga)?;
@@ -503,7 +507,12 @@ pub fn run_before_guna(p: &mut Prakriya, i: usize) -> Option<()> {
             if anga.has_u("ancu~") && !p.has(i + 1, |t| t.is(K::kvin)) {
                 // Optional because if it runs then 6.4.24 is blocked (for puja artha)
                 //          and     if it does not then 6.4.24 runs   (for gati artha)
-                blocked = p.optional_run("6.4.30", |_| {});
+                if p.config.scl_context == crate::SclContext::AncWorship {
+                    p.step("6.4.30");
+                    blocked = true;
+                } else if p.config.scl_context != crate::SclContext::AncMotion {
+                    blocked = p.optional_run("6.4.30", |_| {});
+                }
             }
             if !blocked
                 && !p.has(i + 1, |t| t.is_ni_pratyaya())
@@ -925,12 +934,22 @@ pub fn run_for_ni_at_index(p: &mut Prakriya, i_ni: usize) -> Option<()> {
             .count();
         if n.last().is(K::Ga) && num_upasargas < 2 {
             p.run_at("6.4.96", i_dhatu, op::upadha_hrasva);
-        } else if [U::isi, U::man, U::manin, U::tran]
+        } else if [U::isi, U::man, U::manin, U::tran, U::zwran]
             .iter()
             .any(|x| n.last().is(*x))
             || [K::kvip, K::kvin].iter().any(|k| n.last().is(*k))
         {
-            p.run_at("6.4.97", i_dhatu, op::upadha_hrasva);
+            // Nyasa on 6.4.97 explicitly identifies Unadi zwran (ṣṭran) in Cattra.
+            // In a new upapada derivation a sealed sanadi pair is still subject
+            // to this following krt suffix. Do not reopen a deleted Ric of an
+            // already completed base (e.g. Cadis + QaY).
+            if p.has(i_ni, |t| !t.is_empty()) && !p.has(i_p, |t| t.is_settled()) {
+                p.allowing_settled_changes(|p| {
+                    p.run_at("6.4.97", i_dhatu, op::upadha_hrasva);
+                });
+            } else {
+                p.run_at("6.4.97", i_dhatu, op::upadha_hrasva);
+            }
         }
     } else if dhatu.has_tag(T::mit) {
         // mittva, which shortens the dhatu's vowel.
@@ -1190,6 +1209,21 @@ fn try_bhasya_for_index(p: &mut Prakriya, i: usize) -> Option<()> {
     let next = p.get(i_next)?;
     let taddhita = next.is_taddhita();
 
+    // 6.4.149: in the source-attested aR derivatives, 6.4.148
+    // has already removed the stem's a. The surviving y belongs to the
+    // preceding term, while the a of aR forms the bha before I or Ca.
+    if bha.is(D::aR) && bha.has_text("a")
+        && (next.is(D::Ca) || next.is_nyap_pratyaya())
+        && i > 0 && p.has(i - 1, |t| t.has_u_in(&["sUrya", "agastya"])
+            && t.has_antya('y'))
+    {
+        p.run("6.4.149", |p| {
+            p.set(i - 1, op::antya_lopa);
+            p.set(i, op::antya_lopa);
+        });
+        return Some(());
+    }
+
     if next.is_any_taddhita(&[D::izWan, D::imanic, D::Iyasun]) {
         try_ishtha_iman_iyas_rules(p, i, i_next)?;
     } else if bha.has_text("pAd") {
@@ -1389,7 +1423,15 @@ fn try_bhasya_for_index(p: &mut Prakriya, i: usize) -> Option<()> {
         p.run(code, op::nipatana(sub));
     } else if bha_prati.has_antya(UU) && taddhita {
         if next.is_any_taddhita(&[D::Qa, D::QaY, D::Qak]) && !bha_prati.first().has_u("kadrU") {
-            p.run_at("6.4.147", bha_prati.end_non_empty()?, |t| t.antya_lopa());
+            let j = bha_prati.end_non_empty()?;
+            // The feminine ūṅ can remain split from its preceding u
+            // until late vowel sandhi. Delete the underlying fused vowel.
+            let prior_u = p.has(j, |t| t.is_stri_pratyaya() && t.has_text("U"))
+                && j > 0 && p.has(j-1, |t| t.has_text("bAhu"));
+            p.run("6.4.147", |p| {
+                p.set(j, |t| t.antya_lopa());
+                if prior_u {p.set(j-1, |t| t.antya_lopa());}
+            });
         } else if bha.has_text("BrU") && next.is(D::ac) {
             // akziBruva: 5.4.77 lists this word with `uv`.
             // 6.4.77 is the more exact match as it states BruvAm
@@ -1419,7 +1461,13 @@ fn try_bhasya_for_index(p: &mut Prakriya, i: usize) -> Option<()> {
             // provenance; do not infer patronymic status from arbitrary -ya.
             p.run_at("6.4.148", i, op::antya_lopa);
             p.run_at("6.4.151", i, op::antya_lopa);
-        } else if bha.has_text_in(&["sUrya", "tizya", "agastya", "matsya"]) {
+        } else if bha.has_upadha('y') &&
+            (((bha.has_u_in(&["sUrya", "agastya"]) || bha.has_text_in(&["sOrya","Agastya"]))
+                && (next.is(D::Ca) || next.is_nyap_pratyaya()))
+            || (bha.has_text("matsya") && next.is_nyap_pratyaya())
+            || (bha.has_u_in(&["tizya", "puzya"]) && next.is(D::aR)
+                && p.has_artha(Artha::Taddhita(TaddhitaArtha::NakshatraTime))))
+        {
             p.run_at("6.4.149", i, |t| {
                 t.antya_lopa();
                 t.antya_lopa();

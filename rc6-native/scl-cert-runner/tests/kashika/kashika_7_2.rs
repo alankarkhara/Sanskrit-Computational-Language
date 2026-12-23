@@ -1808,3 +1808,64 @@ fn sutra_7_2_118() {
     assert_has_taddhita("SalAkA", T::Wak, &["SAlAkika"]);
     // TODO: others
 }
+
+// CERT62: the source disambiguates worship from motion, not free variation.
+#[test]
+fn cert62_7_2_53_explicit_worship() {
+    use std::collections::BTreeSet;
+    use vidyut_prakriya::{SclContext, Vyakarana, Rule};
+    let v = Vyakarana::builder().scl_context(SclContext::AncWorship).build();
+    let normal = Vyakarana::new();
+    let root = d("ancu~", Bhvadi);
+    for (affix, gold) in [(Krt::ktvA,"aYcitvA"),(Krt::kta,"aYcita")] {
+        let a = krdanta(&[],&root,affix);
+        let ps = v.derive_krdantas(&a);
+        let forms = ps.iter().map(|p|p.text()).collect::<BTreeSet<_>>();
+        assert_eq!(forms, [gold.to_string()].into_iter().collect());
+        assert!(ps.iter().all(|p|p.history().iter().any(|h|h.rule()==Rule::Ashtadhyayi("7.2.53"))));
+        assert!(normal.derive_krdantas(&a).iter().any(|p|p.text()!=gold));
+    }
+    let other = krdanta(&[],&d("BU",Bhvadi),Krt::kta);
+    assert_eq!(v.derive_krdantas(&other).iter().map(|p|p.text()).collect::<BTreeSet<_>>(),
+        normal.derive_krdantas(&other).iter().map(|p|p.text()).collect::<BTreeSet<_>>());
+    assert!(v.derive_krdantas(&other).iter().all(|p|p.history().iter().all(|h|h.rule()!=Rule::Ashtadhyayi("7.2.53"))));
+}
+
+// CERT65: explicit motion rejects worship-specific iT and nasal retention.
+#[test]
+fn cert65_7_2_53_motion() {
+    use vidyut_prakriya::{SclContext,Vyakarana};
+    let v=Vyakarana::builder().scl_context(SclContext::AncMotion).build();
+    let root=d("ancu~",Bhvadi);
+    for (k,gold) in [(Krt::ktvA,"aktvA"),(Krt::kta,"akta")] {
+        let ps=v.derive_krdantas(&krdanta(&[],&root,k));
+        let forms=ps.iter().map(|p|p.text()).collect::<std::collections::BTreeSet<_>>();
+        let other=if k==Krt::kta {"akna"} else {"aYcitvA"};
+        assert_eq!(forms,[gold.to_string(),other.to_string()].into_iter().collect());
+        assert!(ps.iter().all(|p|p.history().iter().all(|s|s.rule().code()!="7.2.53" && s.rule().code()!="6.4.30")));
+        assert!(ps.iter().all(|p|p.text()!="aNktvA" && p.text()!="aNkta"));
+    }
+}
+
+#[test]
+fn cert66_7_2_78_reciprocal_jan() {
+    use vidyut_prakriya::{Vyakarana,SclContext,args::*};
+    let v=Vyakarana::builder().scl_context(SclContext::ReciprocalJan).build();
+    let id=d("Iqa~\\",Adadi);
+    assert_has_dhvam(&[],&id,Lat,&["IqiDve"]);
+    assert_has_dhvam(&[],&id,Lot,&["IqiDvam"]);
+    assert_has_thaas(&[],&id,Lat,&["Iqize"]);
+    assert_has_thaas(&[],&id,Lot,&["Iqizva"]);
+    let ish=d("ISa~\\",Adadi);
+    assert_has_dhvam(&[],&ish,Lat,&["ISiDve"]);
+    assert_has_dhvam(&[],&ish,Lot,&["ISiDvam"]);
+    let jan=d("jana~",Juhotyadi).with_prefixes(&["vi","ati"]);
+    for (la,va,gold) in [(Lat,Vacana::Eka,"vyatijajYize"),(Lot,Vacana::Eka,"vyatijajYizva"),
+        (Lat,Vacana::Bahu,"vyatijajYiDve"),(Lot,Vacana::Bahu,"vyatijajYiDvam")] {
+        let a=Tinanta::builder().dhatu(jan.clone()).lakara(la).prayoga(Prayoga::Kartari)
+            .purusha(Purusha::Madhyama).vacana(va).pada(DhatuPada::Atmanepada).build().unwrap();
+        let ps=v.derive_tinantas(&a);
+        assert_eq!(ps.iter().map(|p|p.text()).collect::<std::collections::BTreeSet<_>>(),[gold.to_string()].into_iter().collect());
+        assert!(ps.iter().all(|p|p.history().iter().any(|s|s.rule().code()=="1.3.14")));
+    }
+}

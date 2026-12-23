@@ -294,6 +294,13 @@ fn try_taddhita_vrddhi(p: &mut Prakriya, i_anga: usize, i_n: usize) -> Option<()
         // dAvikA, ...
         let adi_ac = anga.text.find(al::is_ac)?;
         p.run_at("7.3.1", i_anga, |t| t.set_at(adi_ac, "A"));
+    } else if p.has(i_n, |t|t.is(crate::args::Taddhita::yaY)) && p.has(i_anga, |t|t.has_text("pAd"))
+        && p.find_first_where(|t|t.has_ac()).is_some_and(|i|p.has(i, |t|t.has_text("vyAGra")))
+    {
+        // 6.4.130's source-attested compound patronymic: preserve the
+        // established 7.3.3 treatment across the retained member boundary.
+        let i=p.find_first_where(|t|t.has_ac())?;
+        p.run_at("7.3.3",i,|t|t.text.replace_range(..2,"vEy"));
     } else if is_adi && anga.starts_with("vy") {
         // HACK: should properly be only with vi-upasarga.
         // TODO: also apply for sv-, .etc.

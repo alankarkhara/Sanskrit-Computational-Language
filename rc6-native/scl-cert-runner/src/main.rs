@@ -97,8 +97,18 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         Some("vitta_wealth_or_recognition") if q.mode=="krdanta" => SclContext::VittaWealthOrRecognition,
         Some("bitta_shard") if q.mode=="krdanta" => SclContext::BittaShard,
         Some("rna_debt") if q.mode=="krdanta" => SclContext::RnaDebt,
+        Some("kshi_non_nyat") if q.mode=="krdanta" => SclContext::KshiNonNyat,
+        Some("causative_agent_benefit") if q.mode=="tinanta" => SclContext::CausativeAgentBenefit,
+        Some("caksh_ardhadhatuka") if q.mode=="krdanta" => SclContext::CakshArdhadhatuka,
+        Some("vitta_ordinary_gain") if q.mode=="krdanta" => SclContext::VittaOrdinaryGain,
+        Some("kshi_curse_or_wretchedness") if q.mode=="krdanta" => SclContext::KshiCurseOrWretchedness,
         Some("same_school") if q.mode=="taddhita" => SclContext::SameSchool,
         Some("same_womb") if q.mode=="taddhita" => SclContext::SameWomb,
+        Some("kasika_dental_sha_variants") if q.mode=="sandhi" => SclContext::KasikaDentalShaVariants,
+        Some("reciprocal_jan") if q.mode=="tinanta" => SclContext::ReciprocalJan,
+        Some("effortless_agent") if q.mode=="krdanta" => SclContext::EffortlessAgent,
+        Some("anc_motion") if q.mode=="krdanta" => SclContext::AncMotion,
+        Some("anc_worship") if q.mode=="krdanta" => SclContext::AncWorship,
         _ => return Err("unsupported or incompatible explicit scl_context".into()),
     };
     let v=Vyakarana::builder().log_steps(true).is_chandasi(q.chandasi).use_svaras(q.svaras).scl_context(context).build();
@@ -130,7 +140,12 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         if q.expression.is_some()||q.dhatu_pada.is_some(){return Err("closed sandhi request".into());}
         let words=q.words.as_ref().ok_or("words required")?;
         if words.len()!=2 || words.iter().any(|w|w.is_empty()||w.len()>80||!w.bytes().all(|b|b.is_ascii_alphabetic()||b==b'\'')){return Err("two explicit SLP1 tokens required".into());}
-        return variants(v.derive_vakyas(&words.iter().map(Pada::from_text).collect::<Vec<_>>()));
+        let ps = v.derive_vakyas(&words.iter().map(Pada::from_text).collect::<Vec<_>>());
+        if context == SclContext::KasikaDentalShaVariants &&
+            !ps.iter().any(|p| p.rule_choices().iter().any(|c| c.rule().code()=="8.4.40" && c.decision()==vidyut_prakriya::Decision::Decline)) {
+            return Err("explicit research sandhi context not established by a supported native derivation".into());
+        }
+        return variants(ps);
     }
     if q.words.is_some()||q.mode!="tinanta"&&q.dhatu_pada.is_some(){return Err("incompatible request fields".into());}
     let expr=q.expression.as_ref().ok_or("expression required")?;
@@ -205,9 +220,12 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         SclContext::Ploughing => Some("4.4.97"),
         SclContext::Tomorrow => Some("4.3.15"),
         SclContext::ShyaiSolidification | SclContext::ShyaiContact | SclContext::ShyaiNonContact => None,
-        SclContext::VittaWealthOrRecognition => Some("8.2.58"),
+        SclContext::VittaWealthOrRecognition | SclContext::VittaOrdinaryGain => Some("8.2.58"),
         SclContext::BittaShard => Some("8.2.59"),
         SclContext::RnaDebt => Some("8.2.60"),
+        SclContext::KshiNonNyat => Some("6.4.60"),
+        SclContext::CausativeAgentBenefit | SclContext::CakshArdhadhatuka => None,
+        SclContext::KshiCurseOrWretchedness => Some("6.4.61"),
         SclContext::SameSchool => Some("6.3.87"),
         SclContext::SameWomb => Some("6.3.88"),
         SclContext::FrequentAction => Some("8.1.4"),
@@ -220,12 +238,25 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         SclContext::SakatayanaRecitation => Some("8.4.50"),
         SclContext::SakalyaRecitation => Some("8.4.51"),
         SclContext::LongVowelRecitation => Some("8.4.52"),
+        SclContext::ReciprocalJan => Some("1.3.14"),
+        SclContext::EffortlessAgent => Some("3.2.130"),
+        SclContext::AncMotion => Some("6.4.24"),
+        SclContext::AncWorship => Some("7.2.53"),
+        SclContext::KasikaDentalShaVariants => return Err("research profile requires sandhi mode".into()),
 
     };
     if let Some(rule) = required_rule {
         if !ps.iter().any(|p| p.history().iter().any(|s| s.rule().code() == rule)) {
             return Err("explicit context not established by a supported native derivation; clarify scope".into());
         }
+    }
+    if context == SclContext::CausativeAgentBenefit &&
+        !ps.iter().any(|p|p.history().iter().any(|s|matches!(s.rule().code(),"1.3.89"|"1.3.89.1"))) {
+        return Err("no applicable agent-benefit causative scope".into());
+    }
+    if context == SclContext::CakshArdhadhatuka &&
+        !ps.iter().any(|p|p.history().iter().any(|s|matches!(s.rule().code(),"2.4.54"|"2.4.54.1"))) {
+        return Err("no applicable caksh ardhadhatuka scope".into());
     }
     if matches!(context,SclContext::ShyaiSolidification | SclContext::ShyaiContact | SclContext::ShyaiNonContact)
         && !ps.iter().any(|p|p.history().iter().any(|s|matches!(s.rule().code(),"6.1.24"|"6.1.25"|"6.1.26"))) {

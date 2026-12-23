@@ -1551,13 +1551,15 @@ fn try_add_krt(kp: &mut KrtPrakriya) -> Option<bool> {
                 if kp.p.has(i_la, |t| t.has_lakara(Lakara::Lat)) {
                     // pacantam, ...
                     let rule=if krt==K::Satf {
-                        match kp.p.artha() {
+                        if kp.p.config.scl_context==crate::SclContext::EffortlessAgent
+                            && (dhatu.has_u("i\\N") || kp.p.terms().iter().any(|t|t.has_u("Df\\N")) && dhatu.is_ni_pratyaya())
+                        { "3.2.130" } else { match kp.p.artha() {
                             Some(crate::args::Artha::Krt(crate::args::KrtArtha::EnemyAgent)) if dhatu.has_u("dvi\\za~^") => "3.2.131",
                             Some(crate::args::Artha::Krt(crate::args::KrtArtha::SacrificialPrincipal)) if dhatu.has_u("zu\\Y") => "3.2.132",
                             Some(crate::args::Artha::Krt(crate::args::KrtArtha::PraiseDeserving)) if dhatu.has_u("arha~") => "3.2.133",
                             Some(crate::args::Artha::Krt(crate::args::KrtArtha::EnemyAgent|crate::args::KrtArtha::SacrificialPrincipal|crate::args::KrtArtha::PraiseDeserving)) => return Some(false),
                             _ => "3.2.124",
-                        }
+                        }}
                     } else {"3.2.124"};
                     kp.try_replace_lakara(rule, i_la, krt);
                 } else if kp.p.has(i_la, |t| t.has_lakara(Lakara::Lrt)) {

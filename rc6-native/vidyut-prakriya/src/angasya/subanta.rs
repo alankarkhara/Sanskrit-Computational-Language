@@ -113,6 +113,10 @@ fn try_dirgha_adesha_after_num_agama(p: &mut Prakriya) -> Option<()> {
             p.run_at("6.4.10", i_anga, |t| {
                 t.set_at(c, &sub.to_string());
             });
+        } else if anga.has_text("anp") && anga.has_u("A\\px~") && anga.has_tag(T::FlagNum) {
+            // In the ap compound with num, lengthen the original vowel,
+            // not the inserted nasal. See Kashika 6.4.11 bahvAmpi.
+            p.run_at("6.4.11", i_anga, |t| t.set_adi("A"));
         } else if (anga.has_text("ap") && !anga.is_upasarga())
             || [K::tfn, K::tfc].iter().any(|k| anga.is(*k))
             || anga.has_tag(T::FlagTrjvat)
@@ -373,6 +377,11 @@ fn try_add_num_agama_to_anga(p: &mut Prakriya, i_anga: usize) -> Option<()> {
         } else if napum && (anga.has_antya(JHAL) || anga.has_antya(AC)) {
             // udaSvinti, Sakfnti, yaSAMsi, ...
             p.run_at("7.1.72", i_anga, add_num);
+        } else if napum && anga.is_empty() && anga.is_unadi()
+            && p.has(i_anga - 1, |t| t.has_u("A\\px~") && t.has_text("ap"))
+        {
+            // The elided uṇādi kvip preserves the consonant-final anga.
+            p.run_at("7.1.72", i_anga - 1, add_num);
         } else if napum && anga.has_text("") && anga.is_any_krt(&[kvip]) {
             // kvip has empty text after 6.1.67 application
             // So the actual "anga" ends with the prior term. Use that for testing

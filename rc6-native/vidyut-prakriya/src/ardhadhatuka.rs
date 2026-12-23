@@ -73,9 +73,31 @@ pub fn dhatu_adesha_before_pada(p: &mut Prakriya, la: Lakara) {
         return;
     }
 
+    substitute_caksh(p, i, Some(la));
+}
+
+/// Early direct-base substitution in the requested krt environment.
+/// 2.4.35 is vishaya-saptami: root replacement precedes suffix licensing.
+pub fn direct_krt_base_adesha(p: &mut Prakriya, krt: K) {
+    let Some(i) = p.find_last_where(|t| t.is_dhatu()) else { return; };
+    if krt == K::yat {
+        if p.has(i, |t| t.is_u(Au::asa)) {
+            op::adesha("2.4.52", p, i, "BU");
+        } else if p.has(i, |t| t.has_u("aja~")) {
+            op::adesha("2.4.56", p, i, "vI\\");
+        }
+    }
+    if p.config.scl_context == crate::SclContext::CakshArdhadhatuka
+        && matches!(krt, K::yat | K::tfc | K::tumun | K::tavya)
+    {
+        substitute_caksh(p, i, None);
+    }
+}
+
+fn substitute_caksh(p: &mut Prakriya, i: usize, la: Option<Lakara>) {
     if p.has(i, |t| t.has_u("ca\\kzi~\\N")) {
         let mut use_khya = true;
-        if la == Lakara::Lit {
+        if la == Some(Lakara::Lit) {
             use_khya = !p.optionally("2.4.55", |rule, p| p.step(rule));
         }
         if use_khya {
@@ -322,7 +344,18 @@ pub fn run_before_vikarana(
         if n.last().has_lakara_in(&[AshirLin]) {
             // 3.4.116
             // vaDyAt
-            do_vadha_adesha("2.4.42", p, i);
+            // The optional ciNvat path of 6.4.62 is an anga operation,
+            // not a root substitution. Decide it before 2.4.42 destroys han.
+            // The source's unprefixed construction is established; leave
+            // prefix interactions on the existing contract pending review.
+            if p.has_tag_in(&[PT::Karmani, PT::Bhave])
+                && !p.terms()[..i].iter().any(|t|t.is_upasarga())
+            {
+                crate::angasya::try_cinvat_for_bhave_and_karmani_prayoga(p);
+            }
+            if !p.terms().iter().any(|t| t.has_tag(T::Cinvat)) {
+                do_vadha_adesha("2.4.42", p, i);
+            }
         } else if n.has_lakara(Lun) {
             if n.has_tag(T::Atmanepada) {
                 // Ahata, AvaDizwa,

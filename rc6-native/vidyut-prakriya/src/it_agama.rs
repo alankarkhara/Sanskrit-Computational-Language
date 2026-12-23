@@ -442,8 +442,13 @@ fn run_valadau_ardhadhatuke_before_attva_for_term(ip: &mut ItPrakriya) -> Option
             // by the normal rules.
             ip.try_add("7.2.52");
         } else if anga.has_text("anc") {
-            // aYcita, akta
-            ip.optional_try_add("7.2.53");
+            // Explicit worship licenses mandatory iT; legacy unscoped
+            // derivations retain their previous optional behavior.
+            if anga.has_u("ancu~") && ip.p.config.scl_context == crate::SclContext::AncWorship {
+                ip.try_add("7.2.53");
+            } else if ip.p.config.scl_context != crate::SclContext::AncMotion {
+                ip.optional_try_add("7.2.53");
+            }
         } else if anga.has_text("luB") {
             // lubDvA, luBitvA
             ip.optional_try_add("7.2.54");
@@ -528,6 +533,14 @@ fn run_valadau_ardhadhatuke_before_attva_for_term(ip: &mut ItPrakriya) -> Option
         // jiGfkzati, juGukzati, lulUzati, ...
         ip.try_block("7.2.12");
     } else if n.is_nistha() {
+        // Balamanorama on 8.2.58 specifies the ordinary gain sense has niṣṭhā without it.
+        if ip.p.config.scl_context == crate::SclContext::VittaOrdinaryGain
+            && ip.i_anga == 0 && n.is(K::kta)
+            && anga.has_u("vi\\dx~^") && anga.has_gana(Tudadi)
+        {
+            ip.try_block("7.2.15");
+            ip.p.step(Rule::Kashika("8.2.58"));
+        }
         // Explicit semantic exceptions to ordinary nistha it insertion.
         if ip.anga().has_u("kaza~") && ip.p.has_artha(Krt(KrtArtha::DifficultOrDense)) {
             ip.try_block("7.2.22");

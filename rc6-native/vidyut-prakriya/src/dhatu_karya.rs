@@ -275,7 +275,7 @@ fn try_add_num_agama(p: &mut Prakriya, i: usize) {
 pub(crate) fn gati_padas() -> impl Iterator<Item = (&'static str, &'static str)> {
     let uryadi = URYADI.items().iter().map(|x| (*x, "1.4.61"));
     [("antar", "1.4.65"), ("puras", "1.4.67"), ("astam", "1.4.68"),
-     ("acCa", "1.4.69")].into_iter().chain(uryadi)
+     ("acCa", "1.4.69"), ("sat", "1.4.63"), ("asat", "1.4.63")].into_iter().chain(uryadi)
 }
 
 /// The dhatus that `cvi` and `qAc` go with (*kfBvasti-yoga*).
@@ -290,6 +290,10 @@ fn add_gati(p: &mut Prakriya, i: usize, kind: GatiKind, word: &str) -> Option<()
             // For acCa, restrict this bounded implementation to the two
             // source examples (motion gam and speech vad).
             if word == "acCa" && !p.terms().iter().any(|t| t.has_u_in(&["ga\\mx~", "vada~"])) {
+                return None;
+            }
+            // Explicit gati requests assert honor/disrespect. Restrict this lexical path to kṛ.
+            if matches!(word, "sat" | "asat") && !p.terms().iter().any(|t| t.has_u("qukf\\Y")) {
                 return None;
             }
             p.insert(i, Term::make_upadesha(word));

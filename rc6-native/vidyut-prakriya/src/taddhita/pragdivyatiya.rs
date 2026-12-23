@@ -244,7 +244,14 @@ fn try_shaishika_rules(tp: &mut TaddhitaPrakriya, rule: &'static str) {
         tp.try_add_with(code, wyul, |p| {
             p.set(i_prati, |t| t.text += "t");
         });
-    } else if prati.is_vrddha() {
+    } else if prati.is_vrddha()
+        // The base's first vowel is vrddhi in these retained aR derivations,
+        // although the synthetic base inherited the final suffix's tags.
+        || (prati.has_text_in(&["sOrya", "Agastya"])
+            && tp.p.has(tp.i_prati, |t| t.is(aR))
+            && tp.p.has(0, |t|t.has_u_in(&["sUrya","agastya"]))
+            && prati.text.chars().find(|c| AC.contains(*c)).is_some_and(is_vrddhi))
+    {
         if prati.has_suffix_in(&["prasTa", "pura", "vaha"]) {
             tp.try_add("4.2.122", vuY);
         } else {
@@ -318,6 +325,13 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
         });
     }
 
+    // 4.1.114: the source explicitly identifies Agastya as an rishi.
+    tp.with_context(TasyaApatyam, |tp| {
+        if tp.prati().has_text("agastya") {
+            tp.try_add("4.1.114", aR);
+        }
+    });
+
     tp.with_context(Gotra, |tp| {
         let prati = tp.prati();
         if prati.has_text_in(gana::KUNJADI) {
@@ -340,7 +354,10 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
         if tp.has_taddhita {
         } else if prati.has_text("vataRqa") && tp.p.config.scl_context == crate::SclContext::AngirasaGotra {
             tp.try_add("4.1.108", yaY);
-        } else if prati.has_text_in(gana::GARGADI) {
+        } else if prati.has_text_in(gana::GARGADI)
+            || (prati.has_text_in(&["vyAGrapAd","vyAGrapad","vyAGrapAda"]) && prati.is_samasa()
+                && tp.p.terms()[..tp.i_prati].iter().any(|t|t.has_text("vyAGra")))
+        {
             tp.try_add("4.1.105", yaY);
         } else if prati.has_text_in(&["maDu", "baBru"]) {
             // sense: "brAhmaRa" or "kOzika"
@@ -619,6 +636,16 @@ pub fn run(tp: &mut TaddhitaPrakriya) {
             try_base_cases(tp, "4.2.1");
         }
     });
+
+    // 4.2.3: explicit lunar-mansion time, narrowly licensed for the
+    // source-attested names whose y-lopa is addressed by 6.4.149.
+    if tp.p.has_artha(Artha::Taddhita(NakshatraTime)) {
+        tp.with_context(NakshatraTime, |tp| {
+            if tp.prati().has_text_in(&["tizya", "puzya"]) {
+                tp.try_add("4.2.3", aR);
+            }
+        });
+    }
 
     tp.with_context(SamskrtamBhaksha, |tp| {
         let prati = tp.prati();

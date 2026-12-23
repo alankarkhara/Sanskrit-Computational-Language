@@ -392,3 +392,56 @@ fn cert57_ghas_ac_affix_identity() {
     assert_has_krdanta(&["pra"], &ad, Krt::ap, &["praGasa"]);
     assert_has_krdanta(&[], &ad, Krt::GaY, &["GAsa"]);
 }
+
+// CERT59 local proposal: 2.4.47 applies before san, not causative nic.
+#[test]
+fn cert59_review_2_4_47() {
+    let i_san = san(&d("i\\R", Adadi));
+    assert_has_tip(&[], &i_san, Lat, &["jigamizati"]);
+    assert_has_tas(&[], &i_san, Lat, &["jigamizataH"]);
+    assert_has_jhi(&[], &i_san, Lat, &["jigamizanti"]);
+    assert_has_tip(&["prati"], &i_san, Lat, &["pratIzizati"]);
+    let ik = d("i\\k", Adadi);
+    assert_has_tip(&["aDi"], &san(&ik), Lat, &["aDijigamizati"]);
+    // A distinct affix must retain its independently observed causative output.
+    assert_has_tip(&["aDi"], &nic(&ik), Lat, &["aDigamayati"]);
+}
+
+fn cert64_caksh_form(krt: Krt)->Vec<String>{
+    let v=vidyut_prakriya::Vyakarana::builder().scl_context(vidyut_prakriya::SclContext::CakshArdhadhatuka).build();
+    let a=krdanta(&["AN"],&d("ca\\kzi~\\N",Adadi),krt);
+    let mut f:Vec<_>=v.derive_krdantas(&a).iter().map(|p|p.text()).collect();f.sort();f.dedup();f
+}
+#[test]
+fn cert64_2_4_35() {
+    let han=d("ha\\na~",Adadi);
+    assert_has_ashirlin(&[],&han,&["vaDyAt"]);
+    assert_has_vidhilin(&[],&han,&["hanyAt"]);
+    assert_has_krdanta(&[],&d("asa~",Adadi),Krt::yat,&["Bavya"]);
+    assert_has_krdanta(&["pra"],&d("aja~",Bhvadi),Krt::yat,&["praveya"]);
+    assert_eq!(cert64_caksh_form(Krt::yat),["AKyeya","AkSeya"]);
+}
+#[test]
+fn cert64_2_4_54() {
+    assert_eq!(cert64_caksh_form(Krt::tfc),["AKyAtf","AkSAtf"]);
+    assert_eq!(cert64_caksh_form(Krt::tumun),["AKyAtum","AkSAtum"]);
+    assert_eq!(cert64_caksh_form(Krt::tavya),["AKyAtavya","AkSAtavya"]);
+    assert_has_lrt(&["AN"], &d("ca\\kzi~\\N",Adadi), &["AKyAsyati","AKyAsyate","AkSAsyati","AkSAsyate"]);
+}
+
+// CERT65: early ac-conditioned luk, not a surface string substitution.
+#[test]
+fn cert65_2_4_74_early_luk_trace() {
+    use vidyut_prakriya::Vyakarana;
+    let v = Vyakarana::new();
+    for (root, gold) in [("sransu~\\", "sanIsraMsa"), ("Dvansu~\\", "danIDvaMsa")] {
+        let a = krdanta(&[], &yan(&d(root, Bhvadi)), Krt::ac);
+        let ps = v.derive_krdantas(&a);
+        assert!(!ps.is_empty());
+        for p in ps {
+            assert_eq!(p.text(), gold);
+            assert!(p.history().iter().any(|s| s.rule().code()=="2.4.74"));
+            assert!(!p.history().iter().any(|s| s.rule().code()=="6.4.24"));
+        }
+    }
+}

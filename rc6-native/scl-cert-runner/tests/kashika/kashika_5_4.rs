@@ -576,3 +576,50 @@ fn sutra_5_4_155() {
     // Other samasanta pratyayas are not affected.
     assert_has_artha_bahuvrihi("sa", "rajas", Samjnayam, &["sarajasa"]);
 }
+
+#[test]
+fn cert61_5_4_19_context() {
+    use vidyut_prakriya::args::{Pada, Subanta, Taddhitanta};
+    let sakrt = Taddhitanta::builder()
+        .pratipadika(phit("eka"))
+        .taddhita(T::suc)
+        .artha(KriyaAbhyavrttiGanana)
+        .build().unwrap();
+    let pada: Pada = Subanta::avyaya(sakrt).into();
+    assert_has_vakya(&pada, &Pada::from_text("BuNkte"), &["sakfd BuNkte"]);
+    assert_has_vakya(&pada, &Pada::from_text("karoti"), &["sakft karoti"]);
+}
+
+#[test]
+fn cert63_5_4_43() {
+    use vidyut_prakriya::args::{Pada, Subanta, Taddhitanta};
+    let v = vidyut_prakriya::Vyakarana::new();
+    for base in ["dvi","tri","kArzApaRa","mAza","pAda","eka"] {
+        let expected = format!("{base}Sas");
+        assert_has_artha_taddhita(base, DistributiveKaraka, T::Sas, &[expected.as_str()]);
+        let deriv = Taddhitanta::builder().pratipadika(phit(base)).taddhita(T::Sas)
+            .artha(DistributiveKaraka).build().unwrap();
+        let pada: Pada = Subanta::avyaya(deriv).into();
+        let mut forms: Vec<_> = v.derive_vakyas(&[pada]).iter().map(|p|p.text()).collect();
+        forms.sort(); forms.dedup();
+        assert_eq!(forms, [format!("{base}SaH")]);
+    }
+    assert_has_artha_taddhita("go", DistributiveKaraka,T::Sas,&[]);
+    assert_has_artha_taddhita("bahu", DistributiveKaraka,T::Sas,&["bahuSas"]);
+    assert_has_artha_taddhita("bahu", QuantityKaraka,T::Sas,&["bahuSas"]);
+}
+
+#[test]
+fn cert64_5_4_19_final_pada() {
+    use vidyut_prakriya::args::{Pada, Subanta, Taddhitanta};
+    let v=vidyut_prakriya::Vyakarana::new();
+    let arg=Taddhitanta::builder().pratipadika(phit("eka")).taddhita(T::suc)
+        .artha(KriyaAbhyavrttiGanana).build().unwrap();
+    let pada: Pada=Subanta::avyaya(arg).into();
+    let mut forms: Vec<_>=v.derive_vakyas(&[pada.clone()]).iter().map(|p|p.text()).collect();
+    forms.sort();forms.dedup();
+    // 8.4.56 explicitly permits either voiced or unvoiced consonant at pause.
+    assert_eq!(forms,["sakfd","sakft"]);
+    assert_has_vakya(&pada,&Pada::from_text("BuNkte"), &["sakfd BuNkte"]);
+    assert_has_vakya(&pada,&Pada::from_text("karoti"), &["sakft karoti"]);
+}

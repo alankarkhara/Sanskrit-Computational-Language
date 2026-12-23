@@ -448,3 +448,68 @@ fn sutra_1_4_110() {
     assert_has_sup_1s("vfkza", Pum, &["vfkzaH"]);
     assert_has_sup_1s("plakza", Pum, &["plakzaH"]);
 }
+
+#[test]
+fn cert64_1_4_61() {
+    let kr = d("qukf\\Y", Tanadi);
+
+    // UryAdi, aNgIkaraRe vistAre ca
+    assert_has_krdanta(&["urI"], &kr, Krt::ktvA, &["urIkftya"]);
+    assert_has_krdanta(&["urI"], &kr, Krt::kta, &["urIkfta"]);
+    assert_has_tip(&["urI"], &kr, Lat, &["urIkaroti"]);
+    assert_has_krdanta(&["urarI"], &kr, Krt::ktvA, &["urarIkftya"]);
+    assert_has_krdanta(&["urarI"], &kr, Krt::kta, &["urarIkfta"]);
+    assert_has_tip(&["urarI"], &kr, Lat, &["urarIkaroti"]);
+
+    // UryAdi, hiMsAyAm
+    assert_has_krdanta(&["SakalA"], &kr, Krt::ktvA, &["SakalAkftya"]);
+    assert_has_krdanta(&["saMSakalA"], &kr, Krt::ktvA, &["saMSakalAkftya"]);
+    assert_has_krdanta(&["DvaMsakalA"], &kr, Krt::ktvA, &["DvaMsakalAkftya"]);
+    assert_has_krdanta(&["BraMSakalA"], &kr, Krt::ktvA, &["BraMSakalAkftya"]);
+
+    // UryAdi, pIqArTe
+    assert_has_krdanta(&["gulaguDA"], &kr, Krt::ktvA, &["gulaguDAkftya"]);
+
+    // UryAdi, sahArTe
+    assert_has_krdanta(&["sajUs"], &kr, Krt::ktvA, &["sajUHkftya"]);
+
+    // UryAdi, vikAre
+    assert_has_krdanta(&["PalU"], &kr, Krt::ktvA, &["PalUkftya"]);
+    assert_has_krdanta(&["PalI"], &kr, Krt::ktvA, &["PalIkftya"]);
+    assert_has_krdanta(&["viklI"], &kr, Krt::ktvA, &["viklIkftya"]);
+    assert_has_krdanta(&["AklI"], &kr, Krt::ktvA, &["AklIkftya"]);
+
+    // cvi
+    assert_has_krdanta(&["SuklI"], &kr, Krt::ktvA, &["SuklIkftya"]);
+    assert_has_krdanta(&["SuklI"], &kr, Krt::kta, &["SuklIkfta"]);
+    assert_has_tip(&["SuklI"], &kr, Lat, &["SuklIkaroti"]);
+
+    // qAc
+    assert_has_krdanta(&["pawapawA"], &kr, Krt::ktvA, &["pawapawAkftya"]);
+    assert_has_krdanta(&["pawapawA"], &kr, Krt::kta, &["pawapawAkfta"]);
+    assert_has_tip(&["pawapawA"], &kr, Lat, &["pawapawAkaroti"]);
+}
+
+#[test]
+fn cert64_1_4_63() {
+    use vidyut_prakriya::args::{GatiKind, Krdanta, Pada, Tinanta, Prayoga, Purusha, Vacana};
+    let v=vidyut_prakriya::Vyakarana::new();
+    for prefix in ["sat","asat"] {
+        let root=d("qukf\\Y",Tanadi).with_gati(GatiKind::Pada,prefix);
+        for (affix,ending) in [(Krt::ktvA,"kftya"),(Krt::kta,"kfta")] {
+            let a=Krdanta::builder().dhatu(root.clone()).krt(affix).build().unwrap();
+            let result=v.derive_krdantas(&a);
+            let mut forms:Vec<_>=result.iter().map(|p|p.text()).collect(); forms.sort();forms.dedup();
+            assert_eq!(forms,[format!("{prefix}{ending}")]);
+        }
+        let a=Tinanta::new(root,Prayoga::Kartari,Lat,Purusha::Prathama,Vacana::Eka);
+        let result=v.derive_tinantas(&a);
+        assert!(result.iter().any(|p|p.text()==format!("{prefix}karoti")));
+        // Other sense: independent sat/asat and independent ktvA, not a gati compound.
+        assert_has_vakya(&Pada::from_text(prefix), &Pada::from_text("kftvA"),
+                         &[&format!("{prefix} kftvA")]);
+    }
+    let wrong=d("BU",Bhvadi).with_gati(GatiKind::Pada,"sat");
+    let a=Krdanta::builder().dhatu(wrong).krt(Krt::ktvA).build().unwrap();
+    assert!(v.derive_krdantas(&a).is_empty());
+}

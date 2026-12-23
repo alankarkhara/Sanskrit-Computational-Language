@@ -44,6 +44,13 @@ pub fn try_pragrhya_rules(p: &mut Prakriya) -> Option<()> {
                 p.add_tag_at("1.1.12", i_last, T::Pragrhya);
             } else if pada.last().has_u("Se") {
                 p.add_tag_at("1.1.13", i_last, T::Pragrhya);
+            } else if !p.is_chandasi() && pada.has_antya('o')
+                && pada.last().is_sambuddhi()
+                && p.find_next_where(i, |t| !t.is_empty()).is_some_and(|j| p.has(j, |t| t.has_text("iti")))
+            {
+                // 1.1.16: explicit vocative before non-Vedic iti, not a guessed
+                // property of an untyped surface ending in o.
+                p.optional_add_tag_at("1.1.16", i_last, T::Pragrhya);
             } else if pada.first().is_nipata() {
                 if pada.last_non_empty()?.has_u("uY") {
                     // U~ iti

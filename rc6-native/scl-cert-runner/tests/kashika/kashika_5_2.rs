@@ -647,3 +647,12 @@ fn sutra_5_2_121() {
     assert_has_taddhita("meDA", T::vini, &["meDAvin"]);
     assert_has_taddhita("sraj", T::vini, &["sragvin"]);
 }
+
+// CERT59 local proposal: source mung bean mudga, not mudra; preserve retroflex R in kudrava.
+#[test]
+fn cert59_review_5_2_1() {
+    let artha = DhanyanamBhavaneKshetre;
+    assert_has_artha_taddhita("mudga", artha, T::KaY, &["mOdgIna"]);
+    assert_has_artha_taddhita("kudrava", artha, T::KaY, &["kOdravIRa"]);
+    assert_has_artha_taddhita("kulatTa", artha, T::KaY, &["kOlatTIna"]);
+}

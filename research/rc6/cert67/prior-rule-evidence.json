@@ -1,0 +1,667 @@
+[
+  {
+    "checkpoint": "CERT61",
+    "evidence": {
+      "status": "developer_verified_local_candidate",
+      "new_alankar_rules": 0,
+      "alankar_register_count": 171,
+      "paninian_initial_execution_evidence": {
+        "covered": 3983,
+        "identifiers": 3983,
+        "normative_certification": false
+      },
+      "rule_updates": [
+        {
+          "rules": [
+            "6.4.97"
+          ],
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.97.htm",
+          "implementation": "rc6-native/vidyut-prakriya/src/angasya/asiddhavat.rs::run_for_ni_at_index",
+          "dependency": "sealed sanadi pair + new nonempty Ric + unsettled source-licensed krt suffix; existing 6.4.96 and 6.4.51",
+          "limitation": "no general reopening of settled derived bases",
+          "evidence": [
+            "cert60_full_6_4_97",
+            "cert61_6_4_97_upapada_and_prefix",
+            "cert53_sutra_5_1_13_outer_vrddhi_preserved"
+          ]
+        },
+        {
+          "rules": [
+            "8.2.2",
+            "8.2.7",
+            "6.1.73"
+          ],
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.2.htm",
+          "implementation": "rc6-native/vidyut-prakriya/src/ashtadhyayi.rs::run_main_rules",
+          "dependency": "actual n-lopa exposing a short vowel in a compound before non-krt, non-abhyasa ch; nominal or empty-krt dhatu",
+          "limitation": "only newly exposed short-vowel ch junctions; no broad pit-krt reapplication or long-vowel generalization",
+          "evidence": [
+            "cert61_8_2_2_tuk_boundary",
+            "cert61_6_4_97_upapada_and_prefix",
+            "cert60_full_6_4_97"
+          ]
+        },
+        {
+          "rules": [
+            "6.3.78",
+            "8.2.66",
+            "8.2.76"
+          ],
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.66.htm",
+          "implementation": "rc6-native/vidyut-prakriya/src/uttarapade.rs::run",
+          "dependency": "saha lexical upapada + exact juz root + kvip and samasa tag; existing ru and lengthening machinery",
+          "limitation": "attested lexical derivation, not generalized saha compounds; source cross-reference says 6.3.77, selected source register 6.3.78",
+          "evidence": [
+            "cert61_8_2_66_upapada",
+            "cert61_6_3_78_lexical_boundary"
+          ]
+        },
+        {
+          "rules": [
+            "5.4.19"
+          ],
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.19.htm",
+          "implementation": "existing taddhita and sandhi; no production change",
+          "dependency": "typed KriyaAbhyavrttiGanana + suc; voiced and unvoiced following consonants",
+          "limitation": "contextual diagnostic, not full bare-stem replacement or complete normative specification",
+          "evidence": [
+            "cert61_5_4_19_context"
+          ]
+        }
+      ],
+      "independent_approvals": 0,
+      "frozen_originals_modified": 0
+    }
+  },
+  {
+    "checkpoint": "CERT62",
+    "evidence": {
+      "status": "developer_verified_local_candidate",
+      "paninian_initial_execution_evidence": {
+        "covered": 3983,
+        "identifiers": 3983,
+        "normative_certification": false
+      },
+      "alankar_register_count": 171,
+      "new_alankar_rules": 0,
+      "rule_updates": [
+        {
+          "rules": [
+            "8.4.40",
+            "8.4.63"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.40.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.63.htm"
+          ],
+          "implementation": "rc6-native/vidyut-prakriya/src/tripadi/pada_8_4.rs::kasika_dental_sha_boundary, try_change_stu_to_parasavarna, and the later aspiration pass; SclContext::KasikaDentalShaVariants",
+          "formal_scope": "opt-in source variant inventory; dental t/d at actual pada boundary immediately before initial S followed in same term by aT; allow general assimilation or decline it; declined branch keeps S rather than attaching palatal C to retained dental",
+          "dependencies": [
+            "8.4.40 legacy assimilation",
+            "8.4.63 optional aspiration",
+            "native rule choices",
+            "explicit SclContext"
+          ],
+          "limitations": "Research model of source alternatives, not a proven universal precedence interpretation. Rule choices are per rule, not per boundary occurrence; simultaneous independent choices at multiple sites not established. Rust callers can opt in directly; JSON bridge rejects context with no observed declined 8.4.40 path. Original unqualified expectations remain incompatible and frozen. Exact \u015bvali\u1e6d transliteration corrected in new candidate only.",
+          "evidence": [
+            "cert62_8_4_63_scoped_inventory",
+            "cert62_8_4_63_complete_adjudication",
+            "Cert62ExplicitResearchContexts.test_sandhi_profile_is_opt_in_and_fail_closed"
+          ],
+          "historical_candidate": "8.4.63 full five-example correction proposal, not independently approved"
+        },
+        {
+          "rules": [
+            "7.2.53",
+            "6.4.30"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.53.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.30.htm"
+          ],
+          "implementation": "rc6-native/vidyut-prakriya/src/it_agama.rs; angasya/asiddhavat.rs; SclContext::AncWorship",
+          "formal_scope": "explicit worship sense of exact ancu~ with ktvA or nistha in existing rule gate: mandatory iT (7.2.53); nasal-elision block when eligible (6.4.30)",
+          "dependencies": [
+            "existing it-agama state machine",
+            "6.4.24 nasal elision",
+            "6.4.30 source sense",
+            "explicit SclContext"
+          ],
+          "limitations": "Only source-attested kta and ktvA forms tested; no claim of exhaustive other ni\u1e63\u1e6dh\u0101 behavior, motion sense, prefixed variants, or full correction of frozen 7.2.53 fixture. Legacy unscoped options retained.",
+          "evidence": [
+            "cert62_7_2_53_explicit_worship",
+            "Cert62ExplicitResearchContexts.test_worship_context_and_wrong_root"
+          ]
+        }
+      ],
+      "independent_approvals": 0,
+      "frozen_originals_modified": 0
+    }
+  },
+  {
+    "checkpoint": "CERT63",
+    "evidence": {
+      "status": "developer_verified_local_candidate",
+      "paninian_initial_execution_evidence": {
+        "covered": 3983,
+        "identifiers": 3983,
+        "normative_certification": false
+      },
+      "alankar_register_count": 171,
+      "new_alankar_rules": 0,
+      "rule_updates": [
+        {
+          "rules": [
+            "6.4.60",
+            "6.4.61",
+            "8.2.46"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.60.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.61.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.46.htm"
+          ],
+          "implementation": "vidyut-prakriya/src/angasya.rs::try_do_dirgha; existing tripadi/pada_8_2.rs; SclContext and native JSON bridge",
+          "formal_scope": "Exact Bhvadi kzi root with nistha and explicit non-bhava/karman context: lengthen i to I under 6.4.60; explicit curse/wretchedness: optional lengthening under 6.4.61; existing 8.2.46 then substitutes n, and existing natva yields R. Unspecified input retains legacy behavior.",
+          "dependencies": [
+            "6.4.60",
+            "6.4.61",
+            "8.2.46",
+            "8.4 natva",
+            "explicit semantic context",
+            "nistha"
+          ],
+          "limitations": "Bounded to this dhatu, gana and nistha; no automatic semantic inference, no exhaustive affix inventory or independent adjudication. Unspecified legacy output is not normative disambiguation. Bridge rejects irrelevant scope.",
+          "evidence": [
+            "cert63_8_2_46",
+            "Cert63ExplicitGrammar.test_kshi_contexts_and_precedence"
+          ],
+          "historical_candidate": "complete source-typed proposal for the historical group, not independent approval"
+        },
+        {
+          "rules": [
+            "5.4.42",
+            "5.4.43"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.43.htm"
+          ],
+          "implementation": "args/taddhita.rs::DistributiveKaraka; taddhita/svarthika_prakarana.rs; it_samjna.rs; Lisp vocabulary and artha mapping",
+          "formal_scope": "Explicit distributive karaka sense licenses Sas for native sankhya-tagged bases and attested unit list; preserve final s in the internal stem, let ordinary pada formation produce visarga. Retain separate 5.4.42 context and allow legitimate overlap.",
+          "dependencies": [
+            "native sankhya tag",
+            "typed taddhita artha",
+            "it designation",
+            "ordinary pada sandhi"
+          ],
+          "limitations": "Bounded unit inventory, not exhaustive productive lexical classification. catur stem output catuHSas/catuSSas observed in exploratory test; independent adjudication pending, not counted as source-verified case. Untyped legacy path unchanged.",
+          "evidence": [
+            "cert63_5_4_43",
+            "Cert63ExplicitGrammar.test_distributive_karaka_typed_derivation"
+          ],
+          "historical_candidate": "complete source-typed proposal for five original examples; distinction between stem and final pada"
+        },
+        {
+          "rules": [
+            "8.2.29"
+          ],
+          "source": [
+            "native Dhatupatha distinct takzU~ and takza~ entries",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.29.htm"
+          ],
+          "implementation": "existing native derivation; no production change",
+          "formal_scope": "Keep all first three frozen examples; use takzU~ for the non-it tazwa and tazwavat; takza~ independently yields takzita and takzitavat.",
+          "dependencies": [
+            "root identity",
+            "gana",
+            "it-agama",
+            "kta",
+            "ktavatu"
+          ],
+          "limitations": "Developer source correction proposal only; no original fixture alteration.",
+          "evidence": [
+            "cert63_8_2_29"
+          ],
+          "historical_candidate": "complete proposal"
+        },
+        {
+          "rules": [
+            "8.2.47",
+            "8.2.59",
+            "8.2.60"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.47.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.59.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.60.htm"
+          ],
+          "implementation": "existing native scoped context and tripadi; no production change",
+          "formal_scope": "Distinct sense-specific forms: shyai solidification SIna, contact SIta; split result Binna vs shard Bitta; fta vs debt fRa. Defaults and unrelated contexts tested separately.",
+          "dependencies": [
+            "explicit context",
+            "root identity",
+            "kta",
+            "prior native implementation"
+          ],
+          "limitations": "Complete proposals cover frozen examples only; not full lexical or affix coverage.",
+          "evidence": [
+            "cert63_8_2_47",
+            "cert63_8_2_59",
+            "cert63_8_2_60"
+          ],
+          "historical_candidate": "three complete proposals"
+        },
+        {
+          "rules": [
+            "8.2.58"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.58.htm"
+          ],
+          "implementation": "existing native scoped context",
+          "formal_scope": "Explicit wealth or recognition yields vitta; ordinary untyped input retains vidita and vinna.",
+          "dependencies": [
+            "root identity",
+            "kta",
+            "explicit context"
+          ],
+          "limitations": "Ordinary extra vidita not adjudicated; no claim of complete historical correction.",
+          "evidence": [
+            "cert63_8_2_58_partial"
+          ],
+          "historical_candidate": "partial only"
+        }
+      ],
+      "independent_approvals": 0,
+      "frozen_originals_modified": 0
+    }
+  },
+  {
+    "checkpoint": "CERT64",
+    "evidence": {
+      "status": "developer_verified_local_candidate",
+      "paninian_initial_execution_evidence": {
+        "covered": 3983,
+        "identifiers": 3983,
+        "normative_certification": false
+      },
+      "alankar_register_count": 171,
+      "new_alankar_rules": 0,
+      "rule_updates": [
+        {
+          "rules": [
+            "1.3.89",
+            "1.3.89.1",
+            "1.3.74",
+            "1.3.86"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.3.89.htm"
+          ],
+          "implementation": "atmanepada.rs; SclContext::CausativeAgentBenefit; native JSON bridge",
+          "formal_scope": "Explicit agent-benefit Ric derivation of nine listed exact root/gana/prefix combinations and Dhe\u1e6d varttika requires atmanepada; Budhadi 1.3.86 precedence remains; default unscoped alternatives retained.",
+          "dependencies": [
+            "Ric",
+            "exact root and gana",
+            "specified nearest upasarga where required",
+            "explicit semantic context",
+            "1.3.74"
+          ],
+          "limitations": "Exact examples and counterexample only; no inference of subject benefit or exhaustive causative coverage; unsupported bridge request fails closed; explicit root-specific sense assumed from caller.",
+          "evidence": [
+            "cert64_1_3_89",
+            "cert64_1_3_89_v1",
+            "Cert64ExplicitGrammar.test_causative_scope_and_trace"
+          ]
+        },
+        {
+          "rules": [
+            "2.4.35",
+            "2.4.52",
+            "2.4.56",
+            "2.4.54",
+            "2.4.54.1",
+            "3.1.97"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.35.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.54.htm"
+          ],
+          "implementation": "ardhadhatuka.rs::direct_krt_base_adesha and substitute_caksh; ashtadhyayi.rs::prepare_krdanta; native JSON bridge",
+          "formal_scope": "Direct, unsuffixed, non-lakara krt inputs: ast and aj before yat substitute bh\u016b/v\u012b before affix selection; cak\u1e63 in explicit ordinary non-exclusion context before yat/tfc/tumun/tavya substitutes khy\u0101 or attested k\u015b\u0101 variant using existing shared substitution. Finite future retains both source-attested stems and voice choices.",
+          "dependencies": [
+            "2.4.35 vishaya-saptami",
+            "direct dhatu without sanadi",
+            "krt affix identity",
+            "existing 2.4.54 finite substitution"
+          ],
+          "limitations": "Restricted affix inventory and explicit cak\u1e63 ordinary-sense context; other varttika exclusions (e.g. varjana) not inferred; no general rule reordering for all derivations.",
+          "evidence": [
+            "cert64_2_4_35",
+            "cert64_2_4_54",
+            "Cert64ExplicitGrammar.test_caksh_early_substitution"
+          ]
+        },
+        {
+          "rules": [
+            "1.4.62 canonical / 1.4.63 historical K\u0101\u015bik\u0101"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.62.htm"
+          ],
+          "implementation": "dhatu_karya.rs::gati_padas and add_gati, existing GatiKind::Pada",
+          "formal_scope": "Explicit typed sat/asat gati request with k\u1e5b asserts honor/disrespect; ktvA becomes lyap; kta and present tense examples retained. Non-honor independent padas preserve ktvA. Wrong-root typed request rejected.",
+          "dependencies": [
+            "typed gati",
+            "exact k\u1e5b",
+            "existing gati compound rules",
+            "source meaning asserted by caller"
+          ],
+          "limitations": "Historical engine labels retained; no inference of honor from bare word; independent non-gati vakya uses explicit padas, not a claim of unrestricted parse.",
+          "evidence": [
+            "cert64_1_4_63"
+          ]
+        },
+        {
+          "rules": [
+            "7.2.15",
+            "8.2.42",
+            "8.2.58"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.58.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.15.htm"
+          ],
+          "implementation": "it_agama.rs; SclContext::VittaOrdinaryGain; native JSON bridge",
+          "formal_scope": "Explicit ordinary gain sense of exact Tudadi vid unprefixed kta blocks it; existing n-substitution yields vinna, while existing wealth/recognition yields vitta. Preserve legacy unscoped alternatives.",
+          "dependencies": [
+            "source B\u0101lamanoram\u0101 on 8.2.58",
+            "7.2.15",
+            "8.2.42",
+            "explicit gain"
+          ],
+          "limitations": "Unprefixed kta only; no claim of universal ni\u1e63\u1e6dh\u0101 or automatic lexical disambiguation.",
+          "evidence": [
+            "cert64_8_2_58",
+            "Cert64ExplicitGrammar.test_vid_gain_scope"
+          ]
+        },
+        {
+          "rules": [
+            "8.3.101",
+            "8.3.34",
+            "8.3.36",
+            "8.3.59",
+            "8.3.111"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.101.htm"
+          ],
+          "implementation": "tripadi/pada_8_3.rs::try_visarjaniyasya and run_shatva_rules_at_char_index",
+          "formal_scope": "K\u0101\u015bik\u0101 contrast of t-initial suffix with sAti: at actual ru-derived final -is/-us from named unadi isi/usi before sAti, retain dental s; ordinary t-initial taddhita \u1e63 remains. Both original and new extended tests pass.",
+          "dependencies": [
+            "actual ru",
+            "specific U\u1e47\u0101di affix provenance",
+            "sAti",
+            "8.3.34",
+            "\u1e63atva ordering"
+          ],
+          "limitations": "Bounded to named internally derived U\u1e47\u0101di stems; no global override of visarga alternatives, no inference from flattened lexical suffix; independent normative review pending.",
+          "evidence": [
+            "sutra_8_3_101",
+            "cert64_8_3_101"
+          ]
+        },
+        {
+          "rules": [
+            "1.4.60 canonical / 1.4.61 historical K\u0101\u015bik\u0101"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.4.60.htm"
+          ],
+          "implementation": "existing engine; candidate corrects lexical input from sajus to source long-U sajUs",
+          "formal_scope": "All historical examples retained with one source-supported input correction; sajUHkftya forms from lexical long vowel.",
+          "dependencies": [
+            "lexical identity",
+            "legacy gati prefix",
+            "sandhi"
+          ],
+          "limitations": "No general source lexical inventory expansion; no production change.",
+          "evidence": [
+            "cert64_1_4_61"
+          ]
+        },
+        {
+          "rules": [
+            "4.2.114 canonical / 4.2.115 historical K\u0101\u015bik\u0101"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.2.115.htm"
+          ],
+          "implementation": "existing engine; typed TatraJata as shaishika sense",
+          "formal_scope": "Wak and Cas yield historical forms in typed \u015bai\u1e63ika scope; Ca blocked in that scope but is valid under separate 5.1.1 untyped request.",
+          "dependencies": [
+            "explicit taddhita artha",
+            "existing affix routing"
+          ],
+          "limitations": "Bounded original examples; no complete \u015bai\u1e63ika coverage claim.",
+          "evidence": [
+            "cert64_4_2_115"
+          ]
+        },
+        {
+          "rules": [
+            "5.4.19",
+            "8.4.56"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/5/5.4.19.htm",
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.4.56.htm"
+          ],
+          "implementation": "existing native engine; no production change",
+          "formal_scope": "Both sakfd and sakft accepted at pause according to avas\u0101na option; voiced/unvoiced following consonants select respective forms.",
+          "dependencies": [
+            "typed action counting",
+            "suc",
+            "final pause or following consonant"
+          ],
+          "limitations": "Replaces contradictory single bare form in proposed fixture only; original untouched.",
+          "evidence": [
+            "cert64_5_4_19_final_pada"
+          ]
+        },
+        {
+          "rules": [
+            "8.3.6"
+          ],
+          "source": [
+            "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.6.htm"
+          ],
+          "implementation": "existing CERT58 engine; additional combined positive/negative input correction",
+          "formal_scope": "All ten original assertions with corrected three repeated right-side tokens.",
+          "limitations": "Already counted complete in CERT58, not a new closure.",
+          "evidence": [
+            "cert64_8_3_6"
+          ]
+        }
+      ],
+      "independent_approvals": 0,
+      "frozen_originals_modified": 0
+    }
+  },
+  {
+    "checkpoint": "CERT65",
+    "evidence": {
+      "checkpoint": "CERT65",
+      "author": "Alankar Sukhdev Singh Khara",
+      "independent_approvals": 0,
+      "initial_native_panininian_evidence": "3983/3983; not normative certification",
+      "new_alankar_rules": 0,
+      "rules": [
+        {
+          "historical": "2.4.74",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.4.74.htm",
+          "implementation": "ashtadhyayi.rs",
+          "formal_scope": "ac with explicitly requested single yaN on srans or dhvans; use yaNluk before cached dhatu preparation; 1.1.62 blocks 6.4.24 based on elided suffix",
+          "test": "cert65_2_4_74_early_luk_trace",
+          "limits": "Other roots and sanadi stacks remain on established path."
+        },
+        {
+          "historical": "3.2.27",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.2.27.htm",
+          "implementation": "tripadi/pada_8_4.rs",
+          "formal_scope": "Vedic vane/sane root-final n before explicit in is not a nominal boundary; prevent 8.4.12 retroflexion across upapada",
+          "test": "cert65_3_2_27_vedic_source",
+          "limits": "Source attests gosani rather than historical goshani. Four source examples tested; other Vedic combinations not certified."
+        },
+        {
+          "historical": "6.1.162",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.162.htm",
+          "implementation": "svara.rs",
+          "formal_scope": "gupU + Aya + Sap with fused final a retains derived-root accent on the surviving Sap vowel; native 6.1.159 numbering",
+          "test": "sutra_6_1_162",
+          "limits": "Exact attested derivational sequence, not arbitrary sandhi accent."
+        },
+        {
+          "historical": "6.2.179",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.179.htm",
+          "dependencies": [
+            "8.4.5",
+            "5.4.154"
+          ],
+          "implementation": "tripadi/pada_8_4.rs, svara.rs",
+          "formal_scope": "vana compound member after source-listed eligible prior members takes n retroflexion; antar-vana receives final accent; remaining bahuvrihi may take optional kap",
+          "test": "cert65_6_2_179_180_typed_compound",
+          "limits": "Two-member derivations; original fixture omitted optional kap."
+        },
+        {
+          "historical": "6.2.180",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.2.180.htm",
+          "implementation": "svara.rs",
+          "formal_scope": "typed two-member tatpurusha with pra/pari + anta after fusion resets compound accent to last vowel",
+          "test": "cert65_6_2_179_180_typed_compound",
+          "limits": "Original fixture used antar rather than source anta; bounded surface pair post-sandhi can be improved with more complete boundary provenance."
+        },
+        {
+          "historical": "6.4.62",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.62.htm",
+          "dependencies": [
+            "2.4.42",
+            "3.4.102",
+            "DP optional mittva"
+          ],
+          "implementation": "ardhadhatuka.rs, angasya/asiddhavat.rs",
+          "formal_scope": "in unprefixed passive/bhava han ashirlin decide cinvat first; accepted path retains han; declined path permits vadha; avoid duplicate optional decision",
+          "test": "cert65_6_4_62_cinvat_precedence",
+          "limits": "Preserve prior prefixed regression; independent prefix interaction adjudication required. Source-consistent optional mittva in lut accounts for additional SAmayitA."
+        },
+        {
+          "historical": "7.2.53",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.53.htm",
+          "dependencies": [
+            "6.4.24",
+            "6.4.30",
+            "7.2.56",
+            "8.2.48"
+          ],
+          "implementation": "vyakarana.rs,it_agama.rs,angasya/asiddhavat.rs,runner main.rs",
+          "formal_scope": "explicit AncMotion does not invoke worship-specific 7.2.53 or 6.4.30; ordinary ktva optional iT remains; kta may have -na under existing optional 8.2.48",
+          "test": "cert65_7_2_53_motion, Cert65ExplicitMotion, cert62_7_2_53_explicit_worship",
+          "limits": "Motion alone does not resolve apadana; legacy unscoped output remains, independent apadana interaction pending. Bridge rejects unrelated root."
+        }
+      ]
+    }
+  },
+  {
+    "checkpoint": "CERT66",
+    "evidence": {
+      "checkpoint": "CERT66",
+      "author": "Alankar Sukhdev Singh Khara",
+      "independent_approvals": 0,
+      "new_alankar_rules": 0,
+      "initial_native_paninian_evidence": "3983/3983; not normative certification",
+      "rules": [
+        {
+          "historical": "2.1.6",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/2/2.1.6.htm",
+          "implementation": "tripadi/pada_8_2.rs",
+          "formal_scope": "Correct neuter brahman input; preserve both source-allowed samasanta variants (5.4.109). A consonant left behind by ac-sandhi is not word-final for 8.2.66.",
+          "test": "cert66_2_1_6_neuter_brahman",
+          "limits": "The source-bound proposal covers all original assertions with the corrected gender and variants."
+        },
+        {
+          "historical": "3.2.130",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.2.130.htm",
+          "implementation": "ashtadhyayi.rs; krt/basic.rs; vyakarana.rs; runner main.rs",
+          "formal_scope": "Explicit EffortlessAgent licenses Satf in i\u1e45 and \u1e47ic of dh\u1e5b\u1e45. Set pada only in Satf krdanta preparation; emit 3.2.130 at replacement, not finite verb processing.",
+          "test": "cert66_3_2_130_effortless_agent; Cert66ExplicitGrammar",
+          "limits": "Only named roots and explicit semantics; bridge rejects unrelated root and never grants execution authority."
+        },
+        {
+          "historical": "3.4.96",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/3/3.4.96.htm",
+          "implementation": "angasya.rs",
+          "formal_scope": "In leT passive plural, detect thematic ya through intervening Aw so 7.1.5 cannot incorrectly replace jha. Correct source roots, cells and optional e/ai test alternatives.",
+          "test": "cert66_3_4_96_source_roots",
+          "limits": "Retains existing optional 7.3.70 lopa variants. Source attests one declined e\u2192ai path, not an exclusive form set."
+        },
+        {
+          "historical": "6.1.109",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.109.htm",
+          "implementation": "samjna.rs",
+          "formal_scope": "6.1.109 requires short a; for non-Vedic vocative o before iti, apply optional 1.1.16 only when grammatical sambuddhi is present.",
+          "test": "cert66_6_1_109_typed_vocative",
+          "limits": "All original non-iti examples and exact native three-variant set tested; no vocative inference from raw surface."
+        },
+        {
+          "historical": "6.4.11",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.11.htm",
+          "implementation": "angasya/subanta.rs",
+          "formal_scope": "Neuter plural of ap behind elided Unadi kvip receives num (7.1.72); original a lengthens before inserted nasal; optional kap remains.",
+          "test": "cert66_6_4_11_elided_unadi",
+          "limits": "Original fixture omitted 5.4.154 optional kap; bounded explicit derivation tested."
+        },
+        {
+          "historical": "6.4.130",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.130.htm",
+          "implementation": "taddhita/svarthika_prakarana.rs; taddhita/pragdivyatiya.rs; angasya/guna_vrddhi.rs",
+          "formal_scope": "Shorten pAd in typed 5.4.1 distributive feminine units; use yaY with explicit gotra compound vyAGra+pAd; preserve 7.3.3 treatment across the retained member boundary.",
+          "test": "cert66_6_4_130_typed_distributive",
+          "limits": "Specific source-attested compound and three nominal case controls; not a general gotra or compound vrddhi theorem."
+        },
+        {
+          "historical": "6.4.147",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.147.htm",
+          "implementation": "taddhita/samasanta_prakarana.rs; angasya/asiddhavat.rs",
+          "formal_scope": "Typed named feminine madra+bAhu keeps UN by blocking inappropriate optional kap; Qak triggers preceding u-lopa; kadrU remains exception.",
+          "test": "cert66_6_4_147_named_feminine",
+          "limits": "Test includes earlier three lexical positive forms and kadrU; remains bounded."
+        },
+        {
+          "historical": "6.4.149",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.149.htm",
+          "implementation": "angasya/asiddhavat.rs; taddhita/pragdivyatiya.rs",
+          "formal_scope": "Restrict upadha y deletion of matsya to feminine; for solar and agastya check Ca or feminine; 4.1.114 explicitly licenses rishi Agastya apatya.",
+          "test": "cert66_6_4_149_source_scope",
+          "limits": "PARTIAL: tests solar deity sOrya, Agastya, mAtsya and matsI; tishya/pushya constellation and Ca plus feminine derivatives remain to verify. Do not count as complete proposal."
+        },
+        {
+          "historical": "7.2.78",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/7/7.2.78.htm",
+          "implementation": "atmanepada.rs; vyakarana.rs; runner main.rs",
+          "formal_scope": "ReciprocalJan explicitly licenses 1.3.14 pada with jana~ Juhotyadi and retained vi+ati prefix sequence. Use real root rather than falsified anudatta.",
+          "test": "cert66_7_2_78_reciprocal_jan; Cert66ExplicitGrammar",
+          "limits": "Four reciprocal cells plus ordinary iD and Ish controls; separate Vedic janI root remains outside tested historical issue."
+        },
+        {
+          "historical": "8.2.37",
+          "source": "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.2.37.htm",
+          "implementation": "none; new staged Rust test",
+          "formal_scope": "Source describes denominative kyac then zero derivative, not arbitrary Ric. Native kvip trial leaves I in dAmalihI rather than source dAmaliw.",
+          "test": "cert66_8_2_37_desiderative_nama",
+          "limits": "UNRESOLVED: forced diagnostic retained and fails. No forced surface substitution or source exception bypass."
+        }
+      ]
+    }
+  }
+]
