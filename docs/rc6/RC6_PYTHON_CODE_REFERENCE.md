@@ -170,6 +170,26 @@ Internal dependencies: `rc6`, `rc6.clause`, `rc6.clause_c3`, `rc6.clause_c4`, `r
 - `compare_constructions(english, sanskrit, *, session, snapshot, entities=())` (line 419)
   - Compare singleton projections from independently analyzed sources.
 
+## `rc6/alankar48.py`
+
+Compose existing C4/C5 clause evidence within source-bound CERT47 scope.
+
+This is an additive integration profile, not a new Sanskrit grammar engine.
+Options are trusted caller premises scoped to exact leaf offsets. The older
+profiles, identifiers and transport formats remain unchanged.
+
+Internal dependencies: `rc6`, `rc6.alankar44`, `rc6.clause`, `rc6.clause_c3`, `rc6.clause_c5`, `rc6.review`
+
+- Class `Block` (line 26)
+- `_span(s, a, b)` (line 28)
+- `analyze_composed(source, *, session, snapshot, entities=(), leaf_options=None)` (line 30)
+  - Recognize existing explicit paired subordination, recursively lifting
+- `compile_composed(source, **ctx)` (line 122)
+- `verify_composed(wire, source, **ctx)` (line 130)
+- `compile_document_v2(packet, documents=(), people=(), *, leaf_options=None, **ctx)` (line 135)
+  - Opt-in document integration. Preserve existing routes exactly.
+- `verify_document_v2(wire, packet, documents=(), people=(), **ctx)` (line 178)
+
 ## `rc6/analyzer31.py`
 
 Opt-in four-layer review coordinator; never an unrestricted-language oracle.
@@ -1007,7 +1027,7 @@ RC6 additive facade: all RC5 entry points retain identical objects/contracts.
 The new document coordinator combines bounded review routes, never substitutes
 an incomplete local analysis for a whole-source review, and never executes.
 
-Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.taxonomy`
+Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.taxonomy`
 
 
 ## `rc6/sandhi_c4.py`
@@ -1539,6 +1559,49 @@ Internal dependencies: `rc6`, `rc6.alankar47`, `rc6.clause`, `rc6.test_c4`, `rc6
   - `Cert47.test_candidate_and_depth_limits(self)` (line 225)
   - `Cert47.test_runtime_integration(self)` (line 230)
   - `Cert47.test_inventory_and_taxonomy(self)` (line 236)
+
+## `rc6/test_cert48.py`
+
+Integration and interaction diagnostics, not independent Sanskrit judgments.
+
+Internal dependencies: `rc5.test_integrated`, `rc6`, `rc6.alankar48`, `rc6.clause`, `rc6.clause_c4`, `rc6.clause_c5`, `rc6.test_c4`, `rc6.test_cert47`
+
+- `paired(a, b=RIGHT, x='yadi', y='tarhi')` (line 19)
+- `opts(s, leaf, **kw)` (line 20)
+- `packet(s, language='sanskrit', context=None)` (line 22)
+- Class `Cert48` (line 24)
+  - `Cert48.c(self, s, **kw)` (line 25)
+  - `Cert48.one(self, r)` (line 26)
+  - `Cert48.test_connected_paired(self)` (line 29)
+  - `Cert48.test_group_distribution(self)` (line 38)
+  - `Cert48.test_group_no_inference(self)` (line 45)
+  - `Cert48.test_group_agreement(self)` (line 49)
+  - `Cert48.test_genitive_scope(self)` (line 52)
+  - `Cert48.test_compound_in_subordinate(self)` (line 58)
+  - `Cert48.test_participle_in_subordinate(self)` (line 63)
+  - `Cert48.test_locative_absolute_unresolved(self)` (line 66)
+  - `Cert48.test_nonfinite_interactions(self)` (line 69)
+  - `Cert48.test_nested_cross_profile(self)` (line 74)
+  - `Cert48.test_quote_embedded(self)` (line 83)
+  - `Cert48.test_relative_force_propagates(self)` (line 87)
+  - `Cert48.test_ambiguity_product(self)` (line 91)
+  - `Cert48.test_sandhi_no_parse_success_selection(self)` (line 95)
+  - `Cert48.test_no_omission_or_directive_operand(self)` (line 99)
+  - `Cert48.test_bounds(self)` (line 102)
+  - `Cert48.test_option_offsets(self)` (line 107)
+  - `Cert48.test_precedence(self)` (line 111)
+  - `Cert48.test_leaf_exact_inherited_meaning(self)` (line 114)
+  - `Cert48.test_replay(self)` (line 118)
+  - `Cert48.test_review_only(self)` (line 127)
+  - `Cert48.test_document_route_composed(self)` (line 131)
+  - `Cert48.test_document_route_E2(self)` (line 138)
+  - `Cert48.test_document_prior_route_preserved(self)` (line 142)
+  - `Cert48.test_document_context_and_competing_profile(self)` (line 147)
+  - `Cert48.test_document_hybrid_legacy_preserved(self)` (line 153)
+  - `Cert48.test_document_ambiguous_E3_not_promoted(self)` (line 158)
+  - `Cert48.test_two_option_scopes_distinct(self)` (line 162)
+  - `Cert48.test_profile_interaction_grid(self)` (line 169)
+  - `Cert48.test_runtime_exports_and_no_new_rules(self)` (line 187)
 
 ## `rc6/test_certification.py`
 

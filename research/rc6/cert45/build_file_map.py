@@ -8,7 +8,7 @@ GROUPS={
 'g1_registry g2_backend g2_cli native_backend native_clause_deriver native_oracle panini_affix30 panini_c5 panini_case panini_catalog panini_clause28 panini_cli panini_closure31 panini_compounds27 panini_definitions panini_inventory panini_lexical28 panini_meta28 panini_modality27 panini_morph30 panini_nominal28 panini_pada27 panini_phonology29 panini_predicate28 panini_primitives panini_recitation29 panini_relations panini_residual30 panini_source_cert panini_structure27 panini_taddhita29 panini_vedic28 morphology_c3 sandhi_c4',
 'Clause analyzer and bounded profiles':
 'clause clause_c3 clause_c4 clause_c5 clause_cli g3_clause g3_cli g4_ground g4_cli sanskrit_clause c3_catalog c3_cli c4_catalog c4_cli c5_catalog c5_cli',
-'Sentence, paragraph and document analysis':'alankar42 alankar43 alankar44 alankar46 alankar47 analyzer31',
+'Sentence, paragraph and document analysis':'alankar42 alankar43 alankar44 alankar46 alankar47 alankar48 analyzer31',
 'Workflow and special-rule services':'workflow workflow_cli plan32 review workplace',
 'Research tools and evidence processing':
 'accent_translate33 audit_analyzer31 bridge_translate32 bridge_translate33 cert26_profile certification code_docs33 gap_index33 kashika_cert kashika_cert3 native_audit32 native_audit33 vedic_probe',

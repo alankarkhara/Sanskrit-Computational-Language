@@ -116,3 +116,32 @@ These sources motivate the bounded profiles; the developer-created fixtures
 do not amount to independent Sanskrit scholarly adjudication. Connected
 sandhi, dual/plural relatives, wider case/lexical frames, unrestricted
 attachment, arbitrary discourse and cross-profile equivalence remain open.
+
+## CERT48: compose existing grammar rather than duplicate it
+
+`rc6.runtime.analyze_composed`, `compile_composed` and `verify_composed` lift
+the existing C5/C4/C3 clause reports into CERT47's four paired Sanskrit
+subordinate constructions, including explicitly parenthesized nesting.
+Connected sandhi, coordinated role distribution, genitive relation,
+compound identity, participles and prior/purpose nonfinites are delegated
+to their original clause validators. Each leaf retains its exact source
+span and entire analyzer report; explicit premises use the leaf's
+`"start:end"` Unicode code-point span, not a guessed global context.
+Unused or misaligned premises block compilation. No selection among
+ambiguous sandhi readings is made based on downstream parsing.
+
+SCL-E3 binds source, catalog, session/snapshot, scoped premises, candidate and
+evidence digest; verification replays the analysis independently. Unresolved
+relative force, missing group distribution, locative absolute evidence
+or any blocked child prevent a singleton wire. No truth or authority inferred.
+Parentheses and punctuation remain controlled SCL delimiters. Pair marker
+sandhi, unrestricted relative morphology, arbitrary lexical frames,
+unrestricted paragraph conversion and normative certification remain open.
+
+`compile_document_v2` and `verify_document_v2` are opt-in document routing
+interfaces. Existing `compile_document` and all 22 RC5 interfaces retain
+their contracts. Existing successful old routes are preserved; E2 or E3 may
+be transported when there is no competing whole-source candidate, legacy
+hybrid, recognized workflow, uncompiled context or unused host premises.
+No workflow authorization or schema equivalence is implied. See
+[interaction ledger](../../research/rc6/cert48/interactions.json).

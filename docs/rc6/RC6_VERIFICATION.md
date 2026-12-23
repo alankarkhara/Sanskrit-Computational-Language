@@ -73,3 +73,13 @@ Developer-designed grammar diagnostics, not independent Sanskrit or English cove
     python -B -m unittest rc6.test_cert47 -v
 
 Tests include typed relative-variable case changes, iti quotation force, paired adverbial scope, recursive inherited nonfinite meanings, restrictive descriptions, object control, explicit ellipsis/coreference evidence, lossy projection comparison and source-bound replay. The Sanskrit surface grammar is bounded unsandhied IAST; no new native rule certification is claimed.
+
+## CERT48 interaction tests
+
+    python -B -m unittest rc6.test_cert48 -v
+
+Test explicit scoped premises, connected sandhi, grouped agreement and
+distribution, genitive relation, compounds, participles, unresolved locative
+absolute, nonfinites, nesting, alternative products, scope, replay and
+opt-in document routing. The same previously registered rules are being
+composed; no change to Pāṇinian evidence or Alankar counts.

@@ -67,13 +67,14 @@ Use this map instead of treating checkpoint suffixes as competing production arc
 - [g4_ground.py](../../rc6/g4_ground.py)
 - [sanskrit_clause.py](../../rc6/sanskrit_clause.py)
 
-### Sentence, paragraph and document analysis (6)
+### Sentence, paragraph and document analysis (7)
 
 - [alankar42.py](../../rc6/alankar42.py)
 - [alankar43.py](../../rc6/alankar43.py)
 - [alankar44.py](../../rc6/alankar44.py)
 - [alankar46.py](../../rc6/alankar46.py)
 - [alankar47.py](../../rc6/alankar47.py)
+- [alankar48.py](../../rc6/alankar48.py)
 - [analyzer31.py](../../rc6/analyzer31.py)
 
 ### Workflow and special-rule services (5)
@@ -100,7 +101,7 @@ Use this map instead of treating checkpoint suffixes as competing production arc
 - [native_audit33.py](../../rc6/native_audit33.py)
 - [vedic_probe.py](../../rc6/vedic_probe.py)
 
-### Regression modules (39)
+### Regression modules (40)
 
 - [test_analyzer31.py](../../rc6/test_analyzer31.py)
 - [test_c3.py](../../rc6/test_c3.py)
@@ -127,6 +128,7 @@ Use this map instead of treating checkpoint suffixes as competing production arc
 - [test_cert45.py](../../rc6/test_cert45.py)
 - [test_cert46.py](../../rc6/test_cert46.py)
 - [test_cert47.py](../../rc6/test_cert47.py)
+- [test_cert48.py](../../rc6/test_cert48.py)
 - [test_certification.py](../../rc6/test_certification.py)
 - [test_clause.py](../../rc6/test_clause.py)
 - [test_g1_g2.py](../../rc6/test_g1_g2.py)

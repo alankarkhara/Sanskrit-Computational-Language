@@ -1,0 +1,82 @@
+{
+  "schema": "scl.rc6.interaction-ledger/1",
+  "new_alankar_rows": 0,
+  "independent_adjudication": false,
+  "paninian_new_evidence": 0,
+  "source_hashes": {
+    "rc6/alankar48.py": "e0f53593e989360fe1afce8849a0a76d04e8566c8ad7980b802714bb23727f4d",
+    "rc6/test_cert48.py": "5a7a050cea5c2dffe7bf95856ae87bf1af442df42c6a2642e2b6ec7266996959"
+  },
+  "entries": [
+    {
+      "id": "I48-01",
+      "interaction": "Connected sandhi × paired subordination",
+      "existing_dependencies": "C4; rc6.sandhi_c4",
+      "verification": "rc6.test_cert48.Cert48::test_connected_paired;test_sandhi_no_parse_success_selection",
+      "limitations": "Verified scoped vocabulary, singleton segmentation only; no boundary sandhi across paired markers."
+    },
+    {
+      "id": "I48-02",
+      "interaction": "Group roles × subordination",
+      "existing_dependencies": "C5; rc6.clause_c5",
+      "verification": "rc6.test_cert48.Cert48::test_group_distribution;test_group_no_inference;test_group_agreement;test_two_option_scopes_distinct",
+      "limitations": "Explicit collective/all-combinations distribution; prior number and case licensing preserved."
+    },
+    {
+      "id": "I48-03",
+      "interaction": "Genitive relation × subordination",
+      "existing_dependencies": "C5; rc6.clause_c5",
+      "verification": "rc6.test_cert48.Cert48::test_genitive_scope",
+      "limitations": "Explicit referential relation, no automatic possession."
+    },
+    {
+      "id": "I48-04",
+      "interaction": "Compound identity × subordination",
+      "existing_dependencies": "C4; rc6.clause_c4",
+      "verification": "rc6.test_cert48.Cert48::test_compound_in_subordinate",
+      "limitations": "Explicit compound reading identity; no selection of ambiguous compound."
+    },
+    {
+      "id": "I48-05",
+      "interaction": "Participial and locative absolute × subordination",
+      "existing_dependencies": "C5; rc6.clause_c5",
+      "verification": "rc6.test_cert48.Cert48::test_participle_in_subordinate;test_locative_absolute_unresolved",
+      "limitations": "Existing bounded affirmative participle; locative absolute blocks when background evidence missing."
+    },
+    {
+      "id": "I48-06",
+      "interaction": "Nonfinite prior/purpose × subordination",
+      "existing_dependencies": "C4; AL-47-SA-NONFINITE",
+      "verification": "rc6.test_cert48.Cert48::test_nonfinite_interactions",
+      "limitations": "Preserve exact inherited event semantics."
+    },
+    {
+      "id": "I48-07",
+      "interaction": "Relative and quotation × subordination",
+      "existing_dependencies": "AL-47-SA-RELATIVE;AL-47-SA-ITI",
+      "verification": "rc6.test_cert48.Cert48::test_quote_embedded;test_relative_force_propagates",
+      "limitations": "Embedded unresolved force propagates; explicit grouping only."
+    },
+    {
+      "id": "I48-08",
+      "interaction": "Recursive composition and products",
+      "existing_dependencies": "AL-47-SA-SUBORDINATE;AL-46-SCOPE",
+      "verification": "rc6.test_cert48.Cert48::test_nested_cross_profile;test_ambiguity_product;test_bounds;test_precedence;test_no_omission_or_directive_operand;test_leaf_exact_inherited_meaning;test_profile_interaction_grid",
+      "limitations": "All 64 combinations of four leaf profiles and four paired operators; preserve full alternatives, no truncation."
+    },
+    {
+      "id": "I48-09",
+      "interaction": "Source span/evidence replay",
+      "existing_dependencies": "AL-47-REPLAY;AL-CMP-005",
+      "verification": "rc6.test_cert48.Cert48::test_option_offsets;test_replay;test_review_only",
+      "limitations": "Explicit scoped premises, source and exact replay binding; nonauthorizing."
+    },
+    {
+      "id": "I48-10",
+      "interaction": "Opt-in existing document integration",
+      "existing_dependencies": "AL-INT-003;AL-INT-005;AL-CMP-005",
+      "verification": "rc6.test_cert48.Cert48::test_document_route_composed;test_document_route_E2;test_document_prior_route_preserved;test_document_context_and_competing_profile;test_document_hybrid_legacy_preserved;test_document_ambiguous_E3_not_promoted;test_runtime_exports_and_no_new_rules",
+      "limitations": "No competing profile or uncompiled context; no new workflow semantics or execution authority."
+    }
+  ]
+}

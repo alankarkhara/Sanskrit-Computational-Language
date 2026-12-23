@@ -26,3 +26,9 @@ from rc6.alankar47 import (analyze_constructions_v2, compile_constructions_v2,
                           compare_constructions)
 __all__ += ['analyze_constructions_v2','compile_constructions_v2',
             'verify_constructions_v2','construction_inventory_v2','compare_constructions']
+
+# CERT48: compose existing clause grammars and opt in to extended document review.
+from rc6.alankar48 import (analyze_composed, compile_composed, verify_composed,
+                            compile_document_v2, verify_document_v2)
+__all__ += ['analyze_composed','compile_composed','verify_composed',
+            'compile_document_v2','verify_document_v2']
