@@ -1,0 +1,60 @@
+2026-12-23T00:40:03.6787261Z Ran 419 tests in 16.460s
+2026-12-23T00:40:36.0380143Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:36.4989138Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:36.9393844Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:37.6275445Z test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+2026-12-23T00:40:40.2978340Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.42s
+2026-12-23T00:40:41.8320276Z test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
+2026-12-23T00:40:42.1208975Z test compound_exception_and_unknown ... ok
+2026-12-23T00:40:42.1308835Z test explicit_unknown_and_unauthorized ... ok
+2026-12-23T00:40:42.1372527Z test paired_context_operations ... CERT40_PROBE {"actual":["udatta"],"domain":"accent","expected":"udatta","index":0,"negative":[],"negative_parity":true,"passed":true,"positive":[{"code":"1.2.29","operation":"typed_context","result":"udatta","source":"Ashtadhyayi","source_url":"https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/1/1.2.29.htm"}],"positive_parity":true,"rule":"1.2.29"}
+2026-12-23T00:40:43.9534709Z test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.85s
+2026-12-23T00:40:51.4238975Z Ran 278 tests in 5.736s
+2026-12-23T00:40:51.7727173Z test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:52.0072429Z test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:52.0140645Z [36;1m  echo "CERT36_HISTORICAL cert$n"[0m
+2026-12-23T00:40:52.0304263Z CERT36_HISTORICAL cert6
+2026-12-23T00:40:52.2280292Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:52.2318236Z CERT36_HISTORICAL cert7
+2026-12-23T00:40:52.4489378Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:52.4525383Z CERT36_HISTORICAL cert8
+2026-12-23T00:40:52.7002188Z test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:52.7036086Z CERT36_HISTORICAL cert9
+2026-12-23T00:40:52.9179321Z test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:52.9211228Z CERT36_HISTORICAL cert10
+2026-12-23T00:40:53.1552125Z test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:53.1583635Z CERT36_HISTORICAL cert11
+2026-12-23T00:40:53.4043131Z test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-12-23T00:40:53.4074335Z CERT36_HISTORICAL cert12
+2026-12-23T00:40:53.6507734Z test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:53.6548426Z CERT36_HISTORICAL cert13
+2026-12-23T00:40:53.9031555Z test result: ok. 45 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-12-23T00:40:53.9064664Z CERT36_HISTORICAL cert14
+2026-12-23T00:40:54.1383780Z test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:54.1415163Z CERT36_HISTORICAL cert15
+2026-12-23T00:40:54.3937409Z test result: ok. 58 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-12-23T00:40:54.3967404Z CERT36_HISTORICAL cert16
+2026-12-23T00:40:54.6303438Z test result: ok. 22 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:54.6335047Z CERT36_HISTORICAL cert17
+2026-12-23T00:40:54.8628548Z test result: ok. 25 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:54.8659494Z CERT36_HISTORICAL cert18
+2026-12-23T00:40:55.0941105Z test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:55.0973453Z CERT36_HISTORICAL cert19
+2026-12-23T00:40:55.3222759Z test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+2026-12-23T00:40:55.3253353Z CERT36_HISTORICAL cert20
+2026-12-23T00:40:55.5302409Z test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+2026-12-23T00:40:55.5338425Z CERT36_HISTORICAL cert21
+2026-12-23T00:40:55.7900705Z test result: ok. 53 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-12-23T00:40:55.7933748Z CERT36_HISTORICAL cert22
+2026-12-23T00:40:56.0909591Z test result: ok. 88 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.04s
+2026-12-23T00:40:56.0946524Z CERT36_HISTORICAL cert23
+2026-12-23T00:40:56.3454635Z test result: ok. 43 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 0.03s
+2026-12-23T00:41:00.9352846Z test result: ok. 1320 passed; 0 failed; 37 ignored; 0 measured; 0 filtered out; finished in 2.62s
+2026-12-23T00:41:07.1629927Z test result: ok. 2133 passed; 0 failed; 78 ignored; 0 measured; 0 filtered out; finished in 3.52s
+2026-12-23T00:41:07.1711918Z [36;1m  echo "CERT36_FORCED_STATUS $suite ${PIPESTATUS[0]}"[0m
+2026-12-23T00:41:10.9735980Z test result: FAILED. 2149 passed; 62 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.71s
+2026-12-23T00:41:10.9736217Z CERT36_FORCED_STATUS kashika 101
+2026-12-23T00:41:11.0138394Z error: couldn't read `scl-cert-runner/tests/vedic/../data/rv_let_aorist_corpus.tsv`: No such file or directory (os error 2)
+2026-12-23T00:41:11.0196696Z error: couldn't read `scl-cert-runner/tests/vedic/../data/rv_let_corpus.tsv`: No such file or directory (os error 2)
+2026-12-23T00:41:11.0366238Z error: couldn't read `scl-cert-runner/tests/vedic/../data/rv_let_perfect_corpus.tsv`: No such file or directory (os error 2)
+2026-12-23T00:41:11.1639882Z CERT36_FORCED_STATUS vedic 101

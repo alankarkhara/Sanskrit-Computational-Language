@@ -1,0 +1,6 @@
+rule_id,domain,source_locator,implementation,fixture_indices,new_native_evidence,scope,independent_normative_certification
+6.4.22,cert31_closure,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.4.22.htm,rc6-native/scl-cert-runner/src/context40.rs,9,True,bounded typed premises; paired positive and negative; nonexhaustive,False
+6.1.84,residual_typed30,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.84.htm,rc6-native/scl-cert-runner/src/context40.rs,6,True,bounded typed premises; paired positive and negative; nonexhaustive,False
+6.1.85,residual_typed30,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.85.htm,rc6-native/scl-cert-runner/src/context40.rs,7,True,bounded typed premises; paired positive and negative; nonexhaustive,False
+6.1.86,residual_typed30,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.1.86.htm,rc6-native/scl-cert-runner/src/context40.rs,8,True,bounded typed premises; paired positive and negative; nonexhaustive,False
+6.3.1,residual_typed30,https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/6/6.3.1.htm,rc6-native/scl-cert-runner/src/context40.rs,9,True,bounded typed premises; paired positive and negative; nonexhaustive,False
