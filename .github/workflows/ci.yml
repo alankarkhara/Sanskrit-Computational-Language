@@ -152,7 +152,7 @@ jobs:
             SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/historical-audit.jsonl" cargo test --locked -p scl-cert-runner --test "cert$n" --quiet -- --test-threads=1
           done 2>&1 | tee "$RUNNER_TEMP/scl-rc6/historical-native.log"
           SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/supplemental-audit.jsonl" cargo test --locked -p scl-cert-runner --test supplemental --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/supplemental-native.log"
-          SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/kashika-enabled-audit.jsonl" cargo test --locked -p scl-cert-runner --test kashika --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/kashika-enabled.log"
+          SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/kashika-enabled-audit.jsonl" cargo test --locked -p scl-cert-runner --test kashika -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/kashika-enabled.log"
       - name: Diagnostic forced Kashika and Vedic suites (known outstanding failures)
         if: always()
         working-directory: rc6-native
