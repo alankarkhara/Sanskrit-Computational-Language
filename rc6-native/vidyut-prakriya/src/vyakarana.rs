@@ -85,6 +85,12 @@ pub enum SclContext {
     ShyaiContact,
     /// Explicit non-contact śyai sense for the cited prefixed cases.
     ShyaiNonContact,
+    /// Explicit acquired wealth or recognized status (8.2.58).
+    VittaWealthOrRecognition,
+    /// Explicit lexical shard, not the action of splitting (8.2.59).
+    BittaShard,
+    /// Explicit debt or deferred obligation (8.2.60).
+    RnaDebt,
     /// Resident at the same school or tīrtha.
     SameSchool,
     /// Shared womb (bounded samānodara derivative).

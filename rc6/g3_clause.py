@@ -116,14 +116,55 @@ class Grammar:
             b['realizations'] and all(r['derivation']['status']=='derived' for r in b['realizations'])
             for b in out['branches'])
         return out
-    def derive_typed_modality(self,context,*,root_id,number,person,prayoga="Kartari",sanadi=(),encoding="IAST"):
-        """Keep all explicitly licensed alternatives; do not infer context from prose.
-        Only unmodified finite forms supported here. Other branches stay unresolved.
+    def _realize_native_context(self, domain, context, finite, *, root_id, number,
+                                person, prayoga, sanadi, encoding):
+        """Compose the native license and native morphology without a Python fallback.
+
+        Native context values are rule-indexed alternatives, not a flat list.
+        Preserve their provenance, including shared alternatives and abstract
+        licenses which cannot yet be realized. A provisional license is retained
+        for clarification but never treated as an established morphological fact.
         """
+        license = self.analyze_typed_context(domain, context)
+        by_candidate = {}
+        for item in license.get('value') or []:
+            for candidate in item['license']:
+                by_candidate.setdefault(candidate, set()).add(item['rule_id'])
+        branches = []
+        for candidate, rules in sorted(by_candidate.items()):
+            d = None
+            status = 'unresolved'
+            if license['status'] != 'licensed':
+                status = 'provisional'
+            elif candidate in finite:
+                d = self.d.derive(dict(mode='tinanta', root_id=root_id,
+                    sanadi=list(sanadi), lakara=finite[candidate], prayoga=prayoga,
+                    purusha=person, vacana=number, encoding=encoding))
+                status = d['status']
+            branches.append(dict(candidate=candidate, rule_ids=sorted(rules),
+                                 derivation=d, status=status))
+        complete = (license['status'] == 'licensed' and bool(branches)
+                    and all(b['status'] == 'derived' for b in branches))
+        return dict(license=license, branches=branches, profile=self.profile,
+                    complete=complete, realization_complete=complete,
+                    exhaustive=False, authorized=False, executed=False)
+
+    def derive_typed_modality(self,context,*,root_id,number,person,prayoga="Kartari",sanadi=(),encoding="IAST"):
+        """Keep all explicitly licensed alternatives; no context inferred from prose.
+
+        The native path queries the native contextual grammar before morphology.
+        Prohibitive luN is deliberately unresolved: ordinary augmented aorist
+        morphology is not a valid substitute for the prohibitive construction.
+        The pre-existing compatibility API remains unchanged.
+        """
+        finite={'law':'Lat','lfw':'Lrt','liN':'VidhiLin','low':'Lot','lfN':'Lrn'}
+        if hasattr(self.d,'analyze_typed_context'):
+            return self._realize_native_context('modality',context,finite,
+                root_id=root_id,number=number,person=person,prayoga=prayoga,
+                sanadi=sanadi,encoding=encoding)
         from rc6.panini_modality27 import derive
         license=derive(**context)
         branches=[]
-        finite={'law':'Lat','lfw':'Lrt','liN':'VidhiLin','low':'Lot','lfN':'Lrn'}
         for candidate in license['value'] or []:
             branch=dict(candidate=candidate,derivation=None,status='unresolved')
             if candidate in finite:
@@ -137,9 +178,13 @@ class Grammar:
                     authorized=False,executed=False)
     def derive_typed_temporal(self, context, *, root_id, number, person, prayoga="Kartari", sanadi=(), encoding="IAST"):
         """Realize explicitly licensed finite forms; ordinary tense branches remain open."""
+        finite={'law':'Lat','lfw':'Lrt','liw':'Lit','laN':'Lan','luN':'Lun','liN':'VidhiLin'}
+        if hasattr(self.d,'analyze_typed_context'):
+            return self._realize_native_context('temporal',context,finite,
+                root_id=root_id,number=number,person=person,prayoga=prayoga,
+                sanadi=sanadi,encoding=encoding)
         from rc6.panini_predicate28 import temporal
         license=temporal(**context)
-        finite={'law':'Lat','lfw':'Lrt','liw':'Lit','laN':'Lan','luN':'Lun','liN':'VidhiLin'}
         branches=[]
         for candidate in license['value'] or []:
             d=None

@@ -1,0 +1,1029 @@
+[
+  {
+    "test": "kashika_1_3::sutra_1_3_89",
+    "rule_id": "1.3.89",
+    "expected": [
+      "pAyayate"
+    ],
+    "actual": [
+      "pAyayate",
+      "pAyayati"
+    ],
+    "missing": [],
+    "additional": [
+      "pAyayati"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_1_3::sutra_1_3_89_v1",
+    "rule_id": "1.3.89",
+    "expected": [
+      "DApayate"
+    ],
+    "actual": [
+      "DApayate",
+      "DApayati"
+    ],
+    "missing": [],
+    "additional": [
+      "DApayati"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_1_4::sutra_1_4_61",
+    "rule_id": "1.4.61",
+    "expected": [
+      "sajUHkftya"
+    ],
+    "actual": [
+      "sajuzkftya"
+    ],
+    "missing": [
+      "sajUHkftya"
+    ],
+    "additional": [
+      "sajuzkftya"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_1_4::sutra_1_4_63",
+    "rule_id": "1.4.63",
+    "expected": [
+      "satkftvA",
+      "satkftya"
+    ],
+    "actual": [
+      "satkftya"
+    ],
+    "missing": [
+      "satkftvA"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_1_4::sutra_1_4_74",
+    "rule_id": "1.4.74",
+    "expected": [
+      "maDyekftvA",
+      "maDyekftya"
+    ],
+    "actual": [
+      "maDyekftya"
+    ],
+    "missing": [
+      "maDyekftvA"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_2_1::sutra_2_1_6",
+    "rule_id": "2.1.6",
+    "expected": [
+      "sabrahma"
+    ],
+    "actual": [
+      "sabrahmam"
+    ],
+    "missing": [
+      "sabrahma"
+    ],
+    "additional": [
+      "sabrahmam"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_2_1::sutra_2_1_64",
+    "rule_id": "2.1.64",
+    "expected": [
+      "kiMrAjan"
+    ],
+    "actual": [
+      "kiMrAja"
+    ],
+    "missing": [
+      "kiMrAjan"
+    ],
+    "additional": [
+      "kiMrAja"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_2_4::sutra_2_4_35",
+    "rule_id": "2.4.35",
+    "expected": [
+      "Bavya"
+    ],
+    "actual": [],
+    "missing": [
+      "Bavya"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_2_4::sutra_2_4_37_v1",
+    "rule_id": "2.4.37",
+    "expected": [
+      "praGasa"
+    ],
+    "actual": [
+      "prAda"
+    ],
+    "missing": [
+      "praGasa"
+    ],
+    "additional": [
+      "prAda"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_2_4::sutra_2_4_47",
+    "rule_id": "2.4.47",
+    "expected": [
+      "aDijigamizati"
+    ],
+    "actual": [
+      "aDigamayati"
+    ],
+    "missing": [
+      "aDijigamizati"
+    ],
+    "additional": [
+      "aDigamayati"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_2_4::sutra_2_4_54",
+    "rule_id": "2.4.54",
+    "expected": [
+      "AKyAtf"
+    ],
+    "actual": [
+      "Acazwf"
+    ],
+    "missing": [
+      "AKyAtf"
+    ],
+    "additional": [
+      "Acazwf"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_2_4::sutra_2_4_74",
+    "rule_id": "2.4.74",
+    "expected": [
+      "sanIsraMsa"
+    ],
+    "actual": [
+      "sanIsrasa"
+    ],
+    "missing": [
+      "sanIsraMsa"
+    ],
+    "additional": [
+      "sanIsrasa"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_3_2::sutra_3_2_130",
+    "rule_id": "3.2.130",
+    "expected": [
+      "aDIyat"
+    ],
+    "actual": [],
+    "missing": [
+      "aDIyat"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_3_2::sutra_3_2_27",
+    "rule_id": "3.2.27",
+    "expected": [
+      "brahmavani"
+    ],
+    "actual": [
+      "brahmavaRi"
+    ],
+    "missing": [
+      "brahmavani"
+    ],
+    "additional": [
+      "brahmavaRi"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_3_2::sutra_3_2_76",
+    "rule_id": "3.2.76",
+    "expected": [
+      "vAhABraS"
+    ],
+    "actual": [
+      "vAhaBraS"
+    ],
+    "missing": [
+      "vAhABraS"
+    ],
+    "additional": [
+      "vAhaBraS"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_3_3::sutra_3_3_126",
+    "rule_id": "3.3.126",
+    "expected": [
+      "sukara"
+    ],
+    "actual": [
+      "suNkara"
+    ],
+    "missing": [
+      "sukara"
+    ],
+    "additional": [
+      "suNkara"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_3_4::sutra_3_4_96",
+    "rule_id": "3.4.96",
+    "expected": [
+      "SAsE"
+    ],
+    "actual": [],
+    "missing": [
+      "SAsE"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_2::sutra_4_2_114",
+    "rule_id": "4.2.114",
+    "expected": [
+      "gArgIya"
+    ],
+    "actual": [
+      "gArgyIya"
+    ],
+    "missing": [
+      "gArgIya"
+    ],
+    "additional": [
+      "gArgyIya"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_2::sutra_4_2_115",
+    "rule_id": "4.2.115",
+    "expected": [],
+    "actual": [
+      "BavatIya"
+    ],
+    "missing": [],
+    "additional": [
+      "BavatIya"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_2::sutra_4_2_87",
+    "rule_id": "4.2.87",
+    "expected": [
+      "maqvat"
+    ],
+    "actual": [
+      "naqvat"
+    ],
+    "missing": [
+      "maqvat"
+    ],
+    "additional": [
+      "naqvat"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_2::sutra_4_2_92",
+    "rule_id": "4.2.92",
+    "expected": [
+      "cAkzuza"
+    ],
+    "actual": [
+      "cAkzusa"
+    ],
+    "missing": [
+      "cAkzuza"
+    ],
+    "additional": [
+      "cAkzusa"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_3::sutra_4_3_108",
+    "rule_id": "4.3.108",
+    "expected": [
+      "kAlApina"
+    ],
+    "actual": [
+      "kAlApa"
+    ],
+    "missing": [
+      "kAlApina"
+    ],
+    "additional": [
+      "kAlApa"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_3::sutra_4_3_110",
+    "rule_id": "4.3.110",
+    "expected": [
+      "pArASarin"
+    ],
+    "actual": [
+      "pArASaryin"
+    ],
+    "missing": [
+      "pArASarin"
+    ],
+    "additional": [
+      "pArASaryin"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_3::sutra_4_3_15",
+    "rule_id": "4.3.15",
+    "expected": [
+      "SOvastika"
+    ],
+    "actual": [],
+    "missing": [
+      "SOvastika"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_4_3::sutra_4_3_8",
+    "rule_id": "4.3.8",
+    "expected": [
+      "maDyama"
+    ],
+    "actual": [],
+    "missing": [
+      "maDyama"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_1::sutra_5_1_13",
+    "rule_id": "5.1.13",
+    "expected": [
+      "CAdizeya"
+    ],
+    "actual": [
+      "Cadizeya"
+    ],
+    "missing": [
+      "CAdizeya"
+    ],
+    "additional": [
+      "Cadizeya"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_1::sutra_5_1_5",
+    "rule_id": "5.1.5",
+    "expected": [
+      "havizya"
+    ],
+    "actual": [],
+    "missing": [
+      "havizya"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_2::sutra_5_2_1",
+    "rule_id": "5.2.1",
+    "expected": [
+      "mOdrIna"
+    ],
+    "actual": [
+      "mOdrIRa"
+    ],
+    "missing": [
+      "mOdrIna"
+    ],
+    "additional": [
+      "mOdrIRa"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_2::sutra_5_2_32",
+    "rule_id": "5.2.32",
+    "expected": [
+      "nibirIsa"
+    ],
+    "actual": [
+      "nibirIza"
+    ],
+    "missing": [
+      "nibirIsa"
+    ],
+    "additional": [
+      "nibirIza"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_2::sutra_5_2_44",
+    "rule_id": "5.2.44",
+    "expected": [
+      "uBaye"
+    ],
+    "actual": [
+      "uBayAH"
+    ],
+    "missing": [
+      "uBaye"
+    ],
+    "additional": [
+      "uBayAH"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_4::sutra_5_4_134",
+    "rule_id": "5.4.134",
+    "expected": [
+      "yuvajAni"
+    ],
+    "actual": [
+      "yuvatijAyni"
+    ],
+    "missing": [
+      "yuvajAni"
+    ],
+    "additional": [
+      "yuvatijAyni"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_4::sutra_5_4_19",
+    "rule_id": "5.4.19",
+    "expected": [
+      "sakft"
+    ],
+    "actual": [
+      "sakfd",
+      "sakft"
+    ],
+    "missing": [],
+    "additional": [
+      "sakfd"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_5_4::sutra_5_4_43",
+    "rule_id": "5.4.43",
+    "expected": [
+      "dviSaH"
+    ],
+    "actual": [
+      "dviSa"
+    ],
+    "missing": [
+      "dviSaH"
+    ],
+    "additional": [
+      "dviSa"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_1::sutra_6_1_109",
+    "rule_id": "6.1.109",
+    "expected": [
+      "vAyoiti"
+    ],
+    "actual": [
+      "vAyaiti",
+      "vAyaviti"
+    ],
+    "missing": [
+      "vAyoiti"
+    ],
+    "additional": [
+      "vAyaiti",
+      "vAyaviti"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_1::sutra_6_1_162",
+    "rule_id": "6.1.162",
+    "expected": [
+      "gopAya/ti"
+    ],
+    "actual": [
+      "gopA/yati"
+    ],
+    "missing": [
+      "gopAya/ti"
+    ],
+    "additional": [
+      "gopA/yati"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_2::sutra_6_2_179",
+    "rule_id": "6.2.179",
+    "expected": [
+      "antarvaRa/"
+    ],
+    "actual": [
+      "antarvana/",
+      "antarvana/ka"
+    ],
+    "missing": [
+      "antarvaRa/"
+    ],
+    "additional": [
+      "antarvana/",
+      "antarvana/ka"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_2::sutra_6_2_180",
+    "rule_id": "6.2.180",
+    "expected": [
+      "prAnta/r"
+    ],
+    "actual": [
+      "prA/nta/r",
+      "prA/ntaHka"
+    ],
+    "missing": [
+      "prAnta/r"
+    ],
+    "additional": [
+      "prA/nta/r",
+      "prA/ntaHka"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_3::sutra_6_3_68",
+    "rule_id": "6.3.68",
+    "expected": [
+      "Sriyammanya"
+    ],
+    "actual": [
+      "SrImmanya"
+    ],
+    "missing": [
+      "Sriyammanya"
+    ],
+    "additional": [
+      "SrImmanya"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_4::sutra_6_4_11",
+    "rule_id": "6.4.11",
+    "expected": [
+      "bahvAmpi"
+    ],
+    "actual": [
+      "bahvApi",
+      "bahvapkAni"
+    ],
+    "missing": [
+      "bahvAmpi"
+    ],
+    "additional": [
+      "bahvApi",
+      "bahvapkAni"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_4::sutra_6_4_130",
+    "rule_id": "6.4.130",
+    "expected": [
+      "dvipadika"
+    ],
+    "actual": [],
+    "missing": [
+      "dvipadika"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_4::sutra_6_4_147",
+    "rule_id": "6.4.147",
+    "expected": [
+      "mAdrabAheya"
+    ],
+    "actual": [
+      "mAdrabAhukeya",
+      "mAdrabAhveya"
+    ],
+    "missing": [
+      "mAdrabAheya"
+    ],
+    "additional": [
+      "mAdrabAhukeya",
+      "mAdrabAhveya"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_4::sutra_6_4_149",
+    "rule_id": "6.4.149",
+    "expected": [
+      "sOra"
+    ],
+    "actual": [
+      "sOrya"
+    ],
+    "missing": [
+      "sOra"
+    ],
+    "additional": [
+      "sOrya"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_4::sutra_6_4_62",
+    "rule_id": "6.4.62",
+    "expected": [
+      "GAnizIzwa",
+      "vaDizIzwa"
+    ],
+    "actual": [
+      "vaDizIzwa"
+    ],
+    "missing": [
+      "GAnizIzwa"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_4::sutra_6_4_83",
+    "rule_id": "6.4.83",
+    "expected": [
+      "kawapruvO"
+    ],
+    "actual": [
+      "kawaprvO"
+    ],
+    "missing": [
+      "kawapruvO"
+    ],
+    "additional": [
+      "kawaprvO"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_6_4::sutra_6_4_97",
+    "rule_id": "6.4.97",
+    "expected": [
+      "Cadman"
+    ],
+    "actual": [],
+    "missing": [
+      "Cadman"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_7_2::sutra_7_2_53",
+    "rule_id": "7.2.53",
+    "expected": [
+      "aYcitvA",
+      "aktvA"
+    ],
+    "actual": [
+      "aNktvA",
+      "aYcitvA",
+      "aktvA"
+    ],
+    "missing": [],
+    "additional": [
+      "aNktvA"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_7_2::sutra_7_2_78",
+    "rule_id": "7.2.78",
+    "expected": [
+      "vyatijajYize"
+    ],
+    "actual": [],
+    "missing": [
+      "vyatijajYize"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_7_3::sutra_7_3_2",
+    "rule_id": "7.3.2",
+    "expected": [
+      "mEtreyaka"
+    ],
+    "actual": [
+      "mEtreyavaka"
+    ],
+    "missing": [
+      "mEtreyaka"
+    ],
+    "additional": [
+      "mEtreyavaka"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_29",
+    "rule_id": "8.2.29",
+    "expected": [
+      "tazwa"
+    ],
+    "actual": [
+      "takzita"
+    ],
+    "missing": [
+      "tazwa"
+    ],
+    "additional": [
+      "takzita"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_33",
+    "rule_id": "8.2.33",
+    "expected": [
+      "Druk",
+      "Druw"
+    ],
+    "actual": [
+      "druh"
+    ],
+    "missing": [
+      "Druk",
+      "Druw"
+    ],
+    "additional": [
+      "druh"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_36",
+    "rule_id": "8.2.36",
+    "expected": [
+      "vfw"
+    ],
+    "actual": [
+      "vfSc"
+    ],
+    "missing": [
+      "vfw"
+    ],
+    "additional": [
+      "vfSc"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_37",
+    "rule_id": "8.2.37",
+    "expected": [
+      "But"
+    ],
+    "actual": [
+      "buD"
+    ],
+    "missing": [
+      "But"
+    ],
+    "additional": [
+      "buD"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+    "rule_id": "8.2.37",
+    "expected": [
+      "dAmaliw"
+    ],
+    "actual": [
+      "dAmalik"
+    ],
+    "missing": [
+      "dAmaliw"
+    ],
+    "additional": [
+      "dAmalik"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_46",
+    "rule_id": "8.2.46",
+    "expected": [
+      "kzIRa"
+    ],
+    "actual": [
+      "kzita"
+    ],
+    "missing": [
+      "kzIRa"
+    ],
+    "additional": [
+      "kzita"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_47",
+    "rule_id": "8.2.47",
+    "expected": [
+      "SIna",
+      "SIta"
+    ],
+    "actual": [
+      "SyAna"
+    ],
+    "missing": [
+      "SIna",
+      "SIta"
+    ],
+    "additional": [
+      "SyAna"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_58",
+    "rule_id": "8.2.58",
+    "expected": [
+      "vinna",
+      "vitta"
+    ],
+    "actual": [
+      "vidita",
+      "vinna"
+    ],
+    "missing": [
+      "vitta"
+    ],
+    "additional": [
+      "vidita"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_59",
+    "rule_id": "8.2.59",
+    "expected": [
+      "Binna",
+      "Bitta"
+    ],
+    "actual": [
+      "Binna"
+    ],
+    "missing": [
+      "Bitta"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_60",
+    "rule_id": "8.2.60",
+    "expected": [
+      "fRa",
+      "fta"
+    ],
+    "actual": [
+      "fta"
+    ],
+    "missing": [
+      "fRa"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_2::sutra_8_2_66",
+    "rule_id": "8.2.66",
+    "expected": [
+      "sajUrftuBiH"
+    ],
+    "actual": [
+      "sajUrftuBiH",
+      "sajUskartuBiH"
+    ],
+    "missing": [],
+    "additional": [
+      "sajUskartuBiH"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_3::sutra_8_3_101",
+    "rule_id": "8.3.101",
+    "expected": [
+      "gIstara"
+    ],
+    "actual": [
+      "gizwara"
+    ],
+    "missing": [
+      "gIstara"
+    ],
+    "additional": [
+      "gizwara"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_3::sutra_8_3_6",
+    "rule_id": "8.3.6",
+    "expected": [
+      "puMsputraH",
+      "pu~sputraH"
+    ],
+    "actual": [
+      "puMHputraH",
+      "pu~HputraH"
+    ],
+    "missing": [
+      "puMsputraH",
+      "pu~sputraH"
+    ],
+    "additional": [
+      "puMHputraH",
+      "pu~HputraH"
+    ],
+    "disposition": "unadjudicated"
+  },
+  {
+    "test": "kashika_8_4::sutra_8_4_63",
+    "rule_id": "8.4.63",
+    "expected": [
+      "agnicicCete",
+      "agnicicSete",
+      "agnicitSete"
+    ],
+    "actual": [
+      "agnicicCete",
+      "agnicicSete"
+    ],
+    "missing": [
+      "agnicitSete"
+    ],
+    "additional": [],
+    "disposition": "unadjudicated"
+  }
+]

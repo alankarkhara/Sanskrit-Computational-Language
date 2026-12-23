@@ -650,6 +650,27 @@ fn run_rules_for_nistha_t_at(p: &mut Prakriya, i_d: usize) -> Option<()> {
 
     let dhatu = p.get(i_d)?;
 
+    // CERT41: the lexical nipAtanas in 8.2.58–60 require explicit
+    // denotation, not merely a matching root. Bound this implementation
+    // to the unprefixed kta stem with no following terms. The regular
+    // derivation remains available for unspecified/other senses.
+    if i_d == 0 && k.last().is(K::kta) && k.end() + 1 == p.terms().len() {
+        use crate::SclContext as C;
+        let lexical = match p.config.scl_context {
+            C::VittaWealthOrRecognition if dhatu.has_u("vi\\dx~^") =>
+                Some(("8.2.58", "vitta")),
+            C::BittaShard if dhatu.has_u("Bi\\di~^r") =>
+                Some(("8.2.59", "Bitta")),
+            C::RnaDebt if dhatu.has_u("f\\") =>
+                Some(("8.2.60", "fRa")),
+            _ => None,
+        };
+        if let Some((rule, surface)) = lexical {
+            p.run(rule, op::nipatana(surface));
+            return Some(());
+        }
+    }
+
     // Nipatana rules. Since other rules require ta-Adi, run these first.
     if dhatu.has_u("YiPalA~") || dhatu.has_text_in(&["kzIb", "kfS", "lAG"]) {
         let has_upasarga = i_d != 0;
@@ -697,14 +718,7 @@ fn run_rules_for_nistha_t_at(p: &mut Prakriya, i_d: usize) -> Option<()> {
             // By default, these dhatus take -na. So, this rule allows -ta.
             blocked = p.optional_run(code, |_| {});
         }
-    } else if dhatu.has_u("vi\\dx~^") {
-        // TODO: think through the rules below. They all work correctly, but most users won't
-        // expect to see these outputs.
-        // blocked = p.op_optional("8.2.58", op::nipatana("vitta"));
-    } else if dhatu.has_u("Bi\\di~^r") {
-        // blocked = p.op_optional("8.2.59", op::nipatana("Bitta"));
-    } else if dhatu.has_u("f\\") {
-        // blocked = p.op_optional("8.2.60", op::nipatana("fRa"));
+
     }
 
     if blocked {
