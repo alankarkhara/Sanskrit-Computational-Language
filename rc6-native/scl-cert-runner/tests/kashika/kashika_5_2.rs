@@ -188,6 +188,13 @@ fn sutra_5_2_32() {
 }
 
 #[test]
+fn cert54_sutra_5_2_32_lexical_dental_s() {
+    assert_has_taddhita("ni", T::biqac, &["nibiqa"]);
+    assert_has_taddhita("ni", T::birIsac, &["nibirIsa"]);
+    assert_has_taddhita("ni", T::inac, &["cikina"]);
+}
+
+#[test]
 fn sutra_5_2_33() {
     assert_has_taddhita("ni", T::inac, &["cikina"]);
     assert_has_taddhita("ni", T::piwac, &["cipiwa"]);

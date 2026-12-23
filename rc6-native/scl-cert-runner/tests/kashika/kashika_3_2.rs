@@ -882,6 +882,16 @@ fn sutra_3_2_76() {
 }
 
 #[test]
+fn cert54_sutra_3_2_76_upapada_lengthening() {
+    let srans = d("sransu~\\", Bhvadi);
+    let dhvans = d("Dvansu~\\", Bhvadi);
+    let bhrans = d("BranSu~", Divadi);
+    assert_has_upapada_krdanta("uKyA", &[], &srans, Krt::kvip, &["uKyAsras"]);
+    assert_has_upapada_krdanta("parRa", &[], &dhvans, Krt::kvip, &["parRaDvas"]);
+    assert_has_upapada_krdanta("vAha", &[], &bhrans, Krt::kvip, &["vAhABraS"]);
+}
+
+#[test]
 fn sutra_3_2_77() {
     let stha = d("zWA\\", Bhvadi);
     assert_has_upapada_krdanta("Sam", &[], &stha, Krt::ka, &["SaMsTa"]);

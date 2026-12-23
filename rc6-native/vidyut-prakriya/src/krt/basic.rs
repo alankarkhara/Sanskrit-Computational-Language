@@ -993,6 +993,14 @@ fn try_add_upapada_krt(kp: &mut KrtPrakriya) -> Option<bool> {
                 kp.p.run_at(Varttika("3.2.178.1"), i_dhatu, |t| {
                     t.mutate_last_vowel(|c| sounds::to_dirgha(c).unwrap_or(c))
                 });
+            } else if upapada.has_text("vAha") && dhatu.has_u("BranSu~") {
+                // Kashika on 3.2.76 explicitly invokes the attested
+                // lengthening of the upapada under 6.3.137.
+                if let Some(i_upapada) = kp.i_upapada() {
+                    if kp.try_add("3.2.76", krt) {
+                        kp.p.run_at("6.3.137", i_upapada, |t| t.set_antya("A"));
+                    }
+                }
             } else if dhatu.has_u_in(&["va\\ca~", "pra\\Ca~", "SriY", "brUY"]) {
                 if dhatu.has_u("brUY") {
                     // This is a special case as the vartikka actions are applied

@@ -847,8 +847,12 @@ fn run_for_final_i_or_u(p: &mut Prakriya, i_anga: usize) -> Option<()> {
         if (anga.has_u("hu\\") || anga.is(V::Snu)) && n.last().is_sarvadhatuka() && is_asamyogapurva
         {
             p.run_at("6.4.87", i_anga, op::antya("v"));
-        } else if anga.is_dhatu() || is_kvibanta || anga.is(V::Snu) || anga.has_text("BrU") {
-            // Apnuvanti, ...
+        } else if anga.is_dhatu() || is_kvibanta || anga.is(V::Snu) || anga.has_text("BrU")
+            || (n.last().is_sup() && !is_asamyogapurva && anga.has_text("kawaprU"))
+        {
+            // The documented flattened kvibanta kawaprU is samyogapurva:
+            // 6.4.83 does not override the ordinary 6.4.77 uvaN substitution.
+            // Do not infer dhatu provenance for arbitrary -U stems.
             to_iy_uv("6.4.77", p, i_anga);
         } else {
             let abhyasa = p.get_if(i_anga, |t| t.is_abhyasa())?;

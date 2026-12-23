@@ -504,8 +504,11 @@ fn run_shatva_rules_at_char_index(sp: &mut ShaPrakriya) -> Option<()> {
         return None;
     }
 
+    // The named taddhita birIsac (5.2.32) retains its dental s in
+    // the Kashika's nibirIsa. Preserve that lexical exception without
+    // weakening the ordinary 8.3.59 substitution for other affixes.
     // Skip *uṇādi pratyaya*s that don't allow satva.
-    if t.is(Unadi::isan) {
+    if t.is(Unadi::isan) || t.is(D::birIsac) {
         return None;
     }
 

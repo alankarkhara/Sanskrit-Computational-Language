@@ -1362,6 +1362,15 @@ fn sutra_6_4_83() {
 }
 
 #[test]
+fn cert54_sutra_6_4_83_cluster_exception() {
+    assert_has_sup_1d("KalapU", Pum, &["KalapvO"]);
+    assert_has_sup_1p("KalapU", Pum, &["KalapvaH"]);
+    assert_has_sup_1d("kawaprU", Pum, &["kawapruvO"]);
+    assert_has_sup_1p("kawaprU", Pum, &["kawapruvaH"]);
+    assert_has_sup_1d("varzABU", Pum, &["varzABvO"]);
+}
+
+#[test]
 fn sutra_6_4_84() {
     assert_has_sup_1d("varzABU", Pum, &["varzABvO"]);
     assert_has_sup_1p("varzABU", Pum, &["varzABvaH"]);
