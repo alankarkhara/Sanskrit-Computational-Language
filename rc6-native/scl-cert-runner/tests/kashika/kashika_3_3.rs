@@ -918,3 +918,12 @@ fn sutra_3_3_173() {
     // ASizi?
     assert_has_lat(&[], &jiv, &["jIvati"]);
 }
+
+
+#[test]
+fn cert56_kal_indeclinable_augment_precedence() {
+    let kr = d("qukf\\Y", Tanadi);
+    assert_has_upapada_krdanta("Izat", &[], &kr, K::Kal, &["Izatkara"]);
+    assert_has_upapada_krdanta("dur", &[], &kr, K::Kal, &["duzkara"]);
+    assert_has_upapada_krdanta("su", &[], &kr, K::Kal, &["sukara"]);
+}

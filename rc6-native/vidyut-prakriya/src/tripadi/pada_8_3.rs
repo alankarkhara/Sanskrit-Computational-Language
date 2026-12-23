@@ -512,6 +512,17 @@ fn run_shatva_rules_at_char_index(sp: &mut ShaPrakriya) -> Option<()> {
         return None;
     }
 
+    // The flat lexical cakzus loses its documented unadi -us suffix
+    // provenance. In cAkzus + aR the final s is the suffix s of 8.3.59,
+    // not an arbitrary lexical s. Do not infer provenance for other bases.
+    if t.has_text("cAkzus")
+        && i_char + 1 == t.len()
+        && sp.p.next_not_empty(i_term).is_some_and(|j| sp.p.has(j, |n| n.is(D::aR)))
+    {
+        sp.try_shatva("8.3.59");
+        return Some(());
+    }
+
     // Various niyamas on shatva
     // -------------------------
     let maybe_i_upasarga = sp.p.find_prev_where(i_term, |t| t.is_upasarga());

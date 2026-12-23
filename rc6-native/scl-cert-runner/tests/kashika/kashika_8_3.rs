@@ -1100,3 +1100,14 @@ fn sutra_8_3_118_v1() {
     let svanj = d("zva\\nja~\\", Bhvadi);
     assert_has_lit(&["pari"], &svanj, &["parizasvaje", "parizasvaYje"]);
 }
+
+
+#[test]
+fn cert56_tarap_lengthening_blocks_shatva() {
+    let sarpis = create_krdanta("sarpis", &[], &d("sf\\px~", Bhvadi), Unadi::isi);
+    let yajus = create_krdanta("yajus", &[], &d("ya\\ja~^", Bhvadi), Unadi::usi);
+    assert_has_taddhita(&sarpis, T::tarap, &["sarpizwara"]);
+    assert_has_taddhita(&yajus, T::tarap, &["yajuzwara"]);
+    assert_has_taddhita("gir", T::tarap, &["gIstara"]);
+    assert_has_taddhita("Dur", T::tarap, &["DUstara"]);
+}

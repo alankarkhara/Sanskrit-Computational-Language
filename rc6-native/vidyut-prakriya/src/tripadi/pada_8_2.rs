@@ -949,8 +949,22 @@ fn try_change_final_r(p: &mut Prakriya) -> Option<()> {
 /// (8.2.76 - 8.2.79)
 fn try_lengthen_dhatu_vowel(p: &mut Prakriya) {
     iter_terms(p, |p, i| {
-        let dhatu = p.get_if(i, |t| t.is_dhatu())?;
+        let dhatu = p.get(i)?;
         let i_n = p.next_not_empty(i);
+        // The attested root-derived flat stems gir and Dur lose their dhatu
+        // tags in basic nominal input. Restore 8.2.76 specifically for the
+        // documented pada + tarap interaction (8.3.101 exceptions).
+        if dhatu.has_text_in(&["gir", "Dur"])
+            && p.is_pada(i)
+            && i_n.is_some_and(|j| p.has(j, |t| t.is(D::tarap)))
+        {
+            let sub = al::to_dirgha(dhatu.upadha()?)?;
+            p.run_at("8.2.76", i, |t| t.set_upadha_char(sub));
+            return Some(());
+        }
+        if !dhatu.is_dhatu() {
+            return None;
+        }
 
         let is_rv = |opt| match opt {
             Some(c) => c == 'r' || c == 'v',

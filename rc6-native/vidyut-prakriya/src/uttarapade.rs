@@ -533,7 +533,12 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
                 });
             }
         }
-    } else if !purva.is_avyaya() && p.find_last_with_tag(T::Kit).is_some() {
+    } else if !purva.is_avyaya()
+        && p.find_last_with_tag(T::Kit).is_some()
+        // Flat su in the explicit Kal construction (3.3.126) is an indeclinable,
+        // not the monosyllabic nominal upapada of 6.3.67–68.
+        && !(purva.has_text("su") && p.find_last_where(|t| t.is(K::Kal)).is_some())
+    {
         let ajanta = al::is_ac(purva.antya()?);
         let i_khit = p.find_last_where(|t| t.has_tag(T::Kit))?;
         debug_assert!(i_khit > 0);

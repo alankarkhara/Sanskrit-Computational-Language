@@ -573,3 +573,11 @@ fn sutra_4_2_104_only_for_the_words_of_the_varttika() {
     check("prAtar", &[]);
     check("adya", &[]);
 }
+
+
+#[test]
+fn cert56_cakzus_suffix_provenance() {
+    assert_has_taddhita("cakzus", T::aR, &["cAkzuza"]);
+    assert_has_taddhita("SravaRa", T::aR, &["SrAvaRa"]);
+    assert_has_taddhita("dfzad", T::aR, &["dArzada"]);
+}
