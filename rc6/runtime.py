@@ -9,3 +9,7 @@ from rc6.alankar44 import analyze_document, compile_document, verify_document
 from rc6.alankar44 import compile_legacy_document, verify_legacy_document
 __all__ = list(_rc5.__all__) + ['analyze_document','compile_document',
     'verify_document','compile_legacy_document','verify_legacy_document']
+
+# Canonical RC6 taxonomy/provenance query APIs; independent of execution.
+from rc6.taxonomy import list_alankar_rules, resolve_alankar_rule, taxonomy_summary
+__all__ += ['list_alankar_rules','resolve_alankar_rule','taxonomy_summary']

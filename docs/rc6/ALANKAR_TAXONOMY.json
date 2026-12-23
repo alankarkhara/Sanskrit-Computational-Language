@@ -1,0 +1,1499 @@
+{
+  "author": "Alankar Sukhdev Singh Khara",
+  "counts": {
+    "clause": 24,
+    "paragraph": 19,
+    "sentence": 21,
+    "special": 56,
+    "workflow": 36
+  },
+  "entries": [
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-UNIQUE-REFERENCE",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC3-NATIVE-UNIQUE-REFERENCE"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-SAME-REFERENT",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC3-NATIVE-SAME-REFERENT"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-NEEDS-ROLE",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC3-NATIVE-NEEDS-ROLE"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-UNIQUE-BINDING",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC4-NATIVE-UNIQUE-BINDING"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC4-NATIVE-SAME-VOICE-ROLE-TUPLE"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-REFERENCE",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-RC5-W-REFERENCE"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E413-NATIVE",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-SCL-E413-NATIVE"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E420-PRODUCTIVE",
+      "secondary_families": [],
+      "subfamily": "typed_binding",
+      "taxonomy_id": "AL-CLAUSE-SCL-E420-PRODUCTIVE"
+    },
+    {
+      "family": "clause",
+      "kind": "classical_linked_SCL_adapter",
+      "paninian_links": [
+        "1.4.105",
+        "1.4.108"
+      ],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-G-AGREEMENT",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-RC5-G-AGREEMENT"
+    },
+    {
+      "family": "clause",
+      "kind": "classical_linked_SCL_adapter",
+      "paninian_links": [
+        "2.1.57",
+        "2.2.8",
+        "2.2.24",
+        "2.2.29",
+        "2.2.6"
+      ],
+      "register_id": "AL-LEG-RC5-G-COMPOUND-CONTEXT",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-RC5-G-COMPOUND-CONTEXT"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-G-GENERATED-NOMINAL",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-RC5-G-GENERATED-NOMINAL"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-G-MIXED-AGREEMENT",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-RC5-G-MIXED-AGREEMENT"
+    },
+    {
+      "family": "clause",
+      "kind": "classical_linked_SCL_adapter",
+      "paninian_links": [
+        "2.3.19",
+        "2.3.18"
+      ],
+      "register_id": "AL-LEG-RC5-G-SAHA",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-RC5-G-SAHA"
+    },
+    {
+      "family": "clause",
+      "kind": "classical_linked_SCL_adapter",
+      "paninian_links": [
+        "2.3.32",
+        "2.3.28",
+        "2.3.31"
+      ],
+      "register_id": "AL-LEG-RC5-G-VINA",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-RC5-G-VINA"
+    },
+    {
+      "family": "clause",
+      "kind": "classical_linked_SCL_adapter",
+      "paninian_links": [
+        "2.3.47",
+        "2.3.48",
+        "2.3.49"
+      ],
+      "register_id": "AL-LEG-RC5-G-VOCATIVE",
+      "secondary_families": [],
+      "subfamily": "morphology_and_attachment_adapter",
+      "taxonomy_id": "AL-CLAUSE-RC5-G-VOCATIVE"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-IS-ON",
+      "secondary_families": [],
+      "subfamily": "predicate_and_force",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC3-NATIVE-IS-ON"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-HELD-BY",
+      "secondary_families": [],
+      "subfamily": "predicate_and_force",
+      "taxonomy_id": "AL-CLAUSE-SCL-RC3-NATIVE-HELD-BY"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-FORCE",
+      "secondary_families": [],
+      "subfamily": "predicate_and_force",
+      "taxonomy_id": "AL-CLAUSE-RC5-W-FORCE"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-EN-001",
+      "secondary_families": [],
+      "subfamily": "predicate_and_force",
+      "taxonomy_id": "AL-CLAUSE-EN-001"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-EN-003",
+      "secondary_families": [],
+      "subfamily": "predicate_and_force",
+      "taxonomy_id": "AL-CLAUSE-EN-003"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-EN-002",
+      "secondary_families": [],
+      "subfamily": "quantifier_binding",
+      "taxonomy_id": "AL-CLAUSE-EN-002"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-EN-004",
+      "secondary_families": [],
+      "subfamily": "quantifier_binding",
+      "taxonomy_id": "AL-CLAUSE-EN-004"
+    },
+    {
+      "family": "clause",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CANDIDATE-COLLECTION",
+      "secondary_families": [],
+      "subfamily": "candidate_retention",
+      "taxonomy_id": "AL-CLAUSE-RC5-W-CANDIDATE-COLLECTION"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-SAME-SCOPE",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SCL-RC4-NATIVE-SAME-SCOPE"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-GUARD-STATUS",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SCL-RC4-NATIVE-GUARD-STATUS"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-GUARD",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-RC5-W-GUARD"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E415-CONNECTIVES",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SCL-E415-CONNECTIVES"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SEN-001",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SEN-001"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SEN-002",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SEN-002"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SEN-003",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SEN-003"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SEN-005",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SEN-005"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SEN-006",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SEN-006"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SEN-007",
+      "secondary_families": [],
+      "subfamily": "scope_and_connectives",
+      "taxonomy_id": "AL-SENTENCE-SEN-007"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS",
+      "secondary_families": [],
+      "subfamily": "focus_and_prosody",
+      "taxonomy_id": "AL-SENTENCE-SCL-RC4-NATIVE-EXCLUSIVE-FOCUS-ALLOWS"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED",
+      "secondary_families": [],
+      "subfamily": "focus_and_prosody",
+      "taxonomy_id": "AL-SENTENCE-SCL-RC4-NATIVE-PROSODY-CONTRAST-SUPPORTED"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE",
+      "secondary_families": [],
+      "subfamily": "focus_and_prosody",
+      "taxonomy_id": "AL-SENTENCE-SCL-RC4-NATIVE-PROSODY-IMPLIES-EXCLUSIVE"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-FITS-WINDOW",
+      "secondary_families": [],
+      "subfamily": "time_and_quantification",
+      "taxonomy_id": "AL-SENTENCE-SCL-RC4-NATIVE-FITS-WINDOW"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-PRECISION",
+      "secondary_families": [],
+      "subfamily": "time_and_quantification",
+      "taxonomy_id": "AL-SENTENCE-RC5-W-PRECISION"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-QUANTIFIED",
+      "secondary_families": [
+        "workflow"
+      ],
+      "subfamily": "time_and_quantification",
+      "taxonomy_id": "AL-SENTENCE-RC5-W-QUANTIFIED"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E414-QUANTIFIED",
+      "secondary_families": [
+        "clause",
+        "workflow"
+      ],
+      "subfamily": "time_and_quantification",
+      "taxonomy_id": "AL-SENTENCE-SCL-E414-QUANTIFIED"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E436-CALENDAR",
+      "secondary_families": [],
+      "subfamily": "time_and_quantification",
+      "taxonomy_id": "AL-SENTENCE-SCL-E436-CALENDAR"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SEN-004",
+      "secondary_families": [],
+      "subfamily": "time_and_quantification",
+      "taxonomy_id": "AL-SENTENCE-SEN-004"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E419-SUBORDINATE",
+      "secondary_families": [
+        "paragraph"
+      ],
+      "subfamily": "clause_composition",
+      "taxonomy_id": "AL-SENTENCE-SCL-E419-SUBORDINATE"
+    },
+    {
+      "family": "sentence",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-CL-001",
+      "secondary_families": [
+        "clause"
+      ],
+      "subfamily": "clause_composition",
+      "taxonomy_id": "AL-SENTENCE-CL-001"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE",
+      "secondary_families": [
+        "clause"
+      ],
+      "subfamily": "discourse_reference",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-RC4-NATIVE-FIRST-PERSON-REFERENCE"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS",
+      "secondary_families": [
+        "clause",
+        "special"
+      ],
+      "subfamily": "discourse_reference",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-RC4-NATIVE-REFERENCE-REVIEW-STATUS"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE",
+      "secondary_families": [],
+      "subfamily": "discourse_reference",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-RC4-NATIVE-ANCHORED-REFERENCE-CANDIDATE"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E416-DISCOURSE",
+      "secondary_families": [],
+      "subfamily": "discourse_reference",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-E416-DISCOURSE"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E418-IMPLICIT",
+      "secondary_families": [],
+      "subfamily": "discourse_reference",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-E418-IMPLICIT"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-PAR-004",
+      "secondary_families": [],
+      "subfamily": "discourse_reference",
+      "taxonomy_id": "AL-PARAGRAPH-PAR-004"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE",
+      "secondary_families": [],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-RC4-NATIVE-MAY-LOWER-DISCOURSE"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-PROSE-EVENT-WORLD",
+      "secondary_families": [],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-RC4-NATIVE-PROSE-EVENT-WORLD"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE",
+      "secondary_families": [],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-RC4-NATIVE-ARGUMENT-QUESTION-USAGE"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND",
+      "secondary_families": [],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-RC4-NATIVE-EXPLANATORY-CLAIM-KIND"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-PAR-001",
+      "secondary_families": [],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-PAR-001"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-PAR-002",
+      "secondary_families": [],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-PAR-002"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-PAR-003",
+      "secondary_families": [],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-PAR-003"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-INT-005",
+      "secondary_families": [
+        "workflow"
+      ],
+      "subfamily": "discourse_context",
+      "taxonomy_id": "AL-PARAGRAPH-INT-005"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E410-GRAPH",
+      "secondary_families": [],
+      "subfamily": "whole_document_candidate_composition",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-E410-GRAPH"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E411-PARAGRAPH",
+      "secondary_families": [],
+      "subfamily": "whole_document_candidate_composition",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-E411-PARAGRAPH"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E417-UNIFIED",
+      "secondary_families": [
+        "clause",
+        "sentence",
+        "workflow"
+      ],
+      "subfamily": "whole_document_candidate_composition",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-E417-UNIFIED"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-LOCAL-HYPOTHESES",
+      "secondary_families": [],
+      "subfamily": "whole_document_candidate_composition",
+      "taxonomy_id": "AL-PARAGRAPH-SCL-E446-LOCAL-HYPOTHESES"
+    },
+    {
+      "family": "paragraph",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-INT-003",
+      "secondary_families": [
+        "sentence",
+        "special"
+      ],
+      "subfamily": "whole_document_candidate_composition",
+      "taxonomy_id": "AL-PARAGRAPH-INT-003"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-DELIVERY-BINDING",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-DELIVERY-BINDING"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-SUPPORTED-EFFECT",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-SUPPORTED-EFFECT"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-HOLDER-AFTER",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-HOLDER-AFTER"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-DELIVERY-STATUS",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-DELIVERY-STATUS"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-REQUIRED-STATUS",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-REQUIRED-STATUS"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-ALLOWED-SNAPSHOT",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-ALLOWED-SNAPSHOT"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-QUANTITY-MATCHES",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-QUANTITY-MATCHES"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-INVERSE-TRANSFER",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-INVERSE-TRANSFER"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-INCLUDE-COMPLETED-MEMBER"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-ORDERED-PREFIX",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-RC5-W-ORDERED-PREFIX"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-SELECTION",
+      "secondary_families": [],
+      "subfamily": "binding_and_state",
+      "taxonomy_id": "AL-WORKFLOW-RC5-W-SELECTION"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-MAY-CONTINUE",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-MAY-CONTINUE"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-READ-STATUS",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-READ-STATUS"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-PRECEDES",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-PRECEDES"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-RETRY-SLOT-SEPARATED"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-FOOTPRINTS-CONFLICT"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-GUARD-COMMITTED-OUTCOME"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E412-EVENTS",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E412-EVENTS"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E423-DEPENDENCY",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E423-DEPENDENCY"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E425-PARALLEL",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E425-PARALLEL"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E426-CONTROL",
+      "secondary_families": [],
+      "subfamily": "dependency_and_control",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E426-CONTROL"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-PUBLISH-OUTPUT",
+      "secondary_families": [],
+      "subfamily": "operations_and_transactions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-PUBLISH-OUTPUT"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E428-OPERATIONS",
+      "secondary_families": [],
+      "subfamily": "operations_and_transactions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E428-OPERATIONS"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E429-ATOMIC-WORKFLOW",
+      "secondary_families": [],
+      "subfamily": "operations_and_transactions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E429-ATOMIC-WORKFLOW"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E434-TRANSACTION",
+      "secondary_families": [],
+      "subfamily": "operations_and_transactions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E434-TRANSACTION"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-APPROVED",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-APPROVED"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-AUTHORIZATION",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC3-NATIVE-AUTHORIZATION"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-CAN-OVERRIDE",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-CAN-OVERRIDE"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-ALLOWED-ACTION",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-ALLOWED-ACTION"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-DOMAINS-OVERLAP",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-DOMAINS-OVERLAP"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY",
+      "secondary_families": [
+        "clause"
+      ],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-RC4-NATIVE-CLAUSE-ANALYSIS-CONFERS-AUTHORITY"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E427-PERMIT",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E427-PERMIT"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E432-DELEGATION",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E432-DELEGATION"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E445-EXECUTION-GATE",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E445-EXECUTION-GATE"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-EXECUTION-REFUSAL",
+      "secondary_families": [],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-SCL-E446-EXECUTION-REFUSAL"
+    },
+    {
+      "family": "workflow",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-WF-001",
+      "secondary_families": [
+        "special"
+      ],
+      "subfamily": "authority_and_permissions",
+      "taxonomy_id": "AL-WORKFLOW-WF-001"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CALC-DENY--EVIDENCE--REVIEW",
+      "secondary_families": [],
+      "subfamily": "mathematics",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-CALC-DENY--EVIDENCE--REVIEW"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CALC-REPLAY",
+      "secondary_families": [],
+      "subfamily": "mathematics",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-CALC-REPLAY"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN",
+      "secondary_families": [],
+      "subfamily": "mathematics",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-CALC-SCHEMA--INPUT--TYPE--DOMAIN"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E421-PURE-COMPUTE",
+      "secondary_families": [
+        "workflow"
+      ],
+      "subfamily": "mathematics",
+      "taxonomy_id": "AL-SPECIAL-SCL-E421-PURE-COMPUTE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E422-EXPRESSION",
+      "secondary_families": [],
+      "subfamily": "mathematics",
+      "taxonomy_id": "AL-SPECIAL-SCL-E422-EXPRESSION"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E424-CACHE",
+      "secondary_families": [
+        "workflow"
+      ],
+      "subfamily": "mathematics",
+      "taxonomy_id": "AL-SPECIAL-SCL-E424-CACHE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-CLARIFICATION-CONFLICT",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-SCL-RC3-NATIVE-CLARIFICATION-CONFLICT"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CLARIFICATION-CHAIN",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-CLARIFICATION-CHAIN"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CLARIFICATION-SIGNATURE",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-CLARIFICATION-SIGNATURE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-PENDING-CHALLENGE",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-PENDING-CHALLENGE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E436-MINIMAX",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-SCL-E436-MINIMAX"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E441-SIGNED-DIALOGUE",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-SCL-E441-SIGNED-DIALOGUE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E445-LARGE-PARTITION",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-SCL-E445-LARGE-PARTITION"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-WHOLE-CONFIRMATION",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-SCL-E446-WHOLE-CONFIRMATION"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-CMP-002",
+      "secondary_families": [
+        "sentence",
+        "paragraph"
+      ],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-CMP-002"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-INT-004",
+      "secondary_families": [],
+      "subfamily": "clarification",
+      "taxonomy_id": "AL-SPECIAL-INT-004"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-RC3-NATIVE-REPLAY-MATCHES",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-SCL-RC3-NATIVE-REPLAY-MATCHES"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-C-CANONICAL",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-C-CANONICAL"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-C-EXTENDED",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-C-EXTENDED"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-C-REPLAY",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-C-REPLAY"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-C-REVIEW-INTEROP",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-C-REVIEW-INTEROP"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-C-WIRE",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-C-WIRE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-C-WORKFLOW-WIRE",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-C-WORKFLOW-WIRE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CANDIDATE-SOURCE-REPLAY",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-CANDIDATE-SOURCE-REPLAY"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-CANDIDATE-SUBSET-PRESERVE",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-CANDIDATE-SUBSET-PRESERVE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-E5",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-E5"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-HANDOFF",
+      "secondary_families": [
+        "workflow"
+      ],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-HANDOFF"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-INDEPENDENT-CONTEXT",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-INDEPENDENT-CONTEXT"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-PROTECTED-REVIEW",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-PROTECTED-REVIEW"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-REVIEW-EDITION",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-REVIEW-EDITION"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-REVIEW-SCOPE-DISPATCH",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-REVIEW-SCOPE-DISPATCH"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-SIGNED-REVIEW",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-SIGNED-REVIEW"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-WITNESS-DISCOVER",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-WITNESS-DISCOVER"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-WITNESS-REVALIDATE",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-WITNESS-REVALIDATE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-WITNESS-SCOPE",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-WITNESS-SCOPE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E440-REVIEW",
+      "secondary_families": [
+        "sentence",
+        "workflow"
+      ],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-SCL-E440-REVIEW"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-SOURCE-REPLAY",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-SCL-E446-SOURCE-REPLAY"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-CMP-003",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-CMP-003"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-CMP-004",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-CMP-004"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-INT-002",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-INT-002"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-CMP-005",
+      "secondary_families": [],
+      "subfamily": "transport_and_replay",
+      "taxonomy_id": "AL-SPECIAL-CMP-005"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-RC5-W-PROPOSAL-ISOLATION",
+      "secondary_families": [],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-RC5-W-PROPOSAL-ISOLATION"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E444-ENGLISH-BRIDGE",
+      "secondary_families": [
+        "clause",
+        "sentence",
+        "paragraph"
+      ],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-SCL-E444-ENGLISH-BRIDGE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-LOSSLESS-PROSE",
+      "secondary_families": [],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-SCL-E446-LOSSLESS-PROSE"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-FALLBACK-PARITY",
+      "secondary_families": [],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-SCL-E446-FALLBACK-PARITY"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-ADVISORY-ISOLATION",
+      "secondary_families": [],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-SCL-E446-ADVISORY-ISOLATION"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-SRC-001",
+      "secondary_families": [],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-SRC-001"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-CMP-001",
+      "secondary_families": [
+        "clause",
+        "sentence",
+        "paragraph"
+      ],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-CMP-001"
+    },
+    {
+      "family": "special",
+      "kind": "SCL_extension",
+      "paninian_links": [],
+      "register_id": "AL-INT-001",
+      "secondary_families": [],
+      "subfamily": "source_and_integration",
+      "taxonomy_id": "AL-SPECIAL-INT-001"
+    },
+    {
+      "family": "special",
+      "kind": "assurance_policy",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E430-AMBIGUITY-ASSURANCE",
+      "secondary_families": [],
+      "subfamily": "assurance",
+      "taxonomy_id": "AL-SPECIAL-SCL-E430-AMBIGUITY-ASSURANCE"
+    },
+    {
+      "family": "special",
+      "kind": "assurance_policy",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E431-INDEPENDENT-COMPARATOR",
+      "secondary_families": [],
+      "subfamily": "assurance",
+      "taxonomy_id": "AL-SPECIAL-SCL-E431-INDEPENDENT-COMPARATOR"
+    },
+    {
+      "family": "special",
+      "kind": "assurance_policy",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E433-INTAKE",
+      "secondary_families": [],
+      "subfamily": "assurance",
+      "taxonomy_id": "AL-SPECIAL-SCL-E433-INTAKE"
+    },
+    {
+      "family": "special",
+      "kind": "assurance_policy",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E435-ADAPTER",
+      "secondary_families": [],
+      "subfamily": "assurance",
+      "taxonomy_id": "AL-SPECIAL-SCL-E435-ADAPTER"
+    },
+    {
+      "family": "special",
+      "kind": "assurance_policy",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E439-COMPARATOR",
+      "secondary_families": [],
+      "subfamily": "assurance",
+      "taxonomy_id": "AL-SPECIAL-SCL-E439-COMPARATOR"
+    },
+    {
+      "family": "special",
+      "kind": "assurance_policy",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E442-EVALUATION",
+      "secondary_families": [],
+      "subfamily": "assurance",
+      "taxonomy_id": "AL-SPECIAL-SCL-E442-EVALUATION"
+    },
+    {
+      "family": "special",
+      "kind": "assurance_policy",
+      "paninian_links": [],
+      "register_id": "AL-LEG-SCL-E446-MATCHED-BASELINE",
+      "secondary_families": [],
+      "subfamily": "assurance",
+      "taxonomy_id": "AL-SPECIAL-SCL-E446-MATCHED-BASELINE"
+    }
+  ],
+  "kind_counts": {
+    "SCL_extension": 144,
+    "assurance_policy": 7,
+    "classical_linked_SCL_adapter": 5
+  },
+  "limitations": "Administrative primary-scope classification; overlap is retained by secondary labels and prior source evidence. No normative or linguistic coverage claim.",
+  "primary_families": [
+    "clause",
+    "sentence",
+    "paragraph",
+    "workflow",
+    "special"
+  ],
+  "register": "research/rc6/cert44/ALANKAR_CONSOLIDATED_REGISTER.json",
+  "register_sha256": "86c4b9cca2e98a26da982ed3121aece196d1299fe62ed4de0f32cd109df7faf0",
+  "schema": "scl.rc6.alankar-taxonomy/1"
+}

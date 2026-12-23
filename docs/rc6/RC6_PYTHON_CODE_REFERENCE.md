@@ -24,6 +24,87 @@ Internal dependencies: `rc6.bridge_translate33`, `rc6.kashika_cert`
 - `translate(source, previous)` (line 12)
 - `main()` (line 41)
 
+## `rc6/alankar42.py`
+
+Alankar Rules v0.1: source-preserving bounded sentence/discourse review.
+
+Separate from Pāṇinian grammar. This adapter composes existing clause analyses;
+it neither parses unrestricted language nor certifies world truth or authority.
+All alternatives within the declared constructions are retained or the entire
+composition is blocked at its resource bound. Offsets are Python code points.
+
+Internal dependencies: `rc6.analyzer31`, `rc6.clause`, `rc6.clause_c3`, `rc6.clause_c5`, `rc6.g4_ground`, `rc6.review`, `rc6.workflow`
+
+- `_span(source, start, end)` (line 35)
+- `_question(binding, kind, target, question, options=())` (line 38)
+- `_trees(leaves, ops)` (line 42)
+  - All binary associations of the exact sequence; no invented precedence.
+- `_parse_sentence(source, start, end, language)` (line 56)
+  - A full sentence span or failure; connector tokens never enter leaf spans.
+- `_partition(source)` (line 109)
+  - Require exact coverage by sentence spans and whitespace; no partial prefix.
+- `_english42(source, entities, session, snapshot)` (line 123)
+  - Surface-specific English auxiliary support, separate from Pāṇini.
+- `_substitute(tree, choices)` (line 141)
+- `_assertion(candidate)` (line 145)
+- `_conflicts(meanings, links)` (line 153)
+  - Flag exact positive/negative assertion pairs for human contextual review.
+- `_analyze(source, *, language, session, snapshot, entities=(), grammar=None, catalog=None, encoding='IAST', participants=None, antecedents=None, vocabulary=None, relation_premises=None, reference_premises=None, _extension=None)` (line 172)
+  - Analyze source against a closed bounded grammar; return review, never plan.
+- `analyze(source, *, language, session, snapshot, entities=(), grammar=None, catalog=None, encoding='IAST', participants=None, antecedents=None, vocabulary=None, relation_premises=None, reference_premises=None)` (line 311)
+  - CERT42 compatibility entry point; extension hooks are private.
+- `resume(source, *, receipts=(), trusted_lookup, **kwargs)` (line 320)
+  - Select only a complete candidate via host-authenticated, replay-bound receipt.
+- `analyze_document(packet, documents=(), people=(), *, session, snapshot, grammar=None, catalog=None, encoding='IAST', participants=None, antecedents=None, vocabulary=None, relation_premises=None, reference_premises=None)` (line 340)
+  - Opt-in four-layer integration; retain the CERT31/RC5 route without mutation.
+
+## `rc6/alankar43.py`
+
+CERT43: explicit scope grammar and replay-checked SCL-D1 document transport.
+
+This closed grammar extension is not an unrestricted English parser. Compilation
+requires full bounded review, no unresolved question, and one selected meaning.
+A document is evidence-bound semantic data, never executable authority.
+
+Internal dependencies: `rc6`, `rc6.clause`, `rc6.clause_c3`, `rc6.review`
+
+- `_term(text, kind, variable)` (line 32)
+- `english_leaf(source, entities, session, snapshot)` (line 37)
+  - Bind quantifier frames using C1 and preserve both mixed scope readings.
+- `parse_sentence(source, start, end, language)` (line 77)
+  - Explicit grouping and unary negation with exact leaf/operator spans.
+- `analyze(source, **context)` (line 150)
+- `resume(source, *, receipts=(), trusted_lookup, **context)` (line 164)
+  - Only a host-authenticated, context-bound selection can narrow candidates.
+- `_canonical(obj)` (line 180)
+- `compile_prose(source, *, receipts=(), trusted_lookup=None, **context)` (line 183)
+  - Produce SCL-D1 only for complete bounded review, never on raw fallback.
+- `verify_document(wire, *, receipts=(), trusted_lookup=None, **context)` (line 202)
+  - Strict canonical parse AND full replay; syntax or digest alone is insufficient.
+
+## `rc6/alankar44.py`
+
+Additive RC5/CERT43 document coordinator with exact legacy replay.
+
+Legacy semantics remain in their own schema. SCL-L1 is a review-only transport
+for complete RC5 candidate data, not a conversion to C1 or execution permit.
+SCL-D1 remains the independent CERT43 language. No unsupported semantic
+crosswalk or automatic promotion of fallback is asserted.
+
+Internal dependencies: `rc5`, `rc5.e436_semantics`, `rc6`, `rc6.analyzer31`, `rc6.clause`, `rc6.review`, `rc6.workflow`
+
+- `_validate(packet, session, snapshot)` (line 24)
+- `_canonical(value)` (line 29)
+- `compile_legacy_document(packet, *, session, snapshot, history=None, anchor=None, controller_pub=None)` (line 32)
+  - Exact RC5 whole-source candidate, including native/semantic details.
+- `verify_legacy_document(wire, packet, *, session, snapshot, history=None, anchor=None, controller_pub=None)` (line 87)
+  - Independent packet and trusted session/history required at receiver.
+- `analyze_document(packet, documents=(), people=(), *, session, snapshot, entities=(), grammar=None, catalog=None, encoding='IAST', participants=None, antecedents=None, vocabulary=None, relation_premises=None, reference_premises=None, receipts=(), trusted_lookup=None, history=None, anchor=None, controller_pub=None)` (line 100)
+  - Inspect all four layers, keep both profiles and their original evidence.
+- `compile_document(packet, documents=(), people=(), **context)` (line 156)
+- `verify_document(wire, packet, documents=(), people=(), **context)` (line 159)
+  - Replay the unified routing decision, not just inner wire syntax.
+
 ## `rc6/analyzer31.py`
 
 Opt-in four-layer review coordinator; never an unrestricted-language oracle.
@@ -314,29 +395,39 @@ Internal dependencies: `rc6`, `rc6.g2_backend`, `rc6.native_clause_deriver`, `rc
   - `Grammar.__init__(self, nouns=NOUNS, verbs=VERBS, deriver=None)` (line 65)
   - `Grammar.with_native(cls, binary, **profile)` (line 90)
     - Opt-in exact native morphology; existing G2 path stays unchanged.
-  - `Grammar.derive_typed_relation(self, role_facts, case_context, *, stem, stem_kind, gender, number, encoding='IAST')` (line 94)
+  - `Grammar.analyze_typed_relation(self, domain, facts)` (line 94)
+    - Explicit semantic premises only; use the selected grammar backend.
+  - `Grammar.derive_typed_relation(self, role_facts, case_context, *, stem, stem_kind, gender, number, encoding='IAST')` (line 100)
     - Compose explicit role/case premises with this grammar's morphology.
-  - `Grammar.derive_typed_modality(self, context, *, root_id, number, person, prayoga='Kartari', sanadi=(), encoding='IAST')` (line 112)
-    - Keep all explicitly licensed alternatives; do not infer context from prose.
-  - `Grammar.derive_typed_temporal(self, context, *, root_id, number, person, prayoga='Kartari', sanadi=(), encoding='IAST')` (line 131)
+  - `Grammar._realize_native_context(self, domain, context, finite, *, root_id, number, person, prayoga, sanadi, encoding)` (line 119)
+    - Compose the native license and native morphology without a Python fallback.
+  - `Grammar.derive_typed_modality(self, context, *, root_id, number, person, prayoga='Kartari', sanadi=(), encoding='IAST')` (line 152)
+    - Keep all explicitly licensed alternatives; no context inferred from prose.
+  - `Grammar.derive_typed_temporal(self, context, *, root_id, number, person, prayoga='Kartari', sanadi=(), encoding='IAST')` (line 179)
     - Realize explicitly licensed finite forms; ordinary tense branches remain open.
-  - `Grammar.derive_typed_nonfinite(self, context, *, root_id, sanadi=(), encoding='IAST')` (line 144)
+  - `Grammar.analyze_typed_license(self, domain, facts)` (line 218)
+    - Explicit native licensing when selected, otherwise CERT28–30 compatibility.
+  - `Grammar.analyze_typed_phonology(self, domain, facts)` (line 227)
+    - Use the selected backend on explicit phonological premises, no fallback.
+  - `Grammar.analyze_typed_context(self, domain, facts)` (line 242)
+    - Explicit typed grammar; previous compatibility methods remain unchanged.
+  - `Grammar.derive_typed_nonfinite(self, context, *, root_id, sanadi=(), encoding='IAST')` (line 249)
     - Only simple infinitives are sent to morphology. Contextually compounded
-  - `Grammar.derive_typed_nominal(self, context, *, stem, stem_kind='basic', encoding='SLP1')` (line 158)
+  - `Grammar.derive_typed_nominal(self, context, *, stem, stem_kind='basic', encoding='SLP1')` (line 263)
     - Typed nominal licenses, then optional unconditioned morphology.
-  - `Grammar.license_typed_extended_grammar(kind, **facts)` (line 179)
+  - `Grammar.license_typed_extended_grammar(kind, **facts)` (line 284)
     - Bounded explicit grammar operations. No automatic semantic inference.
-  - `Grammar.license_typed_recitation(operation, **facts)` (line 188)
-  - `Grammar.license_typed_suffix_roles(**facts)` (line 197)
-  - `Grammar.license_typed_compound(frame, facts)` (line 201)
-  - `Grammar.license_typed_pada(root, **facts)` (line 205)
-  - `Grammar._add(self, index, req, analysis)` (line 208)
-  - `Grammar._out(self, source, status, reason=None, **kw)` (line 220)
-  - `Grammar.analyze(self, source, *, encoding='IAST', participants=None, antecedents=None)` (line 223)
-  - `Grammar.analyze_connected(self, source, vocabulary, **context)` (line 277)
+  - `Grammar.license_typed_recitation(operation, **facts)` (line 293)
+  - `Grammar.license_typed_suffix_roles(**facts)` (line 302)
+  - `Grammar.license_typed_compound(frame, facts)` (line 306)
+  - `Grammar.license_typed_pada(root, **facts)` (line 310)
+  - `Grammar._add(self, index, req, analysis)` (line 313)
+  - `Grammar._out(self, source, status, reason=None, **kw)` (line 325)
+  - `Grammar.analyze(self, source, *, encoding='IAST', participants=None, antecedents=None)` (line 328)
+  - `Grammar.analyze_connected(self, source, vocabulary, **context)` (line 382)
     - C4 bounded sandhi inverse -> G3, preserving every path report.
-  - `Grammar._binding(i, n, participants, antecedents)` (line 291)
-  - `Grammar._assign(self, v, vi, ns, participants, antecedents, neg, question, tick)` (line 298)
+  - `Grammar._binding(i, n, participants, antecedents)` (line 396)
+  - `Grammar._assign(self, v, vi, ns, participants, antecedents, neg, question, tick)` (line 403)
 
 ## `rc6/g3_cli.py`
 
@@ -485,7 +576,16 @@ Internal dependencies: `rc6.g2_backend`, `rc6.native_backend`
   - `NativeClauseDeriver.slp(self, s, encoding)` (line 19)
   - `NativeClauseDeriver.iast(self, s)` (line 20)
   - `NativeClauseDeriver.root(self, r)` (line 21)
-  - `NativeClauseDeriver.derive(self, r)` (line 28)
+  - `NativeClauseDeriver.analyze_typed_relation(self, domain, facts)` (line 28)
+    - Native, explicit-premise operation; never returns an invented surface.
+  - `NativeClauseDeriver.analyze_typed_license(self, domain, facts)` (line 38)
+    - Native scoped licensing. No silent fallback or surface inference.
+  - `NativeClauseDeriver.analyze_typed_phonology(self, domain, facts)` (line 49)
+    - Native bounded phonology/recitation; never a free-prose inference.
+  - `NativeClauseDeriver.analyze_typed_context(self, domain, facts)` (line 60)
+    - Native designation, compound and modality analysis on explicit premises.
+  - `NativeClauseDeriver.role_to_cases(self, facts, case_context)` (line 71)
+  - `NativeClauseDeriver.derive(self, r)` (line 76)
 
 ## `rc6/native_oracle.py`
 
@@ -835,6 +935,16 @@ Bounded document-reference clarification. No action or authority API.
 - `resolve(source, catalog, *, session, snapshot, receipt, trusted_receipt_lookup)` (line 94)
   - Resolve only through a host-owned requester-confirmation store.
 
+## `rc6/runtime.py`
+
+RC6 additive facade: all RC5 entry points retain identical objects/contracts.
+
+The new document coordinator combines bounded review routes, never substitutes
+an incomplete local analysis for a whole-source review, and never executes.
+
+Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.taxonomy`
+
+
 ## `rc6/sandhi_c4.py`
 
 Bounded inverse of a local, citation-or-saṃhitā boundary transducer.
@@ -856,6 +966,23 @@ a resolved semantic result. No Sanskrit sentence is treated as authorization.
 Internal dependencies: `rc6.clause`, `rc6.panini_case`
 
 - `analyze_sanskrit(source, entities, *, session, snapshot)` (line 14)
+
+## `rc6/taxonomy.py`
+
+Read-only Alankar taxonomy and original rule provenance.
+
+Taxonomy scope is not grammar coverage, normative certification, or a dispatch
+table. Historical aliases resolve to original evidence, never execute a rule.
+
+- `_load()` (line 15)
+  - Read the pinned originals; refuse missing/duplicate/mismatched records.
+- `_entry(i, original, rows)` (line 43)
+- `list_alankar_rules(family=None, *, include_secondary=False, kind=None)` (line 46)
+  - Return original evidence and one primary family per row.
+- `resolve_alankar_rule(identifier)` (line 59)
+  - Return every matching record, including historical multi-target labels.
+- `taxonomy_summary()` (line 69)
+  - Report inventory counts, not a claim of independent grammatical laws.
 
 ## `rc6/test_analyzer31.py`
 
@@ -1107,6 +1234,173 @@ Internal dependencies: `rc6.accent_translate33`, `rc6.bridge_translate33`, `rc6.
   - `Cert33.test_native_ledger_strata_and_mismatch(self)` (line 70)
   - `Cert33.test_gap_index_no_false_certification(self)` (line 82)
   - `Cert33.test_documentation_generator_is_deterministic(self)` (line 89)
+
+## `rc6/test_cert36.py`
+
+Native vakya request boundary and compatibility tests (no execution).
+
+Internal dependencies: `rc6.native_backend`
+
+- Class `Cert36NativeSentence` (line 6)
+  - `Cert36NativeSentence.setUpClass(cls)` (line 8)
+  - `Cert36NativeSentence.request(self, context, words, **kwargs)` (line 10)
+  - `Cert36NativeSentence.test_optional_exclusion(self)` (line 15)
+  - `Cert36NativeSentence.test_nonmatching_context(self)` (line 20)
+  - `Cert36NativeSentence.test_vedic_gate(self)` (line 24)
+  - `Cert36NativeSentence.test_recitation_variants(self)` (line 26)
+  - `Cert36NativeSentence.test_default_sandhi_unchanged(self)` (line 30)
+  - `Cert36NativeSentence.test_unscoped_words_rejected(self)` (line 33)
+  - `Cert36NativeSentence.test_typed_repeated_action(self)` (line 36)
+
+## `rc6/test_cert37.py`
+
+CERT37 independent native execution versus prior developer fixtures.
+No independent linguistic adjudication is claimed.
+
+Internal dependencies: `rc6.g3_clause`, `rc6.native_backend`, `rc6.native_clause_deriver`, `rc6.panini_relations`, `rc6.test_cert26`
+
+- Class `Cert37` (line 8)
+  - `Cert37.test_native_python_profile_parity(self)` (line 9)
+  - `Cert37.test_g3_routes_native_roles_and_cases(self)` (line 29)
+
+## `rc6/test_cert38.py`
+
+CERT38 native licensing and G3 routing; developer-profile diagnostics.
+
+Internal dependencies: `rc6.g3_clause`, `rc6.native_clause_deriver`
+
+- Class `Cert38` (line 4)
+  - `Cert38.grammar(self)` (line 5)
+  - `Cert38.test_native_nominal_and_nonfinite_realization(self)` (line 11)
+  - `Cert38.test_native_affix_scope_uncertainty(self)` (line 21)
+
+## `rc6/test_cert39.py`
+
+Native integration tests on explicit phonological facts.
+
+Internal dependencies: `rc6.g3_clause`, `rc6.native_clause_deriver`
+
+- Class `Cert39` (line 4)
+  - `Cert39.test_native_phonology_bridge(self)` (line 5)
+  - `Cert39.test_pending_rule_and_malformed_request(self)` (line 16)
+
+## `rc6/test_cert41.py`
+
+CERT41 native contextual integration: alternatives, provenance and non-authority.
+
+Internal dependencies: `rc6.g3_clause`, `rc6.native_backend`, `rc6.native_clause_deriver`, `rc6.test_cert27_modality`
+
+- `grammar(deriver)` (line 12)
+- Class `Backend` (line 18)
+  - `Backend.__init__(self, status, values)` (line 19)
+  - `Backend.analyze_typed_context(self, domain, facts)` (line 22)
+  - `Backend.derive(self, req)` (line 26)
+- Class `NativeComposition` (line 30)
+  - `NativeComposition.test_branch_union_and_provenance(self)` (line 31)
+  - `NativeComposition.test_provisional_never_dispatches_morphology(self)` (line 41)
+  - `NativeComposition.test_missing_and_unsupported_never_fall_back(self)` (line 48)
+  - `NativeComposition.test_legacy_optional_flags_only_when_inapplicable(self)` (line 55)
+  - `NativeComposition.test_prohibition_unresolved(self)` (line 66)
+  - `NativeComposition.test_temporal_licensed_finite(self)` (line 71)
+- Class `NativeEndToEnd` (line 79)
+  - `NativeEndToEnd.setUp(self)` (line 80)
+  - `NativeEndToEnd.test_native_modality(self)` (line 83)
+  - `NativeEndToEnd.test_native_temporal_and_unknown(self)` (line 89)
+- Class `ContextualNipatanas` (line 104)
+  - `ContextualNipatanas.test_semantically_scoped_lexical_stems(self)` (line 105)
+
+## `rc6/test_cert42.py`
+
+Developer-designed Alankar Rules diagnostics, not independent accuracy evidence.
+
+Internal dependencies: `rc6.alankar42`, `rc6.clause`, `rc6.g3_clause`, `rc6.review`, `rc6.workflow`
+
+- Class `Alankar42` (line 17)
+  - `Alankar42.a(self, s, **kw)` (line 18)
+  - `Alankar42.test_scope_and_disjunction(self)` (line 19)
+  - `Alankar42.test_conditions_and_direction(self)` (line 24)
+  - `Alankar42.test_exact_offsets(self)` (line 31)
+  - `Alankar42.test_unmarked_relation_and_explicit_premise(self)` (line 39)
+  - `Alankar42.test_discourse_markers(self)` (line 48)
+  - `Alankar42.test_unresolved_clause_not_dropped(self)` (line 54)
+  - `Alankar42.test_unparsed_source_and_bounds(self)` (line 59)
+  - `Alankar42.test_ambiguity_product_and_no_truncation(self)` (line 67)
+  - `Alankar42.test_reference_scoped_and_provenance(self)` (line 74)
+  - `Alankar42.test_english_do_support(self)` (line 88)
+  - `Alankar42.test_conflict_is_question_not_fact(self)` (line 97)
+  - `Alankar42.test_receipt_binding(self)` (line 101)
+  - `Alankar42.test_document_compatibility_workflow(self)` (line 109)
+- Class `NativeParagraph42` (line 121)
+  - `NativeParagraph42.test_native_g3_g4_composition(self)` (line 122)
+
+## `rc6/test_cert43.py`
+
+CERT43 constructed regression cases; not independent translation accuracy.
+
+Internal dependencies: `rc6.alankar42`, `rc6.alankar43`, `rc6.clause`, `rc6.test_cert42`
+
+- Class `Alankar43` (line 10)
+  - `Alankar43.a(self, s, **kw)` (line 11)
+  - `Alankar43.c(self, s, **kw)` (line 12)
+  - `Alankar43.tree(self, s)` (line 13)
+  - `Alankar43.test_plain_quantifier(self)` (line 14)
+  - `Alankar43.test_mixed_scope(self)` (line 22)
+  - `Alankar43.test_negative_quantifier(self)` (line 26)
+  - `Alankar43.test_passive(self)` (line 36)
+  - `Alankar43.test_quantified_passive(self)` (line 43)
+  - `Alankar43.test_negation_scope(self)` (line 45)
+  - `Alankar43.test_grouping(self)` (line 52)
+  - `Alankar43.test_nested_offsets(self)` (line 58)
+  - `Alankar43.test_unsupported_no_wire(self)` (line 66)
+  - `Alankar43.test_bound(self)` (line 69)
+  - `Alankar43.test_context(self)` (line 73)
+  - `Alankar43.test_receipt_replay(self)` (line 76)
+  - `Alankar43.test_wire_tampering(self)` (line 85)
+  - `Alankar43.test_workflow_boundary(self)` (line 94)
+  - `Alankar43.test_compatibility(self)` (line 99)
+  - `Alankar43.test_source_preserved(self)` (line 103)
+  - `Alankar43.test_non_execution(self)` (line 106)
+
+## `rc6/test_cert44.py`
+
+Compatibility and lossless integration tests; developer-designed diagnostics.
+
+Internal dependencies: `rc5`, `rc5.e436_semantics`, `rc5.test_e421_compute`, `rc5.test_e428_operations`, `rc5.test_integrated`, `rc6`, `rc6.alankar44`, `rc6.test_cert42`
+
+- `plain(s)` (line 16)
+- Class `Cert44` (line 17)
+  - `Cert44.test_exports(self)` (line 18)
+  - `Cert44.test_legacy_composition(self)` (line 22)
+  - `Cert44.test_extended(self)` (line 36)
+  - `Cert44.test_hybrid(self)` (line 43)
+  - `Cert44.test_context(self)` (line 49)
+  - `Cert44.test_workflow(self)` (line 52)
+  - `Cert44.test_cross_profile(self)` (line 56)
+  - `Cert44.test_native_operation(self)` (line 63)
+  - `Cert44.test_missing_permission(self)` (line 69)
+  - `Cert44.test_signed_dialogue(self)` (line 73)
+  - `Cert44.test_tamper(self)` (line 88)
+  - `Cert44.test_arbitrary_unicode_lossless(self)` (line 96)
+  - `Cert44.test_registry(self)` (line 101)
+
+## `rc6/test_cert45.py`
+
+Taxonomy completeness, backward compatibility and documentation checks.
+
+Internal dependencies: `rc5`, `rc6`, `rc6.code_docs33`
+
+- `module(name)` (line 9)
+- Class `Cert45` (line 14)
+  - `Cert45.test_partition(self)` (line 15)
+  - `Cert45.test_all_aliases(self)` (line 24)
+  - `Cert45.test_original_fields(self)` (line 31)
+  - `Cert45.test_family_filters(self)` (line 36)
+  - `Cert45.test_classical_boundary(self)` (line 43)
+  - `Cert45.test_validation(self)` (line 49)
+  - `Cert45.test_reproducibility(self)` (line 54)
+  - `Cert45.test_api_reference(self)` (line 57)
+  - `Cert45.test_runtime_identity(self)` (line 60)
+  - `Cert45.test_architecture_links(self)` (line 65)
 
 ## `rc6/test_certification.py`
 

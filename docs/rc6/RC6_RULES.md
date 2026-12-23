@@ -1,0 +1,62 @@
+# RC6 rule taxonomy — Pāṇinian grammar and Alankar Rules
+Creator: Alankar Sukhdev Singh Khara.
+
+## Rule origins
+A Pāṇinian identifier belongs to the selected Aṣṭādhyāyī edition and its
+source-backed classical interpretation. An Alankar identifier belongs to SCL
+and denotes an extension policy, native function, grouped architectural
+policy, local integration policy or assurance record. Classical-linked
+adapters describe SCL's local use of classical grammar; the underlying
+sūtra remains Pāṇinian. Assurance records are not grammatical transformations.
+
+## Five Alankar families
+| Primary family | Taxonomy namespace | Definition | Register entries |
+|---|---|---|---:|
+| Clause | AL-CLAUSE-* | Typed role binding, local agreement/attachment, predicates, speech force, quantifier binding, local candidate preservation | 24 |
+| Sentence | AL-SENTENCE-* | Clause composition, scope, connectives, focus, quantification, polarity, temporal conditions | 21 |
+| Paragraph | AL-PARAGRAPH-* | Discourse references, identity and context, cross-sentence scope, whole-document candidate composition | 19 |
+| Workflow | AL-WORKFLOW-* | Explicit action/state, ordering/dependency, guarded control, transaction and independent authority | 36 |
+| Special | AL-SPECIAL-* | Mathematics, clarification, canonical transport and replay, source/compatibility integration and assurance | 56 |
+| **Total** | | One primary assignment per existing record | **156** |
+
+Secondary scopes are lookup tags and do not increase totals. The 156 rows
+preserve 128 historical SCL rows and 28 RC6 extensions. The origin/record-kind
+breakdown is 144 SCL extension records (including inherited native functions
+and grouped policies), five classical-linked SCL adapter records and seven
+assurance records. This administrative classification is not a count of
+independent linguistic laws. An inherited grouped policy can overlap multiple
+native functions or other rules. Independent normative certification remains
+outstanding.
+
+Example: the local controlled_paninian_person adapter retains reference to
+1.4.105/108. Its local SCL implementation is classified under Alankar clause
+rules; the referenced classical rules remain in the Pāṇinian register.
+Speech identity in discourse, in contrast, is a paragraph-level SCL policy,
+not a Sanskrit case ending.
+
+## Identifiers and compatibility
+Each canonical taxonomy ID is scope-prefixed and retains the original
+identifier in its suffix. Existing CERT44 IDs (AL-LEG-*, AL-SEN-*, etc.),
+original RC3/RC4/RC5 identifiers and 11 historical INT cross-references remain
+lookup aliases. INT labels can return several related rows, not one proved
+equivalent rule. A single row has one primary taxonomy ID. No existing
+executable function or SCL expression is renamed.
+
+    from rc6.runtime import list_alankar_rules, resolve_alankar_rule, taxonomy_summary
+    counts = taxonomy_summary()
+    clause = list_alankar_rules("clause")
+    references = resolve_alankar_rule("SCL-REF-SELECT")
+    contextual = list_alankar_rules("paragraph", include_secondary=True)
+
+The [machine taxonomy](ALANKAR_TAXONOMY.json) references the exact
+[original register](../../research/rc6/cert44/ALANKAR_CONSOLIDATED_REGISTER.json)
+by SHA-256. The resolver joins each taxonomy row to original formal
+specification, implementation/source anchor, test evidence, dependencies,
+limitations and name. A changed historical register fails validation instead
+of silently losing classification. No lookup can execute or authorize a rule.
+
+## Maintenance
+Run python -B research/rc6/cert45/build_taxonomy.py from project root.
+All records need explicit assignment when the register changes. New
+grammar operations require separately tested implementation and evidence;
+taxonomy edits never increase execution evidence.
