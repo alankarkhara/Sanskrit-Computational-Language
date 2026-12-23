@@ -867,7 +867,9 @@ fn run_for_final_i_or_u(p: &mut Prakriya, i_anga: usize) -> Option<()> {
 /// Runs asiddhavat rules that alter a Ri suffix.
 pub fn run_for_ni_at_index(p: &mut Prakriya, i_ni: usize) -> Option<()> {
     p.debug("asiddhavat::run_for_ni_at_index");
-    let _ = p.get_if(i_ni, |t| t.is_ni_pratyaya())?;
+    // A deleted Ric inside a completed base must not re-run its inner shortening
+    // after an outer taddhita causes vrddhi (Cadis + QaY, 5.1.13).
+    let _ = p.get_if(i_ni, |t| t.is_ni_pratyaya() && !(t.is_empty() && t.is_settled()))?;
 
     let i_dhatu = p.find_prev_where(i_ni, |t| !t.is_empty() && !t.is_agama())?;
 
@@ -1402,6 +1404,14 @@ fn try_bhasya_for_index(p: &mut Prakriya, i: usize) -> Option<()> {
         } else if next.has_u("SI") {
             // Pale, ...
             p.step(Varttika("6.4.148.1"));
+        } else if taddhita && !next.has_adi('A')
+            && bha.has_text_in(&["gArgya", "vAtsya", "pArASarya"])
+        {
+            // 6.4.151: delete the consonant-following patronymic y before a
+            // non-A-initial taddhita. These flattened stems have known yaY
+            // provenance; do not infer patronymic status from arbitrary -ya.
+            p.run_at("6.4.148", i, op::antya_lopa);
+            p.run_at("6.4.151", i, op::antya_lopa);
         } else if bha.has_text_in(&["sUrya", "tizya", "agastya", "matsya"]) {
             p.run_at("6.4.149", i, |t| {
                 t.antya_lopa();

@@ -157,6 +157,16 @@ fn sutra_5_1_13() {
 }
 
 #[test]
+fn cert53_sutra_5_1_13_outer_vrddhi_preserved() {
+    let artha = TadarthamVikrtehPrakrtau;
+    let chadis = create_krdanta("Cadis", &[], &d("Cada~", Curadi), Unadi::isi);
+    assert_has_artha_taddhita(&chadis, artha, T::QaY, &["CAdizeya"]);
+    assert_has_artha_taddhita("upaDi", artha, T::QaY, &["OpaDeya"]);
+    assert_has_artha_taddhita("bali", artha, T::QaY, &["bAleya"]);
+    assert_blocked("Cadis", artha, T::Ca);
+}
+
+#[test]
 fn sutra_5_1_14() {
     let artha = TadarthamVikrtehPrakrtau;
     assert_has_artha_taddhita("fzaBa", artha, T::Yya, &["ArzaBya"]);

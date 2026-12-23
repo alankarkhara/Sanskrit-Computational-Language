@@ -487,6 +487,14 @@ fn sutra_4_2_114() {
     assert_has_taddhita("mAla", T::Ca, &["mAlIya"]);
 }
 
+#[test]
+fn cert53_sutra_4_2_114_patronymic_elision() {
+    assert_has_taddhita("gArgya", T::Ca, &["gArgIya"]);
+    assert_has_taddhita("vAtsa", T::Ca, &["vAtsIya"]);
+    assert_has_taddhita("SAla", T::Ca, &["SAlIya"]);
+    assert_has_taddhita("mAla", T::Ca, &["mAlIya"]);
+}
+
 #[ignore]
 #[test]
 fn sutra_4_2_115() {

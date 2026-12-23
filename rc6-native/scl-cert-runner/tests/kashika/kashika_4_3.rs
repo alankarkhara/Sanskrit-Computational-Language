@@ -401,6 +401,13 @@ fn sutra_4_3_110() {
 }
 
 #[test]
+fn cert53_sutra_4_3_110_patronymic_elision() {
+    assert_has_artha_taddhita("pArASarya", TenaProktam, T::Rini, &["pArASarin"]);
+    assert_has_artha_taddhita("SilAlin", TenaProktam, T::Rini, &["SElAlin"]);
+    assert_has_artha_taddhita("karmanda", TenaProktam, T::ini, &["karmandin"]);
+}
+
+#[test]
 fn sutra_4_3_111() {
     assert_has_artha_taddhita("karmanda", TenaProktam, T::ini, &["karmandin"]);
     assert_has_artha_taddhita("kfSASva", TenaProktam, T::ini, &["kfSASvin"]);
