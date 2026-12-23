@@ -31,6 +31,14 @@ fn sutra_7_3_2() {
 }
 
 #[test]
+fn cert52_sutra_7_3_2_final_vowel_replacement() {
+    assert_has_taddhita("kekaya", T::aY, &["kEkeya"]);
+    assert_has_taddhita("mitrayu", T::vuY, &["mEtreyaka"]);
+    assert_has_taddhita("pralaya", T::aR, &["prAleya"]);
+    assert_has_taddhita("upagu", T::aR, &["Opagava"]);
+}
+
+#[test]
 fn sutra_7_3_3() {
     assert_has_artha_taddhita("vyasana", TatraBhava, T::aR, &["vEyasana"]);
     assert_has_artha_taddhita("vyAkaraRa", TadAdhiteTadVeda, T::aR, &["vEyAkaraRa"]);

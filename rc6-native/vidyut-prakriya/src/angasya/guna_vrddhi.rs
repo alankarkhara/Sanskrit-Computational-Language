@@ -229,7 +229,14 @@ fn try_taddhita_vrddhi(p: &mut Prakriya, i_anga: usize, i_n: usize) -> Option<()
         }
     }
     if anga.is_any_phit(&["kekaya", "mitrayu", "pralaya"]) {
-        p.run_at("7.3.2", i_anga, |t| t.find_and_replace_text("y", "iy"));
+        // 7.3.2 substitutes iya for the final y plus its following vowel.
+        // Retaining the u of mitrayu incorrectly triggers later u-stem operations.
+        p.run_at("7.3.2", i_anga, |t| {
+            if t.text.ends_with("ya") || t.text.ends_with("yu") {
+                t.text.truncate(t.text.len() - 2);
+                t.text.push_str("iya");
+            }
+        });
     }
 
     // 7.3.20 needs the text of the base before the vrddhi of its first vowel.

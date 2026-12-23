@@ -477,6 +477,13 @@ fn sutra_5_4_134() {
 }
 
 #[test]
+fn cert52_sutra_5_4_134_interaction() {
+    assert_has_bahuvrihi("yuvati", "jAyA", &["yuvajAni"]);
+    assert_has_bahuvrihi("vfdDa", "jAyA", &["vfdDajAni"]);
+    assert_has_bahuvrihi("su", "pAda", &["supAd"]);
+}
+
+#[test]
 fn sutra_5_4_135() {
     assert_has_bahuvrihi("ud", "ganDa", &["udganDi"]);
     assert_has_bahuvrihi("pUti", "ganDa", &["pUtiganDi"]);

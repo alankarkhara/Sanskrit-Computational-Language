@@ -376,8 +376,13 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
             if named { p.optional_run_at("5.4.133", i_uttara, |t| t.set_antya("an")); }
             else { p.run_at("5.4.132", i_uttara, |t| t.set_antya("an")); }
         } else if uttara.has_text("jAyA") {
-            // yuvajAni, ...
+            // The feminine first member yuvati takes pumvadbhava (6.3.34).
+            if purva.has_text("yuvati") {
+                p.run_at("6.3.34", i_purva, |t| t.set_text("yuva"));
+            }
+            // niN substitutes for the final A; 6.1.66 deletes y before n.
             p.run_at("5.4.134", i_uttara, |t| t.set_antya("ni"));
+            p.run_at("6.1.66", i_uttara, |t| t.find_and_replace_text("yn", "n"));
         } else if purva.has_text_in(&["ud", "pUti", "su", "suraBi"]) && uttara.has_text("ganDa") {
             // udganDi, ...
             p.run_at("5.4.135", i_uttara, |t| t.set_antya("i"));
