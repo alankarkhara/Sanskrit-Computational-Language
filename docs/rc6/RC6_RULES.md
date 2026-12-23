@@ -13,16 +13,16 @@ sūtra remains Pāṇinian. Assurance records are not grammatical transformation
 | Primary family | Taxonomy namespace | Definition | Register entries |
 |---|---|---|---:|
 | Clause | AL-CLAUSE-* | Typed role binding, local agreement/attachment, predicates, speech force, quantifier binding, local candidate preservation | 24 |
-| Sentence | AL-SENTENCE-* | Clause composition, scope, connectives, focus, quantification, polarity, temporal conditions | 25 |
-| Paragraph | AL-PARAGRAPH-* | Discourse references, identity and context, cross-sentence scope, whole-document candidate composition | 19 |
+| Sentence | AL-SENTENCE-* | Clause composition, scope, connectives, focus, quantification, polarity, temporal conditions | 31 |
+| Paragraph | AL-PARAGRAPH-* | Discourse references, identity and context, cross-sentence scope, whole-document candidate composition | 21 |
 | Workflow | AL-WORKFLOW-* | Explicit action/state, ordering/dependency, guarded control, transaction and independent authority | 36 |
-| Special | AL-SPECIAL-* | Mathematics, clarification, canonical transport and replay, source/compatibility integration and assurance | 57 |
-| **Total** | | One primary assignment per existing record | **161** |
+| Special | AL-SPECIAL-* | Mathematics, clarification, canonical transport and replay, source/compatibility integration and assurance | 59 |
+| **Total** | | One primary assignment per existing record | **171** |
 
-Secondary scopes are lookup tags and do not increase totals. The 161 rows
-preserve 128 historical SCL rows and 33 RC6 extensions (five CERT46 additions). The origin/record-kind
-breakdown is 149 SCL extension records (including inherited native functions
-and grouped policies), five classical-linked SCL adapter records and seven
+Secondary scopes are lookup tags and do not increase totals. The 171 rows
+preserve 128 historical SCL rows and 43 RC6 extensions (five CERT46 and ten CERT47 additions). The origin/record-kind
+breakdown is 158 SCL extension records (including inherited native functions
+and grouped policies), six classical-linked SCL adapter records and seven
 assurance records. This administrative classification is not a count of
 independent linguistic laws. An inherited grouped policy can overlap multiple
 native functions or other rules. Independent normative certification remains
@@ -62,3 +62,5 @@ grammar operations require separately tested implementation and evidence;
 taxonomy edits never increase execution evidence.
 
 CERT46 preserves the frozen 156-row taxonomy and extends the active runtime view with the separately pinned [five-rule register](../../research/rc6/cert46/ALANKAR_CERT46_REGISTER.json). Both canonical and original new IDs resolve.
+
+CERT47 adds a separately pinned [ten-record extension](../../research/rc6/cert47/ALANKAR_CERT47_REGISTER.json); the CERT46 and CERT45 registers remain immutable. The C4 nonfinite integration links to existing 3.4.21 evidence; no new Pāṇinian normative certification.

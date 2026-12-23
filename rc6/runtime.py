@@ -19,3 +19,10 @@ from rc6.alankar46 import (analyze_constructions, compile_constructions,
                            verify_constructions, construction_inventory)
 __all__ += ['analyze_constructions','compile_constructions',
             'verify_constructions','construction_inventory']
+
+# CERT47 bilingual/embedded profile. The CERT46 interfaces remain unchanged.
+from rc6.alankar47 import (analyze_constructions_v2, compile_constructions_v2,
+                          verify_constructions_v2, construction_inventory_v2,
+                          compare_constructions)
+__all__ += ['analyze_constructions_v2','compile_constructions_v2',
+            'verify_constructions_v2','construction_inventory_v2','compare_constructions']

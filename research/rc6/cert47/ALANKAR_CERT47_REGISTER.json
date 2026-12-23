@@ -1,0 +1,251 @@
+{
+  "entries": [
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-46-RELATIVE;AL-CL-001",
+      "existing_identifier": "",
+      "family": "sentence",
+      "id": "AL-47-SA-RELATIVE",
+      "implementation": "rc6/alankar47.py::_sa_rel;_abstract;_sa_leaf",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Singular finite IAST, person/document local types only; no free-relative force or unrestricted pronoun inference.",
+      "name": "AL-47-SA-RELATIVE",
+      "paninian_links": [],
+      "register_id": "AL-47-SA-RELATIVE",
+      "scope": "sentence",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "A single ya-/ta- relative-correlative pair shares a symbolic variable; match gender/number, license each independent case/role through C3; never infer quantificational force.",
+      "subfamily": "embedded_construction",
+      "taxonomy_id": "AL-SENTENCE-47-SA-RELATIVE",
+      "test_evidence": "rc6/test_cert47.py::test_relative_subject_productive;test_relative_cross_case;test_relative_object_syncretism;test_relative_negative_controls"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-46-COMPLEMENT;AL-46-SCOPE",
+      "existing_identifier": "",
+      "family": "sentence",
+      "id": "AL-47-SA-ITI",
+      "implementation": "rc6/alankar47.py::_sa_parse;_matrix_noun",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Post-iti named subject and singular vadati/manyate forms; explicit double quotes required for bounded wire; no general iti usage.",
+      "name": "AL-47-SA-ITI",
+      "paninian_links": [],
+      "register_id": "AL-47-SA-ITI",
+      "scope": "sentence",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Represent explicitly delimited iti content and matrix speech/thought, distinguish explicit direct quote from unresolved content force and preserve nesting and matrix polarity.",
+      "subfamily": "embedded_construction",
+      "taxonomy_id": "AL-SENTENCE-47-SA-ITI",
+      "test_evidence": "rc6/test_cert47.py::test_iti_productive;test_nested_iti;test_direct_quote;test_iti_exception"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-SEN-003;AL-SEN-004;AL-46-SUBORDINATE",
+      "existing_identifier": "",
+      "family": "sentence",
+      "id": "AL-47-SA-SUBORDINATE",
+      "implementation": "rc6/alankar47.py::_sa_parse",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Unsandhied IAST explicit marker pair only; not general adverbial subordination.",
+      "name": "AL-47-SA-SUBORDINATE",
+      "paninian_links": [],
+      "register_id": "AL-47-SA-SUBORDINATE",
+      "scope": "sentence",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Recognize four explicit relative-correlative adverbial marker pairs with nested bounded operands; retain argument order, do not infer occurrence or exact temporal alignment.",
+      "subfamily": "embedded_construction",
+      "taxonomy_id": "AL-SENTENCE-47-SA-SUBORDINATE",
+      "test_evidence": "rc6/test_cert47.py::test_subordinates;test_subordinate_nesting_and_abstention"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-CL-001;AL-46-SCOPE",
+      "existing_identifier": "",
+      "family": "sentence",
+      "id": "AL-47-SA-NONFINITE",
+      "implementation": "rc6/alankar47.py::_sa_parse",
+      "kind": "classical_linked_SCL_adapter",
+      "legacy_identifier": "",
+      "limitations": "Existing C4 closed affix and lexical profile; no new Sanskrit derivation or normative certification.",
+      "name": "AL-47-SA-NONFINITE",
+      "paninian_links": [
+        "3.4.21"
+      ],
+      "register_id": "AL-47-SA-NONFINITE",
+      "scope": "sentence",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Lift inherited C4 same-agent nonfinite prior/purpose event relation into bounded recursive content/condition scope without changing its evidence.",
+      "subfamily": "embedded_construction",
+      "taxonomy_id": "AL-SENTENCE-47-SA-NONFINITE",
+      "test_evidence": "rc6/test_cert47.py::test_sa_nonfinite_prior_purpose_and_scope;test_sa_nonfinite_exception"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-46-RELATIVE;AL-CL-001",
+      "existing_identifier": "",
+      "family": "sentence",
+      "id": "AL-47-EN-RESTRICTIVE",
+      "implementation": "rc6/alankar47.py::_en_restrictive;_abstract",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Named single-token catalog labels, person subject or document object gap; no unrestricted extraction.",
+      "name": "AL-47-EN-RESTRICTIVE",
+      "paninian_links": [],
+      "register_id": "AL-47-EN-RESTRICTIVE",
+      "scope": "sentence",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Bind relative restriction and matrix to a symbolic typed definite description; unique satisfaction and grounded referent remain unresolved.",
+      "subfamily": "embedded_construction",
+      "taxonomy_id": "AL-SENTENCE-47-EN-RESTRICTIVE",
+      "test_evidence": "rc6/test_cert47.py::test_en_restrictive_person;test_en_restrictive_document;test_en_restrictive_exception"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-CL-001;AL-46-COMPLEMENT",
+      "existing_identifier": "",
+      "family": "sentence",
+      "id": "AL-47-EN-CONTROL",
+      "implementation": "rc6/alankar47.py::_en_control;_en_parse",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Closed transitive lexical profile; no generic infinitival attachment or subject-control inference.",
+      "name": "AL-47-EN-CONTROL",
+      "paninian_links": [],
+      "register_id": "AL-47-EN-CONTROL",
+      "scope": "sentence",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Represent asks/asked/wants/wanted person to finite-base verb as lexically fixed object control; remove synthetic finite TAM and independent assertion.",
+      "subfamily": "embedded_construction",
+      "taxonomy_id": "AL-SENTENCE-47-EN-CONTROL",
+      "test_evidence": "rc6/test_cert47.py::test_nonfinite_control_productive;test_control_nested;test_control_exception"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-PAR-004;AL-46-SCOPE",
+      "existing_identifier": "",
+      "family": "paragraph",
+      "id": "AL-47-ELLIPSIS",
+      "implementation": "rc6/alankar47.py::_en_discourse",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "One exact affirmative does-too form with named singular actors; no omitted antecedent or negative/past scope.",
+      "name": "AL-47-ELLIPSIS",
+      "paninian_links": [],
+      "register_id": "AL-47-ELLIPSIS",
+      "scope": "paragraph",
+      "secondary_families": [
+        "sentence"
+      ],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "For explicit positive-present A verb object; B does too, inherit antecedent predicate, object, and surface TAM, bind second actor independently.",
+      "subfamily": "discourse_binding",
+      "taxonomy_id": "AL-PARAGRAPH-47-ELLIPSIS",
+      "test_evidence": "rc6/test_cert47.py::test_ellipsis_inherits_exact_object;test_ellipsis_negative_controls"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-PAR-004;AL-CMP-002",
+      "existing_identifier": "",
+      "family": "paragraph",
+      "id": "AL-47-COREFERENCE",
+      "implementation": "rc6/alankar47.py::_en_discourse",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Two exact statements, he/she and it only; supplied evidence not independently verified; no unrestricted coreference.",
+      "name": "AL-47-COREFERENCE",
+      "paninian_links": [],
+      "register_id": "AL-47-COREFERENCE",
+      "scope": "paragraph",
+      "secondary_families": [
+        "sentence"
+      ],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Validate independently supplied source-offset reference evidence against consistent antecedent and continuation typed role IDs; never choose pronoun reference from gender or catalog size.",
+      "subfamily": "discourse_binding",
+      "taxonomy_id": "AL-PARAGRAPH-47-COREFERENCE",
+      "test_evidence": "rc6/test_cert47.py::test_explicit_coreference;test_coreference_explicit_evidence_required"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-INT-003;AL-46-COMPLEMENT",
+      "existing_identifier": "",
+      "family": "special",
+      "id": "AL-47-CROSS-PROJECTION",
+      "implementation": "rc6/alankar47.py::compare_constructions;_projection",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Singleton projection only; quotation force, morphology, aspect/discourse distinctions excluded explicitly.",
+      "name": "AL-47-CROSS-PROJECTION",
+      "paninian_links": [],
+      "register_id": "AL-47-CROSS-PROJECTION",
+      "scope": "special",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Independently analyze paired sources and compare only declared present active indicative typed clause and selected construction projection; never assert full semantic equivalence.",
+      "subfamily": "review_and_verification",
+      "taxonomy_id": "AL-SPECIAL-47-CROSS-PROJECTION",
+      "test_evidence": "rc6/test_cert47.py::test_cross_projection;test_cross_conditional_projection;test_cross_projection_abstains"
+    },
+    {
+      "classification": "original_rc6_extension",
+      "dependencies": "AL-46-REPLAY;AL-CMP-005",
+      "existing_identifier": "",
+      "family": "special",
+      "id": "AL-47-REPLAY",
+      "implementation": "rc6/alankar47.py::compile_constructions_v2;verify_constructions_v2",
+      "kind": "SCL_extension",
+      "legacy_identifier": "",
+      "limitations": "Review transport only; no authorization; no wire for unresolved construction/alternative.",
+      "name": "AL-47-REPLAY",
+      "paninian_links": [],
+      "register_id": "AL-47-REPLAY",
+      "scope": "special",
+      "secondary_families": [],
+      "source_hashes": {
+        "rc6/alankar47.py": "07656da51b542dc657ea5a0a4519963778f8c80a58ad6cf52c689c5350ee9548",
+        "rc6/test_cert47.py": "4c8357769db171ab030dc49f120e63d205ddbaa61ace44539849134a98e83bc8"
+      },
+      "specification": "Bind the complete source, language, session, snapshot, catalog and caller reference evidence; exact canonical replay for singleton resolved review only.",
+      "subfamily": "review_and_verification",
+      "taxonomy_id": "AL-SPECIAL-47-REPLAY",
+      "test_evidence": "rc6/test_cert47.py::test_source_and_wire_replay;test_candidate_and_depth_limits;test_runtime_integration"
+    }
+  ],
+  "schema": "scl.rc6.alankar-extension/1"
+}

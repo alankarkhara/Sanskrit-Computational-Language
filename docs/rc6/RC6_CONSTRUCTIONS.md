@@ -51,3 +51,68 @@ Restrictive relative and Sanskrit relative-correlative (ya-/ta-), iti
 complements, additional finite and nonfinite subordination, unrestricted
 attachment and an independently adjudicated corpus. Cross-profile semantic
 certification is required before unified wire promotion.
+
+## CERT47: bounded bilingual constructions
+
+The active [24-category inventory](../../research/rc6/cert47/constructions.json)
+extends the immutable CERT46 snapshot, with separate evidence per language.
+The new API in rc6.runtime is analyze_constructions_v2,
+compile_constructions_v2, verify_constructions_v2, construction_inventory_v2,
+and compare_constructions. CERT46 APIs remain unchanged. SCL-E2 is a
+standalone review wire; unified document analysis supplies construction_review_v2
+only as supplemental evidence without promotion into SCL-D1 or SCL-L1.
+
+Sanskrit requires NFC IAST, unsandhied citation forms, a final period or daṇḍa,
+and the existing typed catalog. Commas and parentheses are explicit SCL
+delimiters, not claims about Classical Sanskrit punctuation. The relative
+pronoun table recognizes a singular ya-/ta- pair, keeps each independent
+case, checks gender/number agreement, and delegates role licensing to C3.
+A temporary synthetic binder is abstracted to a shared variable rather
+than pretending a referent is known. Relative/quantificational force stays
+unresolved; no wire for a free relative or definite description pending
+grounding. No absolute identity between these forms and English relatives.
+
+Examples:
+- yaḥ pustakam paṭhati, saḥ patram paṭhati. (bound actor, force unresolved)
+- yaḥ pustakam paṭhati, rāmaḥ patram tasmai preṣayati. (subject-to-recipient,
+  all three inherited send meanings retained)
+- sītā pustakam paṭhati iti rāmaḥ vadati. (report content; bare iti force
+  unresolved); explicit double quotes mark direct quotation.
+- yadi rāmaḥ pustakam paṭhati, tarhi sītā patram paṭhati. (conditional)
+- yadā/tadā, yasmāt/tasmāt, yadyapi/tathāpi similarly compose when, stated
+  reason and concession without asserting occurrence.
+- Existing C4 paṭhitvā, paṭhitum, ādāya, likhitvā, lekhitum profiles can
+  appear inside recursive content. Inherited prior/purpose and same-agent
+  evidence is retained; no new derivation.
+
+English adds definite restrictive subject/object descriptions, object
+control (asks/wants person to read/review/draft/update/own), explicit
+positive-present does-too ellipsis, and a two-statement he/she + it
+profile. The last requires caller-supplied reference_bindings mapping
+source character-offset strings to entity_id and evidence; no gender
+inference or independent proof of that caller evidence. Missing bindings
+or inconsistent antecedents produce clarification.
+
+Cross-language comparison re-analyzes independent English and Sanskrit
+sources, compares only a declared present-active-indicative typed-role
+projection for selected operators, and labels equality as
+same_declared_projection, not semantic equivalence. It refuses unsupported
+or non-singleton projections. Quotation mode, language-specific
+morphology, aspect and discourse implications are not equated.
+
+## Source provenance and limits
+
+- W. D. Whitney, Sanskrit Grammar, Chapter VII §§508–509, relative pronoun
+  table: https://en.wikisource.org/wiki/Sanskrit_Grammar/Chapter_VII
+- Whitney, Chapter XVI §1102, iti: https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_XVI
+- Arsha Vidya Center, Basic Sanskrit Grammar, Topic IX, relative/correlative
+  identity and independent case: https://arshavidyacenter.org/wp-content/uploads/Sanskrit/SanskritGrammar1BasicStructure.pdf
+- Goldman, Devavāṇīpraveśikā, §6.8–6.9, paired markers:
+  https://avg-sanskrit.org/avgclasses/Books%26PDFs/TextBooks/Devavanipravesika-ocr.pdf
+- Aṣṭādhyāyī 3.4.21, same-agent prior action, existing C4 evidence:
+  https://brijs.github.io/ashtadhyayi-explorer/sutra/3.4.21/
+
+These sources motivate the bounded profiles; the developer-created fixtures
+do not amount to independent Sanskrit scholarly adjudication. Connected
+sandhi, dual/plural relatives, wider case/lexical frames, unrestricted
+attachment, arbitrary discourse and cross-profile equivalence remain open.

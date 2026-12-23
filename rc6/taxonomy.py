@@ -13,6 +13,8 @@ TAXONOMY=ROOT/'docs/rc6/ALANKAR_TAXONOMY.json'
 REGISTER=ROOT/'research/rc6/cert44/ALANKAR_CONSOLIDATED_REGISTER.json'
 EXTENSION=ROOT/'research/rc6/cert46/ALANKAR_CERT46_REGISTER.json'
 EXTENSION_SHA256='d4f085578ef459d9c73a7cc9ad009f97c35ea02d7ed0fad10422fec4f1fc8396'
+EXTENSION47=ROOT/'research/rc6/cert47/ALANKAR_CERT47_REGISTER.json'
+EXTENSION47_SHA256='709d9d5ddb374852a0151e26ff39ea9feb96f2ef02ade8b22928dee578adff4d'
 
 def _load():
     """Read the pinned originals; refuse missing/duplicate/mismatched records."""
@@ -40,19 +42,23 @@ def _load():
         aliases[k]=v
     if any(not v or len(set(v))!=len(v) or any(i not in rows for i in v) for v in aliases.values()):
         raise ValueError('unresolved alias')
-    # Keep CERT45 immutable; extend the active view with a separately pinned register.
-    extra=EXTENSION.read_bytes()
-    if hashlib.sha256(extra).hexdigest()!=EXTENSION_SHA256:raise ValueError('CERT46 register hash mismatch')
-    x=json.loads(extra)
-    if x.get('schema')!='scl.rc6.alankar-extension/1':raise ValueError('extension schema')
+    # Keep every historical register immutable; extend the active view
+    # with individually pinned additions.
     fields=('taxonomy_id','register_id','family','subfamily','secondary_families','kind','paninian_links')
-    for r in x['entries']:
-        i=r['id'];tid=r['taxonomy_id']
-        if i in rows or i in aliases or tid in aliases or r['register_id']!=i or r['family'] not in FAMILIES:
-            raise ValueError('extension identifier conflict')
-        original[i]={k:v for k,v in r.items() if k not in fields}
-        rows[i]={k:r[k] for k in fields}
-        aliases[i]=(i,);aliases[tid]=(i,)
+    for path,digest in ((EXTENSION,EXTENSION_SHA256),(EXTENSION47,EXTENSION47_SHA256)):
+        extra=path.read_bytes()
+        if hashlib.sha256(extra).hexdigest()!=digest:raise ValueError('extension register hash mismatch')
+        x=json.loads(extra)
+        if x.get('schema')!='scl.rc6.alankar-extension/1':raise ValueError('extension schema')
+        for r in x['entries']:
+            i=r['id'];tid=r['taxonomy_id']
+            if i in rows or i in aliases or tid in aliases or r['register_id']!=i or r['family'] not in FAMILIES:
+                raise ValueError('extension identifier conflict')
+            if any(f not in FAMILIES or f==r['family'] for f in r['secondary_families']):
+                raise ValueError('invalid secondary family')
+            original[i]={k:v for k,v in r.items() if k not in fields}
+            rows[i]={k:r[k] for k in fields}
+            aliases[i]=(i,);aliases[tid]=(i,)
     scope=dict(scope,entries=list(rows.values()),counts=dict(Counter(r['family'] for r in rows.values())),
                kind_counts=dict(Counter(r['kind'] for r in rows.values())))
     return scope,original,rows,aliases

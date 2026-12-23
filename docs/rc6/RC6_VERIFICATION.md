@@ -67,3 +67,9 @@ or independent accuracy should be made from this inventory.
     python -B -m unittest rc6.test_cert46 -v
 
 Developer-designed grammar diagnostics, not independent Sanskrit or English coverage certification. See [construction specification](RC6_CONSTRUCTIONS.md). Native code and evidence counts are unchanged.
+
+## CERT47 bilingual embedded construction verification
+
+    python -B -m unittest rc6.test_cert47 -v
+
+Tests include typed relative-variable case changes, iti quotation force, paired adverbial scope, recursive inherited nonfinite meanings, restrictive descriptions, object control, explicit ellipsis/coreference evidence, lossy projection comparison and source-bound replay. The Sanskrit surface grammar is bounded unsandhied IAST; no new native rule certification is claimed.

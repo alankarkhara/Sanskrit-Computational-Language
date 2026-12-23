@@ -14,12 +14,12 @@ def module(name):
 class Cert45(unittest.TestCase):
     def test_partition(self):
         rows=runtime.list_alankar_rules();s=runtime.taxonomy_summary()
-        self.assertEqual(s['total'],161)
+        self.assertEqual(s['total'],171)
         self.assertEqual(len(json.loads(taxonomy.TAXONOMY.read_text())['entries']),156)
-        self.assertEqual(s['families'],dict(clause=24,sentence=25,paragraph=19,workflow=36,special=57))
+        self.assertEqual(s['families'],dict(clause=24,sentence=31,paragraph=21,workflow=36,special=59))
         self.assertEqual(sum(s['families'].values()),len(rows))
-        self.assertEqual(len({r['id'] for r in rows}),161)
-        self.assertEqual(len({r['taxonomy_id'] for r in rows}),161)
+        self.assertEqual(len({r['id'] for r in rows}),171)
+        self.assertEqual(len({r['taxonomy_id'] for r in rows}),171)
         self.assertEqual(sum(bool(r['legacy_identifier']) for r in rows),128)
         self.assertFalse(s['normative_certified'])
     def test_all_aliases(self):
@@ -43,8 +43,9 @@ class Cert45(unittest.TestCase):
         self.assertEqual(runtime.resolve_alankar_rule('not-a-rule'),[])
     def test_classical_boundary(self):
         rows=runtime.list_alankar_rules(kind='classical_linked_SCL_adapter')
-        self.assertEqual(len(rows),5)
-        self.assertTrue(all(r['family']=='clause' and r['paninian_links'] for r in rows))
+        self.assertEqual(len(rows),6)
+        self.assertEqual(sum(r['family']=='clause' and bool(r['paninian_links']) for r in rows),5)
+        self.assertEqual(runtime.resolve_alankar_rule('AL-47-SA-NONFINITE')[0]['paninian_links'],['3.4.21'])
         self.assertEqual(len(runtime.list_alankar_rules(kind='assurance_policy')),7)
         self.assertEqual(runtime.resolve_alankar_rule('SCL-RC4-NATIVE-CONTROLLED-PANINIAN-PERSON')[0]['paninian_links'],['1.4.105','1.4.108'])
     def test_validation(self):

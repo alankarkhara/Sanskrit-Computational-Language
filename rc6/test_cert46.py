@@ -104,7 +104,9 @@ class Cert46(unittest.TestCase):
         for x in inv['entries']:
             self.assertTrue(x['english']['evidence'] and x['sanskrit']['evidence'])
     def test_rule_extension(self):
-        s=runtime.taxonomy_summary();self.assertEqual(s['total'],161)
+        s=runtime.taxonomy_summary();self.assertGreaterEqual(s['total'],161)
+        from rc6 import taxonomy
+        self.assertEqual(len(json.loads(taxonomy.EXTENSION.read_text())['entries']),5)
         for id in ['AL-46-COMPLEMENT','AL-46-RELATIVE','AL-46-SUBORDINATE','AL-46-SCOPE','AL-46-REPLAY']:
             r=runtime.resolve_alankar_rule(id)[0]
             self.assertTrue(all(r[k] for k in ('specification','implementation','dependencies','limitations','test_evidence')))
