@@ -34,3 +34,12 @@ a scoped new case passes. Complete independent normative certification,
 unrestricted text analysis, ambiguity clarification and validated workflow
 authority remain separate release gates. Native initial evidence remains
 3,983/3,983, with no new identifiers to add.
+
+## Compatibility correction after initial CI
+CI run 51212727939 passed every new CERT41 case, but one inherited native
+temporal bridge test failed because the previously optional flags were absent.
+The corrected native adapter forwards neutral values only for omitted flags
+whose irrelevance follows explicitly from the time/construction, and records
+those flags in `inapplicable_premises`. The original premises remain available
+in `original_premises`. Relevant omitted flags and explicit nulls remain
+unknown, not false. One focused regression test covers the correction.

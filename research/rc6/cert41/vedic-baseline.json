@@ -1,0 +1,13 @@
+{
+  "run_id": 51212727939,
+  "job_id": 158183147747,
+  "commit": "ada1e158323940d845daa799c7ec5f91b45aebe3",
+  "type": "diagnostic corpus match, not independent normative certification",
+  "groups": [
+    {"stem": "present", "total": 826, "testable": 755, "matched": 547, "mismatch": 208, "matcher_gap": 71},
+    {"stem": "aorist", "total": 605, "testable": 587, "matched": 240, "mismatch": 347, "matcher_gap": 18},
+    {"stem": "perfect", "total": 182, "testable": 160, "matched": 36, "mismatch": 124, "matcher_gap": 22}
+  ],
+  "totals": {"total": 1613, "testable": 1502, "matched": 823, "mismatch": 679, "matcher_gap": 111},
+  "unadjudicated": true
+}

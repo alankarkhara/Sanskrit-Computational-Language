@@ -1,0 +1,13 @@
+{
+  "edition": 3983,
+  "initial_native_evidence": 3983,
+  "initial_native_gain": 0,
+  "full_independent_certification_count_in_ledger": 0,
+  "prior_forced_failed_cases": 62,
+  "prior_forced_distinct_rule_ids": 60,
+  "discrepancy_counts": {
+    "additional_only": 6,
+    "both": 41,
+    "missing_only": 15
+  }
+}
