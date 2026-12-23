@@ -746,3 +746,12 @@ fn sutra_5_1_124() {
     assert_has_taddhita("sundara", T::zyaY, &[]);
     assert_has_artha_taddhita("sundara", TasyaBhava, T::zyaY, &[]);
 }
+
+#[test]
+fn cert57_havis_mandatory_yat() {
+    let havis = krdanta(&[], &d("hu\\", Juhotyadi), Unadi::isi);
+    assert_has_artha_taddhita(&havis, TasmaiHitam, T::yat, &["havizya"]);
+    assert_has_artha_taddhita(&havis, TasmaiHitam, T::Ca, &[]);
+    assert_has_artha_taddhita("apUpa", TasmaiHitam, T::yat, &["apUpya"]);
+    assert_has_artha_taddhita("apUpa", TasmaiHitam, T::Ca, &["apUpIya"]);
+}

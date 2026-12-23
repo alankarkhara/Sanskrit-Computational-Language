@@ -384,3 +384,11 @@ fn sutra_2_4_85() {
     assert_has_sip(&[], &kf, Lut, &["kartAsi"]);
     assert_has_thaas(&["aDi"], &i, Lut, &["aDyetAse"]);
 }
+
+#[test]
+fn cert57_ghas_ac_affix_identity() {
+    let ad = d("a\\da~", Adadi);
+    assert_has_krdanta(&["pra"], &ad, Krt::ac, &["praGasa"]);
+    assert_has_krdanta(&["pra"], &ad, Krt::ap, &["praGasa"]);
+    assert_has_krdanta(&[], &ad, Krt::GaY, &["GAsa"]);
+}

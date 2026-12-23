@@ -298,6 +298,13 @@ pub fn run_before_vikarana(
         if n.has_lakara(Lun) || n.last().is_san() {
             // aGasat, jiGatsati
             op::adesha("2.4.37", p, i, Au::Gasx.as_str());
+        } else if n.last().is(K::ac)
+            && p.terms()[..i].iter().any(|t| t.is(U::pra))
+        {
+            // The Kashika cites the ac-upasankhyana for praGasa.
+            // Preserve affix identity: ac is not ap. Scope this extension
+            // to the attested prefixed construction.
+            op::adesha(Varttika("2.4.37.1"), p, i, Au::Gasx.as_str());
         } else if n.last().is_any_krt(&[K::GaY, K::ap]) {
             // GAsa, praGasa
             op::adesha("2.4.38", p, i, Au::Gasx.as_str());

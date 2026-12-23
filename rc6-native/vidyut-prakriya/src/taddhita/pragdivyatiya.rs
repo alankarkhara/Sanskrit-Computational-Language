@@ -154,7 +154,22 @@ fn try_shaishika_rules(tp: &mut TaddhitaPrakriya, rule: &'static str) {
     } else if prati.has_text("kanTA") {
         tp.try_add("4.2.102", Wak);
         tp.try_add("4.2.103", vuk);
-    } else if prati.has_text_in(&["Ezamas", "hyas", "Svas"]) {
+    } else if prati.has_text("Svas") {
+        // 4.3.15 was unreachable behind the general temporal tyap branch.
+        // Preserve both affix licenses and the named augment.
+        tp.optional_try_add("4.2.105", tyap);
+        tp.optional_try_add_with("4.3.15", WaY, |p| {
+            p.set(i_prati, |t| t.text += "t");
+        });
+        // The commentary identifies the retroflex-initial wyu and wyul,
+        // not the distinct dental-initial tyu/tyul.
+        tp.try_add_with("4.3.23", wyu, |p| {
+            p.set(i_prati, |t| t.text += "t");
+        });
+        tp.try_add_with("4.3.23", wyul, |p| {
+            p.set(i_prati, |t| t.text += "t");
+        });
+    } else if prati.has_text_in(&["Ezamas", "hyas"]) {
         tp.optional_try_add("4.2.105", tyap);
     } else if prati.is_avyaya() && is_avyaya_for_tyap(prati, is_one_word) {
         // amAtyaH, ihatyaH, ...
@@ -202,10 +217,6 @@ fn try_shaishika_rules(tp: &mut TaddhitaPrakriya, rule: &'static str) {
         tp.try_add("4.3.8", ma);
     } else if prati.has_text_in(&["niSA", "pradoza"]) {
         tp.optional_try_add("4.3.14", WaY);
-    } else if prati.has_text("Svas") {
-        tp.optional_try_add_with("4.3.15", WaY, |p| {
-            p.set(i_prati, |t| t.text += "t");
-        });
     } else if prati.has_text_in(gana::SANDHIVELADI) {
         // TODO: seasons and asterisms
         tp.try_add("4.3.16", aR);

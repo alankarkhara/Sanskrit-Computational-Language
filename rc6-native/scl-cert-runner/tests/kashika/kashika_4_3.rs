@@ -601,3 +601,11 @@ fn sutra_4_3_164() {
     assert_has_artha_taddhita("plakza", TasyaVikara, T::aR, &["plAkza"]);
     assert_has_artha_taddhita("nyagroDa", TasyaVikara, T::aR, &["nEyagroDa"]);
 }
+
+#[test]
+fn cert57_svas_temporal_affix_routing() {
+    assert_has_artha_taddhita("Svas", TatraBhava, T::WaY, &["SOvastika"]);
+    assert_has_artha_taddhita("Svas", TatraBhava, T::tyap, &["Svastya"]);
+    assert_has_artha_taddhita("Svas", TatraBhava, T::wyu, &["Svastana"]);
+    assert_has_artha_taddhita("Svas", TatraBhava, T::wyul, &["Svastana"]);
+}
