@@ -169,9 +169,9 @@ def _conflicts(meanings, links):
             result.append([i,i+1])
     return result
 
-def analyze(source, *, language, session, snapshot, entities=(), grammar=None,
+def _analyze(source, *, language, session, snapshot, entities=(), grammar=None,
             catalog=None, encoding='IAST', participants=None, antecedents=None,
-            vocabulary=None, relation_premises=None, reference_premises=None):
+            vocabulary=None, relation_premises=None, reference_premises=None, _extension=None):
     """Analyze source against a closed bounded grammar; return review, never plan.
 
     Native clauses use selected G3/G4 grammar directly. Explicit link premises
@@ -190,7 +190,7 @@ def analyze(source, *, language, session, snapshot, entities=(), grammar=None,
     used_refs=set()
     # Bind native report fingerprints later as well, so grammar/backend changes
     # invalidate old selection receipts even with the same source and catalog.
-    seed=[SCHEMA,session,snapshot,source,language,[asdict(e) for e in es],catalog,encoding,participants,antecedents,vocabulary,relation_premises,reference_premises]
+    seed=[SCHEMA if _extension is None else _extension.SCHEMA,session,snapshot,source,language,[asdict(e) for e in es],catalog,encoding,participants,antecedents,vocabulary,relation_premises,reference_premises]
     binding=fingerprint(seed)
     base=dict(schema=SCHEMA,source=source,language=language,binding=binding,
               sentences=[],links=[],candidates=[],questions=[],rules=[RULE['authority']],
@@ -219,7 +219,7 @@ def analyze(source, *, language, session, snapshot, entities=(), grammar=None,
                 marker=_span(source,a,a+len(marker)) if marker else None,
                 truth_verified=False,rule=RULE['discourse'] if relation!='unspecified' else RULE['unlinked']))
             if marker:a+=len(marker)
-        try:parsed=_parse_sentence(source,a,b,language)
+        try:parsed=(_parse_sentence if _extension is None else _extension.parse_sentence)(source,a,b,language)
         except OverflowError:return fail('sentence_scope_limit_no_truncation')
         if parsed is None:return fail('unsupported_sentence_construction')
         candidates=[]
@@ -249,7 +249,7 @@ def analyze(source, *, language, session, snapshot, entities=(), grammar=None,
                     r=dict(status='needs_evidence',reason='object_reference_requires_explicit_identity',candidates=[])
                     leaf['reference_options']=[e.key for e in es if e.kind=='document']
                 else:
-                    r=_english42(src+('?' if parsed.get('question') else '.'),es,session,snapshot)
+                    r=(_english42 if _extension is None else _extension.english_leaf)(src+('?' if parsed.get('question') else '.'),es,session,snapshot)
                 usable=r['status'] in ('represented','needs_confirmation')
             else:
                 if grammar is None or catalog is None:return fail('explicit_native_grammar_and_catalog_required')
@@ -258,6 +258,7 @@ def analyze(source, *, language, session, snapshot, entities=(), grammar=None,
                          encoding=encoding,participants=participants,antecedents=antecedents,vocabulary=vocabulary)
                 usable=r['status'] in ('grounded_single','needs_confirmation') and not r.get('blocked_candidate_ids')
             if (r.get('grammar') or {}).get('rule')==RULE['english_aux'] and RULE['english_aux'] not in parsed['rules']:parsed['rules'].append(RULE['english_aux'])
+            if _extension is not None:parsed['rules'].extend(r.get('extension_rules',[]))
             leaf['report']=r
             reports.append(r)
             candidates.append(r.get('candidates',[]) if usable else [])
@@ -306,6 +307,15 @@ def analyze(source, *, language, session, snapshot, entities=(), grammar=None,
         questions.append(_question(binding,'speech_act','paragraph','Is each sentence a statement, question, or requested action?'))
     base['rules']=sorted(set(base['rules']+[r for p in local for r in p['rules']]+[l['rule'] for l in links]+([RULE['clarify']] if questions else [])+([RULE['conflict']] if any(q['kind']=='possible_conflict' for q in questions) else [])+[RULE['bound']]))
     return dict(base,status='needs_clarification' if questions else 'bounded_review_ready',questions=questions)
+
+def analyze(source, *, language, session, snapshot, entities=(), grammar=None,
+            catalog=None, encoding='IAST', participants=None, antecedents=None,
+            vocabulary=None, relation_premises=None, reference_premises=None):
+    """CERT42 compatibility entry point; extension hooks are private."""
+    return _analyze(source,language=language,session=session,snapshot=snapshot,
+        entities=entities,grammar=grammar,catalog=catalog,encoding=encoding,
+        participants=participants,antecedents=antecedents,vocabulary=vocabulary,
+        relation_premises=relation_premises,reference_premises=reference_premises)
 
 def resume(source, *, receipts=(), trusted_lookup, **kwargs):
     """Select only a complete candidate via host-authenticated, replay-bound receipt.
