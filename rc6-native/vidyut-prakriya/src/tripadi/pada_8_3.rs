@@ -59,7 +59,7 @@ fn try_na_adesha(p: &mut Prakriya) -> Option<()> {
         let n = p.get(j)?;
 
         if c.has_text("pum") && n.has_adi(KHAY) && n.has_at(1, AM) {
-            do_ru_adesha("8.3.7", p, i);
+            do_ru_adesha("8.3.6", p, i);
         } else if c.has_antya('n')
             && c.is_pada()
             && n.has_adi(CHAV)
@@ -382,7 +382,16 @@ fn try_visarjaniyasya(p: &mut Prakriya) -> Option<()> {
         let i_y = p.next_not_empty(i_x)?;
         let y = p.get(i_y)?;
 
-        if y.has_adi(SHAR) {
+        // 8.3.6: the ru-derived visarga of pum before khay followed by am
+        // is necessarily s, including before k/p (Kashika/Nyasa on 8.3.6).
+        // Do not let ordinary 8.3.37 visarga or 8.3.41 shatva override it.
+        if x.has_tag(T::Ru)
+            && x.has_text_in(&["pu~H", "puMH"])
+            && y.has_adi(KHAY)
+            && y.has_at(1, AM)
+        {
+            p.run_at("8.3.34", i_x, |t| t.set_antya("s"));
+        } else if y.has_adi(SHAR) {
             p.optional_run_at("8.3.36", i_x, |t| t.set_antya("s"));
         } else if y.has_at(1, SHAR) {
             p.run_at("8.3.35", i_x, |_| {});

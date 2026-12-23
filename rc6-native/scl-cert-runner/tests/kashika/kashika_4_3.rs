@@ -609,3 +609,16 @@ fn cert57_svas_temporal_affix_routing() {
     assert_has_artha_taddhita("Svas", TatraBhava, T::wyu, &["Svastana"]);
     assert_has_artha_taddhita("Svas", TatraBhava, T::wyul, &["Svastana"]);
 }
+
+// CERT58: 4.3.8 explicitly prescribes ma as an exception to aR.
+#[test]
+fn cert58_review_4_3_8() {
+    assert_has_artha_taddhita("maDya", TatraJata, T::ma, &["maDyama"]);
+    assert_no_aR("maDya", TatraJata);
+}
+
+// CERT58: 4.3.108 and its stated ti-lopa exception.
+#[test]
+fn cert58_review_4_3_108() {
+    assert_has_artha_taddhita("kalApin", TenaProktam, T::aR, &["kAlApa"]);
+}

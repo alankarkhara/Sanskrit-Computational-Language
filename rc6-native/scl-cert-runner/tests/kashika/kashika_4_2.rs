@@ -581,3 +581,11 @@ fn cert56_cakzus_suffix_provenance() {
     assert_has_taddhita("SravaRa", T::aR, &["SrAvaRa"]);
     assert_has_taddhita("dfzad", T::aR, &["dArzada"]);
 }
+
+// CERT58: Kashika 4.2.87; source attests naD-/naq-, not maq-.
+#[test]
+fn cert58_review_4_2_87() {
+    assert_has_taddhita("kumuda", T::qmatup, &["kumudvat"]);
+    assert_has_taddhita("naqa", T::qmatup, &["naqvat"]);
+    assert_has_taddhita("vetasa", T::qmatup, &["vetasvat"]);
+}

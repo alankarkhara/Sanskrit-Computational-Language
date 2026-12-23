@@ -1,0 +1,130 @@
+{
+  "schema": "scl-fixture-review-proposal-v1",
+  "baseline_commit": "da823551f39e1d4aedab4c3007ec214f982ff92f",
+  "historical_denominator": 2211,
+  "historical_baseline_pass": 2164,
+  "historical_baseline_open": 47,
+  "status": "proposal_only",
+  "frozen_prefixes": {
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_8_3.rs": {
+      "sha256": "6fef21779df07a8ff797b78932b6d75c4a92e65c1bb41f70d8a437bcf9dab478",
+      "bytes": 37740
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_2.rs": {
+      "sha256": "5bd7ed86f72e240980e94c1d1d655b409df3f3f0d7ce8edd1941f2da6be0bdaf",
+      "bytes": 18717
+    },
+    "rc6-native/scl-cert-runner/tests/kashika/kashika_4_3.rs": {
+      "sha256": "fba182b5684ec6d06336391f7a575c69e701b3784938ae1fb6dce4ddd27459cb",
+      "bytes": 21367
+    }
+  },
+  "proposals": [
+    {
+      "original": "kashika_8_3::sutra_8_3_6",
+      "candidate_tests": [
+        "kashika_8_3::cert58_review_8_3_6_positive",
+        "kashika_8_3::cert58_review_8_3_6_negative_boundaries"
+      ],
+      "sources": [
+        "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/8/8.3.6.htm",
+        "https://www.bodharesearch.in/library/sections/ashtadhyayi/8.3.6"
+      ],
+      "rationale": "Repeated input cannot satisfy four distinct result sets. Correct input identities; source-attested feminine kAmA; preserve nasal alternatives and boundary controls. Correct engine attribution and precedence independently.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "original": "kashika_4_2::sutra_4_2_87",
+      "candidate_tests": [
+        "kashika_4_2::cert58_review_4_2_87"
+      ],
+      "sources": [
+        "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.2.87.htm"
+      ],
+      "rationale": "Kashika edition 4.2.87, other numbering 4.2.86; naqa retains initial n. Check all three named bases.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "original": "kashika_4_3::sutra_4_3_8",
+      "candidate_tests": [
+        "kashika_4_3::cert58_review_4_3_8"
+      ],
+      "sources": [
+        "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.3.8.htm"
+      ],
+      "rationale": "ma is explicitly an exception to aR; positive ma and negative aR in the same typed sense.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "original": "kashika_4_3::sutra_4_3_108",
+      "candidate_tests": [
+        "kashika_4_3::cert58_review_4_3_108"
+      ],
+      "sources": [
+        "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.3.108.htm"
+      ],
+      "rationale": "TenaProktam aR, with ti-lopa; kAlApa is the derived stem before student plural expression.",
+      "review_status": "pending_independent_review"
+    },
+    {
+      "original": "kashika_4_3::sutra_4_3_15",
+      "candidate_tests": [
+        "kashika_4_3::cert57_svas_temporal_affix_routing"
+      ],
+      "sources": [
+        "https://sanskritdocuments.org/learning_tools/ashtadhyayi/vyakhya/4/4.3.15.htm"
+      ],
+      "rationale": "CERT57 candidate tests WaY, tyap, retroflex wyu/wyul; historical test asks dental tyu/tyul. Maintain affix identity.",
+      "review_status": "pending_independent_review"
+    }
+  ],
+  "baseline_open_ids": [
+    "kashika_1_3::sutra_1_3_89",
+    "kashika_1_3::sutra_1_3_89_v1",
+    "kashika_1_4::sutra_1_4_61",
+    "kashika_1_4::sutra_1_4_63",
+    "kashika_2_1::sutra_2_1_6",
+    "kashika_2_4::sutra_2_4_35",
+    "kashika_2_4::sutra_2_4_47",
+    "kashika_2_4::sutra_2_4_54",
+    "kashika_2_4::sutra_2_4_74",
+    "kashika_3_2::sutra_3_2_130",
+    "kashika_3_2::sutra_3_2_27",
+    "kashika_3_4::sutra_3_4_96",
+    "kashika_4_2::sutra_4_2_115",
+    "kashika_4_2::sutra_4_2_87",
+    "kashika_4_2::sutra_4_2_92",
+    "kashika_4_3::sutra_4_3_108",
+    "kashika_4_3::sutra_4_3_15",
+    "kashika_4_3::sutra_4_3_8",
+    "kashika_5_2::sutra_5_2_1",
+    "kashika_5_4::sutra_5_4_19",
+    "kashika_5_4::sutra_5_4_43",
+    "kashika_6_1::sutra_6_1_109",
+    "kashika_6_1::sutra_6_1_162",
+    "kashika_6_2::sutra_6_2_179",
+    "kashika_6_2::sutra_6_2_180",
+    "kashika_6_4::sutra_6_4_11",
+    "kashika_6_4::sutra_6_4_130",
+    "kashika_6_4::sutra_6_4_147",
+    "kashika_6_4::sutra_6_4_149",
+    "kashika_6_4::sutra_6_4_62",
+    "kashika_6_4::sutra_6_4_97",
+    "kashika_7_2::sutra_7_2_53",
+    "kashika_7_2::sutra_7_2_78",
+    "kashika_8_2::sutra_8_2_29",
+    "kashika_8_2::sutra_8_2_33",
+    "kashika_8_2::sutra_8_2_36",
+    "kashika_8_2::sutra_8_2_37",
+    "kashika_8_2::sutra_8_2_37_ekac_excludes_damaliw",
+    "kashika_8_2::sutra_8_2_46",
+    "kashika_8_2::sutra_8_2_47",
+    "kashika_8_2::sutra_8_2_58",
+    "kashika_8_2::sutra_8_2_59",
+    "kashika_8_2::sutra_8_2_60",
+    "kashika_8_2::sutra_8_2_66",
+    "kashika_8_3::sutra_8_3_101",
+    "kashika_8_3::sutra_8_3_6",
+    "kashika_8_4::sutra_8_4_63"
+  ]
+}

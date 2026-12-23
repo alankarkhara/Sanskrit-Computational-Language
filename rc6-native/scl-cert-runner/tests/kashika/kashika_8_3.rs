@@ -1111,3 +1111,25 @@ fn cert56_tarap_lengthening_blocks_shatva() {
     assert_has_taddhita("gir", T::tarap, &["gIstara"]);
     assert_has_taddhita("Dur", T::tarap, &["DUstara"]);
 }
+
+// CERT58 proposed source-backed replacement for the contradictory original.
+// The original sutra_8_3_6 remains byte-for-byte unchanged.
+#[test]
+fn cert58_review_8_3_6_positive() {
+    assert_has_sandhi("pum", "putraH", &["pu~s putraH", "puMs putraH"]);
+    assert_has_sandhi("pum", "Palam", &["pu~s Palam", "puMs Palam"]);
+    assert_has_sandhi("pum", "calI", &["pu~S calI", "puMS calI"]);
+    assert_has_sandhi("pum", "kAmA", &["pu~s kAmA", "puMs kAmA"]);
+    assert_has_sandhi("pum", "kokilaH", &["pu~s kokilaH", "puMs kokilaH"]);
+}
+
+#[test]
+fn cert58_review_8_3_6_negative_boundaries() {
+    // Non-khay, khay not followed by am, and reversed context.
+    assert_has_sandhi("pum", "dAsaH", &["puM dAsaH", "pun dAsaH"]);
+    assert_has_sandhi("pum", "gavaH", &["puM gavaH", "puN gavaH"]);
+    assert_has_sandhi("pum", "kzIram", &["puM kzIram", "puN kzIram"]);
+    assert_has_sandhi("pum", "kzuram", &["puM kzuram", "puN kzuram"]);
+    assert_has_sandhi("pum", "AKyaH", &["pum AKyaH"]);
+    assert_has_sandhi("pum", "AcAraH", &["pum AcAraH"]);
+}
