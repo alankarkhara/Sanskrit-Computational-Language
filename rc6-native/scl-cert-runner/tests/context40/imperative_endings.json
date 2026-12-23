@@ -1,0 +1,1 @@
+[{"index":0,"id":"3.4.85","facts":{"ending":"tas","lakara":"low","pada":"Parasmaipada"},"negative":{"ending":"tas","lakara":"law","pada":"Parasmaipada"},"expected":{"ending":"tAm","inherit_lan_ending":true,"past_augment":false},"expected_positive":[{"rule_id":"3.4.85","license":{"ending":"tAm","inherit_lan_ending":true,"past_augment":false}}],"expected_negative":[]}]

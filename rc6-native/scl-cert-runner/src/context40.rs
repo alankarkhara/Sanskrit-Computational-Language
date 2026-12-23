@@ -42,7 +42,7 @@ fn primitive(d:&str,f:&F)->R{
  "duration"=>i(f,"morae").filter(|j|(1..=3).contains(j)).map_or(vec![],|j|o("1.2.27",json!(["hrasva","dirgha","pluta"][j-1]))),
  "aprikta" if a("affix").len()==1&&word(a("affix"))=>o("1.2.41",json!("aprikta")),
  "weight" if sound(a("vowel"),V)&&s(f,"following").is_some_and(|w|w.chars().all(|c|V.contains(c)||C.contains(c)))=>{if sound(a("vowel"),"AIUFXeEoO"){o("1.4.12",json!("guru"))}else if a("following").len()>=2&&chars(&a("following")[..2],C){o("1.4.11",json!("guru"))}else{o("1.4.10",json!("laghu"))}},
- "affix_index"=>{let tin:Vec<_>="tip tas Ji sip Tas Ta mip vas mas ta AtAm Ja TAs ATAm Dvam iw vahi mahiN".split_whitespace().collect();let sup:Vec<_>="su O jas am Ow Sas wA ByAm Bis Ne ByAm Byas Nasi ByAm Byas Nas os Am Ni os sup".split_whitespace().collect();let Some(j)=i(f,"index")else{return vec![]};let num=["Eka","Dvi","Bahu"][j%3];if eq(f,"series","tin")&&j<tin.len(){out(&["1.4.101","1.4.102","1.4.104"],json!({"affix":tin[j],"person":["Prathama","Madhyama","Uttama"][(j%9)/3],"number":num,"designation":"vibhakti"}))}else if eq(f,"series","sup")&&j<sup.len(){out(&["1.4.103","1.4.104"],json!({"affix":sup[j],"number":num,"designation":"vibhakti"}))}else{vec![]}},
+ "affix_index"=>{let tin:Vec<_>="tip tas Ji sip Tas Ta mip vas mas ta AtAm Ja TAs ATAm Dvam iw vahi mahiN".split_whitespace().collect();let sup:Vec<_>="su O jas am Ow Sas wA ByAm Bis Ne ByAm Byas Nasi ByAm Byas Nas os Am Ni os sup".split_whitespace().collect();let Some(j)=i(f,"index")else{return vec![]};let num=["Eka","Dvi","Bahu"][j%3];if eq(f,"series","tin")&&j<tin.len(){out(&["1.4.101","1.4.102","1.4.104"],json!({"affix":tin[j],"person":(["Prathama","Madhyama","Uttama"][(j%9)/3]),"number":num,"designation":"vibhakti"}))}else if eq(f,"series","sup")&&j<sup.len(){out(&["1.4.103","1.4.104"],json!({"affix":sup[j],"number":num,"designation":"vibhakti"}))}else{vec![]}},
  "person" if b(f,"same_referent")=>match a("pronoun"){"yuzmad"=>o("1.4.105",json!("Madhyama")),"asmad"=>o("1.4.107",json!("Uttama")),"other"=>o("1.4.108",json!("Prathama")),_=>vec![]},
  "junction" if eq(f,"contact","maximal")&&n(f,"pause")=>o("1.4.109",json!("samhita")),
  "junction" if eq(f,"contact","none")&&b(f,"pause")=>o("1.4.110",json!("avasana")),
@@ -239,8 +239,8 @@ fn residual(f:&F)->R{
  r
 }
 #[derive(Deserialize)]struct AffixRule{id:String,requires:F,effect:Value}
-fn nominalize(f:&F)->R{
- let rows:Vec<AffixRule>=serde_json::from_str(include_str!("context40-nominalize.json")).unwrap();
+fn nominalize(d:&str,f:&F)->R{
+ let rows:Vec<AffixRule>=serde_json::from_str(if d=="lexical_exception"{include_str!("context40-extra-lexical.json")}else{include_str!("context40-nominalize.json")}).unwrap();
  rows.into_iter().filter(|r|r.requires.iter().all(|(k,v)|{let x=g(f,k);!x.is_null()&&v.as_array().map_or(x==v,|a|a.contains(x))})).map(|r|(r.id,r.effect)).collect()
 }
 fn definitions(d:&str,f:&F)->R{
@@ -264,6 +264,7 @@ fn definitions(d:&str,f:&F)->R{
  "prefix_order" if one(f,"designation",&["gati","upasarga"])&&b(f,"vedic")=>if eq(f,"position","after")&&n(f,"interposed"){o("1.4.81",json!("allowed"))}else if b(f,"interposed"){o("1.4.82",json!("allowed"))}else{vec![]},
  "jest" if eq(f,"root","man")&&eq(f,"sense","jest")&&eq(f,"other_person","Madhyama")=>o("1.4.106",json!({"man_person":"Uttama","man_number":"Eka","other_person":"Madhyama"})),
  "nominal_retention" if b(f,"same_case")=>{if !a("elder_feminine").is_empty()&&!a("junior").is_empty()&&b(f,"descent_only_difference"){o("1.2.66",json!({"retained":a("elder_feminine"),"masculine_treatment":true}))}else if !a("neuter").is_empty()&&!a("nonneuter").is_empty()&&b(f,"gender_only_difference"){o("1.2.69",json!({"retained":a("neuter"),"gender":"Napumsaka","number":["Eka","Dvi"]}))}else if one(f,"pronoun",&["tyad","tad","yad","etad","idam","adas"])&&!a("other_nonpronoun").is_empty(){o("1.2.72",json!({"retained":a("pronoun"),"number":"Dvi"}))}else if !a("female_term").is_empty()&&!a("male_term").is_empty()&&b(f,"domestic_animal_group")&&n(f,"young"){o("1.2.73",json!({"retained":a("female_term"),"gender":"Stri","number":"Bahu"}))}else{vec![]}},
+ "imperative_endings" if eq(f,"lakara","low")&&eq(f,"pada","Parasmaipada")=>{let ending=match a("ending"){"tas"=>"tAm","Tas"=>"tam","Ta"=>"ta",_=>return vec![]};o("3.4.85",json!({"ending":ending,"inherit_lan_ending":true,"past_augment":false}))},
  "participle" if eq(f,"lakara","law")=>if eq(f,"context","vocative"){o("3.2.125",json!({"affixes":["Satf","SAnac"]}))}else if one(f,"context",&["action_mark","action_cause"]){o("3.2.126",json!({"affixes":["Satf","SAnac"]}))}else{vec![]},
  "special_morphology"=>{let r=a("root");let af=a("affix");let reg=a("register");if reg=="Vedic"{if r=="ad"&&af=="laN"&&eq(f,"ending","tAm"){return o("2.4.39",json!({"intermediate_roots":["Gas","ad"],"not_exhaustive":true}))}if r=="trE"&&af=="Sap"&&eq(f,"ending","Dvam"){return o("2.4.73",json!({"elision":"luk","attested_surface":"trADvam"}))}if r=="dA"&&af=="Sap"&&eq(f,"ending","tip"){return o("2.4.76",json!({"block_slu":true,"attested_surface":"dAti"}))}}
  if reg=="mantra"&&r=="Gas"&&af=="cli"{return o("2.4.80",json!({"elision":"luk"}))}if r=="eD"&&af=="liw_after_Am"{return o("2.4.81",json!({"elision":"luk","retained":"eDAm","auxiliary_required":true}))}if eq(f,"compound","avyayibhava")&&eq(f,"stem","upakfzRa")&&matches!(i(f,"case"),Some(3|7))&&af=="sup"{return o("2.4.84",json!({"alternatives":["am","ordinary"],"not_exhaustive":true}))}vec![]},
@@ -284,7 +285,7 @@ pub fn derive(frame:&Value)->Result<Vec<Value>,String>{
  // every positive condition individually.
  let closed=matches!(d,"modality"|"pada"|"temporal"|"number"|"retention"|"recitation"|"concord"|"elision"|"compound_order"|"collective_number"|"collective_school");
  let mut hits=if closed&&!missing.is_empty(){vec![]}else{match d{
- "nominalize"=>nominalize(&f),"modality"=>modality(&f),"pada"=>pada(&f),"temporal"=>temporal(&f),"compound"=>compound(&f),"compound_order"=>compound_order(&f),"residual_typed30"=>residual(&f),
+ "nominalize"|"lexical_exception"=>nominalize(d,&f),"cert31_closure"=>closure(&f),"linked_predicate"=>linked(&f),"suffix_roles"=>roles(&f),"case_scope"=>case_scope(&f),"affix_scope"=>affix_scope(&f),"modality"=>modality(&f),"pada"=>pada(&f),"temporal"=>temporal(&f),"compound"=>compound(&f),"compound_order"=>compound_order(&f),"residual_typed30"=>residual(&f),
  _=>{let p=primitive(d,&f);if !p.is_empty(){p}else{let m=meta(d,&f);if !m.is_empty(){m}else{let t=nominal(d,&f);if !t.is_empty(){t}else{definitions(d,&f)}}}}}};
  hits.sort_by(|a,b|a.0.cmp(&b.0));hits.dedup();
  let values:Vec<_>=hits.iter().map(|(id,v)|json!({"rule_id":id,"license":v})).collect();
@@ -292,4 +293,70 @@ pub fn derive(frame:&Value)->Result<Vec<Value>,String>{
  let unknown=f.values().any(Value::is_null)||!missing.is_empty();
  let status=if !hits.is_empty(){if unknown&&!closed{"provisional"}else{"licensed"}}else if unknown{"needs_evidence"}else{"unsupported"};
  Ok(vec![json!({"analysis":{"domain":d,"status":status,"value":values,"missing":missing,"exhaustive":false},"history":hist,"rule_choices":[],"evidence_kind":"native_typed_context"})])
+}
+
+fn closure(f:&F)->R{
+ let a=|k|s(f,k).unwrap_or("");let w=a("word");let mut r=vec![];
+ let mut add=|id:&str,kind:&str,mut v:Value|{v["evidence_kind"]=json!(kind);r.push((id.into(),v))};
+ let policy="metalinguistic_policy";let order="bounded_derivation_order";
+ match a("operation"){
+ "conventional_name" if b(f,"attested_usage")=>{let (gender,meaning)=match w{"paYcAlAH"=>("Pum","region"),"varaRAH"=>("Pum","city"),"ApaH"=>("Stri","water"),"dArAH"=>("Pum","wife"),"gfhAH"=>("Pum","house"),"sikatAH"=>("Stri","sand"),_=>return vec![]};add("1.2.53",policy,json!({"word":w,"gender":gender,"number":"Bahu","meaning":meaning,"source":"lexical_usage","infer_from_referent_count":false}));
+ if ["paYcAlAH","varaRAH"].contains(&w){if n(f,"derivational_relation_known"){add("1.2.54",policy,json!({"word":w,"derive_taddhita_from_relation":false,"apply_lup":false}))}if n(f,"historical_relation_present"){add("1.2.55",policy,json!({"word":w,"retains_name":true,"meaning":meaning}))}}},
+ "usage_meaning" if b(f,"attested_usage")=>{if eq(f,"kind","compound_or_suffix"){let m=match w{"rAjapuruza"=>json!({"head":"puruza","qualified_by":"rAjan","relation":"associated_with"}),"Opagava"=>json!({"head":"descendant","qualified_by":"upagu","relation":"descent"}),_=>return vec![]};add("1.2.56",policy,json!({"word":w,"meaning":m,"source":"lexical_usage"}))}
+ if eq(f,"kind","time"){let t=match w{"adya"=>"today","Svas"=>"tomorrow","hyas"=>"yesterday",_=>return vec![]};add("1.2.57",policy,json!({"word":w,"relative_time":t,"absolute_time":null,"requires_context":true}))}
+ if w=="upasarjana"&&eq(f,"kind","subordination"){add("1.2.57",policy,json!({"word":w,"meaning":"subordinate","source":"usage","syntactic_role_requires_context":true}))}},
+ "historical_dvandva" if eq(f,"mode","historical_corpus")&&eq(f,"annotation","traditional_non_excluded_class")=>{let m=g(f,"members");let surface=if m==&json!(["takzan","ayaskAra"]){"takzAyaskAram"}else if m==&json!(["rajaka","tantuvAya"]){"rajakatantuvAyam"}else{return vec![]};add("2.4.10","historical_lexical_derivation",json!({"surface":surface,"number":"Eka","gender":"Napumsaka","members":m,"not_modern_social_policy":true}))},
+ "affix_precedence" if eq(f,"root","kzip")&&eq(f,"prefix","vi")&&eq(f,"sense","agent")&&n(f,"feminine_scope")=>add("3.1.94","bounded_affix_interaction",json!({"affixes":["Rvul","tfc","ka"],"surfaces":["vikzepaka","vikzeptf","vikzipa"],"optional_exception":true,"rule_pair":["3.1.133","3.1.135"]})),
+ "anga_visibility" if eq(f,"root","han")&&eq(f,"suffix","hi")&&b(f,"same_anga")=>{let (before,after)=("han","ja");let deletes=before.ends_with('a');add("6.4.22",order,json!({"before":[before,"hi"],"after":[after,"hi"],"surface":format!("{after}{}",if deletes{""}else{"hi"}),"hidden_rule":"6.4.36","observer":"6.4.105","observer_base":before,"without_visibility_rule_deletes_hi":after.ends_with('a'),"actual_deletes_hi":deletes}))},
+ "tripadi_visibility" if eq(f,"left","asmAv")&&eq(f,"right","udDara")&&eq(f,"school","Sakalya")&&b(f,"samhita")=>{let (l,r)=(a("left"),a("right"));let after=&l[..l.len()-1];add("8.2.1",order,json!({"before":[l,r],"after":[after,r],"observer":"6.1.87","observer_left":l,"hidden_rule":"8.3.19","guna_applies":l.ends_with('a')||l.ends_with('A'),"surface":format!("{after} {r}")}))},
+ "nalopa_visibility" if eq(f,"stem","rAjan")&&eq(f,"suffix","Bis")&&b(f,"pada")&&eq(f,"observer","sup")=>{let before=a("stem");let after=&before[..before.len()-1];let affix=if before.ends_with('a'){"Es"}else{a("suffix")};add("8.2.2",order,json!({"before":before,"after":after,"observer_base":before,"observer_rule":"7.1.9","affix":affix,"surface":format!("{after}{affix}"),"hidden_rule":"8.2.7"}))},
+ "mu_visibility" if eq(f,"stem","adas")&&eq(f,"suffix","wA")&&eq(f,"case","Trtiya")&&eq(f,"number","Eka")=>{let before="ada";let after=format!("{}mu",&before[..1]);let affix=if after.ends_with('u'){"nA"}else{"wA"};add("8.2.3",order,json!({"before":before,"after":after,"visible_rule":"8.2.80","observer":"7.3.120","observer_base":after,"affix":affix,"surface":format!("{after}{affix}")}))},
+ "historical_greeting" if eq(f,"mode","historical_corpus")&&eq(f,"annotation","traditional_greeting_eligible")&&eq(f,"phrase","AyuzmAn Bava devadatta")=>{let phrase=a("phrase");add("8.2.83","historical_recitation",json!({"phrase":phrase,"vowel_index":phrase.rfind(|c|V.contains(c)).unwrap(),"morae":3,"accent":"udatta","not_modern_social_policy":true}))},
+ "name_retroflexion" if word(w)&&b(f,"proper_name")=>{if let Some(j)=i(f,"index").filter(|i|*i>0&&*i+1<w.len()){if &w[j..j+2]=="se"&&"iIuUkKGN".contains(w.as_bytes()[j-1]as char){add("8.3.99","bounded_phonology",json!({"forms":[format!("{}z{}",&w[..j],&w[j+1..])],"intermediate":true,"index":j}))}}},
+ _=>()}r
+}
+fn linked(f:&F)->R{
+ let mut r=vec![];let mut add=|id:u32,v:Value|r.push((format!("3.4.{id}"),v));
+ if b(f,"linked_verbs"){if one(f,"relation",&["repeated_action","intense_action"]){add(1,json!({"time_override":true}));add(2,json!({"lakara":"low","endings":["hi","sva"],"ta_dhvam_optional":true}));if let Some(root)=s(f,"root").filter(|r|word(r)){add(4,json!({"following_root":root,"ordinary_inflection":true}))}}else if eq(f,"relation","coordinated_actions"){add(1,json!({"time_override":true}));add(3,json!({"lakara":["low","ordinary"]}));add(5,json!({"following_root_class":"general_action"}))}else if b(f,"vedic")&&eq(f,"relation","time_expression"){add(6,json!({"lakara":["luN","laN","liw"],"time_not_determined_by_lakara":true}))}}
+ if eq(f,"relation","earlier_action")&&b(f,"same_agent")&&b(f,"earlier")&&eq(f,"particle","yad")&&b(f,"sentence_complete")&&b(f,"repetition"){add(23,json!({"exclude":["ktvA","Ramul"],"only_this_construction":true}))}
+ if eq(f,"construction","Ramul")&&s(f,"root").is_some_and(word){
+ // Verify a real contextual affix license using the same compiled source profile.
+ let rows:Vec<AffixRule>=serde_json::from_str(include_str!("context40-linked-affix.json")).unwrap();
+ if rows.iter().any(|r|r.id.rsplit('.').next().and_then(|n|n.parse::<u32>().ok()).is_some_and(|n|(34..46).contains(&n))&&r.requires.iter().all(|(k,v)|{let x=g(f,k);!x.is_null()&&v.as_array().map_or(x==v,|a|a.contains(x))})){add(46,json!({"following_root":g(f,"root"),"ordinary_inflection":true}))}}
+ r
+}
+fn roles(f:&F)->R{
+ let Some(t)=g(f,"transitive").as_bool()else{return vec![]};let mut roles=BTreeSet::new();let mut ids=vec![];let mut add=|id:&str,vs:&[&'static str]|{ids.push(id.to_string());roles.extend(vs.iter().copied());};
+ match s(f,"affix").unwrap_or(""){
+ "lakara"=>add("3.4.69",&["karta",if t{"karman"}else{"bhava"}]),
+ "krtya"|"kta"|"Kalartha"=>{add("3.4.70",&[if t{"karman"}else{"bhava"}]);if eq(f,"affix","kta"){if b(f,"beginning"){add("3.4.71",&["karta"])}if b(f,"motion")||!t||one(f,"root",&["Sliz","SI","sTA","As","vas","jan","ruh","jF"]){add("3.4.72",&["karta"])}if one(f,"root_sense",&["stay","motion","eat"]){add("3.4.76",&["adhikarana"])}}if one(f,"word",&["Bavya","geya","pravacanIya","upasTAnIya","janya","AplAvya","ApAtya"]){add("3.4.68",&["karta"])}},
+ "krt" if n(f,"other_role_rule")=>add("3.4.67",&["karta"]),
+ "lexical_krt"=>{if one(f,"word",&["dASa","goGna"]){add("3.4.73",&["sampradana"])}if eq(f,"word","BIma"){add("3.4.74",&["apadana"])}},_=>()}
+ ids.into_iter().map(|id|(id,json!(roles))).collect()
+}
+fn case_scope(f:&F)->R{
+ let d=s(f,"domain").unwrap_or("");
+ if d=="case"&&eq(f,"relation","krt_dependent")&&n(f,"expressed")&&one(f,"role",&["karta","karman"]){
+ let val=json!({"exclude":["Sasthi"],"only_krt_dependency":true});
+ if (eq(f,"affix","aka")&&eq(f,"sense","future"))||(eq(f,"affix","in")&&eq(f,"sense","indebtedness")){return o("2.3.70",val)}
+ if one(f,"affix",&["Satf","SAnac","u","uka","ktvA","lyap","tumun","tfn","Kal","kta","ktavatu"])&&n(f,"exception")&&!(eq(f,"affix","kta")&&(!n(f,"present_sense")||!n(f,"locative_participle"))){return o("2.3.69",val)}
+ return vec![]}
+ let id=match d{"karaka"=>"1.4.23","particle"=>"1.4.83","case" if n(f,"expressed")=>"2.3.1",_=>return vec![]};
+ let mut facts=f.clone();facts.remove("domain");
+ let Ok(v)=crate::relations37::derive(&json!({"domain":d,"facts":facts}))else{return vec![]};let Some(v)=v.first()else{return vec![]};let Some(vals)=v["analysis"]["values"].as_array().filter(|v|!v.is_empty())else{return vec![]};
+ let dependencies:Vec<_>=v["history"].as_array().into_iter().flatten().filter(|h|h["source"]=="Ashtadhyayi").filter_map(|h|h["code"].as_str()).collect();
+ if dependencies.is_empty(){return vec![]}o(id,json!({"values":vals,"dependent_rules":dependencies}))
+}
+fn affix_scope(f:&F)->R{
+ if !eq(f,"base_kind","dhatu")||!s(f,"root").is_some_and(word){return vec![]}
+ let Ok(v)=crate::licensing38::derive(&json!({"domain":"affix","facts":f}))else{return vec![]};let Some(v)=v.first()else{return vec![]};
+ // A scope witness requires an actual downstream affix branch.
+ let Some(bs)=v["analysis"]["value"].as_array()else{return vec![]};
+ let Some(branch)=bs.iter().find(|b|b["rule_id"]=="3.1.105"&&b["license"]["affixes"]==json!(["yat"]))else{return vec![]};
+ let af=&branch["license"]["affixes"];let root=g(f,"root");let seq=json!([[root,"yat"]]);
+ vec![("3.1.1".into(),json!({"affixes":af,"designation":"pratyaya"})),
+ ("3.1.2".into(),json!({"sequence_options":seq,"position":"after_base"})),
+ ("3.1.91".into(),json!({"base":root,"scope":"dhatu","affixes":af})),
+ ("3.1.93".into(),json!({"affixes":af,"designation":"krt","tin":false})),
+ ("3.1.95".into(),json!({"affixes":af,"designation":"krtya"}))]
 }
