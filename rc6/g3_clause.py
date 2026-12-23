@@ -157,6 +157,21 @@ class Grammar:
         fn={'nominal':panini_taddhita29.derive,'affix':panini_affix30.derive,
             'nonfinite':panini_clause28.contextual_affixes,'predicate':panini_predicate28.nominalize}.get(domain)
         return dict(fn(**facts) if fn else result('unsupported_license_domain',facts,None,[]),backend='compatibility')
+    def analyze_typed_phonology(self,domain,facts):
+        """Use the selected backend on explicit phonological premises, no fallback."""
+        if hasattr(self.d,'analyze_typed_phonology'):
+            return self.d.analyze_typed_phonology(domain,facts)
+        from rc6 import panini_recitation29 as r,panini_phonology29 as p,panini_morph30 as m
+        from rc6.panini_primitives import result
+        f=dict(facts)
+        if domain in ('pada82','pada83','pada84','compound','anga'):
+            if f.get('domain',domain)!=domain:
+                return dict(result('domain_mismatch',f,None,[]),backend='compatibility')
+            f['domain']=domain
+        fn={'duplication':r.duplicate,'clausal_accent':r.accent,'pluta':r.pluta,
+            'pada82':p.derive,'pada83':p.derive,'pada84':p.derive,
+            'compound':m.morph,'anga':m.morph,'sound':m.sound_change,'accent6':m.accent}.get(domain)
+        return dict(fn(**f) if fn else result('unsupported_phonology_domain',f,None,[]),backend='compatibility')
     def derive_typed_nonfinite(self, context, *, root_id, sanadi=(), encoding="IAST"):
         """Only simple infinitives are sent to morphology. Contextually compounded
         suffixes or Vedic exceptions require a richer backend request."""

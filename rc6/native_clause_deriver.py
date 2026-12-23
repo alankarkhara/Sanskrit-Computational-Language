@@ -15,7 +15,7 @@ class NativeClauseDeriver:
         self.compat=Deriver()
         self.native=NativeBackend(binary)
         self.meta=self.compat.meta
-        self.profile_id='native-cert38:'+REV
+        self.profile_id='native-cert39:'+REV
     def slp(self,s,encoding):return self.compat.slp(s,encoding)
     def iast(self,s):return self.compat.iast(s)
     def root(self,r):
@@ -38,6 +38,17 @@ class NativeClauseDeriver:
     def analyze_typed_license(self,domain,facts):
         """Native scoped licensing. No silent fallback or surface inference."""
         a=self.native.derive(dict(mode='typed_license',frame=dict(domain=domain,facts=dict(facts))))
+        variants=a['variants']
+        if len(variants)!=1 or 'analysis' not in variants[0]:
+            return dict(domain=domain,status=a['status'],value=[],pending=[],missing=[],
+                        blocking_pending=[],blocked=[],trace=[],exhaustive=False,
+                        backend='native',authorized=False,executed=False,reason=a.get('reason'))
+        v=variants[0]
+        return dict(v['analysis'],trace=[dict(h,rule_id=h['code']) for h in v['history']],
+                    backend='native',evidence_kind=v['evidence_kind'],authorized=False,executed=False)
+    def analyze_typed_phonology(self,domain,facts):
+        """Native bounded phonology/recitation; never a free-prose inference."""
+        a=self.native.derive(dict(mode='typed_phonology',frame=dict(domain=domain,facts=dict(facts))))
         variants=a['variants']
         if len(variants)!=1 or 'analysis' not in variants[0]:
             return dict(domain=domain,status=a['status'],value=[],pending=[],missing=[],
