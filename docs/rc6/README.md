@@ -43,3 +43,5 @@ remain valid. Do not use test helpers as public application interfaces.
 [CERT89 bridge identity reconciliation and Vedic strict residual ledger](../../research/rc6/cert89/README.md) — original denominators retained; source enum identity repair awaits fresh pinned replay.
 
 [CERT90 closed bridge expansion and Vedic root-candidate audit](../../research/rc6/cert90/README.md) — distinct plan, archived replay, and fresh strict-corpus evidence.
+
+[CERT91 explicit source constructors, compound assertions, and Vedic root routes](../../research/rc6/cert91/README.md) — closed native requests; separate archived and fresh verification.

@@ -120,6 +120,12 @@ jobs:
           set -euo pipefail
           PYTHONPATH=. python -B -m unittest discover -s research/rc6/cert90 -p test_cert90.py -v
           python -B research/rc6/cert90/replay90.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert90-bridge-results.json"
+      - name: CERT91 explicit source constructors and Vedic root route probes
+        run: |
+          set -euo pipefail
+          PYTHONPATH=. python -B -m unittest discover -s research/rc6/cert91 -p test_cert91.py -v
+          python -B research/rc6/cert91/replay91.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert91-bridge-results.json"
+          python -B research/rc6/cert91/vedic_root.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert91-vedic-root-results.json"
       - name: CERT34 native context-specific operations
         working-directory: rc6-native
         run: |

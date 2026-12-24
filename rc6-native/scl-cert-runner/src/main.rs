@@ -9,7 +9,7 @@ use serde::Deserialize;
 use serde_json::{json, Value};
 use std::io::{self, Read, BufRead, Write};
 use vidyut_prakriya::{Dhatupatha, Prakriya, Rule, SclContext, Vyakarana};
-use vidyut_prakriya::args::{Artha, DhatuPada, Pada, Linga, Subanta};
+use vidyut_prakriya::args::{Artha, DhatuPada, Pada, Linga, Subanta, Lakara, LetStem, Prayoga, Purusha, Vacana, Tinanta};
 use vidyut_prakriya::vyakarana_lisp_wrap::{parse, parse_vibhakti, parse_vacana, LispEvaluator, Sexp};
 const REV: &str = "13beec79245b566eb5c10b2eca572945c4f3de92";
 #[derive(Deserialize)]
@@ -49,7 +49,52 @@ fn variants(ps: Vec<Prakriya>) -> Result<Vec<Value>, String> {
         json!({"surface_slp1":p.text(),"history":steps,"rule_choices":choices,"artha":p.artha().map(|a|format!("{:?}",a))})
     }).collect())
 }
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct VedicRootFrame {
+    stem: String,
+    profile: String,
+    person: String,
+    number: String,
+}
+fn derive_vedic_root(q: &Request) -> Result<Vec<Value>, String> {
+    if !q.chandasi || q.svaras || q.words.is_some() || q.dhatu_pada.is_some() || q.scl_context.is_some() {
+        return Err("closed opt-in Vedic root request".into());
+    }
+    let f: VedicRootFrame = serde_json::from_value(q.frame.clone().ok_or("explicit Vedic root frame required")?).map_err(|e| e.to_string())?;
+    let stem = match f.stem.as_str() { "Lat" => None, "Lun"=>Some(LetStem::Lun), "Lit"=>Some(LetStem::Lit), _=>return Err("invalid stem".into()) };
+    let context = match f.profile.as_str() { "legacy"=>SclContext::Unspecified, "vedic_subjunctive"=>SclContext::VedicSubjunctive, _=>return Err("invalid profile".into()) };
+    let person = match f.person.as_str() { "Prathama"=>Purusha::Prathama, "Madhyama"=>Purusha::Madhyama, "Uttama"=>Purusha::Uttama, _=>return Err("invalid person".into()) };
+    let number = match f.number.as_str() { "Eka"=>Vacana::Eka, "Dvi"=>Vacana::Dvi, "Bahu"=>Vacana::Bahu, _=>return Err("invalid number".into()) };
+    let expr = q.expression.as_ref().ok_or("explicit root required")?;
+    if expr.len()>2048 {return Err("expression length limit".into());}
+    let mut balance=0;
+    for b in expr.bytes(){if b==b'(' {balance+=1;if balance>12{return Err("nesting limit".into());}} else if b==b')'{balance-=1;if balance<0{return Err("unbalanced".into());}}}
+    if balance!=0{return Err("unbalanced".into());}
+    let root=parse(expr)?;
+    bounded(&root,0,&mut 0)?;
+    let items=root.as_list()?;
+    if items.len()<3 || items[0].as_atom()?!=":DAtu" {return Err("explicit mula root required".into());}
+    let mut opts=std::collections::BTreeSet::new();
+    for opt in &items[2..] {
+        let a=opt.as_list()?;
+        let name=a.first().ok_or("empty root option")?.as_atom()?;
+        if !opts.insert(name) || !matches!(name,"vyatyAsa"|"antargana"|"sanAdi"|"upasarga") || (name=="vyatyAsa" && a.len()!=1) {
+            return Err("closed root-option set required".into());
+        }
+    }
+    if !opts.contains("vyatyAsa") {return Err("root must be as written".into());}
+    let v=Vyakarana::builder().log_steps(true).is_chandasi(true).scl_context(context).build();
+    let patha=Dhatupatha::from_text("").map_err(|e|format!("{e:?}"))?;
+    let ev=LispEvaluator::new(&v,&patha);
+    let dhatu=ev.eval_dhatu(&root)?;
+    let mut b=Tinanta::builder().dhatu(dhatu).lakara(Lakara::Let).prayoga(Prayoga::Kartari).purusha(person).vacana(number);
+    if let Some(stem)=stem {b=b.let_stem(stem);}
+    let t=b.build().map_err(|e|format!("{e:?}"))?;
+    variants(v.derive_tinantas(&t))
+}
 fn derive(q: &Request) -> Result<Vec<Value>, String> {
+    if q.mode=="vedic_root" {return derive_vedic_root(q);}
     if q.mode=="historical_inflection" {
         if !q.chandasi || q.svaras || q.expression.is_some() || q.words.is_some()
             || q.dhatu_pada.is_some() || q.scl_context.is_some() {

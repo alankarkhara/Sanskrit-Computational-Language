@@ -1842,8 +1842,21 @@ impl<'a> LispEvaluator<'a> {
         let pratipadikas = self.eval_pratipadika(&items[1])?;
         let atoms: Result<Vec<&str>, String> = items[2..].iter().map(|x| x.as_atom()).collect();
         // The flag `BAzitapuMska` (7.1.74) may come after the linga.
+        // Exact upstream Subanta::new constructor, distinct from the usual
+        // avyaya shorthand. Explicit opt-in, only for nested complete cells.
+        let atoms = atoms?;
+        if atoms.contains(&"source-avyaya") {
+            if !nested || atoms.len()!=1 { return Err("source-avyaya is an exclusive nested constructor".to_string()); }
+            return Ok(pratipadikas.into_iter().map(Subanta::avyaya).collect());
+        }
+        let (source_flags, atoms): (Vec<&str>, Vec<&str>) =
+            atoms.into_iter().partition(|x| *x == "source-subanta");
+        if !source_flags.is_empty() && (source_flags.len() != 1 || !nested || atoms.len() != 3) {
+            return Err("source-subanta requires a nested complete nominal cell".to_string());
+        }
+        let source_subanta = !source_flags.is_empty();
         let (flags, atoms): (Vec<&str>, Vec<&str>) =
-            atoms?.into_iter().partition(|x| *x == BHASHITA_PUMSKA);
+            atoms.into_iter().partition(|x| *x == BHASHITA_PUMSKA);
         if flags.len() > 1 {
             return Err(format!("`{}` is given more than once", BHASHITA_PUMSKA));
         }
@@ -1851,7 +1864,7 @@ impl<'a> LispEvaluator<'a> {
 
         let mut ret = Vec::new();
         for pratipadika in pratipadikas {
-            if pratipadika.is_avyaya() {
+            if pratipadika.is_avyaya() && !source_subanta {
                 if bhashita_pumska {
                     return Err("an avyaya cannot be BAzitapuMska".to_string());
                 }
@@ -1862,6 +1875,9 @@ impl<'a> LispEvaluator<'a> {
                 continue;
             }
 
+            if source_subanta && (!pratipadika.is_avyaya() || bhashita_pumska) {
+                return Err("source-subanta is reserved for an indeclinable with explicit slots".to_string());
+            }
             let (linga, rest) = atoms
                 .split_first()
                 .ok_or_else(|| "a subanta needs a linga (puM, strI or napuMsaka)".to_string())?;
@@ -2188,6 +2204,15 @@ impl<'a> LispEvaluator<'a> {
                 .and_then(|x| x.as_atom().ok())
                 .ok_or_else(|| USAGE.to_string())?;
             let forms: Vec<Pada> = match head {
+                ":source-text" | ":source-nipata" => {
+                    let xs = item.as_list()?;
+                    if xs.len() != 2 { return Err("source pada needs one literal".to_string()); }
+                    let text = xs[1].as_atom()?;
+                    if text.is_empty() || text.len() > 80 || !text.bytes().all(|b| b.is_ascii_alphabetic() || b == b'\'' || b == b'~') {
+                        return Err("invalid source pada literal".to_string());
+                    }
+                    vec![if head == ":source-nipata" { Pada::nipata(text) } else { Pada::from_text(text) }]
+                }
                 ":sup" | ":avyaya" => self
                     .eval_sup(&expand_avyaya_component(item), true)?
                     .into_iter()
