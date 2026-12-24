@@ -1,0 +1,5057 @@
+{
+  "plans": 320,
+  "remaining": 316,
+  "counts": {
+    "exact": 298,
+    "extra_only": 12,
+    "different": 6,
+    "unsupported": 2,
+    "missing_only": 2
+  },
+  "by_mode": {
+    "samasa": {
+      "exact": 15,
+      "unsupported": 2
+    },
+    "tinanta": {
+      "exact": 49,
+      "extra_only": 8
+    },
+    "krdanta": {
+      "exact": 152,
+      "extra_only": 3
+    },
+    "subanta": {
+      "exact": 3
+    },
+    "taddhita": {
+      "exact": 66,
+      "extra_only": 1
+    },
+    "sandhi": {
+      "exact": 13,
+      "different": 6,
+      "missing_only": 2
+    }
+  },
+  "by_scope": {
+    "enabled": {
+      "exact": 280,
+      "extra_only": 11,
+      "unsupported": 2
+    },
+    "ignored": {
+      "exact": 18,
+      "different": 6,
+      "extra_only": 1,
+      "missing_only": 2
+    }
+  },
+  "rows": [
+    {
+      "identity": [
+        "kashika_2_1.rs",
+        44,
+        "sutra_2_1_4_kevala",
+        "assert_has_avyaya_kevala_n"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "nEkamAya"
+      ],
+      "actual": [
+        "nEkamAya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_2_2.rs",
+        107,
+        "sutra_2_2_24_v2",
+        "assert_has_bahuvrihi_of_no_kap"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "dIrGabAhukuRqala"
+      ],
+      "actual": [
+        "dIrGabAhukuRqala"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_2_2.rs",
+        110,
+        "sutra_2_2_24_v2",
+        "assert_has_bahuvrihi_of_no_kap"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aputra",
+        "avidyamAnaputra"
+      ],
+      "actual": [
+        "aputra",
+        "avidyamAnaputra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_2_2.rs",
+        114,
+        "sutra_2_2_24_v2",
+        "assert_has_bahuvrihi_of_no_kap"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "anudara",
+        "avidyamAnodara"
+      ],
+      "actual": [
+        "anudara",
+        "avidyamAnodara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_2_2.rs",
+        119,
+        "sutra_2_2_24_v2",
+        "assert_has_bahuvrihi_of_no_kap"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "puzkarAkza"
+      ],
+      "actual": [
+        "puzkarAkza"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_2_4.rs",
+        185,
+        "sutra_2_4_51",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aDijigApayizati",
+        "aDyApipayizati"
+      ],
+      "actual": [
+        "aDijigApayizati",
+        "aDyApipayizati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_1.rs",
+        377,
+        "sutra_3_1_32",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "putrIyati"
+      ],
+      "actual": [
+        "putrIyati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_1.rs",
+        378,
+        "sutra_3_1_32",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "putrakAmyati"
+      ],
+      "actual": [
+        "putrakAmyati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        257,
+        "sutra_3_2_20",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Sokakara"
+      ],
+      "actual": [
+        "Sokakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        258,
+        "sutra_3_2_20",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "yaSaskara"
+      ],
+      "actual": [
+        "yaSaskara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        259,
+        "sutra_3_2_20",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kulakara"
+      ],
+      "actual": [
+        "kulakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        260,
+        "sutra_3_2_20",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "SrAdDakara"
+      ],
+      "actual": [
+        "SrAdDakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        261,
+        "sutra_3_2_20",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "arTakara"
+      ],
+      "actual": [
+        "arTakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        262,
+        "sutra_3_2_20",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prEzakara"
+      ],
+      "actual": [
+        "prEzakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        263,
+        "sutra_3_2_20",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vacanakara"
+      ],
+      "actual": [
+        "vacanakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        271,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "divAkara"
+      ],
+      "actual": [
+        "divAkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        272,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "viBAkara"
+      ],
+      "actual": [
+        "viBAkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        273,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "niSAkara"
+      ],
+      "actual": [
+        "niSAkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        274,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "praBAkara"
+      ],
+      "actual": [
+        "praBAkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        275,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "BAskara"
+      ],
+      "actual": [
+        "BAskara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        276,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kArakara"
+      ],
+      "actual": [
+        "kArakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        277,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "antakara"
+      ],
+      "actual": [
+        "antakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        278,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "anantakara"
+      ],
+      "actual": [
+        "anantakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        279,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Adikara"
+      ],
+      "actual": [
+        "Adikara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        280,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "bahukara"
+      ],
+      "actual": [
+        "bahukara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        281,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "nAndIkara"
+      ],
+      "actual": [
+        "nAndIkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        282,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "kiNkara"
+      ],
+      "actual": [
+        "kiMkara",
+        "kiNkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        283,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "lipikara"
+      ],
+      "actual": [
+        "lipikara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        284,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "libikara"
+      ],
+      "actual": [
+        "libikara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        285,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "balikara"
+      ],
+      "actual": [
+        "balikara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        286,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Baktikara"
+      ],
+      "actual": [
+        "Baktikara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        287,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kartfkara"
+      ],
+      "actual": [
+        "kartfkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        288,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "citrakara"
+      ],
+      "actual": [
+        "citrakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        289,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kzetrakara"
+      ],
+      "actual": [
+        "kzetrakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        290,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "ekakara"
+      ],
+      "actual": [
+        "ekakara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        291,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "dvikara"
+      ],
+      "actual": [
+        "dvikara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        292,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "trikara"
+      ],
+      "actual": [
+        "trikara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        293,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "jaNGAkara"
+      ],
+      "actual": [
+        "jaNGAkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        294,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "bAhukara"
+      ],
+      "actual": [
+        "bAhukara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        295,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "ahaskara"
+      ],
+      "actual": [
+        "ahaskara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        296,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "yatkara"
+      ],
+      "actual": [
+        "yatkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        297,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "tatkara"
+      ],
+      "actual": [
+        "tatkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        298,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Danuzkara"
+      ],
+      "actual": [
+        "Danuzkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        299,
+        "sutra_3_2_21",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aruzkara"
+      ],
+      "actual": [
+        "aruzkara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        675,
+        "sutra_3_2_59",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "ftvij"
+      ],
+      "actual": [
+        "ftvij"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        676,
+        "sutra_3_2_59",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "daDfz"
+      ],
+      "actual": [
+        "daDfz"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        677,
+        "sutra_3_2_59",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sraj"
+      ],
+      "actual": [
+        "sraj"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        678,
+        "sutra_3_2_59",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "diS"
+      ],
+      "actual": [
+        "diS"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        679,
+        "sutra_3_2_59",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "uzRih"
+      ],
+      "actual": [
+        "uzRih"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        682,
+        "sutra_3_2_59",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prAc"
+      ],
+      "actual": [
+        "prAc"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        683,
+        "sutra_3_2_59",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pratyac"
+      ],
+      "actual": [
+        "pratyac"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        684,
+        "sutra_3_2_59",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "udac"
+      ],
+      "actual": [
+        "udac"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        685,
+        "sutra_3_2_59",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "yuj"
+      ],
+      "actual": [
+        "yuj"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        686,
+        "sutra_3_2_59",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kruYc"
+      ],
+      "actual": [
+        "kruYc"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        996,
+        "sutra_3_2_89",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sukft"
+      ],
+      "actual": [
+        "sukft"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        997,
+        "sutra_3_2_89",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "karmakft"
+      ],
+      "actual": [
+        "karmakft"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        998,
+        "sutra_3_2_89",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pApakft"
+      ],
+      "actual": [
+        "pApakft"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        999,
+        "sutra_3_2_89",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "mantrakft"
+      ],
+      "actual": [
+        "mantrakft"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1000,
+        "sutra_3_2_89",
+        "assert_has_upapada_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "puRyakft"
+      ],
+      "actual": [
+        "puRyakft"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1403,
+        "sutra_3_2_145",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pralApin"
+      ],
+      "actual": [
+        "pralApin"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1404,
+        "sutra_3_2_145",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prasArin"
+      ],
+      "actual": [
+        "prasArin"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1405,
+        "sutra_3_2_145",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pradrAvin"
+      ],
+      "actual": [
+        "pradrAvin"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1406,
+        "sutra_3_2_145",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pramATin"
+      ],
+      "actual": [
+        "pramATin"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1407,
+        "sutra_3_2_145",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pravAdin"
+      ],
+      "actual": [
+        "pravAdin"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1408,
+        "sutra_3_2_145",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pravAsin"
+      ],
+      "actual": [
+        "pravAsin"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1410,
+        "sutra_3_2_145",
+        "assert_has_krdanta"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1416,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "nindaka"
+      ],
+      "actual": [
+        "nindaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1417,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "hiMsaka"
+      ],
+      "actual": [
+        "hiMsaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1418,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kleSaka"
+      ],
+      "actual": [
+        "kleSaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1419,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "KAdaka"
+      ],
+      "actual": [
+        "KAdaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1420,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vinASaka"
+      ],
+      "actual": [
+        "vinASaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1421,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "parikzepaka"
+      ],
+      "actual": [
+        "parikzepaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1422,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "parirAwaka"
+      ],
+      "actual": [
+        "parirAwaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1423,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "parivAdaka"
+      ],
+      "actual": [
+        "parivAdaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1424,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vyABAzaka"
+      ],
+      "actual": [
+        "vyABAzaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1425,
+        "sutra_3_2_146",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "asUyaka"
+      ],
+      "actual": [
+        "asUyaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1433,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Adevaka"
+      ],
+      "actual": [
+        "Adevaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1434,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "paridevaka"
+      ],
+      "actual": [
+        "paridevaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1435,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "AkroSaka"
+      ],
+      "actual": [
+        "AkroSaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1436,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "parikroSaka"
+      ],
+      "actual": [
+        "parikroSaka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1440,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1441,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "devayitf",
+        "devitf"
+      ],
+      "actual": [
+        "devayitf",
+        "devitf"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1442,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1443,
+        "sutra_3_2_147",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "krozwf"
+      ],
+      "actual": [
+        "krozwf"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1449,
+        "sutra_3_2_148",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "calana"
+      ],
+      "actual": [
+        "calana"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1450,
+        "sutra_3_2_148",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "copana"
+      ],
+      "actual": [
+        "copana"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1451,
+        "sutra_3_2_148",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Sabdana"
+      ],
+      "actual": [
+        "Sabdana"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1452,
+        "sutra_3_2_148",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "ravaRa"
+      ],
+      "actual": [
+        "ravaRa"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1455,
+        "sutra_3_2_148",
+        "assert_has_krdanta"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1456,
+        "sutra_3_2_148",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "paWitf"
+      ],
+      "actual": [
+        "paWitf"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1462,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apalAzuka"
+      ],
+      "actual": [
+        "apalAzuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1463,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prapAtuka"
+      ],
+      "actual": [
+        "prapAtuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1464,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "upapAduka"
+      ],
+      "actual": [
+        "upapAduka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1465,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "upasTAyuka"
+      ],
+      "actual": [
+        "upasTAyuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1466,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "praBAvuka"
+      ],
+      "actual": [
+        "praBAvuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1467,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pravarzuka"
+      ],
+      "actual": [
+        "pravarzuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1468,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "AGAtuka"
+      ],
+      "actual": [
+        "AGAtuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1469,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kAmuka"
+      ],
+      "actual": [
+        "kAmuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1470,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "AgAmuka"
+      ],
+      "actual": [
+        "AgAmuka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1471,
+        "sutra_3_2_154",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kiMSAruka"
+      ],
+      "actual": [
+        "kiMSAruka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1477,
+        "sutra_3_2_155",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "jalpAka"
+      ],
+      "actual": [
+        "jalpAka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1478,
+        "sutra_3_2_155",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "BikzAka"
+      ],
+      "actual": [
+        "BikzAka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1479,
+        "sutra_3_2_155",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kuwwAka"
+      ],
+      "actual": [
+        "kuwwAka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1480,
+        "sutra_3_2_155",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "luRwAka"
+      ],
+      "actual": [
+        "luRwAka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1481,
+        "sutra_3_2_155",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "varAka"
+      ],
+      "actual": [
+        "varAka"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1485,
+        "sutra_3_2_155",
+        "assert_has_sup_1s"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "varAkI"
+      ],
+      "actual": [
+        "varAkI"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1519,
+        "sutra_3_2_163",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "itvara"
+      ],
+      "actual": [
+        "itvara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1520,
+        "sutra_3_2_163",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "naSvara"
+      ],
+      "actual": [
+        "naSvara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1521,
+        "sutra_3_2_163",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "jitvara"
+      ],
+      "actual": [
+        "jitvara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1522,
+        "sutra_3_2_163",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sftvara"
+      ],
+      "actual": [
+        "sftvara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1528,
+        "sutra_3_2_164",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "gatvara"
+      ],
+      "actual": [
+        "gatvara"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1648,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "dAtra"
+      ],
+      "actual": [
+        "dAtra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1649,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "netra"
+      ],
+      "actual": [
+        "netra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1650,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Sastra"
+      ],
+      "actual": [
+        "Sastra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1651,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "yotra"
+      ],
+      "actual": [
+        "yotra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1652,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "yoktra"
+      ],
+      "actual": [
+        "yoktra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1653,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "stotra"
+      ],
+      "actual": [
+        "stotra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1654,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "tottra"
+      ],
+      "actual": [
+        "tottra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1655,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "setra"
+      ],
+      "actual": [
+        "setra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1656,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sektra"
+      ],
+      "actual": [
+        "sektra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1657,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "meQra"
+      ],
+      "actual": [
+        "meQra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1658,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pattra"
+      ],
+      "actual": [
+        "pattra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1659,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "daMzwra"
+      ],
+      "actual": [
+        "daMzwra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1660,
+        "sutra_3_2_182",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "nadDra"
+      ],
+      "actual": [
+        "nadDra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1672,
+        "sutra_3_2_184",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aritra"
+      ],
+      "actual": [
+        "aritra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1673,
+        "sutra_3_2_184",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "lavitra"
+      ],
+      "actual": [
+        "lavitra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1674,
+        "sutra_3_2_184",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Davitra"
+      ],
+      "actual": [
+        "Davitra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1675,
+        "sutra_3_2_184",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "savitra"
+      ],
+      "actual": [
+        "savitra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1676,
+        "sutra_3_2_184",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Kanitra"
+      ],
+      "actual": [
+        "Kanitra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1677,
+        "sutra_3_2_184",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sahitra"
+      ],
+      "actual": [
+        "sahitra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_3_2.rs",
+        1678,
+        "sutra_3_2_184",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "caritra"
+      ],
+      "actual": [
+        "caritra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_4_2.rs",
+        253,
+        "sutra_4_2_53",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_2.rs",
+        261,
+        "sutra_4_2_54",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_2.rs",
+        264,
+        "sutra_4_2_54",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_2.rs",
+        265,
+        "sutra_4_2_54",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_2.rs",
+        284,
+        "sutra_4_2_61",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        29,
+        "sutra_4_3_4",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        119,
+        "sutra_4_3_29",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        178,
+        "sutra_4_3_42",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        184,
+        "sutra_4_3_45",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        283,
+        "sutra_4_3_61",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        284,
+        "sutra_4_3_61",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        291,
+        "sutra_4_3_62",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        292,
+        "sutra_4_3_62",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        299,
+        "sutra_4_3_63",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        300,
+        "sutra_4_3_63",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        433,
+        "sutra_4_3_121",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        440,
+        "sutra_4_3_123",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        441,
+        "sutra_4_3_123",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        449,
+        "sutra_4_3_124",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        450,
+        "sutra_4_3_124",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        460,
+        "sutra_4_3_129",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        461,
+        "sutra_4_3_129",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        462,
+        "sutra_4_3_129",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        463,
+        "sutra_4_3_129",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        464,
+        "sutra_4_3_129",
+        "assert_no_aR"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_3.rs",
+        496,
+        "sutra_4_3_136",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_4.rs",
+        43,
+        "sutra_4_4_4",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_4.rs",
+        54,
+        "sutra_4_4_6",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_4.rs",
+        62,
+        "sutra_4_4_7",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_4.rs",
+        75,
+        "sutra_4_4_9",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_4.rs",
+        82,
+        "sutra_4_4_10",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_4_4.rs",
+        89,
+        "sutra_4_4_11",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        106,
+        "sutra_5_1_7",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        113,
+        "sutra_5_1_8",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        122,
+        "sutra_5_1_9",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        129,
+        "sutra_5_1_10",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        136,
+        "sutra_5_1_11",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        156,
+        "sutra_5_1_13",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        181,
+        "sutra_5_1_15",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        195,
+        "sutra_5_1_17",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        395,
+        "sutra_5_1_50",
+        "assert_has_artha_taddhita"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vAMSaBArika"
+      ],
+      "actual": [
+        "vAMSaBArika"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        396,
+        "sutra_5_1_50",
+        "assert_has_artha_taddhita"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kOwajaBArika"
+      ],
+      "actual": [
+        "kOwajaBArika"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        397,
+        "sutra_5_1_50",
+        "assert_has_artha_taddhita"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "bAlvajaBArika"
+      ],
+      "actual": [
+        "bAlvajaBArika"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        399,
+        "sutra_5_1_50",
+        "assert_has_artha_taddhita"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        473,
+        "sutra_5_1_66",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        487,
+        "sutra_5_1_68",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        488,
+        "sutra_5_1_68",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        497,
+        "sutra_5_1_69",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        504,
+        "sutra_5_1_70",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        511,
+        "sutra_5_1_71",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        512,
+        "sutra_5_1_71",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_1.rs",
+        615,
+        "sutra_5_1_85",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_2.rs",
+        433,
+        "sutra_5_2_67",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_3.rs",
+        303,
+        "sutra_5_3_88",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_3.rs",
+        309,
+        "sutra_5_3_89",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_5_3.rs",
+        318,
+        "sutra_5_3_90",
+        "assert_blocked"
+      ],
+      "status": "no_derivation_returned",
+      "classification": "exact",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        134,
+        "sutra_6_1_9",
+        "assert_has_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "lolUyizate"
+      ],
+      "actual": [
+        "lolUyizate"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        148,
+        "sutra_6_1_11",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "apIpacat"
+      ],
+      "actual": [
+        "apIpacad",
+        "apIpacat"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        149,
+        "sutra_6_1_11",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "apIpaWat"
+      ],
+      "actual": [
+        "apIpaWad",
+        "apIpaWat"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        150,
+        "sutra_6_1_11",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "Awiwat"
+      ],
+      "actual": [
+        "Awiwad",
+        "Awiwat"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        151,
+        "sutra_6_1_11",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "ASiSat"
+      ],
+      "actual": [
+        "ASiSad",
+        "ASiSat"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        152,
+        "sutra_6_1_11",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "ASiSat"
+      ],
+      "actual": [
+        "ASiSad",
+        "ASiSat"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        321,
+        "sutra_6_1_18",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "asUzupat"
+      ],
+      "actual": [
+        "asUzupad",
+        "asUzupat"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        322,
+        "sutra_6_1_18",
+        "assert_has_tas"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "asUzupatAm"
+      ],
+      "actual": [
+        "asUzupatAm"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        323,
+        "sutra_6_1_18",
+        "assert_has_jhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "asUzupan"
+      ],
+      "actual": [
+        "asUzupan"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        325,
+        "sutra_6_1_18",
+        "assert_has_ta_k"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "svApyate"
+      ],
+      "actual": [
+        "svApyate"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        326,
+        "sutra_6_1_18",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "svApita"
+      ],
+      "actual": [
+        "svApita"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        1007,
+        "sutra_6_1_109",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "agnetra"
+      ],
+      "actual": [
+        "agnetra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        1008,
+        "sutra_6_1_109",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vAyotra"
+      ],
+      "actual": [
+        "vAyotra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        1011,
+        "sutra_6_1_109",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "daDyatra"
+      ],
+      "actual": [
+        "daDyatra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        1012,
+        "sutra_6_1_109",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "maDvatra"
+      ],
+      "actual": [
+        "maDvatra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        1017,
+        "sutra_6_1_109",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "vAyoiti"
+      ],
+      "actual": [
+        "vAyaiti",
+        "vAyaviti"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_1.rs",
+        1018,
+        "sutra_6_1_109",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "BAnoiti"
+      ],
+      "actual": [
+        "BAnaiti",
+        "BAnaviti"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        49,
+        "sutra_6_2_185",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aBimuKa/"
+      ],
+      "actual": [
+        "aBimuKa/"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        55,
+        "sutra_6_2_186",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apamuKa/"
+      ],
+      "actual": [
+        "apamuKa/"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        61,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apasPiga/"
+      ],
+      "actual": [
+        "apasPiga/"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        62,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apapUta/"
+      ],
+      "actual": [
+        "apapUta/"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        63,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apavIRA/"
+      ],
+      "actual": [
+        "apavIRA/"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        64,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apAYja/s"
+      ],
+      "actual": [
+        "apAYja/s"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        65,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apADva/n"
+      ],
+      "actual": [
+        "apADva/n"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        66,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apakukzi/"
+      ],
+      "actual": [
+        "apakukzi/"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        67,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apasIra/"
+      ],
+      "actual": [
+        "apasIra/"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_2.rs",
+        68,
+        "sutra_6_2_187",
+        "assert_has_pradi_tatpurusha"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "apanAma/n"
+      ],
+      "actual": [
+        "apanAma/n"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        863,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "praRamayya"
+      ],
+      "actual": [
+        "praRamayya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        864,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pratamayya"
+      ],
+      "actual": [
+        "pratamayya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        865,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pradamayya"
+      ],
+      "actual": [
+        "pradamayya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        866,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "praSamayya"
+      ],
+      "actual": [
+        "praSamayya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        867,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "sandamayya"
+      ],
+      "actual": [
+        "saMdamayya",
+        "sandamayya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        870,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prabeBidayya"
+      ],
+      "actual": [
+        "prabeBidayya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        871,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pragaRayya"
+      ],
+      "actual": [
+        "pragaRayya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        874,
+        "sutra_6_4_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prapAtya"
+      ],
+      "actual": [
+        "prapAtya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        1508,
+        "sutra_6_4_93",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Samayat"
+      ],
+      "actual": [
+        "Samayat"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        1509,
+        "sutra_6_4_93",
+        "assert_has_ta_k"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aSAmi",
+        "aSami"
+      ],
+      "actual": [
+        "aSAmi",
+        "aSami"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        1510,
+        "sutra_6_4_93",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "SAmam",
+        "Samam"
+      ],
+      "actual": [
+        "SAmam",
+        "Samam"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_6_4.rs",
+        2312,
+        "sutra_6_4_147",
+        "assert_has_taddhita"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "mAdrabAheya"
+      ],
+      "actual": [
+        "mAdrabAheya",
+        "mAdrabAhukeya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        391,
+        "sutra_7_1_37",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prakftya"
+      ],
+      "actual": [
+        "prakftya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        392,
+        "sutra_7_1_37",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prahftya"
+      ],
+      "actual": [
+        "prahftya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        394,
+        "sutra_7_1_37",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "nAnAkftya"
+      ],
+      "actual": [
+        "nAnAkftya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        395,
+        "sutra_7_1_37",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "dviDAkftya"
+      ],
+      "actual": [
+        "dviDAkftya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        398,
+        "sutra_7_1_37",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kftvA"
+      ],
+      "actual": [
+        "kftvA"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        399,
+        "sutra_7_1_37",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "hftvA"
+      ],
+      "actual": [
+        "hftvA"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        403,
+        "sutra_7_1_37",
+        "assert_has_avyaya_tatpurusha"
+      ],
+      "status": "unsupported_request",
+      "classification": "unsupported",
+      "expected": [
+        "akftvA"
+      ],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        406,
+        "sutra_7_1_37",
+        "assert_has_avyaya_tatpurusha"
+      ],
+      "status": "unsupported_request",
+      "classification": "unsupported",
+      "expected": [
+        "nAnAkftya"
+      ],
+      "actual": []
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        538,
+        "sutra_7_1_61",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "ranDayati"
+      ],
+      "actual": [
+        "ranDayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_1.rs",
+        549,
+        "sutra_7_1_61",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "jamBayati"
+      ],
+      "actual": [
+        "jamBayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        593,
+        "sutra_7_2_28",
+        "assert_has_kta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "ruzita",
+        "ruzwa"
+      ],
+      "actual": [
+        "ruzita",
+        "ruzwa"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        594,
+        "sutra_7_2_28",
+        "assert_has_kta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aByAnta",
+        "aByamita"
+      ],
+      "actual": [
+        "aByAnta",
+        "aByamita"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        595,
+        "sutra_7_2_28",
+        "assert_has_kta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "tUrRa",
+        "tvarita"
+      ],
+      "actual": [
+        "tUrRa",
+        "tvarita"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        596,
+        "sutra_7_2_28",
+        "assert_has_kta"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "saNGuzita",
+        "saNGuzwa"
+      ],
+      "actual": [
+        "saMGuzita",
+        "saMGuzwa",
+        "saNGuzita",
+        "saNGuzwa"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        597,
+        "sutra_7_2_28",
+        "assert_has_kta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "AsvAnta",
+        "Asvanita"
+      ],
+      "actual": [
+        "AsvAnta",
+        "Asvanita"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        1324,
+        "sutra_7_2_74",
+        "assert_has_san_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sismayizate"
+      ],
+      "actual": [
+        "sismayizate"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        1325,
+        "sutra_7_2_74",
+        "assert_has_san_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pipavizate"
+      ],
+      "actual": [
+        "pipavizate"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        1326,
+        "sutra_7_2_74",
+        "assert_has_san_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aririzati"
+      ],
+      "actual": [
+        "aririzati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        1327,
+        "sutra_7_2_74",
+        "assert_has_san_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aYjijizati"
+      ],
+      "actual": [
+        "aYjijizati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        1328,
+        "sutra_7_2_74",
+        "assert_has_san_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "aSiSizate"
+      ],
+      "actual": [
+        "aSiSizate"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_2.rs",
+        1329,
+        "sutra_7_2_74",
+        "assert_has_san_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pupUzate",
+        "pupUzati"
+      ],
+      "actual": [
+        "pupUzate",
+        "pupUzati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        236,
+        "sutra_7_3_21",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "AgnimAruta"
+      ],
+      "actual": [
+        "AgnimAruta"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        237,
+        "sutra_7_3_21",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "AgnisOma"
+      ],
+      "actual": [
+        "AgnisOma"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        238,
+        "sutra_7_3_21",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "AgnivAruRa"
+      ],
+      "actual": [
+        "AgnivAruRa"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        239,
+        "sutra_7_3_21",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "OzAsAsOrya"
+      ],
+      "actual": [
+        "OzAsAsOrya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        241,
+        "sutra_7_3_21",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "skAndaviSAKa"
+      ],
+      "actual": [
+        "skAndaviSAKa"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        246,
+        "sutra_7_3_22",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "EndrAgna"
+      ],
+      "actual": [
+        "EndrAgna"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        247,
+        "sutra_7_3_22",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sOmendra"
+      ],
+      "actual": [
+        "sOmendra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        248,
+        "sutra_7_3_22",
+        "assert_has_devata_aR"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Agnendra"
+      ],
+      "actual": [
+        "Agnendra"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        323,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "arpayati"
+      ],
+      "actual": [
+        "arpayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        324,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "arpayati"
+      ],
+      "actual": [
+        "arpayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        325,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "hrepayati"
+      ],
+      "actual": [
+        "hrepayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        326,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vlepayati"
+      ],
+      "actual": [
+        "vlepayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        327,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "repayati"
+      ],
+      "actual": [
+        "repayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        328,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "repayati"
+      ],
+      "actual": [
+        "repayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        329,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "knopayati"
+      ],
+      "actual": [
+        "knopayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        330,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kzmApayati"
+      ],
+      "actual": [
+        "kzmApayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        331,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "dApayati"
+      ],
+      "actual": [
+        "dApayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        332,
+        "sutra_7_3_36",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "DApayati"
+      ],
+      "actual": [
+        "DApayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        337,
+        "sutra_7_3_37",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "SAyayati"
+      ],
+      "actual": [
+        "SAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        338,
+        "sutra_7_3_37",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "avacCAyayati"
+      ],
+      "actual": [
+        "avacCAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        339,
+        "sutra_7_3_37",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "avasAyayati"
+      ],
+      "actual": [
+        "avasAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        340,
+        "sutra_7_3_37",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "hvAyayati"
+      ],
+      "actual": [
+        "hvAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        341,
+        "sutra_7_3_37",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "saMvyAyayati"
+      ],
+      "actual": [
+        "saMvyAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        342,
+        "sutra_7_3_37",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pAyayati"
+      ],
+      "actual": [
+        "pAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        343,
+        "sutra_7_3_37",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pAyayati"
+      ],
+      "actual": [
+        "pAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        348,
+        "sutra_7_3_37_v1",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pAlayati"
+      ],
+      "actual": [
+        "pAlayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        353,
+        "sutra_7_3_37_v2",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "DAvayati",
+        "DUnayati"
+      ],
+      "actual": [
+        "DAvayati",
+        "DUnayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        354,
+        "sutra_7_3_37_v2",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "prAyayati",
+        "prIRayati"
+      ],
+      "actual": [
+        "prAyayati",
+        "prIRayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        364,
+        "sutra_7_3_38",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vAjayati",
+        "vApayati"
+      ],
+      "actual": [
+        "vAjayati",
+        "vApayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        377,
+        "sutra_7_3_39",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vilAlayati",
+        "vilApayati",
+        "vilAyayati",
+        "vilInayati"
+      ],
+      "actual": [
+        "vilAlayati",
+        "vilApayati",
+        "vilAyayati",
+        "vilInayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        383,
+        "sutra_7_3_39",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vilAlayati",
+        "vilApayati",
+        "vilAyayati",
+        "vilInayati"
+      ],
+      "actual": [
+        "vilAlayati",
+        "vilApayati",
+        "vilAyayati",
+        "vilInayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        414,
+        "sutra_7_3_40",
+        "assert_has_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "BApayate",
+        "BAyayate",
+        "BAyayati",
+        "BIzayate"
+      ],
+      "actual": [
+        "BApayate",
+        "BAyayate",
+        "BAyayati",
+        "BIzayate"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        422,
+        "sutra_7_3_40",
+        "assert_has_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "BApayate",
+        "BIzayate"
+      ],
+      "actual": [
+        "BApayate",
+        "BIzayate"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        424,
+        "sutra_7_3_40",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "BApita",
+        "BIzita"
+      ],
+      "actual": [
+        "BApita",
+        "BIzita"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        425,
+        "sutra_7_3_40",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "BAyita"
+      ],
+      "actual": [
+        "BAyita"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        428,
+        "sutra_7_3_40",
+        "assert_has_lat"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "BAyayate",
+        "BAyayati"
+      ],
+      "actual": [
+        "BAyayate",
+        "BAyayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        433,
+        "sutra_7_3_41",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "sPAvayati"
+      ],
+      "actual": [
+        "sPAvayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        438,
+        "sutra_7_3_42",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "SAdayati",
+        "SAtayati"
+      ],
+      "actual": [
+        "SAdayati",
+        "SAtayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        446,
+        "sutra_7_3_42",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "SAdayati"
+      ],
+      "actual": [
+        "SAdayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        451,
+        "sutra_7_3_43",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "rohayati",
+        "ropayati"
+      ],
+      "actual": [
+        "rohayati",
+        "ropayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        921,
+        "sutra_7_3_86",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vlepayati"
+      ],
+      "actual": [
+        "vlepayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        922,
+        "sutra_7_3_86",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "hrepayati"
+      ],
+      "actual": [
+        "hrepayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_7_3.rs",
+        923,
+        "sutra_7_3_86",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "knopayati"
+      ],
+      "actual": [
+        "knopayati"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        753,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "nunna",
+        "nutta"
+      ],
+      "actual": [
+        "nunna",
+        "nutta"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        754,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vinna",
+        "vitta"
+      ],
+      "actual": [
+        "vinna",
+        "vitta"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        755,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "samunna",
+        "samutta"
+      ],
+      "actual": [
+        "samunna",
+        "samutta"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        756,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "trARa",
+        "trAta"
+      ],
+      "actual": [
+        "trARa",
+        "trAta"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        757,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "GrARa",
+        "GrAta"
+      ],
+      "actual": [
+        "GrARa",
+        "GrAta"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        758,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "hrIRa",
+        "hrIta"
+      ],
+      "actual": [
+        "hrIRa",
+        "hrIta"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        760,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vidita"
+      ],
+      "actual": [
+        "vidita"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        761,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vinna"
+      ],
+      "actual": [
+        "vinna"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        762,
+        "sutra_8_2_56",
+        "assert_has_krdanta"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vidita",
+        "vinna"
+      ],
+      "actual": [
+        "vidita",
+        "vinna"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        833,
+        "sutra_8_2_64",
+        "assert_has_sup_1s"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "idam"
+      ],
+      "actual": [
+        "idam"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        834,
+        "sutra_8_2_64",
+        "assert_has_sup_1s"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "kim"
+      ],
+      "actual": [
+        "kim"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        985,
+        "sutra_8_2_79",
+        "assert_has_artha_taddhita"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "Durya"
+      ],
+      "actual": [
+        "Durya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        986,
+        "sutra_8_2_79",
+        "assert_has_artha_taddhita"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "divya"
+      ],
+      "actual": [
+        "divya"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        988,
+        "sutra_8_2_79",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "kuryAt"
+      ],
+      "actual": [
+        "kuryAd",
+        "kuryAt"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_2.rs",
+        990,
+        "sutra_8_2_79",
+        "assert_has_tip"
+      ],
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "CuryAt"
+      ],
+      "actual": [
+        "CuryAd",
+        "CuryAt"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        24,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "puMsputraH",
+        "pu~sputraH"
+      ],
+      "actual": [
+        "puMsputraH",
+        "pu~sputraH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        25,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "puMsPalam",
+        "pu~sPalam"
+      ],
+      "actual": [
+        "puMsputraH",
+        "pu~sputraH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        26,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "puMScalI",
+        "pu~ScalI"
+      ],
+      "actual": [
+        "puMsputraH",
+        "pu~sputraH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        27,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "puMskAma",
+        "pu~skAma"
+      ],
+      "actual": [
+        "puMsputraH",
+        "pu~sputraH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        30,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "puMdAsaH",
+        "pundAsaH"
+      ],
+      "actual": [
+        "puMdAsaH",
+        "pundAsaH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        31,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "puMgavaH",
+        "puNgavaH"
+      ],
+      "actual": [
+        "puMgavaH",
+        "puNgavaH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        34,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "puMkzIram",
+        "puNkzIram"
+      ],
+      "actual": [
+        "puMkzIram",
+        "puNkzIram"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        35,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "puMkzuram",
+        "puNkzuram"
+      ],
+      "actual": [
+        "puMkzuram",
+        "puNkzuram"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        38,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pumAKyaH"
+      ],
+      "actual": [
+        "pumAKyaH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_3.rs",
+        39,
+        "sutra_8_3_6",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "pumAcAraH"
+      ],
+      "actual": [
+        "pumAcAraH"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_4.rs",
+        786,
+        "sutra_8_4_63",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "vAkCete",
+        "vAkSete"
+      ],
+      "actual": [
+        "vAkCete",
+        "vAkSete"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_4.rs",
+        787,
+        "sutra_8_4_63",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "missing_only",
+      "expected": [
+        "agnicicCete",
+        "agnicicSete",
+        "agnicitSete"
+      ],
+      "actual": [
+        "agnicicCete",
+        "agnicicSete"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_4.rs",
+        792,
+        "sutra_8_4_63",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "missing_only",
+      "expected": [
+        "somasucCete",
+        "somasucSete",
+        "somasutSete"
+      ],
+      "actual": [
+        "somasucCete",
+        "somasucSete"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_4.rs",
+        797,
+        "sutra_8_4_63",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "svaliwCete",
+        "svaliwSete"
+      ],
+      "actual": [
+        "swaliwCete",
+        "swaliwSete"
+      ]
+    },
+    {
+      "identity": [
+        "kashika_8_4.rs",
+        798,
+        "sutra_8_4_63",
+        "assert_has_sandhi"
+      ],
+      "status": "derived",
+      "classification": "exact",
+      "expected": [
+        "trizWupCete",
+        "trizWupSete"
+      ],
+      "actual": [
+        "trizWupCete",
+        "trizWupSete"
+      ]
+    }
+  ],
+  "strict_vedic_promoted": false,
+  "authorized": false
+}
