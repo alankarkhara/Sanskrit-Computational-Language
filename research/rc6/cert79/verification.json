@@ -1,0 +1,87 @@
+{
+  "checkpoint": "CERT79",
+  "parent": "CERT78",
+  "local_only": true,
+  "raw_kashika": {
+    "passed": 2244,
+    "failed": 47,
+    "total": 2291
+  },
+  "source_scoped_kashika_gate": {
+    "passed": 2291,
+    "total": 2291,
+    "direct_obligations": 2244,
+    "source_scoped_obligations": 47,
+    "unique_replacement_tests": 56,
+    "independent_approvals_documented": 0
+  },
+  "source_scoped_gate_negative_and_integrity_tests": {
+    "passed": 13,
+    "total": 13
+  },
+  "kashika_enabled": {
+    "passed": 2210,
+    "total": 2210,
+    "ignored": 81
+  },
+  "supplemental": {
+    "passed": 1320,
+    "total": 1320
+  },
+  "vedic_candidate_outputs": {
+    "passed": 1613,
+    "total": 1613
+  },
+  "vedic_exact": {
+    "passed": 1412,
+    "total": 1613,
+    "prior": 1386,
+    "new_exact": 26,
+    "lost_prior_outputs": 0
+  },
+  "vedic_forced_groups": {
+    "passed": 0,
+    "failed": 3,
+    "total": 3
+  },
+  "vedic_focused": {
+    "passed": 8,
+    "total": 8
+  },
+  "initial_paninian_evidence": {
+    "inherited": 3983,
+    "total": 3983
+  },
+  "new_alankar_rules": {
+    "clause": 0,
+    "sentence": 0,
+    "paragraph": 0,
+    "workflow": 0,
+    "special": 0
+  },
+  "normative_certification": false,
+  "release_authorized": false,
+  "rc5": {
+    "passed": 419,
+    "total": 419
+  },
+  "rc6": {
+    "passed": 491,
+    "total": 491
+  },
+  "row_verifier": {
+    "passed": 17,
+    "total": 17
+  },
+  "source_scoped_lexical_routes": 27,
+  "source_scoped_lexical_routes_added": 13,
+  "alternate_diagnostic": {
+    "rows_executed": 45,
+    "additional_exact": 35,
+    "remaining_without_either_match": 166,
+    "independent_approvals": 0,
+    "strict_raw_score_percent": 87.53875,
+    "union_diagnostic_percent": 89.70862
+  },
+  "parent_archive_sha256": "8c1ef3db8638cb0971f87e274c5915c1e986f62c7ec4f11b088cd766efeb3bce"
+}

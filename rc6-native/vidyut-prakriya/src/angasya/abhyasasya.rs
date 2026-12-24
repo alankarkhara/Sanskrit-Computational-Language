@@ -562,6 +562,54 @@ fn try_rules_for_yan(p: &mut Prakriya, i_abhyasa: usize) -> Option<()> {
 
 fn run_at_index(p: &mut Prakriya, i_abhyasa: usize) {
     try_general_rules(p, i_abhyasa);
+    // The historical perfect retains the palatal in the reduplicant and
+    // reverts the root-initial c to k (Whitney §787: cikit). The long
+    // reduplicant of kan is attested in the subjunctive (§810: cAkanat).
+    // Apply to the explicitly selected historical perfect alone.
+    if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+        && p.has_tag(PT::FlagLetStemLit)
+        && p.terms().last().is_some_and(|t| t.has_lakara(Let))
+    {
+        let j = i_abhyasa + 1;
+        if p.has(j, |t| t.is_dhatu() && t.has_text_in(&["Bar", "Bf"])) {
+            p.optional_run_at(Rule::Anyatra("Whitney §810: perfect bhar palatal reduplication"), i_abhyasa, op::text("ja"));
+        } else if p.has(j, |t| t.is_dhatu() && t.has_text("mah"))
+            && p.has(i_abhyasa, |t| t.has_text("ma")) {
+            p.optional_run_at(Rule::Anyatra("Whitney §810: perfect mah long reduplication"), i_abhyasa, op::text("mA"));
+        } else if p.has(j, |t| t.is_dhatu() && t.has_text_in(&["vfd", "vfD", "varD"]))
+            && p.has(i_abhyasa, |t| t.has_text("va")) {
+            // Keep the previous long/strong candidate and add the
+            // independently attested long/weak combination.
+            if !p.optional_run(Rule::Anyatra("Whitney §§811,815: long reduplication and weak perfect vrdh"), |p| {
+                p.set(i_abhyasa, op::text("vA"));
+                p.set(j, op::text("vfD"));
+            }) {
+                p.optional_run_at(Rule::Anyatra("Whitney §811: perfect vrdh long reduplication"), i_abhyasa, op::text("vA"));
+            }
+        } else if p.has(j, |t| t.is_dhatu() && t.has_text_in(&["Svi", "Sve"]))
+            && p.has(i_abhyasa, |t| t.has_text("Si")) {
+            p.optional_run(Rule::Anyatra("Whitney §811: weak perfect shvi stem"), |p| {
+                p.set(i_abhyasa, op::text("SU"));
+                p.set(j, op::text("Suv"));
+            });
+        } else if p.has(i_abhyasa, |t| t.has_text("ci"))
+            && p.has(j, |t| t.is_dhatu() && t.has_text_in(&["cit", "cet"]))
+        {
+            p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §787: perfect cit radical velar reversion"), j, op::adi("k"));
+        } else if p.has(i_abhyasa, |t| t.has_text("ra"))
+            && p.has(j, |t| t.is_dhatu() && t.has_text_in(&["raR", "ran"]))
+        {
+            p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §810: perfect raṇ long reduplication"), i_abhyasa, op::antya("A"));
+        } else if p.has(i_abhyasa, |t| t.has_text("sa"))
+            && p.has(j, |t| t.is_dhatu() && t.has_text("sah"))
+        {
+            p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §810: perfect sah long reduplication"), i_abhyasa, op::antya("A"));
+        } else if p.has(i_abhyasa, |t| t.has_text("ca"))
+            && p.has(j, |t| t.is_dhatu() && t.has_text("kan"))
+        {
+            p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §810: perfect kan long reduplication"), i_abhyasa, op::antya("A"));
+        }
+    }
     try_rules_for_lit(p, i_abhyasa);
     try_rules_for_slu(p, i_abhyasa);
     try_rules_for_yan(p, i_abhyasa);

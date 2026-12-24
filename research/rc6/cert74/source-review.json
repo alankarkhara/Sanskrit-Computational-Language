@@ -1,0 +1,290 @@
+{
+  "schema": "SCL-CERT74-source-route-review-v1",
+  "common_sources": {
+    "whitney_roots": "https://gretil.sub.uni-goettingen.de/gretil_elib/Whi885__Whitney_Roots-ACCENTED.pdf",
+    "whitney_grammar_xiv": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_XIV",
+    "whitney_grammar_ix": "https://en.wikisource.org/wiki/Sanskrit_Grammar_(Whitney)/Chapter_IX"
+  },
+  "routes": [
+    {
+      "lemma": "apasy",
+      "route_type": "preformed nominal verb",
+      "evidence": "Apte apasyati, https://sanskritdictionary.com/?q=apasya",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "cikits",
+      "route_type": "desiderative and preformed lexical stem",
+      "evidence": "Whitney, Roots, cit p.48; Grammar ch. XIV",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "duvasy",
+      "route_type": "preformed nominal verb",
+      "evidence": "Apte duvasyati, https://www.sanskritdictionary.com/?q=vasya",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "dīdī",
+      "route_type": "Vedic root, not dīdhī",
+      "evidence": "Whitney, Roots, 2 dī/dīdī p.74; Grammar ch. IX",
+      "source_rows": 12,
+      "exact": 9,
+      "mismatch": 3,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "johav",
+      "route_type": "typed intensive candidates",
+      "evidence": "Whitney, Roots, hvā p.207; johuvanta attested",
+      "source_rows": 1,
+      "exact": 0,
+      "mismatch": 1,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "jū",
+      "route_type": "Vedic root, two present classes tested",
+      "evidence": "Whitney, Roots, jū p.55",
+      "source_rows": 2,
+      "exact": 0,
+      "mismatch": 2,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "kalpay",
+      "route_type": "malformed root annotation repair proposal",
+      "evidence": "Whitney, Roots, causative stem kalpaya, p.235; edition root 01.0866",
+      "source_rows": 3,
+      "exact": 3,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "kūḍay",
+      "route_type": "typed causative and preformed stem",
+      "evidence": "Whitney, Roots, kūḍ/kūl; corpus explicit root",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "kﾱp",
+      "route_type": "malformed raw annotation repair proposal",
+      "evidence": "Rigveda 10.157.2 padapāṭha, https://indike.org/pramana/in.veda.samhita.rg%21padapatha.10.157 ; correct cīkḷpāti attested",
+      "source_rows": 1,
+      "exact": 0,
+      "mismatch": 1,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "marcay",
+      "route_type": "typed causative and preformed stem",
+      "evidence": "Whitney, Roots, mṛc p.125; marcayati",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "mikṣ",
+      "route_type": "independent reduplicating root candidate",
+      "evidence": "Whitney, Grammar ch. XIV §1034; source analysis of mimikṣ forms; morphology label may differ",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "nijūrv",
+      "route_type": "lexical root with annotation prefix",
+      "evidence": "Whitney, Roots, jurv p.55; corpus explicit ni",
+      "source_rows": 2,
+      "exact": 2,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "nīḍay",
+      "route_type": "preformed nominal verb",
+      "evidence": "MW nīḍaya https://www.wisdomlib.org/definition/nidaya ; middle voice",
+      "source_rows": 1,
+      "exact": 0,
+      "mismatch": 1,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "paryaṅkhay",
+      "route_type": "typed causative and preformed stem",
+      "evidence": "corpus explicit aṅkh and pari; independent root classification pending",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "pradīdī",
+      "route_type": "Vedic root + annotated prefix",
+      "evidence": "Whitney, Roots, 2 dī/dīdī; corpus explicit pra",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "pṛtany",
+      "route_type": "preformed nominal verb",
+      "evidence": "Whitney, Grammar ch. XIV, pṛtanā/pṛtanyati",
+      "source_rows": 2,
+      "exact": 2,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "sapary",
+      "route_type": "preformed nominal verb",
+      "evidence": "MW saparya, https://sanskritdictionary.com/?q=saparya ; original nominal base uncertain",
+      "source_rows": 3,
+      "exact": 3,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "saraṇy",
+      "route_type": "preformed nominal verb",
+      "evidence": "MW/Macdonell saraṇya, https://kosha.sanskrit.today/word/sa/सरण्य",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "sā",
+      "route_type": "edition-root ambiguity",
+      "evidence": "Whitney, Roots, section 1 sā/si; sā/san; multiple existing-root candidates; no exact output",
+      "source_rows": 1,
+      "exact": 0,
+      "mismatch": 1,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "uruṣy",
+      "route_type": "preformed nominal verb with ambiguous etymology",
+      "evidence": "MW uruṣya, https://www.sanskritdictionary.com/?iencoding=slp1&lang=&q=u%E1%B9%A3ya",
+      "source_rows": 2,
+      "exact": 2,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "vadh",
+      "route_type": "edition han + Vedic lexical variant",
+      "evidence": "Whitney, Roots, vadh/badh p.150; MW vadh entry; source supports aorist usage",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "vanuṣy",
+      "route_type": "preformed nominal verb",
+      "evidence": "MW vanuṣya, https://www.wisdomlib.org/definition/vanushya",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "varey",
+      "route_type": "preformed nominal verb",
+      "evidence": "MW vareya https://sanskritdictionary.com/vareya/202277/1",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "vasūy",
+      "route_type": "preformed nominal verb",
+      "evidence": "Whitney, Grammar ch. XIV vasūyati",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "vīḍay",
+      "route_type": "typed causative and preformed stem",
+      "evidence": "Whitney, Roots, vīḍ; corpus explicit root",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "śnath",
+      "route_type": "Vedic root",
+      "evidence": "Whitney, Roots, śnath, present classes 2/1",
+      "source_rows": 1,
+      "exact": 1,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "śravasy",
+      "route_type": "preformed lexical stem",
+      "evidence": "corpus annotation; śravas nominal source hypothesis; independent verb source review pending",
+      "source_rows": 4,
+      "exact": 4,
+      "mismatch": 0,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    },
+    {
+      "lemma": "śruṣ",
+      "route_type": "Vedic secondary root",
+      "evidence": "Whitney, Roots, śruṣ; derived historically from śru s-aorist",
+      "source_rows": 1,
+      "exact": 0,
+      "mismatch": 1,
+      "status": "developer_candidate_only",
+      "independent_fixture_approval": false
+    }
+  ]
+}

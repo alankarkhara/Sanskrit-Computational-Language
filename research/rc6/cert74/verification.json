@@ -1,0 +1,54 @@
+{
+  "source_checkpoint": "CERT73",
+  "checkpoint": "CERT74",
+  "local_only": true,
+  "rc5": {
+    "passed": 419,
+    "total": 419
+  },
+  "rc6": {
+    "passed": 491,
+    "total": 491
+  },
+  "supplemental": {
+    "passed": 1320,
+    "total": 1320,
+    "ignored": 37
+  },
+  "kashika_enabled": {
+    "passed": 2210,
+    "total": 2210,
+    "ignored": 81
+  },
+  "kashika_forced": {
+    "passed": 2244,
+    "total": 2291,
+    "failed": 47
+  },
+  "vedic_focused": {
+    "passed": 3,
+    "total": 3
+  },
+  "vedic_forced": {
+    "passed": 0,
+    "total": 3,
+    "failed": 3
+  },
+  "ledger": {
+    "passed": 6,
+    "total": 6
+  },
+  "cert73_replay": {
+    "identical_rows": 1613
+  },
+  "vedic_candidate_availability": {
+    "passed": 1613,
+    "total": 1613
+  },
+  "vedic_exact": {
+    "passed": 920,
+    "total": 1613
+  },
+  "new_alankar_rules": 0,
+  "independent_fixture_approvals_added": 0
+}

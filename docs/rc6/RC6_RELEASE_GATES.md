@@ -103,3 +103,7 @@ readiness on all gates never publishes a release.
 
 No release tags, releases, announcements or public RC5 modifications are made
 by this research checkpoint.
+
+## CERT84 additive-suite transcript compatibility
+
+The versioned additive suite identities are in [the CERT84 inventory](../../research/rc6/cert84/additive-suites.json). The parser reads the original two regression suites and exact additional named research suites, rejects unknown or missing suites based on CI job steps, and retains the original forced status and ignore-limit checks. This is a collector repair, not a change to release acceptance thresholds.

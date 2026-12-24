@@ -375,7 +375,31 @@ fn run_valadau_ardhadhatuke_before_attva_for_term(ip: &mut ItPrakriya) -> Option
             ip.try_add("7.2.70");
         }
     } else if n.last().is(V::sic) {
-        if anga.has_text("anj") {
+        // Whitney §893 attests the unaugmented s-series for these roots.
+        // The profile is limited to the actual aorist-stem subjunctive;
+        // classical 7.2.72–73 and indicative aorists remain untouched.
+        if ip.p.is_chandasi()
+            && ip.p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && ip.p.has_tag(PT::FlagLetStemLun)
+            && ip.p.terms().last()?.has_lakara(Let)
+            && anga.has_text_in(&["yam", "nam", "man", "stu", "rA"])
+        {
+            ip.try_block(Anyatra("Whitney Sanskrit Grammar §893: attested Vedic s-aorist without iT"));
+        } else if ip.p.is_chandasi()
+            && ip.p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && ip.p.has_tag(PT::FlagLetStemLun)
+            && ip.p.terms().last()?.has_lakara(Let)
+            && anga.has_text_in(&["pf", "pF"])
+        {
+            ip.optional_try_add(Anyatra("Monier-Williams s.v. pṛ: Vedic iṣ-aorist pāriṣat"));
+        } else if ip.p.is_chandasi()
+            && ip.p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && ip.p.has_tag(PT::FlagLetStemLun)
+            && ip.p.terms().last()?.has_lakara(Let)
+            && anga.has_text_in(&["mad", "van", "sah", "Cand", "DA", "De", "trA"])
+        {
+            ip.optional_try_block(Anyatra("Whitney Sanskrit Grammar §893: attested s-aorist without iT"));
+        } else if anga.has_text("anj") {
             ip.try_add("7.2.71");
         } else if ip.p.terms().last()?.is_parasmaipada() {
             if anga.has_u_in(&["zwu\\Y", "zu\\Y", "DUY"]) {
@@ -837,7 +861,19 @@ pub fn run_after_attva(p: &mut Prakriya) -> Option<()> {
     if n.is_ardhadhatuka() && n.is(V::sic) && !n.has_tag(T::Luk) {
         let dhatu = p.get(i)?;
         let is_para = p.terms().last()?.has_tag(T::Parasmaipada);
-        if is_para && dhatu.has_antya('A') && n.has_adi(VAL) {
+        let late_it = is_para && dhatu.has_antya('A') && n.has_adi(VAL);
+        // The explicitly attested Vedic rA s-aorist is not a siS-aorist.
+        // This prevents the late 7.2.73 path from undoing the earlier
+        // research-only non-iT branch. Leave all other roots untouched.
+        if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && p.has_tag(PT::FlagLetStemLun)
+            && p.terms().last()?.has_lakara(Let) && dhatu.has_text_in(&["rA", "yA", "dA", "pA", "trA", "drA"])
+        {
+            if p.optional_run(Anyatra("Whitney §893; Kümmel Vedische Verbliste: s-aorist without late iT"), |_| {}) {
+                return None;
+            }
+        }
+        if late_it {
             p.run("7.2.73", |p| {
                 p.set(i, |t| t.text.push('s'));
                 p.insert_after(i, A::iw);

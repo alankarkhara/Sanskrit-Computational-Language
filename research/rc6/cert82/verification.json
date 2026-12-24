@@ -1,0 +1,74 @@
+{
+  "checkpoint": "CERT82",
+  "parent": "CERT81",
+  "parent_archive_sha256": "05e68554d6eaad0b37339def0875f0c3632120656b44e9c8571e379e9c6840d5",
+  "local_only": true,
+  "native_source_changed": false,
+  "native_recompiled": false,
+  "python_research_implementation": true,
+  "fresh_raw_identical": 1613,
+  "fresh_parent_alternate_identical": 81,
+  "total": 1613,
+  "prior_combined": 1519,
+  "strict_exact": 1430,
+  "residual_rows": 94,
+  "attempted": 73,
+  "generated_paths": 280,
+  "additional_source_stem_or_nonfinite": 55,
+  "additional_native_segmentation_only": 18,
+  "additional_diagnostic": 73,
+  "combined_diagnostic": 1592,
+  "remaining": 21,
+  "new_tests": [
+    39,
+    39
+  ],
+  "focused_vedic": [
+    10,
+    10
+  ],
+  "supplemental": [
+    1320,
+    1320
+  ],
+  "enabled_kashika": [
+    2210,
+    2210
+  ],
+  "forced_kashika": [
+    2244,
+    2291
+  ],
+  "forced_vedic_groups": [
+    0,
+    3
+  ],
+  "inherited_not_fresh": {
+    "rc5": [
+      419,
+      419
+    ],
+    "rc6": [
+      491,
+      491
+    ],
+    "source_scoped_kashika": [
+      2291,
+      2291
+    ],
+    "initial_paninian_evidence": [
+      3983,
+      3983
+    ]
+  },
+  "new_alankar_rules": {
+    "clause": 0,
+    "sentence": 0,
+    "paragraph": 0,
+    "workflow": 0,
+    "special": 0
+  },
+  "independent_approvals_added": 0,
+  "normative_certification": false,
+  "release_authorized": false
+}

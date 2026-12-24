@@ -10,6 +10,15 @@ not an official release. RC5 public specification and API remain unchanged.
 3. [File map](RC6_FILE_MAP.md) — runtime, compatibility code, research and data.
 4. [Verification](RC6_VERIFICATION.md) — reproducible tests and release gates.
    [Release acceptance contract](RC6_RELEASE_GATES.md) — mandatory CERT49 gate criteria and evidence review.
+   [CERT84 development consolidation and gate replay](../../research/rc6/cert84/README.md) — preserves original strict criteria.
+   [CERT83 final residual-case accounting](../../research/rc6/cert83/README.md) — separate strict, exploratory and encoding-counterfactual results.
+   [CERT82 productive Vedic ending research](../../research/rc6/cert82/README.md) — bounded inflection and exploratory alternatives.
+   [CERT81 historical inflection proxy replay](../../research/rc6/cert81/README.md) — source-conditioned diagnostic lane, no strict claim.
+   [CERT80 historical inflection and competing readings](../../research/rc6/cert80/README.md) — strict and diagnostic results kept separate.
+   [CERT79 intensive inflection and historical morphology](../../research/rc6/cert79/README.md) — fixed-row preservation and separate competing analyses.
+   [CERT78 source-bounded Vedic morphology and alternate-analysis evidence](../../research/rc6/cert78/README.md) — frozen raw audit and separate competing analysis.
+   [CERT77 Vedic morphology and fixed-row audit](../../research/rc6/cert77/README.md) — opt-in source-attested routes and residuals.
+   [Source-scoped forced regression gate](../../research/rc6/cert76/README.md) — fresh historical replay and bounded corrected obligations, distinct from normative and release gates.
 5. [Python code reference](RC6_PYTHON_CODE_REFERENCE.md) — detailed generated inventory, not a public API guarantee.
 
 6. [Construction inventory and bounded embedding](RC6_CONSTRUCTIONS.md) — current CERT48 composition and CERT47 grammar and replay profile, with CERT46 compatibility.

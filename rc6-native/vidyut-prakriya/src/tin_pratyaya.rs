@@ -177,6 +177,12 @@ fn siddhi(p: &mut Prakriya, la: Lakara) -> Option<()> {
         // is also why the optional-sip set in vikarana.rs is exactly yaj/vah/Sru.
         // We cite that attestation via Rule::Anyatra rather than a fabricated code.
         let has_sip_vikarana = p.terms().iter().any(|t| t.is(crate::args::Vikarana::sip));
+        let vedic_pf_si = p.is_chandasi()
+            && p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && p.has_tag(PT::FlagLetStemLun)
+            && p.has(i_dhatu, |t| t.has_text_in(&["pf", "pF"]))
+            && p.terms().iter().any(|t| t.is(V::sic) && !t.is_lupta())
+            && p.has(i, |t| t.is(Tin::sip));
         let skip_agama = has_sip_vikarana && p.has(i, |t| t.is(Tin::sip));
 
         let mut agama_inserted = true;
@@ -189,20 +195,34 @@ fn siddhi(p: &mut Prakriya, la: Lakara) -> Option<()> {
                 agama_inserted = false;
             }
         }
+        if vedic_pf_si && agama_inserted {
+            // MW s.v. pṛ lists parṣi as aorist subjunctive; the -si
+            // imperative analysis also exists. This is a surface candidate
+            // under an explicit research profile, not a resolved mood.
+            if p.optional_run(Rule::Anyatra("Monier-Williams s.v. pṛ: parṣi, disputed subjunctive/si-imperative classification"), |p| {
+                p.set(i, |t| t.add_tag(T::pit));
+            }) {
+                agama_inserted = false;
+            }
+        }
         if agama_inserted {
             // For leṬ-on-liṬ-stem: 3.4.94 leaves aṭ/āṭ open. The default
             // `agama` value above is aṭ for the consonant-final reduplicated
             // stem; here we also try āṭ as an optional branch so the long-ā
             // forms (papṛcāsi, jujozāt) are reachable.
-            if is_lit_stem && agama == A::aw {
-                let inserted_long = p.optional_run("3.4.94", |p| {
+            let historical_profile = p.is_chandasi()
+                && p.config.scl_context == crate::SclContext::VedicSubjunctive
+                && !has_sip_vikarana;
+            if (is_lit_stem && agama == A::aw) || historical_profile {
+                let alternate = if agama == A::aw { A::Aw } else { A::aw };
+                let inserted_alternate = p.optional_run("3.4.94", |p| {
                     p.set(i, |t| t.add_tag(T::pit));
-                    p.insert(i, A::Aw);
+                    p.insert(i, alternate);
                 });
-                if !inserted_long {
+                if !inserted_alternate {
                     p.run("3.4.94", |p| {
                         p.set(i, |t| t.add_tag(T::pit));
-                        p.insert(i, A::aw);
+                        p.insert(i, agama);
                     });
                 }
             } else {
@@ -218,7 +238,12 @@ fn siddhi(p: &mut Prakriya, la: Lakara) -> Option<()> {
         let tin = p.get(i)?;
         if tin.has_adi('A') {
             // mantrayEte, mantrayETe ,...
-            p.run_at("3.4.95", i, op::adi("E"));
+            let keep_a = p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+                && p.has_tag(PT::FlagLetStemLun)
+                && p.has(i_dhatu, |t| t.has_text("trA"))
+                && p.has(i, |t| t.is_atmanepada() && t.has_tag(T::Madhyama) && t.has_tag(T::Dvivacana))
+                && p.optional_run(Rule::Anyatra("Whitney §893: trāsāthe without ai"), |_| {});
+            if !keep_a { p.run_at("3.4.95", i, op::adi("E")); }
         } else if p.has(i_dhatu, |t| t.has_u_in(&["juzI~", "tF", "madi~"]))
             && tin.is_parasmaipada()
             && tin.has_antya('i')
@@ -240,6 +265,13 @@ fn siddhi(p: &mut Prakriya, la: Lakara) -> Option<()> {
         // further e→ai there would give the overgenerated -EtE form (e.g.,
         // mantrayEtE) which isn't corpus-attested — Kāśikā likewise blocks it
         // (anyatreti kim? mantrayaite).
+        let tin = p.get(i)?;
+        if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && tin.is_atmanepada() && tin.has_tag(T::Prathama)
+            && tin.has_tag(T::Bahuvacana) && tin.has_antya('e')
+        {
+            p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §§561–562: secondary 3pl middle subjunctive ending"), i, op::antya("a"));
+        }
         let tin = p.get(i)?;
         let exclude_non_uttama_dual = tin.has_tag(T::Dvivacana) && !p.has_tag(PT::Uttama);
         if tin.is_atmanepada() && tin.has_antya('e') && !exclude_non_uttama_dual {
@@ -277,9 +309,67 @@ fn siddhi(p: &mut Prakriya, la: Lakara) -> Option<()> {
         // Vedic Grammar §471 p347 (kṛṇavā, hinavā). Cited via Rule::Anyatra.
         let tin = p.get(i)?;
         if p.has_tag(PT::Uttama) && tin.has_tag(T::Ekavacana) && tin.is_parasmaipada() {
+            let mut strong = false;
+            if agama_inserted && i >= 2 && p.is_chandasi()
+                && p.config.scl_context == crate::SclContext::VedicSubjunctive
+                && !p.has_tag(PT::FlagLetStemLun) && !p.has_tag(PT::FlagLetStemLit)
+                && p.has(i_dhatu, |t| t.has_text_in(&["stu", "brU", "i", "kf", "hi"]))
+            {
+                if let Some(j) = (0..i-1).rev().find(|j| p.has(*j, |t| !t.is_empty() && !t.is_agama())) {
+                    // For bare ā the consonantal glide belongs to the
+                    // strong stem (Whitney §558), not an athematic weak
+                    // uva/iya substitution after the ending is lost.
+                    let full = p.get(j).and_then(|t| match t.text.as_str() {
+                        "stu" | "sto" => Some("stav"),
+                        "i" | "e" => Some("ay"),
+                        "brU" | "bro" => Some("brav"),
+                        _ => None,
+                    });
+                    if let Some(full) = full {
+                        strong = p.optional_run(Rule::Anyatra("Whitney §§558,560: strong vocalic-final root before bare ā"), |p| {
+                            p.set(j, op::text(full));
+                            p.set(i-1, op::text("A"));
+                            p.set(i, op::lopa);
+                        });
+                    }
+                    if !strong {
+                    if let Some(guna) = p.get(j).and_then(|t| t.antya()).and_then(crate::sounds::to_guna) {
+                        strong = p.optional_run(Rule::Anyatra("Whitney §§558,560: strong present stem with bare ā"), |p| {
+                            p.set(j, op::antya(guna));
+                            p.set(i-1, op::text("A"));
+                            p.set(i, op::lopa);
+                        });
+                    }
+                    }
+                }
+            }
+            if !strong {
             p.optional_run_at(Rule::Anyatra("leT uttamapurusa ekavacana bare-A subjunctive (RV ~19 forms) -- kfRavA hinavA bravA stavA arcA; Macdonell Vedic Grammar 471 p347 -- RV 10.95.2 10.39.5 2.11.6,https://archive.org/details/cu31924023050325/page/347"), i, op::lopa);
+            }
         }
 
+        // Whitney §248c cites riṣāmā and many other first-plural forms.
+        // Restrict to an already realized active first-plural ma, not mas,
+        // and retain the short ending. The profile offers candidates;
+        // no metrical suitability or specific verse is inferred.
+        if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive {
+            if p.has(i, |t| t.is_parasmaipada() && t.has_tag(T::Uttama)
+                     && t.has_tag(T::Bahuvacana) && t.has_text("ma")) {
+                p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §248c: Vedic active 1pl final vowel prolongation"), i, op::antya("A"));
+            }
+            if p.has_tag(PT::FlagLetStemLun) && p.has(i_dhatu, |t| t.has_text("yaj"))
+                && p.has(i, |t| t.is_parasmaipada() && t.has_tag(T::Prathama)
+                          && t.has_tag(T::Dvivacana) && t.has_text("tas"))
+            {
+                p.optional_run_at(Rule::Anyatra("Whitney §893b: secondary dual yakṣatām"), i, op::text("tAm"));
+            }
+            if p.has_tag(PT::FlagLetStemLun) && p.has(i_dhatu, |t| t.has_text("riz"))
+                && p.has(i, |t| t.is_parasmaipada() && t.has_tag(T::Madhyama)
+                          && t.has_tag(T::Bahuvacana) && t.has_text("Ta"))
+            {
+                p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §849a: a-aorist subjunctive riṣāthana"), i, op::text("Tana"));
+            }
+        }
         // Note: Vedic pādānta lengthening (final -a → -ā at line-end) is
         // attested in ~6 corpus forms (kṛṇavāmā, carātā, etc.) but is
         // meter-driven, not phonological. Generating it as a free alternate
@@ -289,6 +379,25 @@ fn siddhi(p: &mut Prakriya, la: Lakara) -> Option<()> {
     } else if tin.has_lakara(Lot) {
         // Applies tin-siddhi rules that apply to just loT.
         if tin.is(Tin::sip) {
+            let historical_si = p.is_chandasi()
+                && p.config.scl_context == crate::SclContext::VedicSubjunctive
+                && p.has(i_dhatu, |t| t.has_gana(Gana::Adadi) && t.has_u_in(&["juza~", "saha~", "rada~", "naSa~", "hu", "Sru"]))
+                && p.optional_run(Rule::Anyatra("Whitney §624; Cardona 1965: historical 2sg si-imperative"), |p| {
+                    // Retain a consonant-initial suffix; native tripādī
+                    // resolves adjacent sibilants and final consonants.
+                    let (base, ending) = match p.get(i_dhatu).and_then(|t| t.u.as_ref().map(|u| u.as_str())) {
+                        Some("juza~") => ("joz", "zi"),
+                        Some("saha~") => ("sak", "zi"),
+                        Some("rada~") => ("rat", "si"),
+                        Some("naSa~") => ("nak", "zi"),
+                        Some("hu") => ("ho", "zi"),
+                        Some("Sru") => ("Sro", "zi"),
+                        _ => unreachable!(),
+                    };
+                    p.set(i_dhatu, op::text(base));
+                    p.set(i, op::text(ending));
+                });
+            if historical_si { return None; }
             p.run_at("3.4.87", i, |t| {
                 t.set_u("hi");
                 t.set_text("hi");

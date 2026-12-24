@@ -1000,7 +1000,17 @@ fn try_lengthen_dhatu_vowel(p: &mut Prakriya) {
                 });
             } else if p.has(i_n?, |t| t.has_adi(HAL)) {
                 let sub = al::to_dirgha(dhatu.upadha()?)?;
-                p.run_at("8.2.77", i, |t| t.set_upadha_char(sub));
+                // This is a preformed historical perfect stem, not a
+                // change to the regular classical rule. Lubotsky (1997)
+                // documents the short -ur- in the perfect optative.
+                let keep_short = p.is_chandasi()
+                    && p.config.scl_context == crate::SclContext::VedicSubjunctive
+                    && dhatu.has_u("tutura~")
+                    && p.terms().last().is_some_and(|t| t.has_lakara(crate::args::Lakara::VidhiLin))
+                    && p.optional_run(Rule::Anyatra("Lubotsky 1997: short ur in Vedic perfect optative tutur"), |_| {});
+                if !keep_short {
+                    p.run_at("8.2.77", i, |t| t.set_upadha_char(sub));
+                }
             }
         } else if is_ik(before_upadha(dhatu)) && is_rv(dhatu.upadha()) && is_hal(dhatu.antya()) {
             let pre_upadha = before_upadha(dhatu)?;

@@ -1394,6 +1394,35 @@ fn try_sic_vrddhi(p: &mut Prakriya) {
         let it = if let Some(x) = i_it { p.get(x) } else { None };
         let sic = p.get(i_sic)?;
         let tin = p.get(i_tin)?;
+        // Whitney, Sanskrit Grammar §893: the Vedic s-aorist subjunctive
+        // normally uses guna instead of indicative vrddhi, in either voice.
+        // Keep the separate iS-aorist and the classical path unchanged.
+        if p.is_chandasi()
+            && p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && p.has_tag(crate::core::PrakriyaTag::FlagLetStemLun)
+            && tin.has_lakara(Let) && sic.is(V::sic) && !sic.has_tag(T::Luk)
+            && it.is_none() && !sic.has_tag(T::Nit)
+            && !p.has(i, |t| t.has_tag(T::FlagAtLopa))
+        {
+            let vowel = p.get(i)?.text.chars().enumerate().filter(|(_, c)| AC.contains(*c)).last();
+            // §894: the 2sg middle zero-grade forms drkshase/prkshase
+            // are not licensed by the general strengthening rule.
+            let zero_grade_exception = p.get(i)?.has_text_in(&["dfS", "pf"])
+                && tin.is_atmanepada() && tin.has_tag(T::Madhyama)
+                && tin.has_tag(T::Ekavacana);
+            if !zero_grade_exception {
+                if let Some((index, c)) = vowel {
+                    if "iIuUfFxX".contains(c) {
+                        if let Some(sub) = al::to_guna(c) {
+                            p.run_at(Rule::Anyatra("Whitney Sanskrit Grammar §893: Vedic s-aorist subjunctive guna"), i, |t| t.set_at(index, sub));
+                        }
+                    } else {
+                        p.step(Rule::Anyatra("Whitney Sanskrit Grammar §893: Vedic s-aorist subjunctive retains guna grade"));
+                    }
+                }
+            }
+            return None;
+        }
         if !(sic.is(V::sic) && !sic.has_tag(T::Luk) && tin.is_parasmaipada()) {
             return None;
         }

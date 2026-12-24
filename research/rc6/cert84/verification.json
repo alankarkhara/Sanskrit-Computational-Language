@@ -1,0 +1,46 @@
+{
+  "checkpoint": "CERT84",
+  "parent": "CERT83",
+  "base_commit": "9e79fafd20e798edfe4c14d3c01cb4bb1234260f",
+  "local_gate_tests": [
+    34,
+    34
+  ],
+  "new_gate_tests": [
+    12,
+    12
+  ],
+  "cert82_productive": [
+    32,
+    32
+  ],
+  "cert83_productive": [
+    23,
+    23
+  ],
+  "historical_log_python_suites": [
+    419,
+    491,
+    6,
+    5
+  ],
+  "historical_forced_exit": {
+    "kashika": 101,
+    "vedic": 101
+  },
+  "strict_vedic": [
+    1430,
+    1613
+  ],
+  "diagnostic_raw": [
+    1612,
+    1613
+  ],
+  "diagnostic_accounted": [
+    1613,
+    1613
+  ],
+  "native_recompiled": false,
+  "release_authorized": false,
+  "alankar_rules_added": 0
+}

@@ -167,6 +167,15 @@ jobs:
           done 2>&1 | tee "$RUNNER_TEMP/scl-rc6/historical-native.log"
           SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/supplemental-audit.jsonl" cargo test --locked -p scl-cert-runner --test supplemental --quiet -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/supplemental-native.log"
           SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/kashika-enabled-audit.jsonl" cargo test --locked -p scl-cert-runner --test kashika -- --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/kashika-enabled.log"
+      - name: CERT76 source-scoped forced Kashika verification (raw replay retained)
+        run: |
+          set -euo pipefail
+          python -B research/rc6/cert76/run_gate.py --output "$RUNNER_TEMP/scl-rc6/cert76"
+          CERT76_NATIVE_EVIDENCE="$RUNNER_TEMP/scl-rc6/cert76" python -B -m unittest discover -s research/rc6/cert76 -v
+      - name: CERT82 bounded historical inflection unit tests
+        run: python -B research/rc6/cert82/test_inflection.py ParadigmTests -v
+      - name: CERT83 bounded historical inflection unit tests
+        run: python -B research/rc6/cert83/test_inflection.py ProductionTests -v
       - name: Diagnostic forced Kashika and Vedic suites (known outstanding failures)
         if: always()
         working-directory: rc6-native

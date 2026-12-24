@@ -1,0 +1,88 @@
+{
+  "total": 1613,
+  "strict_exact": 1430,
+  "prior_diagnostic": 1592,
+  "residual_rows": 21,
+  "attempted": 21,
+  "new_exact_diagnostic": 20,
+  "new_encoding_counterfactual": 1,
+  "combined_raw_diagnostic": 1612,
+  "accounted_including_encoding_counterfactual": 1613,
+  "remaining_raw_diagnostic": 1,
+  "remaining_without_explanation": 0,
+  "independent_approvals": 0,
+  "release_authorized": false,
+  "checkpoint": "CERT83",
+  "parent": "CERT82",
+  "parent_archive_sha256": "5ff8c386312636613308a89679a6e09ec09171ecf877b14d6c53fb846a2c9037",
+  "local_only": true,
+  "native_source_changed": false,
+  "native_recompiled": false,
+  "python_research_implementation": true,
+  "fresh_raw_identical": 1613,
+  "fresh_parent_alternate_identical": 81,
+  "parent_audit_byte_identical": true,
+  "new_tests": [
+    34,
+    34
+  ],
+  "parent_tests": [
+    39,
+    39
+  ],
+  "focused_vedic": [
+    10,
+    10
+  ],
+  "supplemental": [
+    1320,
+    1320
+  ],
+  "enabled_kashika": [
+    2210,
+    2210
+  ],
+  "forced_kashika": [
+    2244,
+    2291
+  ],
+  "forced_vedic_groups": [
+    0,
+    3
+  ],
+  "inherited_not_fresh": {
+    "rc5": [
+      419,
+      419
+    ],
+    "rc6": [
+      491,
+      491
+    ],
+    "source_scoped_kashika": [
+      2291,
+      2291
+    ],
+    "initial_paninian_evidence": [
+      3983,
+      3983
+    ]
+  },
+  "new_alankar_rules": {
+    "clause": 0,
+    "sentence": 0,
+    "paragraph": 0,
+    "workflow": 0,
+    "special": 0
+  },
+  "normative_certification": false,
+  "strict_nonmatches": 183,
+  "github_commit": null,
+  "input_sha256": {
+    "cert83-native-raw.jsonl": "c17032a294e0772bfcfee553c1b4ca00b519a0818504007a63de3d9580b64a19",
+    "cert83-native-alt.jsonl": "19d2ee4a6eddc6d84de97cc3c5159786fd374eb287b4bc076ca5fe3040a64d3b",
+    "cert81-proxy.jsonl": "215aaf55dc83e0f1af405d911c5945610ba370ce4f212f7a30210a1b8fe5e245",
+    "cert82-audit.jsonl": "ae1068ffc4976686a4e8d92469d35f1542b0d570589005c7bd48a4d63358578c"
+  },
+  "native_runner_sha256": "e7a8e3a24981e747a56495b1ab246e4bbac05df18cb93cfed8caa8d524db53bb"
+}

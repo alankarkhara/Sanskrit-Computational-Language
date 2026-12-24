@@ -172,7 +172,13 @@ fn try_aa_adesha(p: &mut Prakriya) -> Option<()> {
         && !dhatu.has_tag(T::Complete)
         && !dhatu.is_pratipadika()
     {
-        if dhatu.has_text("vye") && n.has_lakara(Lit) {
+        if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && dhatu.has_gana(Gana::Adadi) && dhatu.has_u_in(&["hu", "Sru"])
+            && dhatu.has_text_in(&["ho", "Sro"])
+            && n.last().has_lakara(Lot) && n.last().has_text("zi")
+        {
+            p.step(Rule::Anyatra("Whitney §624: retain strong grade before historical si-imperative"));
+        } else if dhatu.has_text("vye") && n.has_lakara(Lit) {
             p.step("6.1.46");
         } else {
             p.run_at("6.1.45", i, op::antya("A"));

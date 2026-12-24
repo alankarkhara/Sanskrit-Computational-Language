@@ -817,6 +817,20 @@ pub fn run(p: &mut Prakriya) {
 
     let p = ip.into_p();
 
+    // Whitney §624 explicitly reports contraction of juṣ + si in the
+    // historical imperative. Keep the uncontracted diagnostic as well.
+    if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+        && p.terms().last().is_some_and(|t| t.has_lakara(Lot) && t.has_tag(T::Madhyama)
+            && t.has_tag(T::Ekavacana) && t.is_parasmaipada() && t.has_text("zi"))
+    {
+        if let Some(j) = p.find_last_with_tag(T::Dhatu) {
+            if p.has(j, |t| t.has_u("juza~") && t.has_gana(Gana::Adadi) && t.has_text("joz")) {
+                let i = p.terms().len()-1;
+                p.optional_run_at(Rule::Anyatra("Whitney §624: contraction of adjacent ṣ in historical si-imperative"), i, op::adi(""));
+            }
+        }
+    }
+
     // This is an indicator of a 1.4.14 Pada samjna
     let Some(last_term) = p.terms().last() else {
         return;

@@ -240,6 +240,7 @@ fn derive(q: &Request) -> Result<Vec<Value>, String> {
         SclContext::LongVowelRecitation => Some("8.4.52"),
         SclContext::ReciprocalJan => Some("1.3.14"),
         SclContext::EffortlessAgent => Some("3.2.130"),
+        SclContext::VedicSubjunctive => return Err("Rust-only research profile".into()),
         SclContext::AncMotion => Some("6.4.24"),
         SclContext::AncWorship => Some("7.2.53"),
         SclContext::KasikaDentalShaVariants => return Err("research profile requires sandhi mode".into()),

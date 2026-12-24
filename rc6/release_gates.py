@@ -15,6 +15,8 @@ ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'research/rc6/cert49'
 POLICY=DATA/'release-gates.json'
 BASELINE=DATA/'ci-baseline.json'
+ADDITIVE=ROOT/'research/rc6/cert84/additive-suites.json'
+ADDITIVE_STEPS={'cert71':'Verify CERT71 source-conditioned native alternatives','cert72':'Verify CERT72 source-separated sandhi profiles','cert76':'CERT76 source-scoped forced Kashika verification','cert82':'CERT82 bounded historical inflection unit tests','cert83':'CERT83 bounded historical inflection unit tests'}
 HEX=re.compile(r'[0-9a-f]{40}')
 SHA=re.compile(r'[0-9a-f]{64}')
 PYTEST=re.compile(r'(test_\S+ \(.+\)) \.\.\. (.+)')
@@ -60,11 +62,19 @@ def parse_ci(transcript):
         if m:
             require(m[1] not in forced,'duplicate forced status');forced[m[1]]=(int(m[2]),len(rust));continue
         raise ValueError('unrecognized transcript row')
-    require(pending is None and not tests and len(py)==2,'incomplete Python suites')
+    require(pending is None and not tests and len(py)>=2,'incomplete Python suites')
+    registered=read(ADDITIVE)
+    extra={}
+    for suite in py[2:]:
+        identities=set(suite['tests'])
+        matches=[name for name,ids in registered.items() if set(ids)==identities]
+        require(len(matches)==1 and matches[0] not in extra,'unregistered or duplicate additive Python suite')
+        extra[matches[0]]=suite
+    require(list(extra)==[name for name in registered if name in extra],'additive suite order mismatch')
     require(len(rust)==len(NATIVE),'missing or unexpected native suite')
     require(markers==[(n,9+i) for i,n in enumerate(HIST)],'historical native suite order mismatch')
     require(set(forced)=={'kashika','vedic'} and forced['kashika'][1]==len(NATIVE)-1 and forced['vedic'][1]==len(NATIVE),'missing or misordered forced exits')
-    return dict(rc5=py[0],rc6=py[1],native=dict(zip(NATIVE,rust)),forced_exits={k:v[0] for k,v in forced.items()})
+    return dict(rc5=py[0],rc6=py[1],additive=extra,native=dict(zip(NATIVE,rust)),forced_exits={k:v[0] for k,v in forced.items()})
 def success_step(job,prefix):
     hits=[x for x in job['steps'] if x['name'].startswith(prefix)]
     return len(hits)==1 and hits[0]['status']=='completed' and hits[0]['conclusion']=='success'
@@ -157,11 +167,15 @@ def evaluate(candidate,transcript,run,jobs,review_dir=None,policy_path=POLICY,ba
     try:
         verify_run(candidate,run,jobs);o=parse_ci(transcript)
         required=b['rc6_tests']+(b['required_additive_rc6_tests'] if candidate!=b['commit'] else [])
+        dev=next(j for j in jobs if j['name']=='rc6-development')
+        expected_extra={name for name,prefix in ADDITIVE_STEPS.items() if any(x['name'].startswith(prefix) for x in dev['steps'])}
+        require(set(o['additive'])==expected_extra,'additive job step/transcript inventory mismatch')
+        extra_ok=all(success_step(dev,ADDITIVE_STEPS[name]) and python_ok(suite,read(ADDITIVE)[name]) for name,suite in o['additive'].items())
         checks={'RG01':python_ok(o['rc5'],b['rc5_tests']),
-                'RG02':python_ok(o['rc6'],required) and native_ok(o['native'],b['native']),
+                'RG02':python_ok(o['rc6'],required) and extra_ok and native_ok(o['native'],b['native']),
                 'RG03':forced_ok(o['native'],o['forced_exits'],b['native'])}
         report['observed']={**{k:dict(total=o[k]['total'],passed=sum(v=='ok' for v in o[k]['tests'].values()),summary=o[k]['summary']) for k in ('rc5','rc6')},
-                            'native':o['native'],'forced_exits':o['forced_exits']}
+                            'native':o['native'],'forced_exits':o['forced_exits'],'additive_python':{name:{'total':v['total'],'passed':sum(x=='ok' for x in v['tests'].values())} for name,v in o['additive'].items()}}
         err=None
     except (ValueError,KeyError,TypeError) as e:checks={};err=str(e)
     for gate in p['gates']:

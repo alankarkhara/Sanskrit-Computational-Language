@@ -197,11 +197,20 @@ fn run_before_attva_for_index(p: &mut Prakriya, i: usize) -> Option<()> {
 
         if (dhatu.has_text("sTA") || dhatu.has_tag(T::Ghu)) && sic && atmanepadesu {
             // upAsTita, aDita, ...
-            ap.p.run("1.2.17", |p| {
-                p.set(i, |t| t.set_antya("i"));
-                p.set(i_p, |t| t.add_tag(T::kit));
-            });
-            ap.added = true;
+            // A vanished sic is only a technical root-aorist placeholder
+            // in the explicit historical route, not the realized sigmatic stem.
+            let keep = dhatu.has_text("DA") && n.first().is_lupta()
+                && last.has_lakara(Let) && last.has_tag(T::Uttama) && last.has_tag(T::Bahuvacana)
+                && ap.p.is_chandasi() && ap.p.config.scl_context == crate::SclContext::VedicSubjunctive
+                && ap.p.has_tag(crate::core::PrakriyaTag::FlagLetStemLun)
+                && ap.p.optional_run(Rule::Anyatra("Whitney §836: root-aorist dhā retains ā before mahe"), |_| {});
+            if !keep {
+                ap.p.run("1.2.17", |p| {
+                    p.set(i, |t| t.set_antya("i"));
+                    p.set(i_p, |t| t.add_tag(T::kit));
+                });
+                ap.added = true;
+            }
         } else if lin_or_sic && atmanepadesu && n.has_adi(JHAL) {
             let t = ap.p.get(i)?;
             let is_dhatu = t.is_dhatu();

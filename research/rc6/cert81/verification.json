@@ -1,0 +1,69 @@
+{
+  "checkpoint": "CERT81",
+  "parent": "CERT80",
+  "local_only": true,
+  "parent_archive_sha256": "3a08960dafd45695290a5a9a59b1b4680b21ed41182afb4a6d47573d52be22e6",
+  "native_source_changed": false,
+  "native_recompiled": false,
+  "fresh_frozen_raw_rows_identical": 1613,
+  "fresh_frozen_alternate_rows_identical": 81,
+  "strict_exact": 1430,
+  "prior_alternate_additional": 64,
+  "proxy_attempts": 46,
+  "proxy_additional": 25,
+  "combined_diagnostic": 1519,
+  "remaining_without_any_match": 94,
+  "total": 1613,
+  "focused_native_vedic": {
+    "passed": 10,
+    "total": 10
+  },
+  "forced_vedic_groups": {
+    "passed": 0,
+    "total": 3
+  },
+  "supplemental": {
+    "passed": 1320,
+    "total": 1320
+  },
+  "enabled_kashika": {
+    "passed": 2210,
+    "total": 2210
+  },
+  "raw_forced_kashika": {
+    "passed": 2244,
+    "total": 2291
+  },
+  "new_proxy_tests": {
+    "passed": 20,
+    "total": 20
+  },
+  "inherited_not_fresh": {
+    "rc5": [
+      419,
+      419
+    ],
+    "rc6": [
+      491,
+      491
+    ],
+    "source_scoped_kashika": [
+      2291,
+      2291
+    ],
+    "initial_paninian_evidence": [
+      3983,
+      3983
+    ]
+  },
+  "new_alankar_rules": {
+    "clause": 0,
+    "sentence": 0,
+    "paragraph": 0,
+    "workflow": 0,
+    "special": 0
+  },
+  "independent_approvals_added": 0,
+  "normative_certification": false,
+  "release_authorized": false
+}

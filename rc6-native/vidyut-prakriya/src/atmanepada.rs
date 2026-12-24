@@ -143,6 +143,46 @@ pub fn run(p: &mut Prakriya) -> Option<()> {
         return None;
     }
 
+    // Explicit Vedic leṬ research alternatives, limited to the source
+    // attested opposite voice of these roots. No classical pada rule
+    // is altered and no caller-supplied voice is inferred from a target.
+    if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+        && p.has_tag(PT::Kartari)
+        && p.terms().last().is_some_and(|t| t.has_lakara(Let))
+        && !has_upasargas
+    {
+        let d = p.get(i)?;
+        if p.has_tag(PT::FlagLetStemLun) && d.has_text_in(&["rA", "yam", "DA", "nam", "Buj", "stf", "stF", "vf", "vF", "vfj", "kf", "inD"]) {
+            if p.optional_run(Rule::Anyatra("Whitney §§836,893; Kümmel Vedische Verbliste: attested middle aorist roots"), op_atmanepada) {
+                return None;
+            }
+        } else if p.has_tag(PT::FlagLetStemLun) && d.has_text_in(&["sah", "pad", "yuD", "yud"]) {
+            if p.optional_run(Rule::Anyatra("Whitney §§836,893: attested active aorist voices"), op_parasmaipada) {
+                return None;
+            }
+        } else if !p.has_tag(PT::FlagLetStemLun) && !p.has_tag(PT::FlagLetStemLit)
+            && d.has_text("aS") && d.has_gana(Gana::Svadi)
+        {
+            // Macdonell Vedic Grammar, index aṃś, aśnoti/aśnavat.
+            if p.optional_run(Rule::Anyatra("Macdonell Vedic Grammar: active aśnóti/aśnávat"), op_parasmaipada) {
+                return None;
+            }
+        } else if p.has_tag(PT::FlagLetStemLit) && d.has_text_in(&["raR", "ran", "sah", "sUd"]) {
+            // Whitney §810 gives active rAraRat and sAsahat.
+            if p.optional_run(Rule::Anyatra("Whitney §810; Kümmel Vedische Verbliste sūd: active perfect"), op_parasmaipada) {
+                return None;
+            }
+        } else if p.has_tag(PT::FlagLetStemLit) && d.has_text("Sam") {
+            if p.optional_run(Rule::Anyatra("Whitney §810: middle perfect sham"), op_atmanepada) {
+                return None;
+            }
+        } else if p.has_tag(PT::FlagLetStemLit) && d.has_text("praT") {
+            if p.optional_run(Rule::Anyatra("Whitney Sanskrit Grammar §810: active perfect subjunctives of prath"), op_parasmaipada) {
+                return None;
+            }
+        }
+    }
+
     let mut pp = PadaPrakriya::new(p, i);
 
     let la = pp.p.terms().last()?;

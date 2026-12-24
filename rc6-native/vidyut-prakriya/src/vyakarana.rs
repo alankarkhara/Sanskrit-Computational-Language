@@ -116,6 +116,8 @@ pub enum SclContext {
     ReciprocalJan,
     /// Easily accomplished action (3.2.130).
     EffortlessAgent,
+    /// Explicit research profile for source-attested Vedic subjunctive variants.
+    VedicSubjunctive,
 }
 
 /// An interface to the Ashtadhyayi and its related works.

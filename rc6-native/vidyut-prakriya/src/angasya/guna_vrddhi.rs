@@ -102,7 +102,31 @@ impl<'a> GunaVrddhiPrakriya<'a> {
         let anga = self.anga();
         let n = self.next_view();
 
-        if anga.has_tag_in(&[T::FlagAtLopa, T::FlagGunaApavada]) {
+        // Preformed lexical intensive stems from Whitney ch. XIV are
+        // already inflectional stems, not fresh roots awaiting strengthening.
+        // Restrict to their technical identifiers in the present leṬ profile.
+        if self.p.is_chandasi()
+            && self.p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && self.p.terms().last().is_some_and(|t| t.has_lakara(Let))
+            && !self.p.has_tag(crate::core::PrakriyaTag::FlagLetStemLun)
+            && !self.p.has_tag(crate::core::PrakriyaTag::FlagLetStemLit)
+            && anga.has_u_in(&["SoSuca~", "carkira~", "jalgula~", "marmfja~", "carkfza~", "marmfSa~", "dardira~", "vevida~", "jarhfza~\\", "nonuva~\\", "barbfha~"])
+        {
+            self.p.run_at(Rule::Anyatra("Whitney Sanskrit Grammar ch. XIV: inflect attested intensive lexical stem without further guna"), self.i_anga, |_| {});
+            self.locked = true;
+        } else if self.p.is_chandasi()
+            && self.p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && self.p.terms().last().is_some_and(|t|
+                (t.has_lakara(Let) && anga.has_u("pfRa~"))
+                    || (t.has_lakara(Lat) && anga.has_u("fRva~"))
+                    || (t.has_lakara(Lan) && anga.has_u("mina~")
+                        && !self.p.terms().iter().any(|t| t.is(A::aw) || t.is(A::Aw))))
+            && !self.p.has_tag(crate::core::PrakriyaTag::FlagLetStemLun)
+            && !self.p.has_tag(crate::core::PrakriyaTag::FlagLetStemLit)
+        {
+            self.p.run_at(Rule::Anyatra("Whitney §§716,731: inflect attested thematic transfer stem without further guna"), self.i_anga, |_| {});
+            self.locked = true;
+        } else if anga.has_tag_in(&[T::FlagAtLopa, T::FlagGunaApavada]) {
             self.locked = true;
         } else if self.p.has(self.i_anga + 1, |t| {
             t.is_dhatu() && t.is_empty() && t.has_tag(T::FlagAtLopa)
@@ -779,8 +803,25 @@ fn try_guna_adesha(p: &mut Prakriya, i_anga: usize, i_n: usize) -> Option<()> {
         // HACK to ignore antya A and avoid applying guna to it.
         if is_puganta || is_laghu_upadha {
             if anga.is_abhyasta() && piti_sarvadhatuke && AC.contains(n_adi) {
-                // e.g. nenijAma
-                gp.try_block("7.3.87");
+                // §809–811: reduplicated Vedic perfect subjunctives can
+                // have strong or weak grade. Preserve the regular block
+                // on the weak branch; do not alter Classical 7.3.87.
+                if !gp.locked && gp.p.is_chandasi()
+                    && gp.p.config.scl_context == crate::SclContext::VedicSubjunctive
+                    && gp.p.has_tag(crate::core::PrakriyaTag::FlagLetStemLit)
+                    && gp.p.terms().last().is_some_and(|t| t.has_lakara(Let))
+                    && anga.is_dhatu()
+                    && anga.has_upadha(IK)
+                    && !anga.has_tag_in(&[T::FlagAtLopa, T::FlagGunaApavada])
+                    && !gp.next_view().is_knit()
+                {
+                    if gp.p.optional_run_at(Rule::Anyatra("Whitney Sanskrit Grammar §§809–811: strong perfect subjunctive grade"), gp.i_anga, |t| t.try_upadha_guna()) {
+                        gp.locked = true;
+                    }
+                }
+                if !gp.locked {
+                    gp.try_block("7.3.87");
+                }
             } else {
                 let code = "7.3.86";
                 if is_puganta {
@@ -914,6 +955,17 @@ fn run_for_index(p: &mut Prakriya, i_anga: usize, i_n: usize) -> Option<()> {
     }
 
     try_r_guna_before_lit(p, i_anga);
+    // Irregular long grade of the non-iṭ sigmatic sah series.
+    if p.is_chandasi()
+        && p.config.scl_context == crate::SclContext::VedicSubjunctive
+        && p.has_tag(crate::core::PrakriyaTag::FlagLetStemLun)
+        && p.terms().last().is_some_and(|t| t.has_lakara(Let))
+        && p.has(i_anga, |t| t.is_dhatu() && t.has_text("sah"))
+        && p.has(i_n, |t| t.is(V::sic) && !t.is_lupta())
+        && !p.terms()[i_anga+1..i_n].iter().any(|t| t.is(A::iw))
+    {
+        p.optional_run_at(Rule::Anyatra("Whitney §887; Kümmel s.v. sah: irregular long grade s-aorist"), i_anga, op::upadha("A"));
+    }
 
     Some(())
 }

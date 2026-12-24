@@ -288,6 +288,39 @@ fn add_lun_vikarana(p: &mut Prakriya) {
     assert!(n >= 3);
     let i = n - 3;
 
+    // Root-aorist leṬ alternative, distinct from the sigmatic selection.
+    // Whitney §836 exemplifies active yam and Sru; Monier-Williams, s.v.
+    // man, explicitly gives manAmahe/mananta as root-aorist subjunctives.
+    // Only these attested root/voice combinations are enabled, and the
+    // standard classical route remains available on the declined branch.
+    if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+        && p.has_tag(PT::FlagLetStemLun) && p.has_tag(PT::Kartari)
+        && p.has(i + 2, |t| t.has_lakara(Let))
+        && p.has(i, |t| {
+            (t.has_text_in(&["yam", "Sru", "juz", "Bid", "rAD", "yuj", "vf", "vF", "vfj", "pad", "yud", "yuD", "saG", "dfS", "spf", "tfd", "pfc", "gf", "gF", "Buj"]) && p.has_tag(PT::Parasmaipada))
+                || (t.has_text_in(&["man", "juz", "yuj", "DA", "yam", "stf", "stF", "vf", "vF", "vfj", "Buj", "inD", "kf"]) && p.has_tag(PT::Atmanepada))
+        })
+    {
+        if p.optional_run(Rule::Anyatra("Whitney §836; Kümmel Vedische Verbliste / MW s.v. man: Vedic root-aorist subjunctive"), |p| {
+            replace_with(i + 1, sic)(p);
+            p.set(i + 1, op::luk);
+            // The source examples bhedati, joṣati and yojate use
+            // full grade before the modal vowel.
+            if let Some(vowel) = p.get(i).filter(|t| t.has_text_in(&["Bid", "juz", "yuj", "yud", "yuD", "vfj", "Buj", "dfS", "tfd", "pfc", "spf"])).and_then(|t| t.upadha()) {
+                if let Some(guna) = crate::sounds::to_guna(vowel) {
+                    p.set(i, op::upadha(guna));
+                }
+            }
+            if let Some(vowel) = p.get(i).filter(|t| t.has_text_in(&["vf", "vF", "stf", "stF", "gf", "gF", "kf"])).and_then(|t| t.antya()) {
+                if let Some(guna) = crate::sounds::to_guna(vowel) {
+                    p.set(i, op::antya(guna));
+                }
+            }
+        }) {
+            return;
+        }
+    }
+
     // Check ciN first because rule 3.1.66 ("ciN bhAvakarmaNoH") blocks other vikaranas.
     maybe_replace_cli_with_cin(p, i);
     maybe_replace_cli_with_ksa(p, i);
@@ -494,6 +527,14 @@ fn add_sarvadhatuka_vikarana(p: &mut Prakriya) -> Option<()> {
     } else if dhatu.has_gana(Svadi) {
         p.run("3.1.73", add_vikarana(Snu));
     } else if dhatu.has_text("Sru") {
+        if p.is_chandasi() && p.config.scl_context == crate::SclContext::VedicSubjunctive
+            && dhatu.has_u("Sru") && dhatu.has_gana(Adadi)
+            && p.terms().last().is_some_and(|t| t.has_lakara(Lot) && t.has_tag(T::Madhyama)
+                && t.has_tag(T::Ekavacana) && t.is_parasmaipada())
+            && p.optional_run(Rule::Anyatra("Whitney §624: root-class si-imperative of śru"), add_vikarana(Sap))
+        {
+            return Some(());
+        }
         p.run("3.1.74", |p| {
             p.set(i, |t| t.set_text("Sf"));
             add_vikarana(Snu)(p);
