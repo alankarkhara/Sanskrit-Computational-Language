@@ -73,6 +73,9 @@
 //!             | (upapada SUP)         ; a full (:sup ...) component
 //!             | (upapada (:avyaya TEXT))  ; same as (upapada (:sup (:avyaya TEXT)))
 //! TADDHITA_OPTION := (arTa TADDHITA_ARTHA)  ; e.g. (arTa tasya-apatyam)
+//! Nested :kft, :tadDita and :strI bases alone also accept (require SLP1_TEXT).
+//! This is an explicit source-conditioned base pin, not a target output or
+//! an exhaustive derivation claim. Top-level require is rejected.
 //! SAMASA_OPTION := (strI true) | (arTa SAMASA_ARTHA)  ; e.g. (arTa saMjYAyAm), (arTa AkroSa)
 //!               | (anuSatikAdi true)                 ; 7.3.20
 //!                | (vigraha-pada YAD)         ; a form of `yad` or a vibhakti, e.g. (vigraha-pada yasmin)
@@ -797,6 +800,17 @@ fn slp1(text: &str) -> Result<Slp1String, String> {
     })
 }
 
+/// An opt-in source pin must denote a single unaccented finite-length SLP1 stem.
+fn nested_require(slot: &mut Option<String>, nested: bool, text: &str) -> Result<(), String> {
+    if !nested || slot.is_some() || text.is_empty() || text.len() > 80
+        || !text.bytes().all(|b| b"aAiIuUfFxXeEoOkgGNcCjJYwWqQRtTdDnpPbBmyrlvSzshMH".contains(&b))
+    {
+        return Err("require needs one explicit unaccented nested SLP1 base, once".to_string());
+    }
+    *slot = Some(text.to_string());
+    Ok(())
+}
+
 fn parse_basic_pratipadika(text: &str) -> Result<Pratipadika, String> {
     Ok(Pratipadika::basic(slp1(text)?))
 }
@@ -1504,6 +1518,9 @@ impl<'a> LispEvaluator<'a> {
     /// form as the base of the outer derivation. We do this for the user, once per derived form, so
     /// that the outer derivation sees every possible base and nothing is filtered out.
     fn pin_each_form(&self, taddhitanta: Taddhitanta) -> Vec<Taddhitanta> {
+        // CERT88: never replace a caller-supplied constraint with an automatically
+        // selected alternative. The core verifies the required nested form.
+        if taddhitanta.require().is_some() { return vec![taddhitanta]; }
         let v = self.v;
         let mut forms: Vec<String> = Vec::new();
         for p in v.derive_taddhitantas(&taddhitanta) {
@@ -1682,7 +1699,7 @@ impl<'a> LispEvaluator<'a> {
                 .collect()),
             ":strI" => match items {
                 [_, base, options @ ..] => Ok(self
-                    .stryantas(base, options)?
+                    .stryantas(base, options, true)?
                     .into_iter()
                     .map(Pratipadika::from)
                     .collect()),
@@ -1716,6 +1733,8 @@ impl<'a> LispEvaluator<'a> {
         let mut lakara = None;
         let mut prayoga = None;
         let mut upapada = None;
+        let mut require = None;
+        let nested = canonical_head(items[0].as_atom()?) == ":kft";
         for (name, values) in collect_raw_options(&items[3..])? {
             let v = single_expr(name, &values)?;
             match name {
@@ -1723,6 +1742,7 @@ impl<'a> LispEvaluator<'a> {
                 "lakAra" | "lakara" => lakara = Some(parse_lakara(v.as_atom()?)?),
                 "prayoga" => prayoga = Some(parse_prayoga(v.as_atom()?)?),
                 "upapada" => upapada = Some(self.eval_upapada(v)?),
+                "require" => nested_require(&mut require, nested, v.as_atom()?)?,
                 other => return Err(format!("unknown krt option: `{}`", other)),
             }
         }
@@ -1742,6 +1762,7 @@ impl<'a> LispEvaluator<'a> {
             if let Some(upapada) = &upapada {
                 builder = builder.upapada(upapada.clone());
             }
+            if let Some(text) = &require { builder = builder.require(text); }
             ret.push(builder.build().map_err(|e| format!("{:?}", e))?);
         }
         Ok(ret)
@@ -1772,10 +1793,13 @@ impl<'a> LispEvaluator<'a> {
         };
 
         let mut artha = None;
+        let mut require = None;
+        let nested = canonical_head(items[0].as_atom()?) == ":tadDita";
         for (name, values) in collect_options(&items[3..])? {
             let v = single_value(name, &values)?;
             match name {
                 "arTa" | "artha" => artha = Some(parse_taddhita_artha(name, v)?),
+                "require" => nested_require(&mut require, nested, v)?,
                 other => return Err(format!("unknown taddhita option: `{}`", other)),
             }
         }
@@ -1792,6 +1816,7 @@ impl<'a> LispEvaluator<'a> {
                 if let Some(artha) = artha {
                     builder.artha(artha);
                 }
+                if let Some(text) = &require { builder.require(text); }
                 ret.push(builder.build().map_err(|e| format!("{:?}", e))?);
             }
         }
@@ -2200,19 +2225,21 @@ impl<'a> LispEvaluator<'a> {
         let items = sexp.as_list()?;
         match items {
             [head, pratipadika, options @ ..] if head.as_atom()? == "strI" => {
-                self.stryantas(pratipadika, options)
+                self.stryantas(pratipadika, options, false)
             }
             _ => Err("expected `(strI PRATIPADIKA STRI_OPTION*)`".to_string()),
         }
     }
 
     /// Builds one `Stryanta` per variant of `base`, with the given options (`(arTa STRI_ARTHA)`).
-    fn stryantas(&self, base: &Sexp, options: &[Sexp]) -> Result<Vec<Stryanta>, String> {
+    fn stryantas(&self, base: &Sexp, options: &[Sexp], nested: bool) -> Result<Vec<Stryanta>, String> {
         let mut artha = None;
+        let mut require = None;
         for (name, values) in collect_options(options)? {
             let v = single_value(name, &values)?;
             match name {
                 "arTa" | "artha" => artha = Some(parse_stri_artha(name, v)?),
+                "require" => nested_require(&mut require, nested, v)?,
                 other => return Err(format!("unknown strI option: `{}`", other)),
             }
         }
@@ -2221,6 +2248,7 @@ impl<'a> LispEvaluator<'a> {
             .into_iter()
             .map(|p| {
                 let s = Stryanta::new(p);
+                let s = match &require { Some(text) => s.with_require(text), None => s };
                 match artha {
                     Some(a) => s.with_artha(a),
                     None => s,
@@ -3287,7 +3315,7 @@ mod tests {
 
     #[test]
     fn rejects_require_option() {
-        // `require` is not part of the grammar.
+        // The legacy function-call spelling and top-level require remain invalid.
         assert!(taddhitanta("(tadDita (:prAtipadika dUra) izWan require(davizWa))").is_err());
         assert!(krdanta("(kft (:DAtu (BU BvAdi)) Satf require(Bavat))").is_err());
     }

@@ -280,8 +280,19 @@ Internal dependencies: `rc6.bridge_translate32`, `rc6.bridge_translate33`, `rc6.
   - `Translator87.root(self, xs, prefixes=(), sanadi=(), depth=0)` (line 32)
   - `Translator87.stem(self, xs, depth=0)` (line 59)
   - `Translator87.request(self, n, a)` (line 81)
-- `census(source)` (line 92)
+- `census(source, *, candidate=Translator87, baseline=Translator)` (line 92)
   - Enumerate explicitly attributed, straight-line source fixtures.
+
+## `rc6/bridge_translate88.py`
+
+Explicit source-required nested bases. No target-form substitution.
+
+Internal dependencies: `rc6.bridge_translate87`, `rc6.kashika_cert`
+
+- Class `Translator88` (line 8)
+  - `Translator88.pin(self, expr, tokens)` (line 9)
+  - `Translator88.stem(self, xs, depth=0)` (line 16)
+- `new_census(source)` (line 45)
 
 ## `rc6/c3_catalog.py`
 
@@ -1882,6 +1893,30 @@ Internal dependencies: `rc6.bridge_translate87`, `rc6.kashika_cert`
   - `Cert87.test_hi_scoped(self)` (line 50)
   - `Cert87.test_perfect_forwarding(self)` (line 55)
   - `Cert87.test_vibhakti_upapada(self)` (line 60)
+
+## `rc6/test_cert88.py`
+
+Explicit constraint translation and safety diagnostics.
+
+Internal dependencies: `rc6.bridge_translate87`, `rc6.bridge_translate88`, `rc6.kashika_cert`
+
+- `tx(file='kashika_2_1.rs', **bindings)` (line 6)
+- Class `Cert88` (line 8)
+  - `Cert88.test_krdanta(self)` (line 9)
+  - `Cert88.test_legacy_rejects(self)` (line 13)
+  - `Cert88.test_kta(self)` (line 15)
+  - `Cert88.test_upapada(self)` (line 18)
+  - `Cert88.test_taddhita(self)` (line 21)
+  - `Cert88.test_chain(self)` (line 24)
+  - `Cert88.test_stri_artha(self)` (line 27)
+  - `Cert88.test_exact_source_pin_not_target(self)` (line 30)
+  - `Cert88.test_nonliteral_pin(self)` (line 35)
+  - `Cert88.test_double_pin(self)` (line 38)
+  - `Cert88.test_unsupported_base_pin(self)` (line 40)
+  - `Cert88.test_shadowed_constructor(self)` (line 42)
+  - `Cert88.test_label_distinct_from_constraint(self)` (line 44)
+  - `Cert88.test_fixture_inventory_no_target_conversion(self)` (line 48)
+  - `Cert88.test_filter_not_expected_dependent(self)` (line 56)
 
 ## `rc6/test_certification.py`
 

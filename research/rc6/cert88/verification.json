@@ -1,0 +1,56 @@
+{
+  "total": 197,
+  "counts": {
+    "helper_exact": 193,
+    "raw_exact": 155,
+    "additional_helper_exact": 38,
+    "helper_nonexact": 4,
+    "source_conditioned_distinct": 4
+  },
+  "source_scoped_accounted": 197,
+  "independent_approval": false,
+  "strict_vedic_promoted": false,
+  "authorized": false,
+  "parent": "CERT87",
+  "parent_commit": "c2811e6d08d6c01c20b52102f05bae8695a6e8fc",
+  "parent_ci_run": 51484940806,
+  "parent_ci_jobs": [
+    2,
+    2
+  ],
+  "focused_tests": [
+    87,
+    87
+  ],
+  "new_python_tests": [
+    15,
+    15
+  ],
+  "new_translated_fixture_plans": 220,
+  "enabled_plans": 206,
+  "ignored_plans": 14,
+  "native_control_plans": 13,
+  "native_constraints_local_recompiled": false,
+  "rc5_interfaces": [
+    22,
+    22
+  ],
+  "new_alankar_rules": 0,
+  "initial_paninian_evidence": [
+    3983,
+    3983
+  ],
+  "strict_vedic": [
+    1430,
+    1613
+  ],
+  "combined_vedic_diagnostic": [
+    1612,
+    1613
+  ],
+  "accounting": [
+    1613,
+    1613
+  ],
+  "release_authorized": false
+}

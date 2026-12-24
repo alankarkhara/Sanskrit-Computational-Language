@@ -105,6 +105,11 @@ jobs:
         run: |
           set -euo pipefail
           python -B research/rc6/cert87/replay.py --binary rc6-native/target/debug/scl-cert-runner | tee "$RUNNER_TEMP/scl-rc6/cert87-bridge-replay.json"
+      - name: CERT88 separate source-scoped bridge evidence and nested constraints
+        run: |
+          set -euo pipefail
+          python -B research/rc6/cert88/audit.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert88-source-audit.json"
+          python -B research/rc6/cert88/replay.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert88-required-results.json"
       - name: CERT34 native context-specific operations
         working-directory: rc6-native
         run: |

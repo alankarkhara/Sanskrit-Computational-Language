@@ -35,5 +35,7 @@ not an official release. RC5 public specification and API remain unchanged.
 
 [CERT87 source fixture bridge](../../research/rc6/cert87/README.md) — closed constructor expansion, separate raw and forced replay evidence.
 
+[CERT88 source-scoped comparison and nested constraints](../../research/rc6/cert88/README.md) — separate strict and conditional evidence, explicit intermediate-base pins.
+
 Public developer entry point: **rc6.runtime**. Existing rc5.runtime calls
 remain valid. Do not use test helpers as public application interfaces.

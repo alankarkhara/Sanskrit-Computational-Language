@@ -89,7 +89,7 @@ class Translator87(Translator):
         if n in self.env:raise ValueError('shadowed assertion')
         return super().request(n,a)
 
-def census(source):
+def census(source, *, candidate=Translator87, baseline=Translator):
     """Enumerate explicitly attributed, straight-line source fixtures.
 
     Retain only newly expressible rows relative to CERT33 and CERT32.
@@ -122,14 +122,14 @@ def census(source):
                 except ValueError:safe=False;continue
                 if not n.startswith('assert_'):safe=False;continue
                 if not safe:continue
-                try:Translator(path.name,env,names,glob).request(n,a);continue
+                try:baseline(path.name,env,names,glob).request(n,a);continue
                 except (ValueError,KeyError,TypeError):pass
                 try:extra(n,a,env,path.name);continue
                 except (ValueError,KeyError,TypeError,AttributeError):pass
                 try:
                     r,e=B.request(n,a,env);old_request(r);continue
                 except (ValueError,KeyError,TypeError,AttributeError):pass
-                try:q,e=Translator87(path.name,env,names,glob).request(n,a)
+                try:q,e=candidate(path.name,env,names,glob).request(n,a)
                 except (ValueError,KeyError,TypeError):continue
                 out.append(dict(file=path.name,line=line,function=fn,source_rule_id=label,helper=n,
                                 source_ignored=ignored,request=q,expected=e,source_tokens=s))
