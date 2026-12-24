@@ -803,7 +803,7 @@ fn slp1(text: &str) -> Result<Slp1String, String> {
 /// An opt-in source pin must denote a single unaccented finite-length SLP1 stem.
 fn nested_require(slot: &mut Option<String>, nested: bool, text: &str) -> Result<(), String> {
     if !nested || slot.is_some() || text.is_empty() || text.len() > 80
-        || !text.bytes().all(|b| b"aAiIuUfFxXeEoOkgGNcCjJYwWqQRtTdDnpPbBmyrlvSzshMH".contains(&b))
+        || !text.bytes().all(|b| b"aAiIuUfFxXeEoOkKgGNcCjJYwWqQRtTdDnpPbBmyrlvSzshMH".contains(&b))
     {
         return Err("require needs one explicit unaccented nested SLP1 base, once".to_string());
     }

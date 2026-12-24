@@ -1,0 +1,500 @@
+[
+  {
+    "identity": [
+      "kashika_1_1.rs",
+      222,
+      "sutra_1_1_14",
+      "assert_has_vakya"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "AudakAntAt"
+      ],
+      "actual": [
+        "AudakAntAd",
+        "AudakAntAt"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_1_1.rs",
+      223,
+      "sutra_1_1_14",
+      "assert_has_vakya"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "odakAntAt"
+      ],
+      "actual": [
+        "odakAntAd",
+        "odakAntAt"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_3_2.rs",
+      494,
+      "sutra_3_2_41",
+      "assert_has_sup_1s"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "purandaraH"
+      ],
+      "actual": [
+        "puraMdaraH",
+        "purandaraH"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_3_2.rs",
+      695,
+      "sutra_3_2_60",
+      "assert_has_sup_1s"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "tyAdfk"
+      ],
+      "actual": [
+        "tyAdfg",
+        "tyAdfk"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_3_2.rs",
+      697,
+      "sutra_3_2_60",
+      "assert_has_sup_1s"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "tAdfk"
+      ],
+      "actual": [
+        "tAdfg",
+        "tAdfk"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_3_2.rs",
+      699,
+      "sutra_3_2_60",
+      "assert_has_sup_1s"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "yAdfk"
+      ],
+      "actual": [
+        "yAdfg",
+        "yAdfk"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_6_4.rs",
+      1188,
+      "sutra_6_4_74",
+      "assert_has_tip_no_agama"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "kArzIt"
+      ],
+      "actual": [
+        "kArzId",
+        "kArzIt"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_6_4.rs",
+      1189,
+      "sutra_6_4_74",
+      "assert_has_tip_no_agama"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "hArzIt"
+      ],
+      "actual": [
+        "hArzId",
+        "hArzIt"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_6_4.rs",
+      1190,
+      "sutra_6_4_74",
+      "assert_has_tip_no_agama"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "karot"
+      ],
+      "actual": [
+        "karod",
+        "karot"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_6_4.rs",
+      1191,
+      "sutra_6_4_74",
+      "assert_has_tip_no_agama"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "harat"
+      ],
+      "actual": [
+        "harad",
+        "harat"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_7_2.rs",
+      1040,
+      "sutra_7_2_57",
+      "assert_has_tip"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "akartizyat",
+        "akartsyat"
+      ],
+      "actual": [
+        "akartizyad",
+        "akartizyat",
+        "akartsyad",
+        "akartsyat"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_7_2.rs",
+      1045,
+      "sutra_7_2_57",
+      "assert_has_tip"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "acartizyat",
+        "acartsyat"
+      ],
+      "actual": [
+        "acartizyad",
+        "acartizyat",
+        "acartsyad",
+        "acartsyat"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_7_2.rs",
+      1050,
+      "sutra_7_2_57",
+      "assert_has_tip"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "acCardizyat",
+        "acCartsyat"
+      ],
+      "actual": [
+        "acCardizyad",
+        "acCardizyat",
+        "acCartsyad",
+        "acCartsyat"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_7_2.rs",
+      1055,
+      "sutra_7_2_57",
+      "assert_has_tip"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "atardizyat",
+        "atartsyat"
+      ],
+      "actual": [
+        "atardizyad",
+        "atardizyat",
+        "atartsyad",
+        "atartsyat"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_7_2.rs",
+      1060,
+      "sutra_7_2_57",
+      "assert_has_tip"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "anartizyat",
+        "anartsyat"
+      ],
+      "actual": [
+        "anartizyad",
+        "anartizyat",
+        "anartsyad",
+        "anartsyat"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_8_2.rs",
+      453,
+      "sutra_8_2_37_ekac_avayava",
+      "assert_has_sup_1s"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "garDap"
+      ],
+      "actual": [
+        "garDab",
+        "garDap"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_8_2.rs",
+      474,
+      "sutra_8_2_37_ekac_excludes_damaliw",
+      "assert_has_sup_1s"
+    ],
+    "classification": "different",
+    "primary": {
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "dAmaliw"
+      ],
+      "actual": [
+        "dAmalig",
+        "dAmalik"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_8_2.rs",
+      829,
+      "sutra_8_2_64",
+      "assert_has_sup_1s"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "Bit"
+      ],
+      "actual": [
+        "Bid",
+        "Bit"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_8_2.rs",
+      830,
+      "sutra_8_2_64",
+      "assert_has_sup_1s"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "Cit"
+      ],
+      "actual": [
+        "Cid",
+        "Cit"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_8_2.rs",
+      854,
+      "sutra_8_2_66",
+      "assert_has_vakya"
+    ],
+    "classification": "extra_only",
+    "primary": {
+      "status": "derived",
+      "classification": "extra_only",
+      "expected": [
+        "sajUrftuBiH"
+      ],
+      "actual": [
+        "sajUrftuBiH",
+        "sajUskartuBiH"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  },
+  {
+    "identity": [
+      "kashika_8_2.rs",
+      855,
+      "sutra_8_2_66",
+      "assert_has_vakya"
+    ],
+    "classification": "different",
+    "primary": {
+      "status": "derived",
+      "classification": "different",
+      "expected": [
+        "sajUrdeeBiH"
+      ],
+      "actual": [
+        "sajUrdeveBiH",
+        "sajUskAdeveBiH"
+      ],
+      "reason": null
+    },
+    "additional": [],
+    "predicate": null
+  }
+]

@@ -45,3 +45,5 @@ remain valid. Do not use test helpers as public application interfaces.
 [CERT90 closed bridge expansion and Vedic root-candidate audit](../../research/rc6/cert90/README.md) — distinct plan, archived replay, and fresh strict-corpus evidence.
 
 [CERT91 explicit source constructors, compound assertions, and Vedic root routes](../../research/rc6/cert91/README.md) — closed native requests; separate archived and fresh verification.
+
+[CERT92 final bridge identity inventory and historical lexical alternatives](../../research/rc6/cert92/README.md) — complete source identity accounting, separate executable-plan and strict evidence.

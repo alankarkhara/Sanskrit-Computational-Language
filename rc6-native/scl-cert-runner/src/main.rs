@@ -93,7 +93,60 @@ fn derive_vedic_root(q: &Request) -> Result<Vec<Value>, String> {
     let t=b.build().map_err(|e|format!("{e:?}"))?;
     variants(v.derive_tinantas(&t))
 }
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct SourceSamasaFrame { rule: String, decision: String }
+fn derive_source_samasa(q: &Request) -> Result<Vec<Value>, String> {
+    if q.chandasi || q.svaras || q.words.is_some() || q.dhatu_pada.is_some() || q.scl_context.is_some() {
+        return Err("closed source samasa request".into());
+    }
+    let f: SourceSamasaFrame = serde_json::from_value(q.frame.clone().ok_or("explicit rule-choice frame required")?).map_err(|e| e.to_string())?;
+    let rule = match f.rule.as_str() {
+        "8.4.8.1" => Rule::Ashtadhyayi("8.4.8.1"),
+        "8.4.25" => Rule::Ashtadhyayi("8.4.25"),
+        _ => return Err("unreviewed forced rule".into()),
+    };
+    let decision = match f.decision.as_str() {
+        "Accept"=>vidyut_prakriya::Decision::Accept,
+        "Decline"=>vidyut_prakriya::Decision::Decline,
+        _=>return Err("invalid decision".into()),
+    };
+    let expr=q.expression.as_ref().ok_or("expression required")?;
+    if expr.len()>2048 {return Err("expression length limit".into());}
+    let mut balance=0;
+    for b in expr.bytes(){if b==b'(' {balance+=1;if balance>12{return Err("nesting limit".into());}} else if b==b')'{balance-=1;if balance<0{return Err("unbalanced".into());}}}
+    if balance!=0{return Err("unbalanced".into());}
+    let sexp=parse(expr)?;
+    bounded(&sexp,0,&mut 0)?;
+    if sexp.as_list()?.first().ok_or("head required")?.as_atom()?!="samAsa" {return Err("source compound required".into());}
+    let v=Vyakarana::builder().log_steps(true).rule_choices(vec![vidyut_prakriya::RuleChoice{rule,decision}]).build();
+    let patha=Dhatupatha::from_text("").map_err(|e|format!("{e:?}"))?;
+    let ev=LispEvaluator::new(&v,&patha);
+    let mut ps=Vec::new();
+    for a in ev.eval_samasa(&sexp)? {ps.extend(v.derive_samasas(&a));}
+    variants(ps)
+}
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct ReduplicatedPresentFrame { lexical_root: String, person: u8, number: u8, voice: String }
+fn derive_reduplicated_present(q: &Request) -> Result<Vec<Value>, String> {
+    if !q.chandasi || q.svaras || q.expression.is_some() || q.words.is_some() || q.dhatu_pada.is_some() || q.scl_context.is_some() {
+        return Err("closed historical reduplicated-present frame".into());
+    }
+    let f: ReduplicatedPresentFrame = serde_json::from_value(q.frame.clone().ok_or("frame required")?).map_err(|e|e.to_string())?;
+    if !matches!(f.lexical_root.as_str(),"pIpI"|"dIdI"|"dIDI") {return Err("unlicensed historical lexical root".into());}
+    let stem=format!("{}aya",f.lexical_root.strip_suffix('I').ok_or("lexical root shape")?);
+    let mut results=historical85::derive(&json!({"kind":"finite","stem":stem,"stem_kind":"thematic","person":f.person,"number":f.number,
+        "voice":f.voice,"profile":"subjunctive","terminal_s":"both"}))?;
+    for result in &mut results {
+        result["lexical_root"]=json!(f.lexical_root);
+        result["stem_formation"]=json!("Whitney_676_reduplicated_present_subjunctive");
+    }
+    Ok(results)
+}
 fn derive(q: &Request) -> Result<Vec<Value>, String> {
+    if q.mode=="vedic_reduplicated_present" {return derive_reduplicated_present(q);}
+    if q.mode=="source_samasa" {return derive_source_samasa(q);}
     if q.mode=="vedic_root" {return derive_vedic_root(q);}
     if q.mode=="historical_inflection" {
         if !q.chandasi || q.svaras || q.expression.is_some() || q.words.is_some()

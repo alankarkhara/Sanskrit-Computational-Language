@@ -126,6 +126,12 @@ jobs:
           PYTHONPATH=. python -B -m unittest discover -s research/rc6/cert91 -p test_cert91.py -v
           python -B research/rc6/cert91/replay91.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert91-bridge-results.json"
           python -B research/rc6/cert91/vedic_root.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert91-vedic-root-results.json"
+      - name: CERT92 final bridge inventory and historical lexical alternatives
+        run: |
+          set -euo pipefail
+          PYTHONPATH=. python -B -m unittest discover -s research/rc6/cert92 -p test_cert92.py -v
+          python -B research/rc6/cert92/replay92.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert92-bridge-results.json"
+          python -B research/rc6/cert92/vedic92.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert92-vedic-results.json"
       - name: CERT34 native context-specific operations
         working-directory: rc6-native
         run: |

@@ -1,0 +1,3138 @@
+{
+  "rows": [
+    {
+      "file": "kashika_1_1.rs",
+      "function": "sutra_1_1_21",
+      "helper": "assert_has_sup_3d",
+      "ordinal": 1,
+      "historical_line": 277,
+      "current_line": 277,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "1.1.21",
+      "source_tokens": [
+        "assert_has_sup_3d",
+        "(",
+        "\"vfkza\"",
+        ",",
+        "Pum",
+        ",",
+        "&",
+        "[",
+        "\"vfkzAByAm\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:prAtipadika vfkza) Pum Trtiya Dvi)"
+      },
+      "expected": [
+        "vfkzAByAm"
+      ]
+    },
+    {
+      "file": "kashika_1_3.rs",
+      "function": "sutra_1_3_90",
+      "helper": "assert_has_lat",
+      "ordinal": 1,
+      "historical_line": 766,
+      "current_line": 766,
+      "first_translation": null,
+      "reason": "unreviewed closure",
+      "source_rule_id": "1.3.90",
+      "source_tokens": [
+        "assert_has_lat",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kyas",
+        "(",
+        "\"lohita\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"lohitAyati\"",
+        ",",
+        "\"lohitAyate\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:nAmaDAtu (:prAtipadika lohita)) (Lat kartari Prathama Eka))"
+      },
+      "expected": [
+        "lohitAyate",
+        "lohitAyati"
+      ]
+    },
+    {
+      "file": "kashika_2_4.rs",
+      "function": "sutra_2_4_85",
+      "helper": "assert_has_sip",
+      "ordinal": 1,
+      "historical_line": 384,
+      "current_line": 384,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "2.4.85",
+      "source_tokens": [
+        "assert_has_sip",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kf",
+        ",",
+        "Lut",
+        ",",
+        "&",
+        "[",
+        "\"kartAsi\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) (Lut kartari Madhyama Eka))",
+        "dhatu_pada": "Parasmaipada"
+      },
+      "expected": [
+        "kartAsi"
+      ]
+    },
+    {
+      "file": "kashika_2_4.rs",
+      "function": "sutra_2_4_85",
+      "helper": "assert_has_thaas",
+      "ordinal": 1,
+      "historical_line": 385,
+      "current_line": 385,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "2.4.85",
+      "source_tokens": [
+        "assert_has_thaas",
+        "(",
+        "&",
+        "[",
+        "\"aDi\"",
+        "]",
+        ",",
+        "&",
+        "i",
+        ",",
+        "Lut",
+        ",",
+        "&",
+        "[",
+        "\"aDyetAse\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (i\\N Adadi) (vyatyAsa) (upasarga aDi)) (Lut kartari Madhyama Eka))",
+        "dhatu_pada": "Atmanepada"
+      },
+      "expected": [
+        "aDyetAse"
+      ]
+    },
+    {
+      "file": "kashika_3_2.rs",
+      "function": "sutra_3_2_76",
+      "helper": "assert_has_upapada_krdanta",
+      "ordinal": 1,
+      "historical_line": 879,
+      "current_line": 879,
+      "first_translation": null,
+      "reason": "unparsed or unsupported scope",
+      "source_rule_id": "3.2.76",
+      "source_tokens": [
+        "assert_has_upapada_krdanta",
+        "(",
+        "\"uKyA\"",
+        ",",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "srans",
+        ",",
+        "Krt",
+        "::",
+        "kvip",
+        ",",
+        "&",
+        "[",
+        "\"uKyAsras\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (sransu~\\ Bhvadi) (vyatyAsa)) kvip (upapada (:sup (:prAtipadika uKyA) Pum Prathama Eka)))"
+      },
+      "expected": [
+        "uKyAsras"
+      ]
+    },
+    {
+      "file": "kashika_3_2.rs",
+      "function": "sutra_3_2_76",
+      "helper": "assert_has_upapada_krdanta",
+      "ordinal": 2,
+      "historical_line": 880,
+      "current_line": 880,
+      "first_translation": null,
+      "reason": "unparsed or unsupported scope",
+      "source_rule_id": "3.2.76",
+      "source_tokens": [
+        "assert_has_upapada_krdanta",
+        "(",
+        "\"parRa\"",
+        ",",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "dhvans",
+        ",",
+        "Krt",
+        "::",
+        "kvip",
+        ",",
+        "&",
+        "[",
+        "\"parRaDvas\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (Dvansu~\\ Bhvadi) (vyatyAsa)) kvip (upapada (:sup (:prAtipadika parRa) Pum Prathama Eka)))"
+      },
+      "expected": [
+        "parRaDvas"
+      ]
+    },
+    {
+      "file": "kashika_3_2.rs",
+      "function": "sutra_3_2_76",
+      "helper": "assert_has_upapada_krdanta",
+      "ordinal": 3,
+      "historical_line": 881,
+      "current_line": 881,
+      "first_translation": null,
+      "reason": "unparsed or unsupported scope",
+      "source_rule_id": "3.2.76",
+      "source_tokens": [
+        "assert_has_upapada_krdanta",
+        "(",
+        "\"vAha\"",
+        ",",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "bhrans",
+        ",",
+        "Krt",
+        "::",
+        "kvip",
+        ",",
+        "&",
+        "[",
+        "\"vAhABraS\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (BranSu~ Divadi) (vyatyAsa)) kvip (upapada (:sup (:prAtipadika vAha) Pum Prathama Eka)))"
+      },
+      "expected": [
+        "vAhABraS"
+      ]
+    },
+    {
+      "file": "kashika_3_2.rs",
+      "function": "sutra_3_2_101",
+      "helper": "assert_has_results",
+      "ordinal": 1,
+      "historical_line": 1153,
+      "current_line": 1163,
+      "first_translation": null,
+      "reason": "unsupported helper",
+      "source_rule_id": "3.2.101",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "Tester",
+        "::",
+        "default",
+        "(",
+        ")",
+        ".",
+        "derive_krdantas",
+        "(",
+        "&",
+        "args",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"aja\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (janI~\\ Divadi) (vyatyAsa)) qa (upapada (:sup (:prAtipadika naY) source-avyaya)))"
+      },
+      "expected": [
+        "aja"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_6_2_after_the_stri_step",
+      "helper": "assert_has_sup_1s",
+      "ordinal": 1,
+      "historical_line": 286,
+      "current_line": 286,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.6",
+      "source_tokens": [
+        "assert_has_sup_1s",
+        "(",
+        "&",
+        "ukasras",
+        ",",
+        "Stri",
+        ",",
+        "&",
+        "[",
+        "\"uKAsrat\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:DAtu (sransu~\\ Bhvadi) (vyatyAsa)) kvip (upapada (:sup (:prAtipadika uKA) Pum Prathama Eka)) (require uKAsras)) Stri Prathama Eka)"
+      },
+      "expected": [
+        "uKAsrat"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_41",
+      "helper": "assert_has_stri",
+      "ordinal": 2,
+      "historical_line": 402,
+      "current_line": 402,
+      "first_translation": null,
+      "reason": "explicit unaccented nested SLP1 base required",
+      "source_rule_id": "4.1.41",
+      "source_tokens": [
+        "assert_has_stri",
+        "(",
+        "&",
+        "khanaka",
+        ",",
+        "&",
+        "[",
+        "\"KanakI\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:DAtu (Kanu~^ Bhvadi) (vyatyAsa)) zvun (require Kanaka)) Stri Prathama Eka)"
+      },
+      "expected": [
+        "KanakI"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_71",
+      "helper": "assert_has_sup_1s",
+      "ordinal": 1,
+      "historical_line": 454,
+      "current_line": 454,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.71",
+      "source_tokens": [
+        "assert_has_sup_1s",
+        "(",
+        "\"kadru\"",
+        ",",
+        "Stri",
+        ",",
+        "&",
+        "[",
+        "\"kadruH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:prAtipadika kadru) Stri Prathama Eka)"
+      },
+      "expected": [
+        "kadruH"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_71",
+      "helper": "assert_has_sup_1s",
+      "ordinal": 2,
+      "historical_line": 455,
+      "current_line": 455,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.71",
+      "source_tokens": [
+        "assert_has_sup_1s",
+        "(",
+        "\"kamaRqalu\"",
+        ",",
+        "Stri",
+        ",",
+        "&",
+        "[",
+        "\"kamaRqaluH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:prAtipadika kamaRqalu) Stri Prathama Eka)"
+      },
+      "expected": [
+        "kamaRqaluH"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_20",
+      "helper": "assert_has_samasas",
+      "ordinal": 1,
+      "historical_line": 623,
+      "current_line": 623,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.20",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "bahu_kumari",
+        ",",
+        "&",
+        "[",
+        "\"bahukumArIka\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa bahuvrIhi (:sup (:prAtipadika bahu) Pum Prathama Bahu) (:sup (:strI (:prAtipadika kumAra) (require kumArI) (arTa VayasiPrathame)) Pum Prathama Bahu))"
+      },
+      "expected": [
+        "bahukumArIka"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_113",
+      "helper": "assert_has_artha_taddhita",
+      "ordinal": 1,
+      "historical_line": 725,
+      "current_line": 725,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.113",
+      "source_tokens": [
+        "assert_has_artha_taddhita",
+        "(",
+        "&",
+        "nyap",
+        "(",
+        "\"vAsavadattA\"",
+        ")",
+        ",",
+        "Name",
+        ",",
+        "T",
+        "::",
+        "Qak",
+        ",",
+        "&",
+        "[",
+        "\"vAsavadatteya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:nyAp vAsavadattA) Qak (arTa TasyaApatyamTannamika))"
+      },
+      "expected": [
+        "vAsavadatteya"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_113",
+      "helper": "assert_has_artha_taddhita",
+      "ordinal": 2,
+      "historical_line": 727,
+      "current_line": 727,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.113",
+      "source_tokens": [
+        "assert_has_artha_taddhita",
+        "(",
+        "&",
+        "nyap",
+        "(",
+        "\"dattA\"",
+        ")",
+        ",",
+        "Name",
+        ",",
+        "T",
+        "::",
+        "aR",
+        ",",
+        "&",
+        "[",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:nyAp dattA) aR (arTa TasyaApatyamTannamika))"
+      },
+      "expected": []
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_113",
+      "helper": "assert_has_artha_taddhita",
+      "ordinal": 3,
+      "historical_line": 728,
+      "current_line": 728,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.113",
+      "source_tokens": [
+        "assert_has_artha_taddhita",
+        "(",
+        "&",
+        "nyap",
+        "(",
+        "\"dattA\"",
+        ")",
+        ",",
+        "Name",
+        ",",
+        "T",
+        "::",
+        "Qak",
+        ",",
+        "&",
+        "[",
+        "\"dAtteya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:nyAp dattA) Qak (arTa TasyaApatyamTannamika))"
+      },
+      "expected": [
+        "dAtteya"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_113",
+      "helper": "assert_has_artha_taddhita",
+      "ordinal": 4,
+      "historical_line": 735,
+      "current_line": 735,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.113",
+      "source_tokens": [
+        "assert_has_artha_taddhita",
+        "(",
+        "&",
+        "nyap",
+        "(",
+        "\"vinatA\"",
+        ")",
+        ",",
+        "TasyaApatyam",
+        ",",
+        "T",
+        "::",
+        "Qak",
+        ",",
+        "&",
+        "[",
+        "\"vEnateya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:nyAp vinatA) Qak (arTa TasyaApatyam))"
+      },
+      "expected": [
+        "vEnateya"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_113",
+      "helper": "assert_has_artha_taddhita",
+      "ordinal": 5,
+      "historical_line": 736,
+      "current_line": 736,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.113",
+      "source_tokens": [
+        "assert_has_artha_taddhita",
+        "(",
+        "&",
+        "nyap",
+        "(",
+        "\"SoBanA\"",
+        ")",
+        ",",
+        "TasyaApatyam",
+        ",",
+        "T",
+        "::",
+        "Qak",
+        ",",
+        "&",
+        "[",
+        "\"SOBaneya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:nyAp SoBanA) Qak (arTa TasyaApatyam))"
+      },
+      "expected": [
+        "SOBaneya"
+      ]
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "function": "sutra_4_1_113",
+      "helper": "assert_has_taddhita",
+      "ordinal": 1,
+      "historical_line": 737,
+      "current_line": 737,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.1.113",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "&",
+        "nyap",
+        "(",
+        "\"narmadA\"",
+        ")",
+        ",",
+        "T",
+        "::",
+        "Qak",
+        ",",
+        "&",
+        "[",
+        "\"nArmadeya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:nyAp narmadA) Qak)"
+      },
+      "expected": [
+        "nArmadeya"
+      ]
+    },
+    {
+      "file": "kashika_4_2.rs",
+      "function": "sutra_4_2_32",
+      "helper": "assert_has_yat_and_cha",
+      "ordinal": 1,
+      "historical_line": 121,
+      "current_line": 121,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.2.32",
+      "source_tokens": [
+        "assert_has_yat_and_cha",
+        "(",
+        "\"SunAsIra\"",
+        ",",
+        "\"SunAsIrIya\"",
+        ",",
+        "\"SunAsIrya\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika SunAsIra) Ca (arTa SaAsyaDevata))"
+      },
+      "expected": [
+        "SunAsIrIya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika SunAsIra) yat (arTa SaAsyaDevata))"
+          },
+          "expected": [
+            "SunAsIrya"
+          ]
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika SunAsIra) aR (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika SunAsIra) Rya (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        }
+      ]
+    },
+    {
+      "file": "kashika_4_2.rs",
+      "function": "sutra_4_2_32",
+      "helper": "assert_has_yat_and_cha",
+      "ordinal": 2,
+      "historical_line": 122,
+      "current_line": 122,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.2.32",
+      "source_tokens": [
+        "assert_has_yat_and_cha",
+        "(",
+        "\"marutvat\"",
+        ",",
+        "\"marutvatIya\"",
+        ",",
+        "\"marutvatya\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika marutvat) Ca (arTa SaAsyaDevata))"
+      },
+      "expected": [
+        "marutvatIya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika marutvat) yat (arTa SaAsyaDevata))"
+          },
+          "expected": [
+            "marutvatya"
+          ]
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika marutvat) aR (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika marutvat) Rya (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        }
+      ]
+    },
+    {
+      "file": "kashika_4_2.rs",
+      "function": "sutra_4_2_32",
+      "helper": "assert_has_yat_and_cha",
+      "ordinal": 3,
+      "historical_line": 123,
+      "current_line": 123,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.2.32",
+      "source_tokens": [
+        "assert_has_yat_and_cha",
+        "(",
+        "\"agnIzoma\"",
+        ",",
+        "\"agnIzomIya\"",
+        ",",
+        "\"agnIzomya\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika agnIzoma) Ca (arTa SaAsyaDevata))"
+      },
+      "expected": [
+        "agnIzomIya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika agnIzoma) yat (arTa SaAsyaDevata))"
+          },
+          "expected": [
+            "agnIzomya"
+          ]
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika agnIzoma) aR (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika agnIzoma) Rya (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        }
+      ]
+    },
+    {
+      "file": "kashika_4_2.rs",
+      "function": "sutra_4_2_32",
+      "helper": "assert_has_yat_and_cha",
+      "ordinal": 4,
+      "historical_line": 124,
+      "current_line": 124,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.2.32",
+      "source_tokens": [
+        "assert_has_yat_and_cha",
+        "(",
+        "\"vAstozpati\"",
+        ",",
+        "\"vAstozpatIya\"",
+        ",",
+        "\"vAstozpatya\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika vAstozpati) Ca (arTa SaAsyaDevata))"
+      },
+      "expected": [
+        "vAstozpatIya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika vAstozpati) yat (arTa SaAsyaDevata))"
+          },
+          "expected": [
+            "vAstozpatya"
+          ]
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika vAstozpati) aR (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika vAstozpati) Rya (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        }
+      ]
+    },
+    {
+      "file": "kashika_4_2.rs",
+      "function": "sutra_4_2_32",
+      "helper": "assert_has_yat_and_cha",
+      "ordinal": 5,
+      "historical_line": 125,
+      "current_line": 125,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "4.2.32",
+      "source_tokens": [
+        "assert_has_yat_and_cha",
+        "(",
+        "\"gfhameDa\"",
+        ",",
+        "\"gfhameDIya\"",
+        ",",
+        "\"gfhameDya\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika gfhameDa) Ca (arTa SaAsyaDevata))"
+      },
+      "expected": [
+        "gfhameDIya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika gfhameDa) yat (arTa SaAsyaDevata))"
+          },
+          "expected": [
+            "gfhameDya"
+          ]
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika gfhameDa) aR (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        },
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika gfhameDa) Rya (arTa SaAsyaDevata))"
+          },
+          "expected": []
+        }
+      ]
+    },
+    {
+      "file": "kashika_5_1.rs",
+      "function": "sutra_5_1_121",
+      "helper": "assert_has_taddhita",
+      "ordinal": 1,
+      "historical_line": 660,
+      "current_line": 670,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.1.121",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "\"mfdu\"",
+        ",",
+        "T",
+        "::",
+        "imanic",
+        ",",
+        "&",
+        "[",
+        "\"mradiman\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika mfdu) imanic)"
+      },
+      "expected": [
+        "mradiman"
+      ]
+    },
+    {
+      "file": "kashika_5_1.rs",
+      "function": "sutra_5_1_121",
+      "helper": "assert_has_taddhita",
+      "ordinal": 2,
+      "historical_line": 662,
+      "current_line": 672,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.1.121",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "\"Sukla\"",
+        ",",
+        "T",
+        "::",
+        "zyaY",
+        ",",
+        "&",
+        "[",
+        "\"SOklya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika Sukla) zyaY)"
+      },
+      "expected": [
+        "SOklya"
+      ]
+    },
+    {
+      "file": "kashika_5_1.rs",
+      "function": "sutra_5_1_121",
+      "helper": "assert_has_taddhita",
+      "ordinal": 3,
+      "historical_line": 664,
+      "current_line": 674,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.1.121",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "\"dfQa\"",
+        ",",
+        "T",
+        "::",
+        "zyaY",
+        ",",
+        "&",
+        "[",
+        "\"dArQya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika dfQa) zyaY)"
+      },
+      "expected": [
+        "dArQya"
+      ]
+    },
+    {
+      "file": "kashika_5_1.rs",
+      "function": "sutra_5_1_121",
+      "helper": "assert_has_taddhita",
+      "ordinal": 4,
+      "historical_line": 666,
+      "current_line": 676,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.1.121",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "\"brAhmaRa\"",
+        ",",
+        "T",
+        "::",
+        "zyaY",
+        ",",
+        "&",
+        "[",
+        "\"brAhmaRya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika brAhmaRa) zyaY)"
+      },
+      "expected": [
+        "brAhmaRya"
+      ]
+    },
+    {
+      "file": "kashika_5_2.rs",
+      "function": "sutra_5_2_4",
+      "helper": "assert_yat_or_khan",
+      "ordinal": 1,
+      "historical_line": 46,
+      "current_line": 46,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.2.4",
+      "source_tokens": [
+        "assert_yat_or_khan",
+        "(",
+        "\"mAza\"",
+        ",",
+        "\"mAzya\"",
+        ",",
+        "\"mAzIRa\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika mAza) yat (arTa DhanyanamBhavaneKshetre))"
+      },
+      "expected": [
+        "mAzya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika mAza) KaY (arTa DhanyanamBhavaneKshetre))"
+          },
+          "expected": [
+            "mAzIRa"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "kashika_5_2.rs",
+      "function": "sutra_5_2_4",
+      "helper": "assert_yat_or_khan",
+      "ordinal": 2,
+      "historical_line": 47,
+      "current_line": 47,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.2.4",
+      "source_tokens": [
+        "assert_yat_or_khan",
+        "(",
+        "\"umA\"",
+        ",",
+        "\"umya\"",
+        ",",
+        "\"OmIna\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika umA) yat (arTa DhanyanamBhavaneKshetre))"
+      },
+      "expected": [
+        "umya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika umA) KaY (arTa DhanyanamBhavaneKshetre))"
+          },
+          "expected": [
+            "OmIna"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "kashika_5_2.rs",
+      "function": "sutra_5_2_4",
+      "helper": "assert_yat_or_khan",
+      "ordinal": 3,
+      "historical_line": 48,
+      "current_line": 48,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.2.4",
+      "source_tokens": [
+        "assert_yat_or_khan",
+        "(",
+        "\"BaNgA\"",
+        ",",
+        "\"BaNgya\"",
+        ",",
+        "\"BANgIna\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika BaNgA) yat (arTa DhanyanamBhavaneKshetre))"
+      },
+      "expected": [
+        "BaNgya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika BaNgA) KaY (arTa DhanyanamBhavaneKshetre))"
+          },
+          "expected": [
+            "BANgIna"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "kashika_5_2.rs",
+      "function": "sutra_5_2_4",
+      "helper": "assert_yat_or_khan",
+      "ordinal": 4,
+      "historical_line": 49,
+      "current_line": 49,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.2.4",
+      "source_tokens": [
+        "assert_yat_or_khan",
+        "(",
+        "\"aRu\"",
+        ",",
+        "\"aRavya\"",
+        ",",
+        "\"ARavIna\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika aRu) yat (arTa DhanyanamBhavaneKshetre))"
+      },
+      "expected": [
+        "aRavya"
+      ],
+      "additional_checks": [
+        {
+          "request": {
+            "mode": "taddhita",
+            "expression": "(tadDita (:prAtipadika aRu) KaY (arTa DhanyanamBhavaneKshetre))"
+          },
+          "expected": [
+            "ARavIna"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "function": "sutra_5_4_57",
+      "helper": "assert_has_results",
+      "ordinal": 1,
+      "historical_line": 201,
+      "current_line": 201,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.4.57",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "ktva",
+        "(",
+        "&",
+        "kr",
+        ",",
+        "\"pawat\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"pawapawAkftya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (gati qAc pawat)) ktvA)"
+      },
+      "expected": [
+        "pawapawAkftya"
+      ]
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "function": "sutra_5_4_57",
+      "helper": "assert_has_results",
+      "ordinal": 2,
+      "historical_line": 202,
+      "current_line": 202,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.4.57",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "ktva",
+        "(",
+        "&",
+        "bhu",
+        ",",
+        "\"pawat\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"pawapawABUya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (BU Bhvadi) (vyatyAsa) (gati qAc pawat)) ktvA)"
+      },
+      "expected": [
+        "pawapawABUya"
+      ]
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "function": "sutra_5_4_64",
+      "helper": "assert_has_results",
+      "ordinal": 1,
+      "historical_line": 221,
+      "current_line": 221,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.4.64",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "t",
+        ".",
+        "derive_krdantas",
+        "(",
+        "&",
+        "ktva",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"duHKAkftya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (gati qAc duHKa)) ktvA)"
+      },
+      "expected": [
+        "duHKAkftya"
+      ]
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "function": "sutra_5_4_64",
+      "helper": "assert_has_results",
+      "ordinal": 2,
+      "historical_line": 234,
+      "current_line": 234,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.4.64",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "prakriyas",
+        ",",
+        "&",
+        "[",
+        "\"duHKAkaroti\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (gati qAc duHKa)) (Lat kartari Prathama Eka))"
+      },
+      "expected": [
+        "duHKAkaroti"
+      ],
+      "source_filter": "not_ends_e"
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "function": "sutra_5_4_67",
+      "helper": "assert_has_results",
+      "ordinal": 1,
+      "historical_line": 252,
+      "current_line": 252,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.4.67",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "ktva",
+        "(",
+        "&",
+        "kr",
+        ",",
+        "\"madra\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"madrAkftya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (gati qAc madra)) ktvA)"
+      },
+      "expected": [
+        "madrAkftya"
+      ]
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "function": "sutra_5_4_67",
+      "helper": "assert_has_results",
+      "ordinal": 2,
+      "historical_line": 254,
+      "current_line": 254,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "5.4.67",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "ktva",
+        "(",
+        "&",
+        "kr",
+        ",",
+        "\"Badra\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"BadrAkftya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "krdanta",
+        "expression": "(kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (gati qAc Badra)) ktvA)"
+      },
+      "expected": [
+        "BadrAkftya"
+      ]
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "function": "sutra_5_4_152",
+      "helper": "assert_has_samasas",
+      "ordinal": 1,
+      "historical_line": 536,
+      "current_line": 543,
+      "first_translation": null,
+      "reason": "unbound taddhita",
+      "source_rule_id": "5.4.152",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "x",
+        ",",
+        "&",
+        "[",
+        "\"bahudaRqikA\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa bahuvrIhi (:sup (:prAtipadika bahu) Pum Prathama Bahu) (:sup (:tadDita (:prAtipadika daRqa) ini (require daRqin)) Pum Prathama Bahu) (strI true))"
+      },
+      "expected": [
+        "bahudaRqikA"
+      ]
+    },
+    {
+      "file": "kashika_6_1.rs",
+      "function": "sutra_6_1_112",
+      "helper": "assert_has_sup_5s",
+      "ordinal": 4,
+      "historical_line": 1062,
+      "current_line": 1062,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "6.1.112",
+      "source_tokens": [
+        "assert_has_sup_5s",
+        "(",
+        "&",
+        "sutI",
+        "(",
+        "\"suKa\"",
+        ")",
+        ",",
+        "Pum",
+        ",",
+        "&",
+        "[",
+        "\"suKyuH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:nAmaDAtu (:prAtipadika suKa) kyac) kvip) Pum Panchami Eka)"
+      },
+      "expected": [
+        "suKyuH"
+      ]
+    },
+    {
+      "file": "kashika_6_1.rs",
+      "function": "sutra_6_1_112",
+      "helper": "assert_has_sup_5s",
+      "ordinal": 5,
+      "historical_line": 1070,
+      "current_line": 1070,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "6.1.112",
+      "source_tokens": [
+        "assert_has_sup_5s",
+        "(",
+        "&",
+        "lUnI",
+        ",",
+        "Pum",
+        ",",
+        "&",
+        "[",
+        "\"lUnyuH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:nAmaDAtu (:kft (:DAtu (lUY Kryadi) (vyatyAsa)) kta) kyac) kvip) Pum Panchami Eka)"
+      },
+      "expected": [
+        "lUnyuH"
+      ]
+    },
+    {
+      "file": "kashika_6_1.rs",
+      "function": "sutra_6_1_112",
+      "helper": "assert_has_sup_6s",
+      "ordinal": 4,
+      "historical_line": 1063,
+      "current_line": 1063,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "6.1.112",
+      "source_tokens": [
+        "assert_has_sup_6s",
+        "(",
+        "&",
+        "sutI",
+        "(",
+        "\"suta\"",
+        ")",
+        ",",
+        "Pum",
+        ",",
+        "&",
+        "[",
+        "\"sutyuH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:nAmaDAtu (:prAtipadika suta) kyac) kvip) Pum Sasthi Eka)"
+      },
+      "expected": [
+        "sutyuH"
+      ]
+    },
+    {
+      "file": "kashika_6_1.rs",
+      "function": "sutra_6_1_112",
+      "helper": "assert_has_sup_6s",
+      "ordinal": 5,
+      "historical_line": 1071,
+      "current_line": 1071,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "6.1.112",
+      "source_tokens": [
+        "assert_has_sup_6s",
+        "(",
+        "&",
+        "lUnI",
+        ",",
+        "Pum",
+        ",",
+        "&",
+        "[",
+        "\"lUnyuH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:nAmaDAtu (:kft (:DAtu (lUY Kryadi) (vyatyAsa)) kta) kyac) kvip) Pum Sasthi Eka)"
+      },
+      "expected": [
+        "lUnyuH"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_12",
+      "helper": "assert_has_samasas",
+      "ordinal": 1,
+      "historical_line": 132,
+      "current_line": 132,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "6.3.12",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "kaRWe",
+        "(",
+        "\"kaRWa\"",
+        ",",
+        "\"kAla\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"kaRWekAla\"",
+        ",",
+        "\"kaRWekAlaka\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa bahuvrIhi (:sup (:prAtipadika kaRWa) Pum Saptami Eka) (:sup (:prAtipadika kAla) Pum Prathama Eka))"
+      },
+      "expected": [
+        "kaRWekAla",
+        "kaRWekAlaka"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_12",
+      "helper": "assert_has_samasas",
+      "ordinal": 2,
+      "historical_line": 133,
+      "current_line": 133,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "6.3.12",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "kaRWe",
+        "(",
+        "\"uras\"",
+        ",",
+        "\"loma\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"urasiloma\"",
+        ",",
+        "\"urasilomaka\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa bahuvrIhi (:sup (:prAtipadika uras) Pum Saptami Eka) (:sup (:prAtipadika loma) Pum Prathama Eka))"
+      },
+      "expected": [
+        "urasiloma",
+        "urasilomaka"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_12",
+      "helper": "assert_has_samasas",
+      "ordinal": 3,
+      "historical_line": 134,
+      "current_line": 134,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "6.3.12",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "kaRWe",
+        "(",
+        "\"udara\"",
+        ",",
+        "\"maRi\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"udaremaRi\"",
+        ",",
+        "\"udaremaRika\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa bahuvrIhi (:sup (:prAtipadika udara) Pum Saptami Eka) (:sup (:prAtipadika maRi) Pum Prathama Eka))"
+      },
+      "expected": [
+        "udaremaRi",
+        "udaremaRika"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_12",
+      "helper": "assert_has_samasas",
+      "ordinal": 4,
+      "historical_line": 136,
+      "current_line": 136,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "6.3.12",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "kaRWe",
+        "(",
+        "\"muKa\"",
+        ",",
+        "\"kAma\"",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"muKakAma\"",
+        ",",
+        "\"muKakAmaka\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa bahuvrIhi (:sup (:prAtipadika muKa) Pum Saptami Eka) (:sup (:prAtipadika kAma) Pum Prathama Eka))"
+      },
+      "expected": [
+        "muKakAma",
+        "muKakAmaka"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_18_v1",
+      "helper": "assert_has_samasas",
+      "ordinal": 1,
+      "historical_line": 195,
+      "current_line": 195,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "6.3.18",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "apsu",
+        "(",
+        "Vacana",
+        "::",
+        "Bahu",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"apsuyoni\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika ap) Stri Saptami Bahu) (:sup (:prAtipadika yoni) Pum Prathama Eka))"
+      },
+      "expected": [
+        "apsuyoni"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_21_v3",
+      "helper": "assert_has_samasas",
+      "ordinal": 1,
+      "historical_line": 288,
+      "current_line": 288,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "6.3.21",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "samasa",
+        "(",
+        "Vacana",
+        "::",
+        "Bahu",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"devAnAmpriya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika deva) Pum Sasthi Bahu) (:sup (:prAtipadika priya) Pum Prathama Eka))"
+      },
+      "expected": [
+        "devAnAmpriya"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_21_v3",
+      "helper": "assert_has_samasas",
+      "ordinal": 2,
+      "historical_line": 290,
+      "current_line": 290,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "6.3.21",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "samasa",
+        "(",
+        "Vacana",
+        "::",
+        "Eka",
+        ")",
+        ",",
+        "&",
+        "[",
+        "\"devapriya\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika deva) Pum Sasthi Eka) (:sup (:prAtipadika priya) Pum Prathama Eka))"
+      },
+      "expected": [
+        "devapriya"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_22",
+      "helper": "assert_has_samasas",
+      "ordinal": 1,
+      "historical_line": 310,
+      "current_line": 310,
+      "first_translation": null,
+      "reason": "unbalanced",
+      "source_rule_id": "6.3.22",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "args",
+        ",",
+        "&",
+        "[",
+        "\"dAsyAHputra\"",
+        ",",
+        "\"dAsIputra\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika dAsI) Stri Sasthi Eka) (:sup (:prAtipadika putra) Pum Prathama Eka) (arTa Akrosha))"
+      },
+      "expected": [
+        "dAsIputra",
+        "dAsyAHputra"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_22",
+      "helper": "assert_has_samasas",
+      "ordinal": 2,
+      "historical_line": 312,
+      "current_line": 312,
+      "first_translation": null,
+      "reason": "unbalanced",
+      "source_rule_id": "6.3.22",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "args",
+        ",",
+        "&",
+        "[",
+        "\"vfzalyAHputra\"",
+        ",",
+        "\"vfzalIputra\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika vfzalI) Stri Sasthi Eka) (:sup (:prAtipadika putra) Pum Prathama Eka) (arTa Akrosha))"
+      },
+      "expected": [
+        "vfzalIputra",
+        "vfzalyAHputra"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_22",
+      "helper": "assert_has_samasas",
+      "ordinal": 3,
+      "historical_line": 315,
+      "current_line": 315,
+      "first_translation": null,
+      "reason": "unsupported compound constructor",
+      "source_rule_id": "6.3.22",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "args",
+        ",",
+        "&",
+        "[",
+        "\"brAhmaRIputra\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika brAhmaRI) Stri Sasthi Eka) (:sup (:prAtipadika putra) Pum Prathama Eka))"
+      },
+      "expected": [
+        "brAhmaRIputra"
+      ]
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "function": "sutra_6_3_78",
+      "helper": "assert_has_samasas",
+      "ordinal": 1,
+      "historical_line": 523,
+      "current_line": 523,
+      "first_translation": null,
+      "reason": "unbalanced",
+      "source_rule_id": "6.3.78",
+      "source_tokens": [
+        "assert_has_samasas",
+        "(",
+        "&",
+        "samasa",
+        ",",
+        "&",
+        "[",
+        "\"saputra\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "samasa",
+        "expression": "(samAsa bahuvrIhi (:sup (:prAtipadika saha) Pum Prathama Eka) (:sup (:prAtipadika putra) Pum Prathama Eka) (arTa Samjnayam))"
+      },
+      "expected": [
+        "saputra"
+      ]
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "function": "sutra_6_4_166",
+      "helper": "assert_taddhita_uses_rule",
+      "ordinal": 1,
+      "historical_line": 2499,
+      "current_line": 2508,
+      "first_translation": null,
+      "reason": "unsupported helper",
+      "source_rule_id": "6.4.166",
+      "source_tokens": [
+        "assert_taddhita_uses_rule",
+        "(",
+        "\"sragvin\"",
+        ",",
+        "Some",
+        "(",
+        "TasyaApatyam",
+        ")",
+        ",",
+        "\"6.4.166\"",
+        ",",
+        "\"srAgviRa\"",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika sragvin) aR (arTa TasyaApatyam))"
+      },
+      "expected": [
+        "srAgviRa"
+      ],
+      "required_rule": "6.4.166"
+    },
+    {
+      "file": "kashika_7_2.rs",
+      "function": "sutra_7_2_60",
+      "helper": "assert_has_ta",
+      "ordinal": 1,
+      "historical_line": 1124,
+      "current_line": 1124,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "7.2.60",
+      "source_tokens": [
+        "assert_has_ta",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kfp",
+        ",",
+        "Lrt",
+        ",",
+        "&",
+        "[",
+        "\"kalpizyate\"",
+        ",",
+        "\"kalpsyate\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (kfpU~\\ Bhvadi) (vyatyAsa)) (Lrt kartari Prathama Eka))",
+        "dhatu_pada": "Atmanepada"
+      },
+      "expected": [
+        "kalpizyate",
+        "kalpsyate"
+      ]
+    },
+    {
+      "file": "kashika_7_2.rs",
+      "function": "sutra_7_2_60",
+      "helper": "assert_has_ta",
+      "ordinal": 2,
+      "historical_line": 1125,
+      "current_line": 1125,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "7.2.60",
+      "source_tokens": [
+        "assert_has_ta",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kfp",
+        ",",
+        "AshirLin",
+        ",",
+        "&",
+        "[",
+        "\"kalpizIzwa\"",
+        ",",
+        "\"kxpsIzwa\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (kfpU~\\ Bhvadi) (vyatyAsa)) (AshirLin kartari Prathama Eka))",
+        "dhatu_pada": "Atmanepada"
+      },
+      "expected": [
+        "kalpizIzwa",
+        "kxpsIzwa"
+      ]
+    },
+    {
+      "file": "kashika_7_2.rs",
+      "function": "sutra_7_2_60",
+      "helper": "assert_has_ta",
+      "ordinal": 3,
+      "historical_line": 1126,
+      "current_line": 1126,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "7.2.60",
+      "source_tokens": [
+        "assert_has_ta",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kfp",
+        ",",
+        "Lrn",
+        ",",
+        "&",
+        "[",
+        "\"akalpizyata\"",
+        ",",
+        "\"akalpsyata\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (kfpU~\\ Bhvadi) (vyatyAsa)) (Lrn kartari Prathama Eka))",
+        "dhatu_pada": "Atmanepada"
+      },
+      "expected": [
+        "akalpizyata",
+        "akalpsyata"
+      ]
+    },
+    {
+      "file": "kashika_7_2.rs",
+      "function": "sutra_7_2_60",
+      "helper": "assert_has_ta",
+      "ordinal": 4,
+      "historical_line": 1127,
+      "current_line": 1127,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "7.2.60",
+      "source_tokens": [
+        "assert_has_ta",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "san",
+        "(",
+        "&",
+        "kfp",
+        ")",
+        ",",
+        "Lat",
+        ",",
+        "&",
+        "[",
+        "\"cikalpizate\"",
+        ",",
+        "\"cikxpsate\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (kfpU~\\ Bhvadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+        "dhatu_pada": "Atmanepada"
+      },
+      "expected": [
+        "cikalpizate",
+        "cikxpsate"
+      ]
+    },
+    {
+      "file": "kashika_7_2.rs",
+      "function": "sutra_7_2_79",
+      "helper": "assert_has_sip",
+      "ordinal": 1,
+      "historical_line": 1407,
+      "current_line": 1407,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "7.2.79",
+      "source_tokens": [
+        "assert_has_sip",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kf",
+        ",",
+        "VidhiLin",
+        ",",
+        "&",
+        "[",
+        "\"kuryAH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) (VidhiLin kartari Madhyama Eka))",
+        "dhatu_pada": "Parasmaipada"
+      },
+      "expected": [
+        "kuryAH"
+      ]
+    },
+    {
+      "file": "kashika_7_2.rs",
+      "function": "sutra_7_2_79",
+      "helper": "assert_has_ta",
+      "ordinal": 1,
+      "historical_line": 1418,
+      "current_line": 1418,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "7.2.79",
+      "source_tokens": [
+        "assert_has_ta",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kf",
+        ",",
+        "AshirLin",
+        ",",
+        "&",
+        "[",
+        "\"kfzIzwa\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) (AshirLin kartari Prathama Eka))",
+        "dhatu_pada": "Atmanepada"
+      },
+      "expected": [
+        "kfzIzwa"
+      ]
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "function": "sutra_7_3_20",
+      "helper": "assert_has_taddhita",
+      "ordinal": 22,
+      "historical_line": 222,
+      "current_line": 230,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "7.3.20",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "&",
+        "anu_yoga",
+        "(",
+        "false",
+        ")",
+        ",",
+        "T",
+        "::",
+        "Wak",
+        ",",
+        "&",
+        "[",
+        "\"Anuyogika\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:samAsa tatpuruza (:sup (:avyaya anu) source-avyaya) (:sup (:prAtipadika yoga) Pum Prathama Eka) (anuSatikAdi false)) Wak)"
+      },
+      "expected": [
+        "Anuyogika"
+      ]
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "function": "sutra_7_3_20",
+      "helper": "assert_has_taddhita",
+      "ordinal": 23,
+      "historical_line": 223,
+      "current_line": 231,
+      "first_translation": null,
+      "reason": "shadowed stem helper",
+      "source_rule_id": "7.3.20",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "&",
+        "anu_yoga",
+        "(",
+        "true",
+        ")",
+        ",",
+        "T",
+        "::",
+        "Wak",
+        ",",
+        "&",
+        "[",
+        "\"AnuyOgika\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:samAsa tatpuruza (:sup (:avyaya anu) source-avyaya) (:sup (:prAtipadika yoga) Pum Prathama Eka) (anuSatikAdi true)) Wak)"
+      },
+      "expected": [
+        "AnuyOgika"
+      ]
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "function": "sutra_7_3_44",
+      "helper": "assert_has_sup_1s",
+      "ordinal": 12,
+      "historical_line": 482,
+      "current_line": 490,
+      "first_translation": null,
+      "reason": "explicit unaccented nested SLP1 base required",
+      "source_rule_id": "7.3.44",
+      "source_tokens": [
+        "assert_has_sup_1s",
+        "(",
+        "&",
+        "akhyayaka",
+        ",",
+        "Stri",
+        ",",
+        "&",
+        "[",
+        "\"AKyAyikA\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:DAtu (KyA\\ Adadi) (vyatyAsa) (upasarga A)) Rvul (require AKyAyaka)) Stri Prathama Eka)"
+      },
+      "expected": [
+        "AKyAyikA"
+      ]
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "function": "sutra_7_3_44",
+      "helper": "assert_has_sup_1s",
+      "ordinal": 13,
+      "historical_line": 484,
+      "current_line": 492,
+      "first_translation": null,
+      "reason": "explicit unaccented nested SLP1 base required",
+      "source_rule_id": "7.3.44",
+      "source_tokens": [
+        "assert_has_sup_1s",
+        "(",
+        "&",
+        "samakhyayaka",
+        ",",
+        "Stri",
+        ",",
+        "&",
+        "[",
+        "\"samAKyAyikA\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:DAtu (KyA\\ Adadi) (vyatyAsa) (upasarga sam A)) Rvul (require samAKyAyaka)) Stri Prathama Eka)"
+      },
+      "expected": [
+        "samAKyAyikA"
+      ]
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "function": "sutra_7_3_44",
+      "helper": "assert_has_sup_1s",
+      "ordinal": 16,
+      "historical_line": 507,
+      "current_line": 515,
+      "first_translation": null,
+      "reason": "not simple call",
+      "source_rule_id": "7.3.44",
+      "source_tokens": [
+        "assert_has_sup_1s",
+        "(",
+        "&",
+        "kumbhakaraka",
+        ",",
+        "Stri",
+        ",",
+        "&",
+        "[",
+        "\"kumBakArikA\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) Rvul (upapada (:sup (:prAtipadika kumBa) Pum Dvitiya Eka)) (require kumBakAraka)) Stri Prathama Eka)"
+      },
+      "expected": [
+        "kumBakArikA"
+      ]
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "function": "sutra_7_3_84",
+      "helper": "assert_has_taddhita",
+      "ordinal": 1,
+      "historical_line": 887,
+      "current_line": 895,
+      "first_translation": null,
+      "reason": "unbound taddhita",
+      "source_rule_id": "7.3.84",
+      "source_tokens": [
+        "assert_has_taddhita",
+        "(",
+        "\"agni\"",
+        ",",
+        "Taddhita",
+        "::",
+        "tva",
+        ",",
+        "&",
+        "[",
+        "\"agnitva\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "taddhita",
+        "expression": "(tadDita (:prAtipadika agni) tva)"
+      },
+      "expected": [
+        "agnitva"
+      ]
+    },
+    {
+      "file": "kashika_7_4.rs",
+      "function": "sutra_7_4_50",
+      "helper": "assert_has_sip",
+      "ordinal": 1,
+      "historical_line": 541,
+      "current_line": 541,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "7.4.50",
+      "source_tokens": [
+        "assert_has_sip",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "d",
+        "(",
+        "\"asa~\"",
+        ",",
+        "Adadi",
+        ")",
+        ",",
+        "Lat",
+        ",",
+        "&",
+        "[",
+        "\"asi\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (asa~ Adadi) (vyatyAsa)) (Lat kartari Madhyama Eka))",
+        "dhatu_pada": "Parasmaipada"
+      },
+      "expected": [
+        "asi"
+      ]
+    },
+    {
+      "file": "kashika_7_4.rs",
+      "function": "sutra_7_4_80",
+      "helper": "assert_has_ta",
+      "ordinal": 2,
+      "historical_line": 879,
+      "current_line": 879,
+      "first_translation": null,
+      "reason": "unsupported root constructor",
+      "source_rule_id": "7.4.80",
+      "source_tokens": [
+        "assert_has_ta",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "yan_san",
+        "(",
+        "&",
+        "pac",
+        ")",
+        ",",
+        "Lat",
+        ",",
+        "&",
+        "[",
+        "\"pApacizate\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:DAtu (qupa\\ca~^z Bhvadi) (vyatyAsa) (sanAdi yaN san)) (Lat kartari Prathama Eka))",
+        "dhatu_pada": "Atmanepada"
+      },
+      "expected": [
+        "pApacizate"
+      ]
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "function": "sutra_8_2_72",
+      "helper": "assert_has_sup_3d",
+      "ordinal": 3,
+      "historical_line": 892,
+      "current_line": 892,
+      "first_translation": null,
+      "reason": "explicit unaccented nested SLP1 base required",
+      "source_rule_id": "8.2.72",
+      "source_tokens": [
+        "assert_has_sup_3d",
+        "(",
+        "&",
+        "ukhasras",
+        ",",
+        "Pum",
+        ",",
+        "&",
+        "[",
+        "\"uKAsradByAm\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:DAtu (sransu~\\ Bhvadi) (vyatyAsa)) kvip (upapada (:sup (:prAtipadika uKA) Pum Prathama Eka)) (require uKAsras)) Pum Trtiya Dvi)"
+      },
+      "expected": [
+        "uKAsradByAm"
+      ]
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "function": "sutra_8_2_72",
+      "helper": "assert_has_sup_3p",
+      "ordinal": 3,
+      "historical_line": 893,
+      "current_line": 893,
+      "first_translation": null,
+      "reason": "explicit unaccented nested SLP1 base required",
+      "source_rule_id": "8.2.72",
+      "source_tokens": [
+        "assert_has_sup_3p",
+        "(",
+        "&",
+        "ukhasras",
+        ",",
+        "Pum",
+        ",",
+        "&",
+        "[",
+        "\"uKAsradBiH\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "subanta",
+        "expression": "(sup (:kft (:DAtu (sransu~\\ Bhvadi) (vyatyAsa)) kvip (upapada (:sup (:prAtipadika uKA) Pum Prathama Eka)) (require uKAsras)) Pum Trtiya Bahu)"
+      },
+      "expected": [
+        "uKAsradBiH"
+      ]
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "function": "sutra_8_3_38",
+      "helper": "assert_has_tip",
+      "ordinal": 1,
+      "historical_line": 324,
+      "current_line": 324,
+      "first_translation": null,
+      "reason": "unsupported root constructor",
+      "source_rule_id": "8.3.38",
+      "source_tokens": [
+        "assert_has_tip",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kamyac",
+        "(",
+        "\"payas\"",
+        ")",
+        ",",
+        "Lat",
+        ",",
+        "&",
+        "[",
+        "\"payaskAmyati\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:nAmaDAtu (:prAtipadika payas) kAmyac) (Lat kartari Prathama Eka))",
+        "dhatu_pada": "Parasmaipada"
+      },
+      "expected": [
+        "payaskAmyati"
+      ]
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "function": "sutra_8_3_38",
+      "helper": "assert_has_tip",
+      "ordinal": 2,
+      "historical_line": 325,
+      "current_line": 325,
+      "first_translation": null,
+      "reason": "unsupported root constructor",
+      "source_rule_id": "8.3.38",
+      "source_tokens": [
+        "assert_has_tip",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kamyac",
+        "(",
+        "\"yaSas\"",
+        ")",
+        ",",
+        "Lat",
+        ",",
+        "&",
+        "[",
+        "\"yaSaskAmyati\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:nAmaDAtu (:prAtipadika yaSas) kAmyac) (Lat kartari Prathama Eka))",
+        "dhatu_pada": "Parasmaipada"
+      },
+      "expected": [
+        "yaSaskAmyati"
+      ]
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "function": "sutra_8_3_39",
+      "helper": "assert_has_tip",
+      "ordinal": 1,
+      "historical_line": 339,
+      "current_line": 339,
+      "first_translation": null,
+      "reason": "unsupported root constructor",
+      "source_rule_id": "8.3.39",
+      "source_tokens": [
+        "assert_has_tip",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kamyac",
+        "(",
+        "\"sarpis\"",
+        ")",
+        ",",
+        "Lat",
+        ",",
+        "&",
+        "[",
+        "\"sarpizkAmyati\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:nAmaDAtu (:prAtipadika sarpis) kAmyac) (Lat kartari Prathama Eka))",
+        "dhatu_pada": "Parasmaipada"
+      },
+      "expected": [
+        "sarpizkAmyati"
+      ]
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "function": "sutra_8_3_39",
+      "helper": "assert_has_tip",
+      "ordinal": 2,
+      "historical_line": 340,
+      "current_line": 340,
+      "first_translation": null,
+      "reason": "unsupported root constructor",
+      "source_rule_id": "8.3.39",
+      "source_tokens": [
+        "assert_has_tip",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "kamyac",
+        "(",
+        "\"yajus\"",
+        ")",
+        ",",
+        "Lat",
+        ",",
+        "&",
+        "[",
+        "\"yajuzkAmyati\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "tinanta",
+        "expression": "(tiN (:nAmaDAtu (:prAtipadika yajus) kAmyac) (Lat kartari Prathama Eka))",
+        "dhatu_pada": "Parasmaipada"
+      },
+      "expected": [
+        "yajuzkAmyati"
+      ]
+    },
+    {
+      "file": "kashika_8_4.rs",
+      "function": "sutra_8_4_8",
+      "helper": "assert_t_has_sasthi_tatpurusha",
+      "ordinal": 1,
+      "historical_line": 132,
+      "current_line": 132,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "8.4.8",
+      "source_tokens": [
+        "assert_t_has_sasthi_tatpurusha",
+        "(",
+        "t",
+        ",",
+        "\"dAkzi\"",
+        ",",
+        "\"vAhana\"",
+        ",",
+        "&",
+        "[",
+        "\"dAkzivAhana\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "source_samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika dAkzi) Pum Sasthi Eka) (:sup (:prAtipadika vAhana) Pum Prathama Eka))",
+        "frame": {
+          "rule": "8.4.8.1",
+          "decision": "Decline"
+        }
+      },
+      "expected": [
+        "dAkzivAhana"
+      ]
+    },
+    {
+      "file": "kashika_8_4.rs",
+      "function": "sutra_8_4_25",
+      "helper": "assert_t_has_saptami_tatpurusha",
+      "ordinal": 1,
+      "historical_line": 372,
+      "current_line": 372,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "8.4.25",
+      "source_tokens": [
+        "assert_t_has_saptami_tatpurusha",
+        "(",
+        "t",
+        ",",
+        "\"antar\"",
+        ",",
+        "\"ayana\"",
+        ",",
+        "&",
+        "[",
+        "\"antarayaRa\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "source_samasa",
+        "expression": "(samAsa tatpuruza (:sup (:prAtipadika antar) Pum Saptami Eka) (:sup (:prAtipadika ayana) Pum Prathama Eka))",
+        "frame": {
+          "rule": "8.4.25",
+          "decision": "Accept"
+        }
+      },
+      "expected": [
+        "antarayaRa"
+      ]
+    },
+    {
+      "file": "kashika_8_4.rs",
+      "function": "sutra_8_4_59",
+      "helper": "assert_has_results",
+      "ordinal": 1,
+      "historical_line": 732,
+      "current_line": 732,
+      "first_translation": null,
+      "reason": "unsafe preceding statement",
+      "source_rule_id": "8.4.59",
+      "source_tokens": [
+        "assert_has_results",
+        "(",
+        "prakriyas",
+        ",",
+        "&",
+        "[",
+        "\"taM kaTaM citrapakzaM qayamAnaM naBaHsTaM puruzo vaDIt\"",
+        ",",
+        "\"taN kaTaY citrapakzaR qayamAnan naBaHsTam puruzo vaDIt\"",
+        ",",
+        "]",
+        ",",
+        ")"
+      ],
+      "source_ignored": false,
+      "request": {
+        "mode": "vakya",
+        "expression": "(vAkya (:source-text tam) (:source-text kaTam) (:source-text citrapakzam) (:source-text qayamAnam) (:source-text naBaHsTam) (:source-text puruzas) (:source-text avaDIt))"
+      },
+      "expected": [
+        "taMkaTaMcitrapakzaMqayamAnaMnaBaHsTaMpuruzovaDIt",
+        "taNkaTaYcitrapakzaRqayamAnannaBaHsTampuruzovaDIt"
+      ],
+      "source_filter": "bad_final"
+    }
+  ],
+  "blocked": [
+    {
+      "file": "kashika_3_4.rs",
+      "function": "sutra_3_4_96",
+      "helper": "assert_has_aataam",
+      "ordinal": 1,
+      "historical_line": 289,
+      "current_line": 289,
+      "first_translation": null,
+      "reason": "explicit empty source root; no valid native request; no target inference",
+      "source_tokens": [
+        "assert_has_aataam",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "d",
+        "(",
+        "\"\"",
+        ",",
+        "Curadi",
+        ")",
+        ",",
+        "Let",
+        ",",
+        "&",
+        "[",
+        "\"SAsE\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true
+    },
+    {
+      "file": "kashika_3_4.rs",
+      "function": "sutra_3_4_96",
+      "helper": "assert_has_aataam",
+      "ordinal": 2,
+      "historical_line": 290,
+      "current_line": 290,
+      "first_translation": null,
+      "reason": "explicit empty source root; no valid native request; no target inference",
+      "source_tokens": [
+        "assert_has_aataam",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "d",
+        "(",
+        "\"\"",
+        ",",
+        "Curadi",
+        ")",
+        ",",
+        "Let",
+        ",",
+        "&",
+        "[",
+        "\"ISE\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true
+    },
+    {
+      "file": "kashika_3_4.rs",
+      "function": "sutra_3_4_96",
+      "helper": "assert_has_aataam_k",
+      "ordinal": 1,
+      "historical_line": 291,
+      "current_line": 291,
+      "first_translation": null,
+      "reason": "explicit empty source root; no valid native request; no target inference",
+      "source_tokens": [
+        "assert_has_aataam_k",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "d",
+        "(",
+        "\"\"",
+        ",",
+        "Curadi",
+        ")",
+        ",",
+        "Let",
+        ",",
+        "&",
+        "[",
+        "\"gfhyAntE\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true
+    },
+    {
+      "file": "kashika_3_4.rs",
+      "function": "sutra_3_4_96",
+      "helper": "assert_has_aataam_k",
+      "ordinal": 2,
+      "historical_line": 292,
+      "current_line": 292,
+      "first_translation": null,
+      "reason": "explicit empty source root; no valid native request; no target inference",
+      "source_tokens": [
+        "assert_has_aataam_k",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "d",
+        "(",
+        "\"\"",
+        ",",
+        "Curadi",
+        ")",
+        ",",
+        "Let",
+        ",",
+        "&",
+        "[",
+        "\"ucyAntE\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true
+    },
+    {
+      "file": "kashika_3_4.rs",
+      "function": "sutra_3_4_96",
+      "helper": "assert_has_aataam_k",
+      "ordinal": 3,
+      "historical_line": 295,
+      "current_line": 295,
+      "first_translation": null,
+      "reason": "explicit empty source root; no valid native request; no target inference",
+      "source_tokens": [
+        "assert_has_aataam_k",
+        "(",
+        "&",
+        "[",
+        "]",
+        ",",
+        "&",
+        "d",
+        "(",
+        "\"\"",
+        ",",
+        "Curadi",
+        ")",
+        ",",
+        "Let",
+        ",",
+        "&",
+        "[",
+        "\"daDase\"",
+        "]",
+        ")"
+      ],
+      "source_ignored": true
+    }
+  ]
+}
