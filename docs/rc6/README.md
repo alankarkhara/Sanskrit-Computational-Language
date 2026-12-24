@@ -58,3 +58,13 @@ The legacy API remains unchanged. New whole-document output requires
 replay verification; partial findings remain separately labeled, original
 English fallback and callback inputs remain unchanged, and no review grants
 authority. See [CERT94 contract and replay results](../../research/rc6/cert94/README.md).
+
+## Typed contextual direct-request review (CERT95)
+
+A host may supply its scoped `Document` and `Person` inventory and a
+`context_descriptor(...)` as the exact packet context. The unified English
+gateway can then return a replay-verified SCL-CW1 bounded review for supported
+direct requests, including version/day qualifiers and explicitly ordered
+sentences. Unknown context and ambiguity still use unchanged fallback.
+This is an opt-in review representation, never a permit. See
+[CERT95 contract and frozen evaluation](../../research/rc6/cert95/README.md).

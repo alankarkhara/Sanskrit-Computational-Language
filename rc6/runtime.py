@@ -50,3 +50,8 @@ __all__ += ['analyze_historical_token','verify_historical_token',
 # CERT94: additive unrestricted English gateway; no inherited callables changed.
 from rc6.unified_prose import analyze_unified_prose, interpret_unified_prose
 __all__ += ['analyze_unified_prose','interpret_unified_prose']
+
+# CERT95: exact typed context for bounded direct requests; no effect authorization.
+from rc6.contextual_workflow import (context_descriptor, compile_contextual_workflow,
+                                     verify_contextual_workflow)
+__all__ += ['context_descriptor','compile_contextual_workflow','verify_contextual_workflow']
