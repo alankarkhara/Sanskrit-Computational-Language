@@ -1,0 +1,362 @@
+[
+  {
+    "name": "evaluate",
+    "group": "RC5 compatibility",
+    "module": "rc5.integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "resume",
+    "group": "RC5 compatibility",
+    "module": "rc5.integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "confirm",
+    "group": "RC5 compatibility",
+    "module": "rc5.integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "amend",
+    "group": "RC5 compatibility",
+    "module": "rc5.integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "replay_amendments",
+    "group": "RC5 compatibility",
+    "module": "rc5.integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "handoff",
+    "group": "RC5 compatibility",
+    "module": "rc5.integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "receive",
+    "group": "RC5 compatibility",
+    "module": "rc5.integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "execute_authorized_math",
+    "group": "RC5 compatibility",
+    "module": "rc5.e427_authority",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "verify_authorized_math",
+    "group": "RC5 compatibility",
+    "module": "rc5.e427_authority",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "ComputationLedger",
+    "group": "RC5 compatibility",
+    "module": "rc5.e427_authority",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "TransactionalAgentLedger",
+    "group": "RC5 compatibility",
+    "module": "rc5.e434_integrated",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "prepare_instruction",
+    "group": "RC5 compatibility",
+    "module": "rc5.e445_gateway",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "execute_instruction",
+    "group": "RC5 compatibility",
+    "module": "rc5.e445_gateway",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "verify_instruction",
+    "group": "RC5 compatibility",
+    "module": "rc5.e445_gateway",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "analyze_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.e446_hybrid",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "interpret_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.e446_hybrid",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "handoff_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.e446_hybrid",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "receive_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.e446_hybrid",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "execute_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.e446_hybrid",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "resume_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.e446_hybrid",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "confirm_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.e446_hybrid",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "interpret_guarded_prose",
+    "group": "RC5 compatibility",
+    "module": "rc5.guarded_prose",
+    "rc5_identity_preserved": true
+  },
+  {
+    "name": "analyze_document",
+    "group": "Document review",
+    "module": "rc6.alankar44",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_document",
+    "group": "Document review",
+    "module": "rc6.alankar44",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_document",
+    "group": "Document review",
+    "module": "rc6.alankar44",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_legacy_document",
+    "group": "Document review",
+    "module": "rc6.alankar44",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_legacy_document",
+    "group": "Document review",
+    "module": "rc6.alankar44",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "list_alankar_rules",
+    "group": "Rule taxonomy",
+    "module": "rc6.taxonomy",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "resolve_alankar_rule",
+    "group": "Rule taxonomy",
+    "module": "rc6.taxonomy",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "taxonomy_summary",
+    "group": "Rule taxonomy",
+    "module": "rc6.taxonomy",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_constructions",
+    "group": "Construction review",
+    "module": "rc6.alankar46",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_constructions",
+    "group": "Construction review",
+    "module": "rc6.alankar46",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_constructions",
+    "group": "Construction review",
+    "module": "rc6.alankar46",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "construction_inventory",
+    "group": "Construction review",
+    "module": "rc6.alankar46",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_constructions_v2",
+    "group": "Bilingual construction review",
+    "module": "rc6.alankar47",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_constructions_v2",
+    "group": "Bilingual construction review",
+    "module": "rc6.alankar47",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_constructions_v2",
+    "group": "Bilingual construction review",
+    "module": "rc6.alankar47",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "construction_inventory_v2",
+    "group": "Bilingual construction review",
+    "module": "rc6.alankar47",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compare_constructions",
+    "group": "Bilingual construction review",
+    "module": "rc6.alankar47",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_composed",
+    "group": "Composed review",
+    "module": "rc6.alankar48",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_composed",
+    "group": "Composed review",
+    "module": "rc6.alankar48",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_composed",
+    "group": "Composed review",
+    "module": "rc6.alankar48",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_document_v2",
+    "group": "Composed review",
+    "module": "rc6.alankar48",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_document_v2",
+    "group": "Composed review",
+    "module": "rc6.alankar48",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_source_variants",
+    "group": "Source variants",
+    "module": "rc6.source_variants",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_source_variants",
+    "group": "Source variants",
+    "module": "rc6.source_variants",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_sandhi_profiles",
+    "group": "Sandhi profiles",
+    "module": "rc6.sandhi_profiles",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_sandhi_profiles",
+    "group": "Sandhi profiles",
+    "module": "rc6.sandhi_profiles",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_historical_token",
+    "group": "Historical review",
+    "module": "rc6.historical_review",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_historical_token",
+    "group": "Historical review",
+    "module": "rc6.historical_review",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_historical_document",
+    "group": "Historical review",
+    "module": "rc6.historical_review",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_historical_document",
+    "group": "Historical review",
+    "module": "rc6.historical_review",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "analyze_unified_prose",
+    "group": "Unified English gateway",
+    "module": "rc6.unified_prose",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "interpret_unified_prose",
+    "group": "Unified English gateway",
+    "module": "rc6.unified_prose",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "context_descriptor",
+    "group": "Contextual workflow CW1",
+    "module": "rc6.contextual_workflow",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_contextual_workflow",
+    "group": "Contextual workflow CW1",
+    "module": "rc6.contextual_workflow",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_contextual_workflow",
+    "group": "Contextual workflow CW1",
+    "module": "rc6.contextual_workflow",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "context_descriptor_v2",
+    "group": "Contextual workflow CW2",
+    "module": "rc6.contextual_workflow_v2",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "compile_contextual_workflow_v2",
+    "group": "Contextual workflow CW2",
+    "module": "rc6.contextual_workflow_v2",
+    "rc5_identity_preserved": false
+  },
+  {
+    "name": "verify_contextual_workflow_v2",
+    "group": "Contextual workflow CW2",
+    "module": "rc6.contextual_workflow_v2",
+    "rc5_identity_preserved": false
+  }
+]

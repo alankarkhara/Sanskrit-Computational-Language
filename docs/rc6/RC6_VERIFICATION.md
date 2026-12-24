@@ -5,6 +5,18 @@ textual source reference; initial executed identifier evidence; bounded
 operation; normative rule certification; independent real-world effectiveness.
 Do not infer a higher level from a lower one.
 
+## Public RC6 evidence (CERT96 baseline and CERT97 documentation)
+
+419 RC5 and 574 RC6 enabled Python tests passed at CERT96. Native historical
+inflection parity is 4,243/4,243. Source fixture accounting is
+10,118/10,118 and executable translation plans 10,113/10,118. The
+[full gate disclosure](RC6_RESEARCH_PREVIEW.md) records strict Vedic
+1,430/1,613, historical raw and filtered outcomes, forced suite results,
+and independent review obligations. The 3,983 native ledger IDs are listed
+individually in the [register](RC6_PANINIAN_REGISTER.csv); see the
+[source-index discrepancy note](RC6_RULES.md). The public RC6 publication
+policy does not certify or change the strict CERT49 contract.
+
 ## Reproduce regression
 
 Use pinned RC5 requirements and vidyut==0.4.0. Build the native Rust runner

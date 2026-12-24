@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite the exact released software version and archive checksum; distinguish research-candidate evidence from independent certification."
-title: "Sanskrit Computational Language (SCL): universal prose compatibility and integrated semantic architecture"
+title: "Sanskrit Computational Language (SCL): Pāṇinian grammar and Alankar semantic architecture"
 type: software
 repository-code: "https://github.com/alankarkhara/Sanskrit-Computational-Language"
 license: Apache-2.0
-version: 1.0.0-rc.5
+version: 1.0.0-rc.6
 authors:
   - family-names: Khara
     given-names: Alankar Sukhdev Singh

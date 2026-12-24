@@ -1,0 +1,14 @@
+{
+  "schema": "scl.rc6.public-release-policy/1",
+  "owner": "Alankar Sukhdev Singh Khara",
+  "authorization": "Owner requested RC6 as the full public successor to RC5, with comprehensive architecture, README, documentation and release notes.",
+  "tag": "v1.0.0-rc.6",
+  "latest": true,
+  "prerelease_flag": false,
+  "publication_scope": "public research release candidate; not final independent normative or production certification",
+  "strict_contract_sha256": "cdfbbc7a4b9d0dfbef5e478a88981923dcf01291e447c3257ef6b8ed3abc6a72",
+  "strict_contract_changed": false,
+  "criteria": "Both verification jobs pass, CERT96 evidence criteria replayed unchanged, exact public rule and API registers verified, executable documentation example passes.",
+  "prior_releases_preserved": ["v1.0.0-rc.5", "v1.0.0-rc.6-research-preview"],
+  "release_notes": "docs/rc6/RC6_RELEASE_NOTES.md"
+}

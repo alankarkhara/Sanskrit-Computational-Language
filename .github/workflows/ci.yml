@@ -1,4 +1,4 @@
-name: SCL RC5 release and RC6 development verification
+name: SCL RC5 compatibility and RC6 public release verification
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -15,9 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Development is not the immutable RC5 release. Verify the published
-          # commit separately on RC6 development runs; elsewhere verify HEAD.
-          ref: ${{ (startsWith(github.ref, 'refs/heads/development/rc6-') || (github.event_name == 'pull_request' && startsWith(github.base_ref, 'development/rc6-'))) && '9a10bd0844e95ae1fa00c59686cae86beea49b69' || github.sha }}
+          # Independently verify the immutable historical RC5 release.
+          ref: '9a10bd0844e95ae1fa00c59686cae86beea49b69'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13.5'
@@ -30,7 +29,6 @@ jobs:
           path: ${{ runner.temp }}/scl-rc5
 
   rc6-development:
-    if: ${{ startsWith(github.ref, 'refs/heads/development/rc6-') || (github.event_name == 'pull_request' && startsWith(github.base_ref, 'development/rc6-')) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
@@ -49,10 +47,13 @@ jobs:
           from pathlib import Path
           import verify_rc5 as gate
           import verify_rc5_public as public
-          # The three guarded-confirmation development changes already exist
+          # Pin the version-specific README and citation plus the original
+          # three guarded-confirmation development changes already present
           # in CERT24. Check their exact reviewed blobs rather than weakening
           # the original RC5 release manifest or accepting arbitrary drift.
           candidate = {
+              'README.md': '0ee2f44c9e9929e3af35b2ccc9342fd0f6de0306',
+              'CITATION.cff': '08dc835af5a88667716048ead9aadff3117fcf49',
               'rc5/e446_lab.py': '6d69aa33fc1c3e989427eee2d3982a1835bf3db9',
               'rc5/e446_trial.py': '227bf7795bad09ee48358c6e1e038df0b2c9e1bd',
               'rc5/runtime.py': '62d70878ea1558c0ac447dbecc1cc23601c970c5',
@@ -89,6 +90,11 @@ jobs:
           from verify_rc5_public import inherited_tests
           print(inherited_tests(Path(os.environ['RUNNER_TEMP']) / 'scl-rc6/inherited-source-regression.log'))
           PY
+      - name: Verify exact public registers and documentation examples
+        run: |
+          set -euo pipefail
+          python -B research/rc6/cert97/build_public_registers.py --check | tee "$RUNNER_TEMP/scl-rc6/public-registers.log"
+          python -B research/rc6/cert97/smoke_public.py | tee "$RUNNER_TEMP/scl-rc6/public-smoke.log"
       - name: Build native RC6 research engine
         working-directory: rc6-native
         run: cargo build --locked -p scl-cert-runner --bins
@@ -288,4 +294,41 @@ jobs:
             echo "Tag already exists; refusing to replace."; exit 1
           fi
           gh release create "$tag" "$RUNNER_TEMP/SCL-RC6-research-preview-verification.json" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "SCL RC6 — bounded research preview (CERT96)" --prerelease --latest=false --notes-file "$RUNNER_TEMP/preview-notes.md"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json tagName,isPrerelease,isDraft,url
+
+  rc6-public-release:
+    # One owner-authorized publication after both required verification jobs.
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/development/rc6-cert23' && startsWith(github.event.head_commit.message, 'CERT97-PUBLIC:') }}
+    needs: [verify, rc6-development]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: scl-rc6-development-verification
+          path: ${{ runner.temp }}/public-evidence
+      - name: Verify public release publication evidence
+        run: |
+          set -euo pipefail
+          python -B research/rc6/cert97/verify_public.py --evidence "$RUNNER_TEMP/public-evidence" --commit "$GITHUB_SHA" --run "$GITHUB_RUN_ID" --output "$RUNNER_TEMP/SCL-RC6-verification.json"
+          cp docs/rc6/RC6_RELEASE_NOTES.md "$RUNNER_TEMP/public-notes.md"
+          printf '\n## Exact verification\n\nCommit: `%s`\n\n[GitHub Actions verification](https://github.com/%s/actions/runs/%s). See attached verification JSON.\n' "$GITHUB_SHA" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$RUNNER_TEMP/public-notes.md"
+      - name: Publish current RC6 release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v1.0.0-rc.6
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace."; exit 1
+          fi
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" >/dev/null 2>&1; then
+            echo "Tag already exists; refusing to replace."; exit 1
+          fi
+          gh release create "$tag" "$RUNNER_TEMP/SCL-RC6-verification.json" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Sanskrit Computational Language v1.0.0-rc.6" --latest --notes-file "$RUNNER_TEMP/public-notes.md"
           gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json tagName,isPrerelease,isDraft,url

@@ -1,5 +1,5 @@
 # SCL RC6 — consolidated architecture
-Creator: Alankar Sukhdev Singh Khara. Development specification.
+Creator: Alankar Sukhdev Singh Khara. Public RC6 architecture specification.
 
 ## 1. Purpose and rule systems
 
@@ -18,9 +18,9 @@ Two distinct rule systems:
   adapters and assurance policies are explicitly marked, not recounted as
   newly implemented sūtras or independent linguistic laws.
 
-See [taxonomy](RC6_RULES.md) for 156 classified register entries, including all
-128 RC5 entries and 28 RC6 extensions. CERT45 is a taxonomy/organization
-checkpoint; no new grammatical coverage is claimed.
+See [taxonomy](RC6_RULES.md) for 172 classified register entries, including all
+128 historical entries and 44 RC6 extensions. The five primary scopes
+provide a consolidated taxonomy; actual native evidence is indexed separately.
 
 ## 2. Concise runtime
 
@@ -44,7 +44,9 @@ grammar candidate or document is unique.
 ## 3. Public interfaces and compatibility
 
 Use **rc6.runtime** for new code. All 22 original RC5 exports are imported
-unchanged; RC5 remains separately callable. New entry points are additive:
+unchanged; RC5 remains separately callable. The RC6 facade contains 60 public interfaces: 22 identical RC5 objects and
+38 additive entry points. The complete [public API inventory](RC6_PUBLIC_API.json)
+and [developer guide](RC6_DEVELOPER_GUIDE.md) enumerate them. Core entry points include:
 
 - analyze_document, compile_document, verify_document: coordinated
   RC5 and RC6 bounded review; retain both profile results.
@@ -88,3 +90,35 @@ CERT72 adds `analyze_sandhi_profiles` and `verify_sandhi_profiles` under the
 same source-conditioned rule. Kāśikā cited-example inventories and Kaumudī
 compositional inferences are explicitly separated and compared against native
 intermediate states and optional decisions. See [CERT72 scope](../../research/rc6/cert72/README.md).
+
+
+## 5. Unified English gateway and contextual workflow (CERT94–96)
+
+The entry point `interpret_unified_prose` first obtains the inherited RC5
+report and considers applicable RC6 reviews. Whole-source promotion requires
+successful replay under the exact supplied context. On unsupported or
+unresolved input the original RC5 ordinary callback receives the identical
+source, context and inherited annotations; local RC6 information is
+reported separately. No grammar result independently authorizes an effect.
+
+SCL-CW1 binds people and versioned documents to the source, context, session
+and snapshot. SCL-CW2 adds explicit whole-workflow and step-local
+approval scope, nested guards, negative instructions, references to earlier
+numbered steps, time-zone-bound today/tomorrow deadlines, explicit ordering
+and complete source-span partitioning. The verifier replays against the
+original source, independently supplied inventory, clock and zone.
+
+## 6. Native source-conditioned integration (CERT76–93)
+
+The Rust runner incorporates the upstream Vidyut grammatical engine
+and SCL-specific typed review, provenance and source bridge logic. Historical
+inflection profiles retain 4,243 parity outcomes, including rejection and
+empty sets. Source fixtures preserve all 10,118 assertion identities and
+10,113 translation plans. Explicit kṛdanta, taddhitānta, strī and nested
+construction inputs encode required intermediate forms and semantic
+conditions instead of silently choosing convenient derivations. Classical
+source variants, strict benchmarks and diagnostic routes remain separately
+identified.
+
+See [release notes](RC6_RELEASE_NOTES.md), [registers](RC6_RULES.md) and
+[verification](RC6_VERIFICATION.md) for detailed evidence and reproducibility.

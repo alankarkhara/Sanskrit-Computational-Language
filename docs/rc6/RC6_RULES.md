@@ -64,3 +64,20 @@ taxonomy edits never increase execution evidence.
 CERT46 preserves the frozen 156-row taxonomy and extends the active runtime view with the separately pinned [five-rule register](../../research/rc6/cert46/ALANKAR_CERT46_REGISTER.json). Both canonical and original new IDs resolve.
 
 CERT47 adds a separately pinned [ten-record extension](../../research/rc6/cert47/ALANKAR_CERT47_REGISTER.json); the CERT46 and CERT45 registers remain immutable. The C4 nonfinite integration links to existing 3.4.21 evidence; no new Pāṇinian normative certification.
+
+
+## Complete RC6 public evidence registers
+
+The [Pāṇinian native evidence register](RC6_PANINIAN_REGISTER.csv) indexes
+3,983 distinct ledger identifiers across the eight chapters. The checkpoint
+column identifies the first recorded native evidence in the CERT33–40
+consolidation rather than the original date of a rule implementation. The
+archived Sanskrit Library source-index file contains 8.3.199 where the actual
+derivation ledger uses 8.3.119; this exact discrepancy is preserved in the
+generator and the published register uses the actual evidence-ledger ID.
+No silently substituted source identifier is counted as an exact match.
+
+The [Alankar full register](RC6_ALANKAR_REGISTER.json) contains the 172
+active records with their original specifications, implementations, aliases,
+evidence and source hashes. Reproduce both and the API inventory with
+`python -B research/rc6/cert97/build_public_registers.py --check`.

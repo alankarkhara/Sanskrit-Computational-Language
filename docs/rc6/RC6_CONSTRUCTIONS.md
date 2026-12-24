@@ -145,3 +145,7 @@ be transported when there is no competing whole-source candidate, legacy
 hybrid, recognized workflow, uncompiled context or unused host premises.
 No workflow authorization or schema equivalence is implied. See
 [interaction ledger](../../research/rc6/cert48/interactions.json).
+
+## Current unified integration (CERT94–96)
+
+The original construction profiles remain explicit. The additive unified English gateway integrates whole-source replay review and context-bound CW1/CW2 workflow profiles, while preserving ordinary fallback. See the [developer guide](RC6_DEVELOPER_GUIDE.md) for a complete executable example.

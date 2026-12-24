@@ -1,7 +1,7 @@
 # RC6 release acceptance contract (CERT49)
 
-Research development only. Creator and research owner: Alankar Sukhdev Singh Khara.
-A green development workflow is necessary, not sufficient for release. The
+Research certification contract. Creator and research owner: Alankar Sukhdev Singh Khara.
+A green development workflow is necessary, not sufficient for final CERT49 certification. The owner-authorized public RC6 research release candidate uses a separate [publication policy](../../research/rc6/cert97/public-release-policy.json); none of the strict acceptance requirements is changed or declared satisfied by publication. The
 [versioned machine-readable gate contract](../../research/rc6/cert49/release-gates.json)
 is authoritative for the gate identifiers, criteria, metrics, artifacts, reviewer
 roles, and dependencies. It pins the

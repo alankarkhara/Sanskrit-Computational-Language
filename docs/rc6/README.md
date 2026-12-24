@@ -1,7 +1,8 @@
 # Sanskrit Computational Language (SCL) — RC6 documentation
 
-Creator and research owner: Alankar Sukhdev Singh Khara. Development candidate;
-not an official release. RC5 public specification and API remain unchanged.
+Creator and research owner: Alankar Sukhdev Singh Khara. Public RC6 research release candidate. RC5 public specification and API remain unchanged.
+
+[Release notes](RC6_RELEASE_NOTES.md) · [Developer guide](RC6_DEVELOPER_GUIDE.md) · [Public API](RC6_PUBLIC_API.json) · [Pāṇinian register](RC6_PANINIAN_REGISTER.csv) · [Alankar register](RC6_ALANKAR_REGISTER.json).
 
 ## Current architecture — read in this order
 
