@@ -31,5 +31,7 @@ not an official release. RC5 public specification and API remain unchanged.
 - [Pāṇinian selected source](g1-source/README.md) supplies edition and licensing context. Individual historical inventories (C2–C5) are snapshots, not the current cumulative evidence ledger.
 - [Historical research checkpoints](../../research/rc6/) retain the original evidence and reproduction scripts. They are not competing current specifications.
 
+[CERT86 historical token/document review](../../research/rc6/cert86/README.md) — exact-source native historical hypotheses with no semantic or execution authorization.
+
 Public developer entry point: **rc6.runtime**. Existing rc5.runtime calls
 remain valid. Do not use test helpers as public application interfaces.

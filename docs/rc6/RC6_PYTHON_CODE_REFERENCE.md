@@ -559,6 +559,29 @@ Index unfinished native obligations without treating source text as evidence.
   - Join exact source locations and fixture IDs to remaining ledger rows.
 - `main()` (line 29)
 
+## `rc6/historical_review.py`
+
+Exact-source review of caller-supplied Vedic inflection hypotheses.
+
+No inverse stem discovery, accent repair, source reannotation, normative
+certification, or workflow authorization. Native/Python parity is not an
+independent scholarly judgment.
+
+Internal dependencies: `rc6.alankar48`, `rc6.native_backend`, `rc6.review`, `rc6.vedic_inflection82`, `rc6.vedic_inflection83`
+
+- `_token_slp(text, encoding)` (line 28)
+- `_boundary(c)` (line 43)
+- `_expected(frame)` (line 46)
+- `_same(a, b)` (line 58)
+- `_native(binary, frame, expected)` (line 65)
+- `analyze_historical_token(source, start, end, hypotheses, *, binary, encoding='IAST')` (line 82)
+  - Review exact token span using explicit frames; never select a reading.
+- `verify_historical_token(report, source, start, end, hypotheses, *, binary, encoding='IAST')` (line 122)
+  - Fresh replay against independently supplied source and frames.
+- `analyze_historical_document(packet, annotations, *, binary, documents=(), people=(), **context)` (line 127)
+  - Keep base document evidence intact, but never forward its wire or authority.
+- `verify_historical_document(report, packet, annotations, *, binary, documents=(), people=(), **context)` (line 164)
+
 ## `rc6/kashika_cert.py`
 
 Conservative literal bridge for pinned upstream Kashika Rust test fixtures.
@@ -1070,7 +1093,7 @@ RC6 additive facade: all RC5 entry points retain identical objects/contracts.
 The new document coordinator combines bounded review routes, never substitutes
 an incomplete local analysis for a whole-source review, and never executes.
 
-Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.sandhi_profiles`, `rc6.source_variants`, `rc6.taxonomy`
+Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.historical_review`, `rc6.sandhi_profiles`, `rc6.source_variants`, `rc6.taxonomy`
 
 
 ## `rc6/sandhi_c4.py`
@@ -1791,6 +1814,31 @@ Internal dependencies: `rc6`, `rc6.test_release_gates`
   - `AdditiveGateTests.test_historical_ignore_limit(self)` (line 39)
   - `AdditiveGateTests.test_forced_not_waived(self)` (line 42)
   - `AdditiveGateTests.test_all_declared_suites(self)` (line 44)
+
+## `rc6/test_cert86.py`
+
+Source binding, parity enforcement and non-authorization diagnostics.
+
+Internal dependencies: `rc6`, `rc6.test_cert48`, `rc6.vedic_inflection82`
+
+- `native(args, **kwargs)` (line 15)
+- Class `HistoricalReview` (line 23)
+  - `HistoricalReview.setUp(self)` (line 24)
+  - `HistoricalReview.r(self, s='pacāti.', frames=None, **kw)` (line 27)
+  - `HistoricalReview.test_IAST_SLp(self)` (line 29)
+  - `HistoricalReview.test_nonfinite(self)` (line 33)
+  - `HistoricalReview.test_ambiguity(self)` (line 37)
+  - `HistoricalReview.test_nonmatching_retained(self)` (line 43)
+  - `HistoricalReview.test_no_repair(self)` (line 47)
+  - `HistoricalReview.test_partial_token(self)` (line 51)
+  - `HistoricalReview.test_bad_frame_prevents_all_calls(self)` (line 53)
+  - `HistoricalReview.test_duplicate(self)` (line 57)
+  - `HistoricalReview.test_native_mismatch(self)` (line 59)
+  - `HistoricalReview.test_replay_and_tamper(self)` (line 71)
+  - `HistoricalReview.test_document(self)` (line 79)
+  - `HistoricalReview.test_document_overlap(self)` (line 88)
+  - `HistoricalReview.test_document_propagates_bad_token(self)` (line 93)
+  - `HistoricalReview.test_preexisting_wire_never_forwarded(self)` (line 98)
 
 ## `rc6/test_certification.py`
 

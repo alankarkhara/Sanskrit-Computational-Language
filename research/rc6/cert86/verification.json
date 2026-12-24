@@ -1,0 +1,16 @@
+{
+  "checkpoint": "CERT86",
+  "parent_commit": "fb89464227817c07a784fabf19d0a5acf6af14bd",
+  "parent_ci": {"run": 51482282455, "jobs_successful": 2, "public_native_parity": [4243, 4243]},
+  "targeted_local": [58, 58],
+  "new_local_tests": [14, 14],
+  "local_full_discovery": {"ran": 452, "errors_missing_vidyut": 6, "skipped": 47, "note": "before final additional diagnostic; missing optional native dependency"},
+  "native_runtime_replay": {"planned_cases": 7, "local_execution": false},
+  "rc5_interface_identity": [22, 22],
+  "new_alankar_rules": 0,
+  "paninian_initial_evidence": [3983, 3983],
+  "strict_vedic": [1430, 1613],
+  "raw_combined_diagnostic": [1612, 1613],
+  "case_accounting": [1613, 1613],
+  "release_authorized": false
+}

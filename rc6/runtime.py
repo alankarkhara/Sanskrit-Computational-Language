@@ -40,3 +40,9 @@ __all__ += ['analyze_source_variants','verify_source_variants']
 # CERT72: source-separated dental sandhi profiles, implementing AL-71-SOURCE-VARIANT.
 from rc6.sandhi_profiles import analyze_sandhi_profiles, verify_sandhi_profiles
 __all__ += ['analyze_sandhi_profiles','verify_sandhi_profiles']
+
+# CERT86: exact-source historical hypothesis review, never an execution route.
+from rc6.historical_review import (analyze_historical_token, verify_historical_token,
+                                   analyze_historical_document, verify_historical_document)
+__all__ += ['analyze_historical_token','verify_historical_token',
+            'analyze_historical_document','verify_historical_document']
