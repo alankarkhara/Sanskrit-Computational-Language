@@ -12,7 +12,7 @@ class Parser(HTMLParser):
         if d.get('href'):self.links.append(d['href'])
         if d.get('src') and tag in ('script','img'):self.links.append(d['src'])
 def check():
-    for name in ('index.html','rc6/index.html','rc6/catalog.html'):
+    for name in ('index.html','rc6/index.html','rc6/catalog.html','simulator/rc6/index.html'):
         p=DOCS/name;a=Parser();a.feed(p.read_text())
         assert len(a.ids)==len(set(a.ids)),name
         for href in a.links:
