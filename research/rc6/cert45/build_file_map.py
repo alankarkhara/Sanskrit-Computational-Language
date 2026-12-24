@@ -11,7 +11,7 @@ GROUPS={
 'Sentence, paragraph and document analysis':'alankar42 alankar43 alankar44 alankar46 alankar47 alankar48 analyzer31',
 'Workflow and special-rule services':'workflow workflow_cli plan32 review workplace source_variants sandhi_profiles historical_review',
 'Research tools and evidence processing':
-'accent_translate33 audit_analyzer31 release_gates fixture_review bridge_translate32 bridge_translate33 cert26_profile certification code_docs33 gap_index33 kashika_cert kashika_cert3 native_audit32 native_audit33 vedic_probe vedic_inflection82 vedic_inflection83',
+'accent_translate33 audit_analyzer31 release_gates fixture_review bridge_translate32 bridge_translate33 bridge_translate87 cert26_profile certification code_docs33 gap_index33 kashika_cert kashika_cert3 native_audit32 native_audit33 vedic_probe vedic_inflection82 vedic_inflection83',
 }
 def generate():
     files={p.stem for p in RC6.glob('*.py')}

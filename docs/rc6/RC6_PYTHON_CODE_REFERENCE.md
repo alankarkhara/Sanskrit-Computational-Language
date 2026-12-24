@@ -264,6 +264,25 @@ Internal dependencies: `rc6.bridge_translate32`, `rc6.kashika_cert`, `rc6.kashik
   - Only source rows previously untranslated; ignored rows stay labelled.
 - `main()` (line 234)
 
+## `rc6/bridge_translate87.py`
+
+CERT87: closed, source-bound fixture helper expansion.
+
+Never evaluate Rust, substitute a target form, or erase a required surface.
+Only literal constructor signatures and exact audited closure templates are
+expanded. These are research fixture translations, not automatic prose analysis.
+
+Internal dependencies: `rc6.bridge_translate32`, `rc6.bridge_translate33`, `rc6.kashika_cert`
+
+- `_tokens(s)` (line 13)
+- Class `Translator87` (line 30)
+  - Additive source translator; unchanged CERT33 fallback.
+  - `Translator87.root(self, xs, prefixes=(), sanadi=(), depth=0)` (line 32)
+  - `Translator87.stem(self, xs, depth=0)` (line 59)
+  - `Translator87.request(self, n, a)` (line 81)
+- `census(source)` (line 92)
+  - Enumerate explicitly attributed, straight-line source fixtures.
+
 ## `rc6/c3_catalog.py`
 
 Cumulative source-linked census; trace participation is not full implementation.
@@ -1839,6 +1858,30 @@ Internal dependencies: `rc6`, `rc6.test_cert48`, `rc6.vedic_inflection82`
   - `HistoricalReview.test_document_overlap(self)` (line 88)
   - `HistoricalReview.test_document_propagates_bad_token(self)` (line 93)
   - `HistoricalReview.test_preexisting_wire_never_forwarded(self)` (line 98)
+
+## `rc6/test_cert87.py`
+
+Positive, negative, interaction, and precedence tests for exact helper expansion.
+
+Internal dependencies: `rc6.bridge_translate87`, `rc6.kashika_cert`
+
+- `tx(file='kashika_3_1.rs', **bindings)` (line 6)
+- `req(t, s)` (line 8)
+- Class `Cert87` (line 10)
+  - `Cert87.test_nominal_suffixes(self)` (line 11)
+  - `Cert87.test_desiderative_closure(self)` (line 14)
+  - `Cert87.test_causative_not_desiderative(self)` (line 20)
+  - `Cert87.test_nested_sanadi_order(self)` (line 23)
+  - `Cert87.test_nama_closure_none(self)` (line 26)
+  - `Cert87.test_nama_closure_kamyac(self)` (line 29)
+  - `Cert87.test_unreviewed_closure_rejected(self)` (line 32)
+  - `Cert87.test_shadowed_helper_rejected(self)` (line 35)
+  - `Cert87.test_required_surface_never_dropped(self)` (line 37)
+  - `Cert87.test_explicit_artha_retained(self)` (line 42)
+  - `Cert87.test_compound_label_ignored_only_by_helper(self)` (line 45)
+  - `Cert87.test_hi_scoped(self)` (line 50)
+  - `Cert87.test_perfect_forwarding(self)` (line 55)
+  - `Cert87.test_vibhakti_upapada(self)` (line 60)
 
 ## `rc6/test_certification.py`
 

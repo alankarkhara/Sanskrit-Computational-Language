@@ -33,5 +33,7 @@ not an official release. RC5 public specification and API remain unchanged.
 
 [CERT86 historical token/document review](../../research/rc6/cert86/README.md) — exact-source native historical hypotheses with no semantic or execution authorization.
 
+[CERT87 source fixture bridge](../../research/rc6/cert87/README.md) — closed constructor expansion, separate raw and forced replay evidence.
+
 Public developer entry point: **rc6.runtime**. Existing rc5.runtime calls
 remain valid. Do not use test helpers as public application interfaces.

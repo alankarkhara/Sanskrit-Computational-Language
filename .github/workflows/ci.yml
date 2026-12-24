@@ -101,6 +101,10 @@ jobs:
         run: |
           set -euo pipefail
           python -B research/rc6/cert86/replay.py --binary rc6-native/target/debug/scl-cert-runner | tee "$RUNNER_TEMP/scl-rc6/cert86-historical-review.json"
+      - name: CERT87 closed source fixture bridge replay
+        run: |
+          set -euo pipefail
+          python -B research/rc6/cert87/replay.py --binary rc6-native/target/debug/scl-cert-runner | tee "$RUNNER_TEMP/scl-rc6/cert87-bridge-replay.json"
       - name: CERT34 native context-specific operations
         working-directory: rc6-native
         run: |

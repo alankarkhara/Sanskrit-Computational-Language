@@ -1,0 +1,8320 @@
+[
+  {
+    "file": "kashika_1_3.rs",
+    "line": 528,
+    "function": "sutra_1_3_62",
+    "source_rule_id": "1.3.62",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (Asa~\\ Adadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "Asisizate"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"Asa~\\\\\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"Asisizate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "Asisizate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 529,
+    "function": "sutra_1_3_62",
+    "source_rule_id": "1.3.62",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (SIN Adadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "SiSayizate"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"SIN\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"SiSayizate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "SiSayizate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 530,
+    "function": "sutra_1_3_62",
+    "source_rule_id": "1.3.62",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (vi\\Sa~ Tudadi) (vyatyAsa) (upasarga ni) (sanAdi san)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "nivivikzate"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "\"ni\"",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"vi\\\\Sa~\"",
+      ",",
+      "Tudadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"nivivikzate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "nivivikzate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_1_3.rs",
+    "line": 531,
+    "function": "sutra_1_3_62",
+    "source_rule_id": "1.3.62",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (kramu~ Bhvadi) (vyatyAsa) (upasarga AN) (sanAdi san)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "AcikraMsate",
+      "Acikramizati"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "\"AN\"",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"kramu~\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"AcikraMsate\"",
+      ",",
+      "\"Acikramizati\"",
+      "]",
+      ",",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "AcikraMsate",
+      "Acikramizati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_2_1.rs",
+    "line": 150,
+    "function": "sutra_2_1_25",
+    "source_rule_id": "2.1.25",
+    "helper": "assert_has_avyaya_tatpurusha",
+    "source_ignored": false,
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:avyaya svayam) (:sup (:kft (:DAtu (DAvu~^ Bhvadi) (vyatyAsa)) kta) Pum Prathama Eka))"
+    },
+    "expected": [
+      "svayanDOta"
+    ],
+    "source_tokens": [
+      "assert_has_avyaya_tatpurusha",
+      "(",
+      "\"svayam\"",
+      ",",
+      "&",
+      "dhauta",
+      ",",
+      "&",
+      "[",
+      "\"svayanDOta\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "svayaMDOta",
+      "svayanDOta"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_2_1.rs",
+    "line": 151,
+    "function": "sutra_2_1_25",
+    "source_rule_id": "2.1.25",
+    "helper": "assert_has_avyaya_tatpurusha",
+    "source_ignored": false,
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:avyaya svayam) (:sup (:kft (:DAtu (lI\\N Divadi) (vyatyAsa) (upasarga vi)) kta) Pum Prathama Eka))"
+    },
+    "expected": [
+      "svayaMvilIna"
+    ],
+    "source_tokens": [
+      "assert_has_avyaya_tatpurusha",
+      "(",
+      "\"svayam\"",
+      ",",
+      "&",
+      "vilina",
+      ",",
+      "&",
+      "[",
+      "\"svayaMvilIna\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "svayaMvilIna"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_2_1.rs",
+    "line": 158,
+    "function": "sutra_2_1_26",
+    "source_rule_id": "2.1.26",
+    "helper": "assert_has_dvitiya_tatpurusha",
+    "source_ignored": false,
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika KawvA) Pum Dvitiya Eka) (:sup (:kft (:DAtu (ru\\ha~ Bhvadi) (vyatyAsa) (upasarga AN)) kta) Pum Prathama Eka))"
+    },
+    "expected": [
+      "KawvArUQa"
+    ],
+    "source_tokens": [
+      "assert_has_dvitiya_tatpurusha",
+      "(",
+      "\"KawvA\"",
+      ",",
+      "&",
+      "arudha",
+      ",",
+      "&",
+      "[",
+      "\"KawvArUQa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "KawvArUQa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_2_1.rs",
+    "line": 159,
+    "function": "sutra_2_1_26",
+    "source_rule_id": "2.1.26",
+    "helper": "assert_has_dvitiya_tatpurusha",
+    "source_ignored": false,
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika KawvA) Pum Dvitiya Eka) (:sup (:kft (:DAtu (plu\\N Bhvadi) (vyatyAsa)) kta) Pum Prathama Eka))"
+    },
+    "expected": [
+      "KawvApluta"
+    ],
+    "source_tokens": [
+      "assert_has_dvitiya_tatpurusha",
+      "(",
+      "\"KawvA\"",
+      ",",
+      "&",
+      "pluta",
+      ",",
+      "&",
+      "[",
+      "\"KawvApluta\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "KawvApluta"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 80,
+    "function": "sutra_3_1_7",
+    "source_rule_id": "3.1.7",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "cikIrzati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kf",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"cikIrzati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "cikIrzati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 81,
+    "function": "sutra_3_1_7",
+    "source_rule_id": "3.1.7",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (hf\\Y Bhvadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "jihIrzati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "hf",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"jihIrzati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "jihIrzati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 82,
+    "function": "sutra_3_1_7",
+    "source_rule_id": "3.1.7",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (upasarga pra) (sanAdi san)) (Lan kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "prAcikIrzat"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"pra\"",
+      "]",
+      ",",
+      "&",
+      "kf",
+      ",",
+      "Lan",
+      ",",
+      "&",
+      "[",
+      "\"prAcikIrzat\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "prAcikIrzad",
+      "prAcikIrzat"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 84,
+    "function": "sutra_3_1_7",
+    "source_rule_id": "3.1.7",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (patx~ Bhvadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "pipatizati",
+      "pitsati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san_d",
+      "(",
+      "\"patx~\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"pipatizati\"",
+      ",",
+      "\"pitsati\"",
+      "]",
+      ",",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "pipatizati",
+      "pitsati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 90,
+    "function": "sutra_3_1_7",
+    "source_rule_id": "3.1.7",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (mf\\N Tudadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "mumUrzati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san_d",
+      "(",
+      "\"mf\\\\N\"",
+      ",",
+      "Tudadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"mumUrzati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "mumUrzati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 102,
+    "function": "sutra_3_1_9",
+    "source_rule_id": "3.1.9",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika putra) kAmyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "putrakAmyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kamyac",
+      "(",
+      "p",
+      "(",
+      "\"putra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"putrakAmyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "putrakAmyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 103,
+    "function": "sutra_3_1_9",
+    "source_rule_id": "3.1.9",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika yaSas) kAmyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "yaSaskAmyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kamyac",
+      "(",
+      "p",
+      "(",
+      "\"yaSas\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"yaSaskAmyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "yaSaskAmyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 105,
+    "function": "sutra_3_1_9",
+    "source_rule_id": "3.1.9",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika sarpis) kAmyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "sarpizkAmyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kamyac",
+      "(",
+      "p",
+      "(",
+      "\"sarpis\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"sarpizkAmyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "sarpizkAmyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 106,
+    "function": "sutra_3_1_9",
+    "source_rule_id": "3.1.9",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kim) kAmyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "kiNkAmyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kamyac",
+      "(",
+      "p",
+      "(",
+      "\"kim\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kiNkAmyati\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "kiMkAmyati",
+      "kiNkAmyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 107,
+    "function": "sutra_3_1_9",
+    "source_rule_id": "3.1.9",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika svar) kAmyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "svaHkAmyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kamyac",
+      "(",
+      "p",
+      "(",
+      "\"svar\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"svaHkAmyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "svaHkAmyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 112,
+    "function": "sutra_3_1_10",
+    "source_rule_id": "3.1.10",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika putra) kyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "putrIyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyac",
+      "(",
+      "p",
+      "(",
+      "\"putra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"putrIyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "putrIyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 113,
+    "function": "sutra_3_1_10",
+    "source_rule_id": "3.1.10",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika prAvAra) kyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "prAvArIyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyac",
+      "(",
+      "p",
+      "(",
+      "\"prAvAra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"prAvArIyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "prAvArIyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 118,
+    "function": "sutra_3_1_10_v1",
+    "source_rule_id": "3.1.10",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika prAsAda) kyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "prAsAdIyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyac",
+      "(",
+      "p",
+      "(",
+      "\"prAsAda\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"prAsAdIyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "prAsAdIyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 119,
+    "function": "sutra_3_1_10_v1",
+    "source_rule_id": "3.1.10",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika paryaNka) kyac) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "paryaNkIyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyac",
+      "(",
+      "p",
+      "(",
+      "\"paryaNka\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"paryaNkIyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "paryaNkIyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 124,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika Syena) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "SyenAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"Syena\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"SyenAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "SyenAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 125,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika puzkara) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "puzkarAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"puzkara\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"puzkarAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "puzkarAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 126,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika ojas) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "ojAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"ojas\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"ojAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "ojAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 127,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_krdanta",
+    "source_ignored": false,
+    "request": {
+      "mode": "krdanta",
+      "expression": "(kft (:nAmaDAtu (:prAtipadika ojas) kyaN) SAnac)"
+    },
+    "expected": [
+      "ojAyamAna"
+    ],
+    "source_tokens": [
+      "assert_has_krdanta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"ojas\"",
+      ")",
+      ")",
+      ",",
+      "Krt",
+      "::",
+      "SAnac",
+      ",",
+      "&",
+      "[",
+      "\"ojAyamAna\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "ojAyamAna"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 128,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika apsaras) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "apsarAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"apsaras\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"apsarAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "apsarAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 129,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika payas) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "payAyate",
+      "payasyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"payas\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"payAyate\"",
+      ",",
+      "\"payasyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "payAyate",
+      "payasyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 130,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika sArasa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "sArasAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"sArasa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"sArasAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "sArasAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 131,
+    "function": "sutra_3_1_11",
+    "source_rule_id": "3.1.11",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika haMsa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "haMsAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"haMsa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"haMsAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "haMsAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 136,
+    "function": "sutra_3_1_12",
+    "source_rule_id": "3.1.12",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika BfSa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "BfSAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"BfSa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"BfSAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "BfSAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 137,
+    "function": "sutra_3_1_12",
+    "source_rule_id": "3.1.12",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika SIGra) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "SIGrAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"SIGra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"SIGrAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "SIGrAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 143,
+    "function": "sutra_3_1_13",
+    "source_rule_id": "3.1.13",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika lohita)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "lohitAyate",
+      "lohitAyati"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyas",
+      "(",
+      "p",
+      "(",
+      "\"lohita\"",
+      ")",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"lohitAyati\"",
+      ",",
+      "\"lohitAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "lohitAyate",
+      "lohitAyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 148,
+    "function": "sutra_3_1_14",
+    "source_rule_id": "3.1.14",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kazwa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "kazwAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"kazwa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kazwAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kazwAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 153,
+    "function": "sutra_3_1_14_v1",
+    "source_rule_id": "3.1.14",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika satra) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "satrAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"satra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"satrAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "satrAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 154,
+    "function": "sutra_3_1_14_v1",
+    "source_rule_id": "3.1.14",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kazwa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "kazwAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"kazwa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kazwAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kazwAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 155,
+    "function": "sutra_3_1_14_v1",
+    "source_rule_id": "3.1.14",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kakza) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "kakzAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"kakza\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kakzAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kakzAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 156,
+    "function": "sutra_3_1_14_v1",
+    "source_rule_id": "3.1.14",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kfcCra) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "kfcCrAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"kfcCra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kfcCrAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kfcCrAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 157,
+    "function": "sutra_3_1_14_v1",
+    "source_rule_id": "3.1.14",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika gahana) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "gahanAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"gahana\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"gahanAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "gahanAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 163,
+    "function": "sutra_3_1_15",
+    "source_rule_id": "3.1.15",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika romanTa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "romanTAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "p",
+      "(",
+      "\"romanTa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"romanTAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "romanTAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 164,
+    "function": "sutra_3_1_15",
+    "source_rule_id": "3.1.15",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika tapas)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "tapasyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "p",
+      "(",
+      "\"tapas\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"tapasyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "tapasyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 169,
+    "function": "sutra_3_1_16",
+    "source_rule_id": "3.1.16",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika bAzpa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "bAzpAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"bAzpa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"bAzpAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "bAzpAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 170,
+    "function": "sutra_3_1_16",
+    "source_rule_id": "3.1.16",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika uzma) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "uzmAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"uzma\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"uzmAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uzmAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 175,
+    "function": "sutra_3_1_16_v1",
+    "source_rule_id": "3.1.16",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika Pena) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "PenAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"Pena\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"PenAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "PenAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 180,
+    "function": "sutra_3_1_17",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika Sabda) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "SabdAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"Sabda\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"SabdAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "SabdAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 181,
+    "function": "sutra_3_1_17",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika vEra) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "vErAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"vEra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"vErAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vErAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 182,
+    "function": "sutra_3_1_17",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kalaha) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "kalahAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"kalaha\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kalahAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kalahAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 183,
+    "function": "sutra_3_1_17",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika aBra) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "aBrAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"aBra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"aBrAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "aBrAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 184,
+    "function": "sutra_3_1_17",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kaRva) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "kaRvAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"kaRva\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kaRvAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kaRvAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 185,
+    "function": "sutra_3_1_17",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika meGa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "meGAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"meGa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"meGAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "meGAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 190,
+    "function": "sutra_3_1_17_v1",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika sudina) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "sudinAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"sudina\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"sudinAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "sudinAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 191,
+    "function": "sutra_3_1_17_v1",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika durdina) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "durdinAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"durdina\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"durdinAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "durdinAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 192,
+    "function": "sutra_3_1_17_v1",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika nIhAra) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "nIhArAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"nIhAra\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"nIhArAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "nIhArAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 197,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika awA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "awAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"awA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"awAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "awAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 198,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika awwA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "awwAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"awwA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"awwAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "awwAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 199,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika SIkA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "SIkAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"SIkA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"SIkAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "SIkAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 200,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kowA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "kowAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"kowA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kowAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kowAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 201,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika powA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "powAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"powA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"powAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "powAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 202,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika sowA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "sowAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"sowA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"sowAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "sowAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 203,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika pruzwA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "pruzwAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"pruzwA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"pruzwAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "pruzwAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 204,
+    "function": "sutra_3_1_17_v2",
+    "source_rule_id": "3.1.17",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika pluzwA) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "pluzwAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"pluzwA\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"pluzwAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "pluzwAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 209,
+    "function": "sutra_3_1_18",
+    "source_rule_id": "3.1.18",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika suKa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "suKAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"suKa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"suKAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "suKAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 210,
+    "function": "sutra_3_1_18",
+    "source_rule_id": "3.1.18",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika duHKa) kyaN) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "duHKAyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kyan",
+      "(",
+      "p",
+      "(",
+      "\"duHKa\"",
+      ")",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"duHKAyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "duHKAyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 216,
+    "function": "sutra_3_1_19",
+    "source_rule_id": "3.1.19",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika namas)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "namasyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"namas\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"namasyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "namasyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 217,
+    "function": "sutra_3_1_19",
+    "source_rule_id": "3.1.19",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika varivas)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "varivasyati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"varivas\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"varivasyati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "varivasyati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 218,
+    "function": "sutra_3_1_19",
+    "source_rule_id": "3.1.19",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika citra)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "citrIyate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"citra\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"citrIyate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "citrIyate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 224,
+    "function": "sutra_3_1_20",
+    "source_rule_id": "3.1.20",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika pucCa) (upasarga ud)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "utpucCayate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "\"ud\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"pucCa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"utpucCayate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "utpucCayate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 225,
+    "function": "sutra_3_1_20",
+    "source_rule_id": "3.1.20",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika pucCa) (upasarga pari)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "paripucCayate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "\"pari\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"pucCa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"paripucCayate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "paripucCayate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 226,
+    "function": "sutra_3_1_20",
+    "source_rule_id": "3.1.20",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika BARqa) (upasarga sam)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "samBARqayate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "\"sam\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"BARqa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"samBARqayate\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "saMBARqayate",
+      "samBARqayate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 227,
+    "function": "sutra_3_1_20",
+    "source_rule_id": "3.1.20",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika cIvara) (upasarga sam)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "saYcIvarayate"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "\"sam\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"cIvara\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"saYcIvarayate\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "saMcIvarayate",
+      "saYcIvarayate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 233,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika muRqa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "muRqayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"muRqa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"muRqayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "muRqayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 234,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika miSra)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "miSrayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"miSra\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"miSrayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "miSrayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 235,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika SlakzRa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "SlakzRayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"SlakzRa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"SlakzRayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "SlakzRayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 236,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika lavaRa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "lavaRayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"lavaRa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"lavaRayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "lavaRayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 237,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika vrata)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vratayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"vrata\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"vratayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vratayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 238,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika vastra) (upasarga sam)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "saMvastrayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"sam\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"vastra\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"saMvastrayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "saMvastrayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 239,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika hali)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "halayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"hali\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"halayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "halayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 240,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kali)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "kalayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"kali\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kalayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kalayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 241,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kfta)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "kftayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"kfta\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kftayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kftayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 242,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika tUsta) (upasarga vi)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vitUstayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"vi\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"tUsta\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"vitUstayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vitUstayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 243,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika hali)) (Lun kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "ajahalat"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"hali\"",
+      ")",
+      ",",
+      "Lun",
+      ",",
+      "&",
+      "[",
+      "\"ajahalat\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "ajahalad",
+      "ajahalat"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 244,
+    "function": "sutra_3_1_21",
+    "source_rule_id": "3.1.21",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika kali)) (Lun kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "acakalat"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"kali\"",
+      ")",
+      ",",
+      "Lun",
+      ",",
+      "&",
+      "[",
+      "\"acakalat\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "acakalad",
+      "acakalat"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 287,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika satya)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "satyApayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"satya\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"satyApayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "satyApayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 288,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika pASa) (upasarga vi)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vipASayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"vi\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"pASa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"vipASayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vipASayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 289,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika rUpa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "rUpayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"rUpa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"rUpayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "rUpayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 290,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika vIRA) (upasarga upa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "upavIRayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"upa\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"vIRA\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"upavIRayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "upavIRayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 291,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika tUla) (upasarga anu)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "anutUlayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"anu\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"tUla\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"anutUlayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "anutUlayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 292,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika Sloka) (upasarga upa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "upaSlokayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"upa\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"Sloka\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"upaSlokayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "upaSlokayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 293,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika loma) (upasarga anu)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "anulomayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"anu\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"loma\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"anulomayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "anulomayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 294,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika tvaca)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "tvacayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"tvaca\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"tvacayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "tvacayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 295,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika varma) (upasarga sam)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "saMvarmayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"sam\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"varma\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"saMvarmayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "saMvarmayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 296,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika varRa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "varRayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"varRa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"varRayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "varRayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 297,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika cUrRa) (upasarga ava)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "avacUrRayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"ava\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"cUrRa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"avacUrRayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "avacUrRayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 302,
+    "function": "sutra_3_1_25",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika senA) (upasarga aBi)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "aBizeRayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "\"aBi\"",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"senA\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"aBizeRayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "aBizeRayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 308,
+    "function": "sutra_3_1_25_v1",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika satya)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "satyApayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"satya\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"satyApayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "satyApayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 309,
+    "function": "sutra_3_1_25_v1",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika arTa)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "arTApayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"arTa\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"arTApayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "arTApayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 310,
+    "function": "sutra_3_1_25_v1",
+    "source_rule_id": "3.1.25",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika veda)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vedApayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "nama",
+      "(",
+      "\"veda\"",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"vedApayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vedApayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 316,
+    "function": "sutra_3_1_26",
+    "source_rule_id": "3.1.26",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa) (sanAdi Ric)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "kArayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"qukf\\\\Y\"",
+      ",",
+      "Tanadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"kArayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kArayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_3_1.rs",
+    "line": 317,
+    "function": "sutra_3_1_26",
+    "source_rule_id": "3.1.26",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qupa\\ca~^z Bhvadi) (vyatyAsa) (sanAdi Ric)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "pAcayati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"qupa\\\\ca~^z\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"pAcayati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "pAcayati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_4_1.rs",
+    "line": 301,
+    "function": "sutra_4_1_8_to_sutra_4_1_9",
+    "source_rule_id": "4.1.8",
+    "helper": "assert_has_stri",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika dvi) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "dvipAt",
+      "dvipadA",
+      "dvipadI"
+    ],
+    "source_tokens": [
+      "assert_has_stri",
+      "(",
+      "&",
+      "dvipad",
+      ",",
+      "&",
+      "[",
+      "\"dvipAt\"",
+      ",",
+      "\"dvipadI\"",
+      ",",
+      "\"dvipadA\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "dvipAd",
+      "dvipAt",
+      "dvipadA",
+      "dvipadI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_4_1.rs",
+    "line": 302,
+    "function": "sutra_4_1_8_to_sutra_4_1_9",
+    "source_rule_id": "4.1.8",
+    "helper": "assert_has_stri",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika tri) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "tripAt",
+      "tripadA",
+      "tripadI"
+    ],
+    "source_tokens": [
+      "assert_has_stri",
+      "(",
+      "&",
+      "tripad",
+      ",",
+      "&",
+      "[",
+      "\"tripAt\"",
+      ",",
+      "\"tripadI\"",
+      ",",
+      "\"tripadA\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "tripAd",
+      "tripAt",
+      "tripadA",
+      "tripadI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_4_1.rs",
+    "line": 303,
+    "function": "sutra_4_1_8_to_sutra_4_1_9",
+    "source_rule_id": "4.1.8",
+    "helper": "assert_has_stri",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika catur) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "catuzpAt",
+      "catuzpadA",
+      "catuzpadI"
+    ],
+    "source_tokens": [
+      "assert_has_stri",
+      "(",
+      "&",
+      "catushpad",
+      ",",
+      "&",
+      "[",
+      "\"catuzpAt\"",
+      ",",
+      "\"catuzpadI\"",
+      ",",
+      "\"catuzpadA\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "catuzpAd",
+      "catuzpAt",
+      "catuzpadA",
+      "catuzpadI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_1.rs",
+    "line": 246,
+    "function": "sutra_5_1_23",
+    "source_rule_id": "5.1.23",
+    "helper": "assert_has_artha_taddhita",
+    "source_ignored": false,
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:tadDita (:prAtipadika tad) vatup (arTa Parimana)) kan (arTa TenaKritam))"
+    },
+    "expected": [
+      "tAvatika",
+      "tAvatka"
+    ],
+    "source_tokens": [
+      "assert_has_artha_taddhita",
+      "(",
+      "&",
+      "tavat",
+      ",",
+      "TenaKritam",
+      ",",
+      "T",
+      "::",
+      "kan",
+      ",",
+      "&",
+      "[",
+      "\"tAvatka\"",
+      ",",
+      "\"tAvatika\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "tAvatika",
+      "tAvatka"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_1.rs",
+    "line": 249,
+    "function": "sutra_5_1_23",
+    "source_rule_id": "5.1.23",
+    "helper": "assert_has_artha_taddhita",
+    "source_ignored": false,
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:tadDita (:prAtipadika yad) vatup (arTa Parimana)) kan (arTa TenaKritam))"
+    },
+    "expected": [
+      "yAvatika",
+      "yAvatka"
+    ],
+    "source_tokens": [
+      "assert_has_artha_taddhita",
+      "(",
+      "&",
+      "yavat",
+      ",",
+      "TenaKritam",
+      ",",
+      "T",
+      "::",
+      "kan",
+      ",",
+      "&",
+      "[",
+      "\"yAvatka\"",
+      ",",
+      "\"yAvatika\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "yAvatika",
+      "yAvatka"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_1.rs",
+    "line": 352,
+    "function": "sutra_5_1_44",
+    "source_rule_id": "5.1.44",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika loka) WaY (arTa TatraVidita)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "lOkikI"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "laukika",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"lOkikI\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "lOkikI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_1.rs",
+    "line": 367,
+    "function": "sutra_5_1_46",
+    "source_rule_id": "5.1.46",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika pAtra) zWan (arTa TasyaVapa)) Pum Prathama Eka)"
+    },
+    "expected": [
+      "pAtrikaH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "patrika",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"pAtrikaH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "pAtrikaH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_1.rs",
+    "line": 368,
+    "function": "sutra_5_1_46",
+    "source_rule_id": "5.1.46",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika pAtra) zWan (arTa TasyaVapa)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "pAtrikI"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "patrika",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"pAtrikI\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "pAtrikI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_1.rs",
+    "line": 542,
+    "function": "sutra_5_1_75",
+    "source_rule_id": "5.1.75",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika paTin) zkan (arTa Gacchati)) Pum Prathama Eka)"
+    },
+    "expected": [
+      "paTikaH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "pathika",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"paTikaH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "paTikaH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_1.rs",
+    "line": 543,
+    "function": "sutra_5_1_75",
+    "source_rule_id": "5.1.75",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika paTin) zkan (arTa Gacchati)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "paTikI"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "pathika",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"paTikI\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "paTikI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_3.rs",
+    "line": 316,
+    "function": "sutra_5_3_90",
+    "source_rule_id": "5.3.90",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika kAsU) zwarac (arTa Hrasve)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "kAsUtarI"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "kasutara",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"kAsUtarI\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "kAsUtarI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_3.rs",
+    "line": 317,
+    "function": "sutra_5_3_90",
+    "source_rule_id": "5.3.90",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika goRI) zwarac (arTa Hrasve)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "goRItarI"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "gonitara",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"goRItarI\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "goRItarI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_3.rs",
+    "line": 364,
+    "function": "sutra_5_3_101",
+    "source_rule_id": "5.3.101",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika vasti) QaY (arTa IvePratikrtau)) Pum Prathama Eka)"
+    },
+    "expected": [
+      "vAsteyaH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "vasteya",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"vAsteyaH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vAsteyaH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_3.rs",
+    "line": 365,
+    "function": "sutra_5_3_101",
+    "source_rule_id": "5.3.101",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika vasti) QaY (arTa IvePratikrtau)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "vAsteyI"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "vasteya",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"vAsteyI\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vAsteyI"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_3.rs",
+    "line": 409,
+    "function": "sutra_5_3_115",
+    "source_rule_id": "5.3.115",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": true,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika vfka) weRyaR (arTa AyudhaJiviSangha)) Pum Prathama Eka)"
+    },
+    "expected": [
+      "vArkeRyaH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "varkenya",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"vArkeRyaH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vArkeRyaH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_3.rs",
+    "line": 410,
+    "function": "sutra_5_3_115",
+    "source_rule_id": "5.3.115",
+    "helper": "assert_has_sup_1d",
+    "source_ignored": true,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika vfka) weRyaR (arTa AyudhaJiviSangha)) Pum Prathama Dvi)"
+    },
+    "expected": [
+      "vArkeRyO"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1d",
+      "(",
+      "&",
+      "varkenya",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"vArkeRyO\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vArkeRyO"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_5_3.rs",
+    "line": 411,
+    "function": "sutra_5_3_115",
+    "source_rule_id": "5.3.115",
+    "helper": "assert_has_sup_1p",
+    "source_ignored": true,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika vfka) weRyaR (arTa AyudhaJiviSangha)) Pum Prathama Bahu)"
+    },
+    "expected": [
+      "vfkAH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1p",
+      "(",
+      "&",
+      "varkenya",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"vfkAH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vfkAH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 35,
+    "function": "sutra_6_1_2",
+    "source_rule_id": "6.1.2",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (awa~ Bhvadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "awiwizati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"awa~\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"awiwizati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "awiwizati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 36,
+    "function": "sutra_6_1_2",
+    "source_rule_id": "6.1.2",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (aSa~ Kryadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "aSiSizati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"aSa~\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"aSiSizati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "aSiSizati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 37,
+    "function": "sutra_6_1_2",
+    "source_rule_id": "6.1.2",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (f\\ Kryadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "aririzati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"f\\\\\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"aririzati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "aririzati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 43,
+    "function": "sutra_6_1_3",
+    "source_rule_id": "6.1.3",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (undI~ Rudhadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "undidizati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"undI~\"",
+      ",",
+      "Rudhadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"undidizati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "undidizati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 44,
+    "function": "sutra_6_1_3",
+    "source_rule_id": "6.1.3",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (adqa~ Bhvadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "aqqiqizati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"adqa~\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"aqqiqizati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "aqqiqizati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 45,
+    "function": "sutra_6_1_3",
+    "source_rule_id": "6.1.3",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (arca~ Bhvadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "arcicizati"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"arca~\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "Lat",
+      ",",
+      "&",
+      "[",
+      "\"arcicizati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "arcicizati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 47,
+    "function": "sutra_6_1_3",
+    "source_rule_id": "6.1.3",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (Ikza~\\ Bhvadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "Icikzizate"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"Ikza~\\\\\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"Icikzizate\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "Icikzizate"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 49,
+    "function": "sutra_6_1_3",
+    "source_rule_id": "6.1.3",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ana~ Adadi) (vyatyAsa) (upasarga pra) (sanAdi san)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "prARiRizati"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "\"pra\"",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"ana~\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"prARiRizati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "prARiRizati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 51,
+    "function": "sutra_6_1_3",
+    "source_rule_id": "6.1.3",
+    "helper": "assert_has_lat",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (drA\\ Adadi) (vyatyAsa) (sanAdi san)) (Lat kartari Prathama Eka))"
+    },
+    "expected": [
+      "didrAsati"
+    ],
+    "source_tokens": [
+      "assert_has_lat",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "san",
+      "(",
+      "\"drA\\\\\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"didrAsati\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "didrAsati"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 273,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (va\\ca~ Adadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvAca"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vac",
+      ",",
+      "&",
+      "[",
+      "\"uvAca\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvAca"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 274,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (va\\ca~ Adadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvaciTa",
+      "uvakTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vac",
+      ",",
+      "&",
+      "[",
+      "\"uvaciTa\"",
+      ",",
+      "\"uvakTa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvaciTa",
+      "uvakTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 277,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (Yizva\\pa~ Adadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "suzvApa"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "svap",
+      ",",
+      "&",
+      "[",
+      "\"suzvApa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "suzvApa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 278,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (Yizva\\pa~ Adadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "suzvapTa",
+      "suzvapiTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "svap",
+      ",",
+      "&",
+      "[",
+      "\"suzvapiTa\"",
+      ",",
+      "\"suzvapTa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "suzvapTa",
+      "suzvapiTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 281,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ya\\ja~^ Bhvadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "iyAja"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "yaj",
+      ",",
+      "&",
+      "[",
+      "\"iyAja\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "iyAja"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 282,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ya\\ja~^ Bhvadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "iyajiTa",
+      "iyazWa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "yaj",
+      ",",
+      "&",
+      "[",
+      "\"iyajiTa\"",
+      ",",
+      "\"iyazWa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "iyajiTa",
+      "iyazWa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 285,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (quva\\pa~^ Bhvadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvApa"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vap",
+      ",",
+      "&",
+      "[",
+      "\"uvApa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvApa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 286,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (quva\\pa~^ Bhvadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvapTa",
+      "uvapiTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vap",
+      ",",
+      "&",
+      "[",
+      "\"uvapiTa\"",
+      ",",
+      "\"uvapTa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvapTa",
+      "uvapiTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 289,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (graha~^ Kryadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "jagrAha"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "grah",
+      ",",
+      "&",
+      "[",
+      "\"jagrAha\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "jagrAha"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 290,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (graha~^ Kryadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "jagrahiTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "grah",
+      ",",
+      "&",
+      "[",
+      "\"jagrahiTa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "jagrahiTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 293,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (jyA\\ Kryadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "jijyO"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "jya",
+      ",",
+      "&",
+      "[",
+      "\"jijyO\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "jijyO"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 294,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (jyA\\ Kryadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "jijyATa",
+      "jijyiTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "jya",
+      ",",
+      "&",
+      "[",
+      "\"jijyiTa\"",
+      ",",
+      "\"jijyATa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "jijyATa",
+      "jijyiTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 297,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ve\\Y Bhvadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvAya",
+      "vavO"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "ve",
+      ",",
+      "&",
+      "[",
+      "\"uvAya\"",
+      ",",
+      "\"vavO\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvAya",
+      "vavO"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 298,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ve\\Y Bhvadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvayiTa",
+      "vavATa",
+      "vaviTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "ve",
+      ",",
+      "&",
+      "[",
+      "\"uvayiTa\"",
+      ",",
+      "\"vavATa\"",
+      ",",
+      "\"vaviTa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvayiTa",
+      "vavATa",
+      "vaviTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 301,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (vya\\Da~ Divadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vivyADa"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vyadh",
+      ",",
+      "&",
+      "[",
+      "\"vivyADa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vivyADa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 302,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (vya\\Da~ Divadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vivyaDiTa",
+      "vivyadDa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vyadh",
+      ",",
+      "&",
+      "[",
+      "\"vivyaDiTa\"",
+      ",",
+      "\"vivyadDa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vivyaDiTa",
+      "vivyadDa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 305,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (vaSa~ Adadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvASa"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vash",
+      ",",
+      "&",
+      "[",
+      "\"uvASa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvASa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 306,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (vaSa~ Adadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "uvaSiTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vash",
+      ",",
+      "&",
+      "[",
+      "\"uvaSiTa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "uvaSiTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 309,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (vyaca~ Tudadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vivyAca"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vyac",
+      ",",
+      "&",
+      "[",
+      "\"vivyAca\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vivyAca"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 310,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (vyaca~ Tudadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vivyaciTa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vyac",
+      ",",
+      "&",
+      "[",
+      "\"vivyaciTa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vivyaciTa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 314,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_nal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (o~vrascU~ Tudadi) (vyatyAsa)) (Lit kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vavraSca"
+    ],
+    "source_tokens": [
+      "assert_has_nal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vrasc",
+      ",",
+      "&",
+      "[",
+      "\"vavraSca\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vavraSca"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_1.rs",
+    "line": 315,
+    "function": "sutra_6_1_17",
+    "source_rule_id": "6.1.17",
+    "helper": "assert_has_thal",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (o~vrascU~ Tudadi) (vyatyAsa)) (Lit kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "vavraSciTa",
+      "vavrazWa"
+    ],
+    "source_tokens": [
+      "assert_has_thal",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "vrasc",
+      ",",
+      "&",
+      "[",
+      "\"vavraSciTa\"",
+      ",",
+      "\"vavrazWa\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "vavraSciTa",
+      "vavrazWa"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_3.rs",
+    "line": 62,
+    "function": "sutra_6_3_6",
+    "source_rule_id": "6.3.6",
+    "helper": "assert_has_trtiya_tatpurusha",
+    "source_ignored": false,
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika Atman) Pum Trtiya Eka) (:sup (:tadDita (:prAtipadika dvi) tIya (arTa Purana)) Pum Prathama Eka))"
+    },
+    "expected": [
+      "AtmanAdvitIya"
+    ],
+    "source_tokens": [
+      "assert_has_trtiya_tatpurusha",
+      "(",
+      "\"Atman\"",
+      ",",
+      "&",
+      "dvitiya",
+      ",",
+      "&",
+      "[",
+      "\"AtmanAdvitIya\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "AtmanAdvitIya"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_3.rs",
+    "line": 64,
+    "function": "sutra_6_3_6",
+    "source_rule_id": "6.3.6",
+    "helper": "assert_has_trtiya_tatpurusha",
+    "source_ignored": false,
+    "request": {
+      "mode": "samasa",
+      "expression": "(samAsa tatpuruza (:sup (:prAtipadika Atman) Pum Trtiya Eka) (:sup (:tadDita (:prAtipadika paYcan) qaw (arTa Purana)) Pum Prathama Eka))"
+    },
+    "expected": [
+      "AtmanApaYcama"
+    ],
+    "source_tokens": [
+      "assert_has_trtiya_tatpurusha",
+      "(",
+      "\"Atman\"",
+      ",",
+      "&",
+      "pancama",
+      ",",
+      "&",
+      "[",
+      "\"AtmanApaYcama\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "AtmanApaYcama"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_3.rs",
+    "line": 267,
+    "function": "sutra_6_3_21_v2",
+    "source_rule_id": "6.3.21",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika amuzyaputra) vuY (arTa TasyaBhava)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "AmuzyaputrikA"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "putrika",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"AmuzyaputrikA\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "AmuzyaputrikA"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_3.rs",
+    "line": 269,
+    "function": "sutra_6_3_21_v2",
+    "source_rule_id": "6.3.21",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:tadDita (:prAtipadika amuzyakula) vuY (arTa TasyaBhava)) Stri Prathama Eka)"
+    },
+    "expected": [
+      "AmuzyakulikA"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "kulika",
+      ",",
+      "Stri",
+      ",",
+      "&",
+      "[",
+      "\"AmuzyakulikA\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "AmuzyakulikA"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 159,
+    "function": "sutra_6_4_11",
+    "source_rule_id": "6.4.11",
+    "helper": "assert_has_sup_1p",
+    "source_ignored": true,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika bahu) Pum Prathama Bahu) (:sup (:kft (:DAtu (A\\px~ Svadi) (vyatyAsa)) uRAdi:kvip) Pum Prathama Bahu)) Napumsaka Prathama Bahu)"
+    },
+    "expected": [
+      "bahvAmpi"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1p",
+      "(",
+      "&",
+      "bahvap",
+      ",",
+      "Napumsaka",
+      ",",
+      "&",
+      "[",
+      "\"bahvAmpi\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "bahvAmpi",
+      "bahvapkAni"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 771,
+    "function": "sutra_6_4_50",
+    "source_rule_id": "6.4.50",
+    "helper": "assert_has_tip",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika samiD) kyac) (Lut kartari Prathama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "samiDitA",
+      "samiDyitA"
+    ],
+    "source_tokens": [
+      "assert_has_tip",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "samidhya",
+      ",",
+      "Lut",
+      ",",
+      "&",
+      "[",
+      "\"samiDitA\"",
+      ",",
+      "\"samiDyitA\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "samiDitA",
+      "samiDyitA"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 774,
+    "function": "sutra_6_4_50",
+    "source_rule_id": "6.4.50",
+    "helper": "assert_has_ta",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:nAmaDAtu (:prAtipadika dfzad) kyaN) (Lut kartari Prathama Eka))",
+      "dhatu_pada": "Atmanepada"
+    },
+    "expected": [
+      "dfzaditA",
+      "dfzadyitA"
+    ],
+    "source_tokens": [
+      "assert_has_ta",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "drshadya",
+      ",",
+      "Lut",
+      ",",
+      "&",
+      "[",
+      "\"dfzadyitA\"",
+      ",",
+      "\"dfzaditA\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "dfzaditA",
+      "dfzadyitA"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1595,
+    "function": "sutra_6_4_101",
+    "source_rule_id": "6.4.101",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (hu\\ Juhotyadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "juhuDi",
+      "juhutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "hu",
+      ",",
+      "&",
+      "[",
+      "\"juhuDi\"",
+      ",",
+      "\"juhutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "juhuDi",
+      "juhutAd",
+      "juhutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1596,
+    "function": "sutra_6_4_101",
+    "source_rule_id": "6.4.101",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (Bi\\di~^r Rudhadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "BinDi",
+      "BindDi",
+      "BintAt",
+      "BinttAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"Bi\\\\di~^r\"",
+      ",",
+      "Rudhadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"BinDi\"",
+      ",",
+      "\"BindDi\"",
+      ",",
+      "\"BintAt\"",
+      ",",
+      "\"BinttAt\"",
+      "]",
+      ",",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "BinDi",
+      "BindDi",
+      "BintAd",
+      "BintAt",
+      "BinttAd",
+      "BinttAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1601,
+    "function": "sutra_6_4_101",
+    "source_rule_id": "6.4.101",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (Ci\\di~^r Rudhadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "CinDi",
+      "CindDi",
+      "CintAt",
+      "CinttAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"Ci\\\\di~^r\"",
+      ",",
+      "Rudhadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"CinDi\"",
+      ",",
+      "\"CindDi\"",
+      ",",
+      "\"CintAt\"",
+      ",",
+      "\"CinttAt\"",
+      "]",
+      ",",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "CinDi",
+      "CindDi",
+      "CintAd",
+      "CintAt",
+      "CinttAd",
+      "CinttAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1608,
+    "function": "sutra_6_4_101",
+    "source_rule_id": "6.4.101",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qukrI\\Y Kryadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "krIRIhi",
+      "krIRItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"qukrI\\\\Y\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"krIRIhi\"",
+      ",",
+      "\"krIRItAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "krIRIhi",
+      "krIRItAd",
+      "krIRItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1609,
+    "function": "sutra_6_4_101",
+    "source_rule_id": "6.4.101",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (prI\\Y Kryadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "prIRIhi",
+      "prIRItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"prI\\\\Y\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"prIRIhi\"",
+      ",",
+      "\"prIRItAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "prIRIhi",
+      "prIRItAd",
+      "prIRItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1613,
+    "function": "sutra_6_4_101",
+    "source_rule_id": "6.4.101",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (rudi~r Adadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "rudihi",
+      "ruditAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"rudi~r\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"rudihi\"",
+      ",",
+      "\"ruditAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "rudihi",
+      "ruditAd",
+      "ruditAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1633,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qupa\\ca~^z Bhvadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "paca",
+      "pacatAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"qupa\\\\ca~^z\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"paca\"",
+      ",",
+      "\"pacatAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "paca",
+      "pacatAd",
+      "pacatAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1634,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (paWa~ Bhvadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "paWa",
+      "paWatAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"paWa~\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"paWa\"",
+      ",",
+      "\"paWatAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "paWa",
+      "paWatAd",
+      "paWatAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1635,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ga\\mx~ Bhvadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "gacCa",
+      "gacCatAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"ga\\\\mx~\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"gacCa\"",
+      ",",
+      "\"gacCatAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "gacCa",
+      "gacCatAd",
+      "gacCatAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1636,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (DAvu~^ Bhvadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "DAva",
+      "DAvatAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"DAvu~^\"",
+      ",",
+      "Bhvadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"DAva\"",
+      ",",
+      "\"DAvatAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "DAva",
+      "DAvatAd",
+      "DAvatAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1638,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (yu Adadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "yuhi",
+      "yutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"yu\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"yuhi\"",
+      ",",
+      "\"yutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "yuhi",
+      "yutAd",
+      "yutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1639,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ru Adadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "ruhi",
+      "rutAt",
+      "ruvIhi",
+      "ruvItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"ru\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"ruhi\"",
+      ",",
+      "\"rutAt\"",
+      ",",
+      "\"ruvIhi\"",
+      ",",
+      "\"ruvItAt\"",
+      "]",
+      ",",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "ruhi",
+      "rutAd",
+      "rutAt",
+      "ruvIhi",
+      "ruvItAd",
+      "ruvItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1645,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (lUY Kryadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "lunIhi",
+      "lunItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"lUY\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"lunIhi\"",
+      ",",
+      "\"lunItAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "lunIhi",
+      "lunItAd",
+      "lunItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1646,
+    "function": "sutra_6_4_105",
+    "source_rule_id": "6.4.105",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (pUY Kryadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "punIhi",
+      "punItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"pUY\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"punIhi\"",
+      ",",
+      "\"punItAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "punIhi",
+      "punItAd",
+      "punItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1651,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ci\\Y Svadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "cinu",
+      "cinutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"ci\\\\Y\"",
+      ",",
+      "Svadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"cinu\"",
+      ",",
+      "\"cinutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "cinu",
+      "cinutAd",
+      "cinutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1652,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (zu\\Y Svadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "sunu",
+      "sunutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"zu\\\\Y\"",
+      ",",
+      "Svadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"sunu\"",
+      ",",
+      "\"sunutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "sunu",
+      "sunutAd",
+      "sunutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1653,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "kuru",
+      "kurutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"qukf\\\\Y\"",
+      ",",
+      "Tanadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"kuru\"",
+      ",",
+      "\"kurutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "kuru",
+      "kurutAd",
+      "kurutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1655,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (lUY Kryadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "lunIhi",
+      "lunItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"lUY\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"lunIhi\"",
+      ",",
+      "\"lunItAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "lunIhi",
+      "lunItAd",
+      "lunItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1656,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (pUY Kryadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "punIhi",
+      "punItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"pUY\"",
+      ",",
+      "Kryadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"punIhi\"",
+      ",",
+      "\"punItAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "punIhi",
+      "punItAd",
+      "punItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1658,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (yu Adadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "yuhi",
+      "yutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"yu\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"yuhi\"",
+      ",",
+      "\"yutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "yuhi",
+      "yutAd",
+      "yutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1659,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (ru Adadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "ruhi",
+      "rutAt",
+      "ruvIhi",
+      "ruvItAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"ru\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"ruhi\"",
+      ",",
+      "\"rutAt\"",
+      ",",
+      "\"ruvIhi\"",
+      ",",
+      "\"ruvItAt\"",
+      "]",
+      ",",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "ruhi",
+      "rutAd",
+      "rutAt",
+      "ruvIhi",
+      "ruvItAd",
+      "ruvItAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1665,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (A\\px~ Svadi) (vyatyAsa) (upasarga pra)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "prApnuhi",
+      "prApnutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "\"pra\"",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"A\\\\px~\"",
+      ",",
+      "Svadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"prApnuhi\"",
+      ",",
+      "\"prApnutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "prApnuhi",
+      "prApnutAd",
+      "prApnutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1666,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (rA\\Da~ Svadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "rADnuhi",
+      "rADnutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"rA\\\\Da~\"",
+      ",",
+      "Svadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"rADnuhi\"",
+      ",",
+      "\"rADnutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "rADnuhi",
+      "rADnutAd",
+      "rADnutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1667,
+    "function": "sutra_6_4_106",
+    "source_rule_id": "6.4.106",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (takzU~ Svadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "takzRuhi",
+      "takzRutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"takzU~\"",
+      ",",
+      "Svadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"takzRuhi\"",
+      ",",
+      "\"takzRutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "takzRuhi",
+      "takzRutAd",
+      "takzRutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1710,
+    "function": "sutra_6_4_110",
+    "source_rule_id": "6.4.110",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qukf\\Y Tanadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "kuru",
+      "kurutAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "kf",
+      ",",
+      "&",
+      "[",
+      "\"kuru\"",
+      ",",
+      "\"kurutAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "kuru",
+      "kurutAd",
+      "kurutAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1869,
+    "function": "sutra_6_4_119",
+    "source_rule_id": "6.4.119",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (qudA\\Y Juhotyadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "dattAt",
+      "dehi"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"qudA\\\\Y\"",
+      ",",
+      "Juhotyadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"dehi\"",
+      ",",
+      "\"dattAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "dattAd",
+      "dattAt",
+      "dehi"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1870,
+    "function": "sutra_6_4_119",
+    "source_rule_id": "6.4.119",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (quDA\\Y Juhotyadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "DattAt",
+      "Dehi"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"quDA\\\\Y\"",
+      ",",
+      "Juhotyadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"Dehi\"",
+      ",",
+      "\"DattAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "DattAd",
+      "DattAt",
+      "Dehi"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 1871,
+    "function": "sutra_6_4_119",
+    "source_rule_id": "6.4.119",
+    "helper": "assert_has_hi",
+    "source_ignored": false,
+    "request": {
+      "mode": "tinanta",
+      "expression": "(tiN (:DAtu (asa~ Adadi) (vyatyAsa)) (Lot kartari Madhyama Eka))",
+      "dhatu_pada": "Parasmaipada"
+    },
+    "expected": [
+      "eDi",
+      "stAt"
+    ],
+    "source_tokens": [
+      "assert_has_hi",
+      "(",
+      "&",
+      "[",
+      "]",
+      ",",
+      "&",
+      "d",
+      "(",
+      "\"asa~\"",
+      ",",
+      "Adadi",
+      ")",
+      ",",
+      "&",
+      "[",
+      "\"eDi\"",
+      ",",
+      "\"stAt\"",
+      "]",
+      ")"
+    ],
+    "result": "extra_only",
+    "actual": [
+      "eDi",
+      "stAd",
+      "stAt"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 2080,
+    "function": "sutra_6_4_130",
+    "source_rule_id": "6.4.130",
+    "helper": "assert_has_sup_2p",
+    "source_ignored": true,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika dvi) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) Pum Dvitiya Bahu)"
+    },
+    "expected": [
+      "dvipadaH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_2p",
+      "(",
+      "&",
+      "dvipad",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"dvipadaH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "dvipadaH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 2081,
+    "function": "sutra_6_4_130",
+    "source_rule_id": "6.4.130",
+    "helper": "assert_has_sup_3s",
+    "source_ignored": true,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika dvi) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) Pum Trtiya Eka)"
+    },
+    "expected": [
+      "dvipadA"
+    ],
+    "source_tokens": [
+      "assert_has_sup_3s",
+      "(",
+      "&",
+      "dvipad",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"dvipadA\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "dvipadA"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 2082,
+    "function": "sutra_6_4_130",
+    "source_rule_id": "6.4.130",
+    "helper": "assert_has_sup_4s",
+    "source_ignored": true,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika dvi) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) Pum Caturthi Eka)"
+    },
+    "expected": [
+      "dvipade"
+    ],
+    "source_tokens": [
+      "assert_has_sup_4s",
+      "(",
+      "&",
+      "dvipad",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"dvipade\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "dvipade"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 2086,
+    "function": "sutra_6_4_130",
+    "source_rule_id": "6.4.130",
+    "helper": "assert_has_taddhita",
+    "source_ignored": true,
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:samAsa bahuvrIhi (:sup (:prAtipadika dvi) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) vun)"
+    },
+    "expected": [
+      "dvipadika"
+    ],
+    "source_tokens": [
+      "assert_has_taddhita",
+      "(",
+      "&",
+      "dvipad",
+      ",",
+      "T",
+      "::",
+      "vun",
+      ",",
+      "&",
+      "[",
+      "\"dvipadika\"",
+      "]",
+      ")"
+    ],
+    "result": "different",
+    "actual": [],
+    "native_status": "no_derivation_returned"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 2087,
+    "function": "sutra_6_4_130",
+    "source_rule_id": "6.4.130",
+    "helper": "assert_has_taddhita",
+    "source_ignored": true,
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:samAsa bahuvrIhi (:sup (:prAtipadika tri) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) vun)"
+    },
+    "expected": [
+      "tripadika"
+    ],
+    "source_tokens": [
+      "assert_has_taddhita",
+      "(",
+      "&",
+      "tripad",
+      ",",
+      "T",
+      "::",
+      "vun",
+      ",",
+      "&",
+      "[",
+      "\"tripadika\"",
+      "]",
+      ")"
+    ],
+    "result": "different",
+    "actual": [],
+    "native_status": "no_derivation_returned"
+  },
+  {
+    "file": "kashika_6_4.rs",
+    "line": 2088,
+    "function": "sutra_6_4_130",
+    "source_rule_id": "6.4.130",
+    "helper": "assert_has_taddhita",
+    "source_ignored": true,
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:samAsa bahuvrIhi (:sup (:prAtipadika vyAGra) Pum Prathama Bahu) (:sup (:prAtipadika pAda) Pum Prathama Bahu)) yak)"
+    },
+    "expected": [
+      "vEyAGrapadya"
+    ],
+    "source_tokens": [
+      "assert_has_taddhita",
+      "(",
+      "&",
+      "vyaghrapad",
+      ",",
+      "T",
+      "::",
+      "yak",
+      ",",
+      "&",
+      "[",
+      "\"vEyAGrapadya\"",
+      "]",
+      ")"
+    ],
+    "result": "different",
+    "actual": [],
+    "native_status": "no_derivation_returned"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1038,
+    "function": "sutra_7_1_98",
+    "source_rule_id": "7.1.98",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika catur) Pum Prathama Bahu)) Pum Prathama Eka)"
+    },
+    "expected": [
+      "priyacatuzkaH",
+      "priyacatvAH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "priyacatur",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyacatvAH\"",
+      ",",
+      "\"priyacatuzkaH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyacatuzkaH",
+      "priyacatvAH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1039,
+    "function": "sutra_7_1_98",
+    "source_rule_id": "7.1.98",
+    "helper": "assert_has_sup_1d",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika catur) Pum Prathama Bahu)) Pum Prathama Dvi)"
+    },
+    "expected": [
+      "priyacatuzkO",
+      "priyacatvArO"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1d",
+      "(",
+      "&",
+      "priyacatur",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyacatvArO\"",
+      ",",
+      "\"priyacatuzkO\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyacatuzkO",
+      "priyacatvArO"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1040,
+    "function": "sutra_7_1_98",
+    "source_rule_id": "7.1.98",
+    "helper": "assert_has_sup_1p",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika catur) Pum Prathama Bahu)) Pum Prathama Bahu)"
+    },
+    "expected": [
+      "priyacatuzkAH",
+      "priyacatvAraH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1p",
+      "(",
+      "&",
+      "priyacatur",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyacatvAraH\"",
+      ",",
+      "\"priyacatuzkAH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyacatuzkAH",
+      "priyacatvAraH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1043,
+    "function": "sutra_7_1_98",
+    "source_rule_id": "7.1.98",
+    "helper": "assert_has_sup_1s",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika anaquh) Pum Prathama Bahu)) Pum Prathama Eka)"
+    },
+    "expected": [
+      "priyAnaqutkaH",
+      "priyAnaqvAn"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1s",
+      "(",
+      "&",
+      "priyanaduh",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyAnaqvAn\"",
+      ",",
+      "\"priyAnaqutkaH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyAnaqutkaH",
+      "priyAnaqvAn"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1044,
+    "function": "sutra_7_1_98",
+    "source_rule_id": "7.1.98",
+    "helper": "assert_has_sup_1d",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika anaquh) Pum Prathama Bahu)) Pum Prathama Dvi)"
+    },
+    "expected": [
+      "priyAnaqutkO",
+      "priyAnaqvAhO"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1d",
+      "(",
+      "&",
+      "priyanaduh",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyAnaqvAhO\"",
+      ",",
+      "\"priyAnaqutkO\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyAnaqutkO",
+      "priyAnaqvAhO"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1045,
+    "function": "sutra_7_1_98",
+    "source_rule_id": "7.1.98",
+    "helper": "assert_has_sup_1p",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika anaquh) Pum Prathama Bahu)) Pum Prathama Bahu)"
+    },
+    "expected": [
+      "priyAnaqutkAH",
+      "priyAnaqvAhaH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_1p",
+      "(",
+      "&",
+      "priyanaduh",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyAnaqvAhaH\"",
+      ",",
+      "\"priyAnaqutkAH\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyAnaqutkAH",
+      "priyAnaqvAhaH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1053,
+    "function": "sutra_7_1_99",
+    "source_rule_id": "7.1.99",
+    "helper": "assert_has_sup_ss",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika catur) Pum Prathama Bahu)) Pum Sambodhana Eka)"
+    },
+    "expected": [
+      "priyacatuzka",
+      "priyacatvaH"
+    ],
+    "source_tokens": [
+      "assert_has_sup_ss",
+      "(",
+      "&",
+      "priyacatur",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyacatvaH\"",
+      ",",
+      "\"priyacatuzka\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyacatuzka",
+      "priyacatvaH"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_1.rs",
+    "line": 1056,
+    "function": "sutra_7_1_99",
+    "source_rule_id": "7.1.99",
+    "helper": "assert_has_sup_ss",
+    "source_ignored": false,
+    "request": {
+      "mode": "subanta",
+      "expression": "(sup (:samAsa bahuvrIhi (:sup (:prAtipadika priya) Pum Prathama Bahu) (:sup (:prAtipadika anaquh) Pum Prathama Bahu)) Pum Sambodhana Eka)"
+    },
+    "expected": [
+      "priyAnaqutka",
+      "priyAnaqvan"
+    ],
+    "source_tokens": [
+      "assert_has_sup_ss",
+      "(",
+      "&",
+      "priyanaduh",
+      ",",
+      "Pum",
+      ",",
+      "&",
+      "[",
+      "\"priyAnaqvan\"",
+      ",",
+      "\"priyAnaqutka\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "priyAnaqutka",
+      "priyAnaqvan"
+    ],
+    "native_status": "derived"
+  },
+  {
+    "file": "kashika_7_3.rs",
+    "line": 47,
+    "function": "sutra_7_3_3",
+    "source_rule_id": "7.3.3",
+    "helper": "assert_has_taddhita",
+    "source_ignored": false,
+    "request": {
+      "mode": "taddhita",
+      "expression": "(tadDita (:samAsa bahuvrIhi (:sup (:prAtipadika su) Pum Prathama Bahu) (:sup (:prAtipadika aSva) Pum Prathama Bahu)) aR)"
+    },
+    "expected": [
+      "sOvaSva",
+      "sOvaSvaka"
+    ],
+    "source_tokens": [
+      "assert_has_taddhita",
+      "(",
+      "&",
+      "svashva",
+      ",",
+      "T",
+      "::",
+      "aR",
+      ",",
+      "&",
+      "[",
+      "\"sOvaSva\"",
+      ",",
+      "\"sOvaSvaka\"",
+      "]",
+      ")"
+    ],
+    "result": "exact",
+    "actual": [
+      "sOvaSva",
+      "sOvaSvaka"
+    ],
+    "native_status": "derived"
+  }
+]
