@@ -52,6 +52,10 @@ jobs:
           # in CERT24. Check their exact reviewed blobs rather than weakening
           # the original RC5 release manifest or accepting arbitrary drift.
           candidate = {
+              'docs/index.html': '3f76bf9a381d13b35e8355e8c41e493d43bd0101',
+              'docs/sitemap.xml': 'da8d5b3e9757899c7874ba0dd893b2a69c680050',
+              'docs/rc5.html': 'd3eed838433be35cd095d7ad21ac9f233b1c110a',
+              'docs/contact/index.html': 'ec65fb116413bda1a44c89a90790f5c29c249c59',
               'README.md': '0ee2f44c9e9929e3af35b2ccc9342fd0f6de0306',
               'CITATION.cff': '08dc835af5a88667716048ead9aadff3117fcf49',
               'rc5/e446_lab.py': '6d69aa33fc1c3e989427eee2d3982a1835bf3db9',
@@ -95,6 +99,8 @@ jobs:
           set -euo pipefail
           python -B research/rc6/cert97/build_public_registers.py --check | tee "$RUNNER_TEMP/scl-rc6/public-registers.log"
           python -B research/rc6/cert97/smoke_public.py | tee "$RUNNER_TEMP/scl-rc6/public-smoke.log"
+      - name: Verify public RC6 website and register links
+        run: python -B website_tools/test_rc6_public_website.py
       - name: Build native RC6 research engine
         working-directory: rc6-native
         run: cargo build --locked -p scl-cert-runner --bins
