@@ -52,11 +52,11 @@ jobs:
           # in CERT24. Check their exact reviewed blobs rather than weakening
           # the original RC5 release manifest or accepting arbitrary drift.
           candidate = {
-              'docs/index.html': 'b7016a8b6017c5f291a5c17a7a464b3265f6617f',
-              'docs/sitemap.xml': '76df2ac3616d2f94e08e126cf71f7c2b608ece61',
+              'docs/index.html': '87c81d9fb45594d296f76ad2a31905fd8ead4fc1',
+              'docs/sitemap.xml': '0615d2ca7ad65abfa89dbd7f7a0bd99609463331',
               'docs/rc5.html': 'd3eed838433be35cd095d7ad21ac9f233b1c110a',
               'docs/contact/index.html': 'ec65fb116413bda1a44c89a90790f5c29c249c59',
-              'README.md': '14c22622dcd49eaed456b3b90f39d326ed3638e0',
+              'README.md': 'ffcc15add97d7e13f0af1866895d327c9f3b8b62',
               'CITATION.cff': '08dc835af5a88667716048ead9aadff3117fcf49',
               'rc5/e446_lab.py': '6d69aa33fc1c3e989427eee2d3982a1835bf3db9',
               'rc5/e446_trial.py': '227bf7795bad09ee48358c6e1e038df0b2c9e1bd',

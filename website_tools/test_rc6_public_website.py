@@ -12,7 +12,7 @@ class Parser(HTMLParser):
         if d.get('href'):self.links.append(d['href'])
         if d.get('src') and tag in ('script','img'):self.links.append(d['src'])
 def check():
-    for name in ('index.html','rc6/index.html','rc6/catalog.html','simulator/rc6/index.html'):
+    for name in ('index.html','rc6/index.html','rc6/catalog.html','simulator/rc6/index.html','rc6/videos/index.html'):
         p=DOCS/name;a=Parser();a.feed(p.read_text())
         assert len(a.ids)==len(set(a.ids)),name
         for href in a.links:
@@ -35,5 +35,19 @@ def check():
     home=(DOCS/'index.html').read_text()
     assert all(f'id="{s}"' in home for s in ['rc6','architecture-rc6','alankar-rc6','rc5','rc4','walkthrough','releases','cite'])
     assert 'RC5 · Archive' in home and 'RC6 · Current' in home
-    print('Exact record totals and historical anchors: verified')
+    videos=(DOCS/'rc6/videos/index.html').read_text()
+    episodes=['SRy7NPachiw','n62M0L5O0WY','RTfd56I5-SY','yW5fPFF6dfA','J3IXMKPJAHQ','CTIiLukRSPU']
+    posts=['Ugkx-Vh_JNpwt0ZHt5i3wf_zK76IdgtrLueY','UgkxhsoGSRzWOUQqP-wfRUpAtRMLTF4E-GBm','UgkxM7q5Ynve2hYSLzUmET-4zutLIf_3HTPa','UgkxTAap1N-re4sSCzM7y0mMNzW3drmFWoEK','Ugkx_bcxDmJeNf4D4ss8SVk82i_jMyQ7qLCo','UgkxhQ109l98qDr7-xFEko0fNhWVoXupsJ1E']
+    for i,(v,post) in enumerate(zip(episodes,posts),1):
+        assert f'id="episode-{i}"' in videos
+        assert f'youtube-nocookie.com/embed/{v}' in videos
+        assert f'https://youtu.be/{v}' in videos
+        assert f'/discussions/{i+16}"' in videos
+        assert f'youtube.com/post/{post}' in videos
+    assert videos.count('<iframe ')==6
+    assert 'PLduf0rOYVUs4' in videos and 'PLduf0rOYVUs4' in home
+    assert 'PLSVPJ7y5eV2A' in home and 'id="rc4-video"' in home
+    assert home.index('id="rc6-videos"')<home.index('id="rc4-video"')
+    assert 'rc6/videos/' in (DOCS/'sitemap.xml').read_text()
+    print('Exact record totals, historical anchors, and six RC6 video and discussion links: verified')
 if __name__=='__main__':check()

@@ -1,0 +1,11 @@
+.video-hero6 h1{max-width:27ch}.video-length6{color:#e6dec7;font-size:.95rem;margin-top:1rem}
+.episode-grid6{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.35rem}
+.episode6{background:var(--white);border:1px solid var(--line);border-radius:.65rem;overflow:hidden;min-width:0;scroll-margin-top:1rem;display:flex;flex-direction:column}
+.episode-player6{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:var(--navy)}
+.episode-content6{padding:1.2rem;display:flex;flex-direction:column;flex:1}
+.episode6 .episode-meta6{font-size:.84rem;color:var(--muted);font-weight:650;letter-spacing:.02em;margin:0 0 .5rem}
+.episode6 h2{font:700 1.34rem/1.3 system-ui,sans-serif;letter-spacing:0;margin:0 0 .65rem}
+.episode6 p{margin:.35rem 0 .9rem}
+.episode-links6{margin-top:auto!important;display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center;font-size:.91rem}
+.episode-links6 a{font-weight:650}
+@media(max-width:690px){.episode-grid6{grid-template-columns:1fr}}

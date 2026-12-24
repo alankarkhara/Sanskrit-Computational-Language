@@ -6,7 +6,7 @@ Created by **Alankar Sukhdev Singh Khara**, Natural Philosophy Research Centre.
 
 RC6 is the public successor to RC5: the inherited language, mathematical computation, clarification, handoff and transactional interfaces are retained, while Sanskrit grammar, bilingual construction analysis and the unrestricted-English intake architecture are substantially extended.
 
-[Interactive RC6 Simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/rc6/) · [Release notes](docs/rc6/RC6_RELEASE_NOTES.md) · [Architecture](docs/rc6/RC6_ARCHITECTURE.md) · [Developer guide](docs/rc6/RC6_DEVELOPER_GUIDE.md) · [Rule registers](docs/rc6/RC6_RULES.md) · [Verification](docs/rc6/RC6_VERIFICATION.md)
+[RC6 Educational Videos](https://alankarkhara.github.io/Sanskrit-Computational-Language/rc6/videos/) · [Interactive RC6 Simulator](https://alankarkhara.github.io/Sanskrit-Computational-Language/simulator/rc6/) · [Release notes](docs/rc6/RC6_RELEASE_NOTES.md) · [Architecture](docs/rc6/RC6_ARCHITECTURE.md) · [Developer guide](docs/rc6/RC6_DEVELOPER_GUIDE.md) · [Rule registers](docs/rc6/RC6_RULES.md) · [Verification](docs/rc6/RC6_VERIFICATION.md)
 
 ## Why SCL?
 
