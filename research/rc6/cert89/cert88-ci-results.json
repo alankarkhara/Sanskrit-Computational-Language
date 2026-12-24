@@ -1,0 +1,2693 @@
+{
+  "translated": 220,
+  "controls_passed": 13,
+  "counts": {
+    "enabled_exact": 196,
+    "forced_exact": 14,
+    "enabled_extra_only": 6,
+    "enabled_different": 4
+  },
+  "raw_results": [
+    {
+      "file": "kashika_1_1.rs",
+      "line": 719,
+      "status": "derived",
+      "actual": [
+        "abjAH"
+      ],
+      "expected": [
+        "abjAH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_1.rs",
+      "line": 720,
+      "status": "derived",
+      "actual": [
+        "gojAH"
+      ],
+      "expected": [
+        "gojAH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_2.rs",
+      "line": 560,
+      "status": "derived",
+      "actual": [
+        "kArakaH"
+      ],
+      "expected": [
+        "kArakaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_2.rs",
+      "line": 562,
+      "status": "derived",
+      "actual": [
+        "hArakaH"
+      ],
+      "expected": [
+        "hArakaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_2.rs",
+      "line": 564,
+      "status": "derived",
+      "actual": [
+        "kartA"
+      ],
+      "expected": [
+        "kartA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_2.rs",
+      "line": 566,
+      "status": "derived",
+      "actual": [
+        "hartA"
+      ],
+      "expected": [
+        "hartA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_2.rs",
+      "line": 570,
+      "status": "derived",
+      "actual": [
+        "OpagavaH"
+      ],
+      "expected": [
+        "OpagavaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_2.rs",
+      "line": 572,
+      "status": "derived",
+      "actual": [
+        "kApawavaH"
+      ],
+      "expected": [
+        "kApawavaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 48,
+      "status": "derived",
+      "actual": [
+        "suDIH"
+      ],
+      "expected": [
+        "suDIH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 49,
+      "status": "derived",
+      "actual": [
+        "suDIH",
+        "suDi"
+      ],
+      "expected": [
+        "suDIH",
+        "suDi"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 50,
+      "status": "derived",
+      "actual": [
+        "suDiyE",
+        "suDiye"
+      ],
+      "expected": [
+        "suDiyE",
+        "suDiye"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 51,
+      "status": "derived",
+      "actual": [
+        "suDiyAH",
+        "suDiyaH"
+      ],
+      "expected": [
+        "suDiyAH",
+        "suDiyaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 52,
+      "status": "derived",
+      "actual": [
+        "suDiyAH",
+        "suDiyaH"
+      ],
+      "expected": [
+        "suDiyAH",
+        "suDiyaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 53,
+      "status": "derived",
+      "actual": [
+        "suDInAm",
+        "suDiyAm"
+      ],
+      "expected": [
+        "suDInAm",
+        "suDiyAm"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 54,
+      "status": "derived",
+      "actual": [
+        "suDiyAm",
+        "suDiyi"
+      ],
+      "expected": [
+        "suDiyAm",
+        "suDiyi"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 56,
+      "status": "derived",
+      "actual": [
+        "suDIH"
+      ],
+      "expected": [
+        "suDIH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 57,
+      "status": "derived",
+      "actual": [
+        "suDiye"
+      ],
+      "expected": [
+        "suDiye"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 58,
+      "status": "derived",
+      "actual": [
+        "suDiyi"
+      ],
+      "expected": [
+        "suDiyi"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 73,
+      "status": "derived",
+      "actual": [
+        "SrIRAm",
+        "SriyAm"
+      ],
+      "expected": [
+        "SrIRAm",
+        "SriyAm"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_1_4.rs",
+      "line": 85,
+      "status": "derived",
+      "actual": [
+        "SriyE",
+        "Sriye"
+      ],
+      "expected": [
+        "SriyE",
+        "Sriye"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 167,
+      "status": "derived",
+      "actual": [
+        "sAmikfta"
+      ],
+      "expected": [
+        "sAmikfta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 168,
+      "status": "derived",
+      "actual": [
+        "sAmipIta"
+      ],
+      "expected": [
+        "sAmipIta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 169,
+      "status": "derived",
+      "actual": [
+        "sAmiBukta"
+      ],
+      "expected": [
+        "sAmiBukta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 209,
+      "status": "derived",
+      "actual": [
+        "kAkapeya"
+      ],
+      "expected": [
+        "kAkapeya"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 212,
+      "status": "derived",
+      "actual": [
+        "Svalehya"
+      ],
+      "expected": [
+        "Svalehya"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 215,
+      "status": "derived",
+      "actual": [
+        "bAzpacCedya"
+      ],
+      "expected": [
+        "bAzpacCedya"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 294,
+      "status": "derived",
+      "actual": [
+        "tatraBukta"
+      ],
+      "expected": [
+        "tatraBukta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 295,
+      "status": "derived",
+      "actual": [
+        "tatrakfta"
+      ],
+      "expected": [
+        "tatrakfta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_2_1.rs",
+      "line": 296,
+      "status": "derived",
+      "actual": [
+        "tatrapIta"
+      ],
+      "expected": [
+        "tatrapIta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 252,
+      "status": "derived",
+      "actual": [
+        "BavatI"
+      ],
+      "expected": [
+        "BavatI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 255,
+      "status": "derived",
+      "actual": [
+        "atiBavatI"
+      ],
+      "expected": [
+        "atiBavatI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 258,
+      "status": "derived",
+      "actual": [
+        "pacantI"
+      ],
+      "expected": [
+        "pacantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 261,
+      "status": "derived",
+      "actual": [
+        "yajantI"
+      ],
+      "expected": [
+        "yajantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 268,
+      "status": "derived",
+      "actual": [
+        "udIcI"
+      ],
+      "expected": [
+        "udIcI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 363,
+      "status": "derived",
+      "actual": [
+        "kurucarI"
+      ],
+      "expected": [
+        "kurucarI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 364,
+      "status": "derived",
+      "actual": [
+        "madracarI"
+      ],
+      "expected": [
+        "madracarI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 371,
+      "status": "derived",
+      "actual": [
+        "kurucarI"
+      ],
+      "expected": [
+        "kurucarI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 372,
+      "status": "derived",
+      "actual": [
+        "madracarI"
+      ],
+      "expected": [
+        "madracarI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 376,
+      "status": "derived",
+      "actual": [
+        "pacamAnA"
+      ],
+      "expected": [
+        "pacamAnA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 377,
+      "status": "derived",
+      "actual": [
+        "yajamAnA"
+      ],
+      "expected": [
+        "yajamAnA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 381,
+      "status": "derived",
+      "actual": [
+        "sOparReyI"
+      ],
+      "expected": [
+        "sOparReyI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 382,
+      "status": "derived",
+      "actual": [
+        "vEnateyI"
+      ],
+      "expected": [
+        "vEnateyI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 387,
+      "status": "derived",
+      "actual": [
+        "kumBakArI"
+      ],
+      "expected": [
+        "kumBakArI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 388,
+      "status": "derived",
+      "actual": [
+        "nagarakArI"
+      ],
+      "expected": [
+        "nagarakArI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 391,
+      "status": "derived",
+      "actual": [
+        "OpagavI"
+      ],
+      "expected": [
+        "OpagavI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 400,
+      "status": "derived",
+      "actual": [
+        "nartakI"
+      ],
+      "expected": [
+        "nartakI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_4_1.rs",
+      "line": 404,
+      "status": "derived",
+      "actual": [
+        "rajakI"
+      ],
+      "expected": [
+        "rajakI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_5_1.rs",
+      "line": 153,
+      "status": "derived",
+      "actual": [
+        "CAdizeya"
+      ],
+      "expected": [
+        "CAdizeya"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_5_2.rs",
+      "line": 282,
+      "status": "derived",
+      "actual": [
+        "trayI"
+      ],
+      "expected": [
+        "trayI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_5_2.rs",
+      "line": 289,
+      "status": "derived",
+      "actual": [
+        "uBayaH"
+      ],
+      "expected": [
+        "uBayaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_5_2.rs",
+      "line": 290,
+      "status": "derived",
+      "actual": [
+        "uBaye"
+      ],
+      "expected": [
+        "uBaye"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_5_3.rs",
+      "line": 173,
+      "status": "derived",
+      "actual": [
+        "AQyacarI"
+      ],
+      "expected": [
+        "AQyacarI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "line": 528,
+      "status": "derived",
+      "actual": [
+        "priyasarpizka"
+      ],
+      "expected": [
+        "priyasarpizka"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_5_4.rs",
+      "line": 530,
+      "status": "derived",
+      "actual": [
+        "avamuktopAnatka",
+        "avopAnatka"
+      ],
+      "expected": [
+        "avamuktopAnatka",
+        "avopAnatka"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_1.rs",
+      "line": 1126,
+      "status": "derived",
+      "actual": [
+        "gavAg",
+        "gavAk"
+      ],
+      "expected": [
+        "gavAk"
+      ],
+      "classification": "extra_only"
+    },
+    {
+      "file": "kashika_6_1.rs",
+      "line": 1127,
+      "status": "derived",
+      "actual": [
+        "gavAYci"
+      ],
+      "expected": [
+        "gavAYci"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_1.rs",
+      "line": 1128,
+      "status": "derived",
+      "actual": [
+        "gavAkzu"
+      ],
+      "expected": [
+        "gavAkzu"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 22,
+      "status": "derived",
+      "actual": [
+        "stokAnmukta"
+      ],
+      "expected": [
+        "stokAnmukta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 23,
+      "status": "derived",
+      "actual": [
+        "alpAnmukta"
+      ],
+      "expected": [
+        "alpAnmukta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 24,
+      "status": "derived",
+      "actual": [
+        "antikAdAgata"
+      ],
+      "expected": [
+        "antikAdAgata"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 25,
+      "status": "derived",
+      "actual": [
+        "aByASAdAgata"
+      ],
+      "expected": [
+        "aByASAdAgata"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 26,
+      "status": "derived",
+      "actual": [
+        "dUrAdAgata"
+      ],
+      "expected": [
+        "dUrAdAgata"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 27,
+      "status": "derived",
+      "actual": [
+        "viprakfzwAdAgata"
+      ],
+      "expected": [
+        "viprakfzwAdAgata"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 28,
+      "status": "derived",
+      "actual": [
+        "kfcCrAnmukta"
+      ],
+      "expected": [
+        "kfcCrAnmukta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 34,
+      "status": "derived",
+      "actual": [
+        "ojasAkfta"
+      ],
+      "expected": [
+        "ojasAkfta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 35,
+      "status": "derived",
+      "actual": [
+        "sahasAkfta"
+      ],
+      "expected": [
+        "sahasAkfta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 36,
+      "status": "derived",
+      "actual": [
+        "amBasAkfta"
+      ],
+      "expected": [
+        "amBasAkfta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 37,
+      "status": "derived",
+      "actual": [
+        "tamasAkfta"
+      ],
+      "expected": [
+        "tamasAkfta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 43,
+      "status": "derived",
+      "actual": [
+        "manasAdatta"
+      ],
+      "expected": [
+        "manasAdatta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 51,
+      "status": "derived",
+      "actual": [
+        "manodatta"
+      ],
+      "expected": [
+        "manodatta"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 104,
+      "status": "derived",
+      "actual": [
+        "hfdispfS"
+      ],
+      "expected": [
+        "hfdispfS"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 105,
+      "status": "derived",
+      "actual": [
+        "divispfS"
+      ],
+      "expected": [
+        "divispfS"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 142,
+      "status": "derived",
+      "actual": [
+        "hastabanDa",
+        "hastebanDa"
+      ],
+      "expected": [
+        "hastabanDa",
+        "hastebanDa"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 143,
+      "status": "derived",
+      "actual": [
+        "cakrabanDa",
+        "cakrebanDa"
+      ],
+      "expected": [
+        "cakrabanDa",
+        "cakrebanDa"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 150,
+      "status": "derived",
+      "actual": [
+        "stamberama"
+      ],
+      "expected": [
+        "stamberama"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 151,
+      "status": "derived",
+      "actual": [
+        "karRejapa"
+      ],
+      "expected": [
+        "karRejapa"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 207,
+      "status": "derived",
+      "actual": [
+        "sTaRqilaprajavin"
+      ],
+      "expected": [
+        "sTaRqilaprajavin"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 727,
+      "status": "derived",
+      "actual": [
+        "daDIcaH"
+      ],
+      "expected": [
+        "daDIcaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 728,
+      "status": "derived",
+      "actual": [
+        "daDIcA"
+      ],
+      "expected": [
+        "daDIcA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 729,
+      "status": "derived",
+      "actual": [
+        "daDIce"
+      ],
+      "expected": [
+        "daDIce"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 732,
+      "status": "derived",
+      "actual": [
+        "maDUcaH"
+      ],
+      "expected": [
+        "maDUcaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 733,
+      "status": "derived",
+      "actual": [
+        "maDUcA"
+      ],
+      "expected": [
+        "maDUcA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_3.rs",
+      "line": 734,
+      "status": "derived",
+      "actual": [
+        "maDUce"
+      ],
+      "expected": [
+        "maDUce"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 134,
+      "status": "derived",
+      "actual": [
+        "SreyAn"
+      ],
+      "expected": [
+        "SreyAn"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 135,
+      "status": "derived",
+      "actual": [
+        "SreyAMsO"
+      ],
+      "expected": [
+        "SreyAMsO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 136,
+      "status": "derived",
+      "actual": [
+        "SreyAMsaH"
+      ],
+      "expected": [
+        "SreyAMsaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 137,
+      "status": "derived",
+      "actual": [
+        "SreyAMsi"
+      ],
+      "expected": [
+        "SreyAMsi"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 143,
+      "status": "no_derivation_returned",
+      "actual": [],
+      "expected": [
+        "mahAn"
+      ],
+      "classification": "different"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 144,
+      "status": "no_derivation_returned",
+      "actual": [],
+      "expected": [
+        "mahAntO"
+      ],
+      "classification": "different"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 145,
+      "status": "no_derivation_returned",
+      "actual": [],
+      "expected": [
+        "mahAntaH"
+      ],
+      "classification": "different"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 148,
+      "status": "derived",
+      "actual": [
+        "Sreyan"
+      ],
+      "expected": [
+        "Sreyan"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 149,
+      "status": "no_derivation_returned",
+      "actual": [],
+      "expected": [
+        "mahan"
+      ],
+      "classification": "different"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 228,
+      "status": "derived",
+      "actual": [
+        "BavAn"
+      ],
+      "expected": [
+        "BavAn"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1220,
+      "status": "derived",
+      "actual": [
+        "niyO"
+      ],
+      "expected": [
+        "niyO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1221,
+      "status": "derived",
+      "actual": [
+        "niyaH"
+      ],
+      "expected": [
+        "niyaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1222,
+      "status": "derived",
+      "actual": [
+        "luvO"
+      ],
+      "expected": [
+        "luvO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1223,
+      "status": "derived",
+      "actual": [
+        "luvaH"
+      ],
+      "expected": [
+        "luvaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1313,
+      "status": "derived",
+      "actual": [
+        "unnyO"
+      ],
+      "expected": [
+        "unnyO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1314,
+      "status": "derived",
+      "actual": [
+        "unnyaH"
+      ],
+      "expected": [
+        "unnyaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1318,
+      "status": "derived",
+      "actual": [
+        "pralvO"
+      ],
+      "expected": [
+        "pralvO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1382,
+      "status": "derived",
+      "actual": [
+        "punarBvO"
+      ],
+      "expected": [
+        "punarBvO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1383,
+      "status": "derived",
+      "actual": [
+        "punarBvaH"
+      ],
+      "expected": [
+        "punarBvaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1386,
+      "status": "derived",
+      "actual": [
+        "kAraBvO"
+      ],
+      "expected": [
+        "kAraBvO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1387,
+      "status": "derived",
+      "actual": [
+        "kAraBvaH"
+      ],
+      "expected": [
+        "kAraBvaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1393,
+      "status": "derived",
+      "actual": [
+        "pratiBuvO"
+      ],
+      "expected": [
+        "pratiBuvO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1394,
+      "status": "derived",
+      "actual": [
+        "pratiBuvaH"
+      ],
+      "expected": [
+        "pratiBuvaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1398,
+      "status": "derived",
+      "actual": [
+        "suDiyO"
+      ],
+      "expected": [
+        "suDiyO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1399,
+      "status": "derived",
+      "actual": [
+        "suDiyaH"
+      ],
+      "expected": [
+        "suDiyaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1400,
+      "status": "derived",
+      "actual": [
+        "suDiyam"
+      ],
+      "expected": [
+        "suDiyam"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1401,
+      "status": "derived",
+      "actual": [
+        "suDiye"
+      ],
+      "expected": [
+        "suDiye"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1402,
+      "status": "derived",
+      "actual": [
+        "suDiyAm"
+      ],
+      "expected": [
+        "suDiyAm"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1403,
+      "status": "derived",
+      "actual": [
+        "suDiyO"
+      ],
+      "expected": [
+        "suDiyO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1404,
+      "status": "derived",
+      "actual": [
+        "suDiyaH"
+      ],
+      "expected": [
+        "suDiyaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 1405,
+      "status": "derived",
+      "actual": [
+        "suDiyam"
+      ],
+      "expected": [
+        "suDiyam"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2112,
+      "status": "derived",
+      "actual": [
+        "prazWOhaH"
+      ],
+      "expected": [
+        "prazWOhaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2113,
+      "status": "derived",
+      "actual": [
+        "prazWOhA"
+      ],
+      "expected": [
+        "prazWOhA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2114,
+      "status": "derived",
+      "actual": [
+        "prazWOhe"
+      ],
+      "expected": [
+        "prazWOhe"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2117,
+      "status": "derived",
+      "actual": [
+        "dityOhaH"
+      ],
+      "expected": [
+        "dityOhaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2118,
+      "status": "derived",
+      "actual": [
+        "dityOhA"
+      ],
+      "expected": [
+        "dityOhA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2119,
+      "status": "derived",
+      "actual": [
+        "dityOhe"
+      ],
+      "expected": [
+        "dityOhe"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2195,
+      "status": "derived",
+      "actual": [
+        "daDIcaH"
+      ],
+      "expected": [
+        "daDIcaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2196,
+      "status": "derived",
+      "actual": [
+        "daDIcA"
+      ],
+      "expected": [
+        "daDIcA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2197,
+      "status": "derived",
+      "actual": [
+        "daDIce"
+      ],
+      "expected": [
+        "daDIce"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2200,
+      "status": "derived",
+      "actual": [
+        "maDUcaH"
+      ],
+      "expected": [
+        "maDUcaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2201,
+      "status": "derived",
+      "actual": [
+        "maDUcA"
+      ],
+      "expected": [
+        "maDUcA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2202,
+      "status": "derived",
+      "actual": [
+        "maDUce"
+      ],
+      "expected": [
+        "maDUce"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2208,
+      "status": "derived",
+      "actual": [
+        "kilAlapaH"
+      ],
+      "expected": [
+        "kilAlapaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2209,
+      "status": "derived",
+      "actual": [
+        "kilAlapA"
+      ],
+      "expected": [
+        "kilAlapA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2210,
+      "status": "derived",
+      "actual": [
+        "kilAlape"
+      ],
+      "expected": [
+        "kilAlape"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2214,
+      "status": "derived",
+      "actual": [
+        "SuBaMyaH"
+      ],
+      "expected": [
+        "SuBaMyaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2215,
+      "status": "derived",
+      "actual": [
+        "SuBaMyA"
+      ],
+      "expected": [
+        "SuBaMyA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2216,
+      "status": "derived",
+      "actual": [
+        "SuBaMye"
+      ],
+      "expected": [
+        "SuBaMye"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2220,
+      "status": "derived",
+      "actual": [
+        "niyA"
+      ],
+      "expected": [
+        "niyA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_6_4.rs",
+      "line": 2221,
+      "status": "derived",
+      "actual": [
+        "niye"
+      ],
+      "expected": [
+        "niye"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 669,
+      "status": "derived",
+      "actual": [
+        "BavAn"
+      ],
+      "expected": [
+        "BavAn"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 670,
+      "status": "derived",
+      "actual": [
+        "BavantO"
+      ],
+      "expected": [
+        "BavantO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 671,
+      "status": "derived",
+      "actual": [
+        "BavantaH"
+      ],
+      "expected": [
+        "BavantaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 674,
+      "status": "derived",
+      "actual": [
+        "SreyAn"
+      ],
+      "expected": [
+        "SreyAn"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 675,
+      "status": "derived",
+      "actual": [
+        "SreyAMsO"
+      ],
+      "expected": [
+        "SreyAMsO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 676,
+      "status": "derived",
+      "actual": [
+        "SreyAMsaH"
+      ],
+      "expected": [
+        "SreyAMsaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 679,
+      "status": "derived",
+      "actual": [
+        "prAN"
+      ],
+      "expected": [
+        "prAN"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 680,
+      "status": "derived",
+      "actual": [
+        "prAYcO"
+      ],
+      "expected": [
+        "prAYcO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 681,
+      "status": "derived",
+      "actual": [
+        "prAYcaH"
+      ],
+      "expected": [
+        "prAYcaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 684,
+      "status": "derived",
+      "actual": [
+        "pacan"
+      ],
+      "expected": [
+        "pacan"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 685,
+      "status": "derived",
+      "actual": [
+        "pacantO"
+      ],
+      "expected": [
+        "pacantO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 686,
+      "status": "derived",
+      "actual": [
+        "pacantaH"
+      ],
+      "expected": [
+        "pacantaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 694,
+      "status": "derived",
+      "actual": [
+        "BavataH"
+      ],
+      "expected": [
+        "BavataH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 695,
+      "status": "derived",
+      "actual": [
+        "SreyasaH"
+      ],
+      "expected": [
+        "SreyasaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 799,
+      "status": "derived",
+      "actual": [
+        "dadad",
+        "dadat"
+      ],
+      "expected": [
+        "dadat"
+      ],
+      "classification": "extra_only"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 800,
+      "status": "derived",
+      "actual": [
+        "dadatO"
+      ],
+      "expected": [
+        "dadatO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 801,
+      "status": "derived",
+      "actual": [
+        "dadataH"
+      ],
+      "expected": [
+        "dadataH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 802,
+      "status": "derived",
+      "actual": [
+        "dadatI"
+      ],
+      "expected": [
+        "dadatI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 805,
+      "status": "derived",
+      "actual": [
+        "daDad",
+        "daDat"
+      ],
+      "expected": [
+        "daDat"
+      ],
+      "classification": "extra_only"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 806,
+      "status": "derived",
+      "actual": [
+        "daDatO"
+      ],
+      "expected": [
+        "daDatO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 807,
+      "status": "derived",
+      "actual": [
+        "daDataH"
+      ],
+      "expected": [
+        "daDataH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 808,
+      "status": "derived",
+      "actual": [
+        "daDatI"
+      ],
+      "expected": [
+        "daDatI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 811,
+      "status": "derived",
+      "actual": [
+        "jakzad",
+        "jakzat"
+      ],
+      "expected": [
+        "jakzat"
+      ],
+      "classification": "extra_only"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 812,
+      "status": "derived",
+      "actual": [
+        "jakzatO"
+      ],
+      "expected": [
+        "jakzatO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 813,
+      "status": "derived",
+      "actual": [
+        "jakzataH"
+      ],
+      "expected": [
+        "jakzataH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 816,
+      "status": "derived",
+      "actual": [
+        "jAgrad",
+        "jAgrat"
+      ],
+      "expected": [
+        "jAgrat"
+      ],
+      "classification": "extra_only"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 817,
+      "status": "derived",
+      "actual": [
+        "jAgratO"
+      ],
+      "expected": [
+        "jAgratO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 818,
+      "status": "derived",
+      "actual": [
+        "jAgrataH"
+      ],
+      "expected": [
+        "jAgrataH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 821,
+      "status": "derived",
+      "actual": [
+        "juhvad",
+        "juhvat"
+      ],
+      "expected": [
+        "juhvat"
+      ],
+      "classification": "extra_only"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 822,
+      "status": "derived",
+      "actual": [
+        "juhvatO"
+      ],
+      "expected": [
+        "juhvatO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 823,
+      "status": "derived",
+      "actual": [
+        "juhvataH"
+      ],
+      "expected": [
+        "juhvataH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 829,
+      "status": "derived",
+      "actual": [
+        "dadanti",
+        "dadati"
+      ],
+      "expected": [
+        "dadanti",
+        "dadati"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 832,
+      "status": "derived",
+      "actual": [
+        "daDanti",
+        "daDati"
+      ],
+      "expected": [
+        "daDanti",
+        "daDati"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 835,
+      "status": "derived",
+      "actual": [
+        "jakzanti",
+        "jakzati"
+      ],
+      "expected": [
+        "jakzanti",
+        "jakzati"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 838,
+      "status": "derived",
+      "actual": [
+        "jAgranti",
+        "jAgrati"
+      ],
+      "expected": [
+        "jAgranti",
+        "jAgrati"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 844,
+      "status": "derived",
+      "actual": [
+        "tudantI",
+        "tudatI"
+      ],
+      "expected": [
+        "tudantI",
+        "tudatI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 845,
+      "status": "derived",
+      "actual": [
+        "tudantI",
+        "tudatI"
+      ],
+      "expected": [
+        "tudantI",
+        "tudatI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 848,
+      "status": "derived",
+      "actual": [
+        "yAntI",
+        "yAtI"
+      ],
+      "expected": [
+        "yAntI",
+        "yAtI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 849,
+      "status": "derived",
+      "actual": [
+        "yAntI",
+        "yAtI"
+      ],
+      "expected": [
+        "yAntI",
+        "yAtI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 855,
+      "status": "derived",
+      "actual": [
+        "pacantI"
+      ],
+      "expected": [
+        "pacantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 856,
+      "status": "derived",
+      "actual": [
+        "pacantI"
+      ],
+      "expected": [
+        "pacantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 859,
+      "status": "derived",
+      "actual": [
+        "dIvyantI"
+      ],
+      "expected": [
+        "dIvyantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 860,
+      "status": "derived",
+      "actual": [
+        "dIvyantI"
+      ],
+      "expected": [
+        "dIvyantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 863,
+      "status": "derived",
+      "actual": [
+        "sIvyantI"
+      ],
+      "expected": [
+        "sIvyantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_1.rs",
+      "line": 864,
+      "status": "derived",
+      "actual": [
+        "sIvyantI"
+      ],
+      "expected": [
+        "sIvyantI"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 463,
+      "status": "derived",
+      "actual": [
+        "kArikA"
+      ],
+      "expected": [
+        "kArikA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 465,
+      "status": "derived",
+      "actual": [
+        "hArikA"
+      ],
+      "expected": [
+        "hArikA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 467,
+      "status": "derived",
+      "actual": [
+        "pAcikA"
+      ],
+      "expected": [
+        "pAcikA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 474,
+      "status": "derived",
+      "actual": [
+        "kArakaH"
+      ],
+      "expected": [
+        "kArakaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 479,
+      "status": "derived",
+      "actual": [
+        "DAkA"
+      ],
+      "expected": [
+        "DAkA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 482,
+      "status": "derived",
+      "actual": [
+        "dAyikA"
+      ],
+      "expected": [
+        "dAyikA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 485,
+      "status": "derived",
+      "actual": [
+        "cikIrzikA"
+      ],
+      "expected": [
+        "cikIrzikA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 494,
+      "status": "derived",
+      "actual": [
+        "prakArikA"
+      ],
+      "expected": [
+        "prakArikA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 501,
+      "status": "derived",
+      "actual": [
+        "paripAcikA"
+      ],
+      "expected": [
+        "paripAcikA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 521,
+      "status": "derived",
+      "actual": [
+        "bahuparivrAjakA",
+        "bahuparivrAjakakA"
+      ],
+      "expected": [
+        "bahuparivrAjakA",
+        "bahuparivrAjakakA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 530,
+      "status": "derived",
+      "actual": [
+        "dIDyakA"
+      ],
+      "expected": [
+        "dIDyakA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 532,
+      "status": "derived",
+      "actual": [
+        "dIDakA"
+      ],
+      "expected": [
+        "dIDakA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 543,
+      "status": "derived",
+      "actual": [
+        "jIvakA"
+      ],
+      "expected": [
+        "jIvakA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 545,
+      "status": "derived",
+      "actual": [
+        "nandakA"
+      ],
+      "expected": [
+        "nandakA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 547,
+      "status": "derived",
+      "actual": [
+        "BavakA"
+      ],
+      "expected": [
+        "BavakA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 1256,
+      "status": "derived",
+      "actual": [
+        "kartArO"
+      ],
+      "expected": [
+        "kartArO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_7_3.rs",
+      "line": 1257,
+      "status": "derived",
+      "actual": [
+        "kartAraH"
+      ],
+      "expected": [
+        "kartAraH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 142,
+      "status": "derived",
+      "actual": [
+        "SreyAn"
+      ],
+      "expected": [
+        "SreyAn"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 883,
+      "status": "derived",
+      "actual": [
+        "vidvadByAm"
+      ],
+      "expected": [
+        "vidvadByAm"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 884,
+      "status": "derived",
+      "actual": [
+        "vidvadBiH"
+      ],
+      "expected": [
+        "vidvadBiH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 887,
+      "status": "derived",
+      "actual": [
+        "papivadByAm"
+      ],
+      "expected": [
+        "papivadByAm"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 888,
+      "status": "derived",
+      "actual": [
+        "papivadBiH"
+      ],
+      "expected": [
+        "papivadBiH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 902,
+      "status": "derived",
+      "actual": [
+        "parRaDvadByAm"
+      ],
+      "expected": [
+        "parRaDvadByAm"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 903,
+      "status": "derived",
+      "actual": [
+        "parRaDvadBiH"
+      ],
+      "expected": [
+        "parRaDvadBiH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 909,
+      "status": "derived",
+      "actual": [
+        "vidvAn"
+      ],
+      "expected": [
+        "vidvAn"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 910,
+      "status": "derived",
+      "actual": [
+        "papivAn"
+      ],
+      "expected": [
+        "papivAn"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 915,
+      "status": "derived",
+      "actual": [
+        "vidvAMsO"
+      ],
+      "expected": [
+        "vidvAMsO"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 916,
+      "status": "derived",
+      "actual": [
+        "vidvAMsaH"
+      ],
+      "expected": [
+        "vidvAMsaH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_2.rs",
+      "line": 952,
+      "status": "derived",
+      "actual": [
+        "ASIH"
+      ],
+      "expected": [
+        "ASIH"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 171,
+      "status": "derived",
+      "actual": [
+        "sarpIMzi"
+      ],
+      "expected": [
+        "sarpIMzi"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 979,
+      "status": "derived",
+      "actual": [
+        "sarpizwara"
+      ],
+      "expected": [
+        "sarpizwara"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 980,
+      "status": "derived",
+      "actual": [
+        "yajuzwara"
+      ],
+      "expected": [
+        "yajuzwara"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 982,
+      "status": "derived",
+      "actual": [
+        "sarpizwama"
+      ],
+      "expected": [
+        "sarpizwama"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 983,
+      "status": "derived",
+      "actual": [
+        "yajuzwama"
+      ],
+      "expected": [
+        "yajuzwama"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 987,
+      "status": "derived",
+      "actual": [
+        "sarpizwva"
+      ],
+      "expected": [
+        "sarpizwva"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 988,
+      "status": "derived",
+      "actual": [
+        "yajuzwva"
+      ],
+      "expected": [
+        "yajuzwva"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 990,
+      "status": "derived",
+      "actual": [
+        "sarpizwA"
+      ],
+      "expected": [
+        "sarpizwA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 991,
+      "status": "derived",
+      "actual": [
+        "yajuzwA"
+      ],
+      "expected": [
+        "yajuzwA"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 993,
+      "status": "derived",
+      "actual": [
+        "sarpizwas"
+      ],
+      "expected": [
+        "sarpizwas"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 994,
+      "status": "derived",
+      "actual": [
+        "yajuzwas"
+      ],
+      "expected": [
+        "yajuzwas"
+      ],
+      "classification": "exact"
+    },
+    {
+      "file": "kashika_8_3.rs",
+      "line": 1004,
+      "status": "derived",
+      "actual": [
+        "sarpissAt"
+      ],
+      "expected": [
+        "sarpissAt"
+      ],
+      "classification": "exact"
+    }
+  ],
+  "authorized": false,
+  "independent_normative_certification": false,
+  "strict_vedic_promoted": false
+}

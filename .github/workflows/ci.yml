@@ -110,6 +110,11 @@ jobs:
           set -euo pipefail
           python -B research/rc6/cert88/audit.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert88-source-audit.json"
           python -B research/rc6/cert88/replay.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert88-required-results.json"
+      - name: CERT89 source enum identity and bridge regression
+        run: |
+          set -euo pipefail
+          PYTHONPATH=. python -B -m unittest discover -s research/rc6/cert89 -p test_cert89.py -v
+          python -B research/rc6/cert89/replay.py --binary rc6-native/target/debug/scl-cert-runner --output "$RUNNER_TEMP/scl-rc6/cert89-bridge-results.json"
       - name: CERT34 native context-specific operations
         working-directory: rc6-native
         run: |

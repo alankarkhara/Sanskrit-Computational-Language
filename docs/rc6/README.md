@@ -39,3 +39,5 @@ not an official release. RC5 public specification and API remain unchanged.
 
 Public developer entry point: **rc6.runtime**. Existing rc5.runtime calls
 remain valid. Do not use test helpers as public application interfaces.
+
+[CERT89 bridge identity reconciliation and Vedic strict residual ledger](../../research/rc6/cert89/README.md) — original denominators retained; source enum identity repair awaits fresh pinned replay.
