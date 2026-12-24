@@ -4,6 +4,14 @@
 
 Creator: Alankar Sukhdev Singh Khara — Natural Philosophy Research Centre.
 
+[![RC6 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25591039.svg)](https://doi.org/10.5281/zenodo.25591039)
+
+**RC6 source archive and version DOI:** [10.5281/zenodo.25591039](https://doi.org/10.5281/zenodo.25591039) · [Zenodo record](https://zenodo.org/records/25591039). The [concept DOI](https://doi.org/10.5281/zenodo.24708990) identifies the complete SCL version history.
+
+**Zenodo source archive:** `SCL_v1.0.0-rc.6_source.tar.xz` (12.36 MB); SHA-256: `cb11851aadff59471922777f1d5596d5c9014b07b054a2c8908c2c160658b81e`. The archive preserves all 3,030 regular file contents from the official tagged GitHub ZIP.
+
+**Original GitHub ZIP SHA-256:** `804a3db16872c4a550fe334f82c9648a1ee8e8c5de6b10d22d3bd3a91745efe7`.
+
 RC6 brings the entire RC5 public programming interface into an additive architecture combining native Pāṇinian grammatical evidence, the consolidated Alankar Rule system, bilingual embedded constructions, source-bound native review and a unified English gateway.
 
 ## 1. Grammar and derivational architecture

@@ -1,5 +1,7 @@
 # Sanskrit Computational Language (SCL) — v1.0.0-rc.6
 
+[![RC6 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25591039.svg)](https://doi.org/10.5281/zenodo.25591039)
+
 **Pāṇinian grammatical reasoning and Alankar semantic architecture for human–AI and AI–AI communication.**
 
 Created by **Alankar Sukhdev Singh Khara**, Natural Philosophy Research Centre.
@@ -102,10 +104,12 @@ The [developer guide](docs/rc6/RC6_DEVELOPER_GUIDE.md) shows the complete typed-
 
 ## Source references and citation
 
+**RC6 source archive and version DOI:** [10.5281/zenodo.25591039](https://doi.org/10.5281/zenodo.25591039) · [Zenodo record](https://zenodo.org/records/25591039). The [concept DOI](https://doi.org/10.5281/zenodo.24708990) identifies the complete SCL version history.
+
 - [Pāṇinian register (CSV)](docs/rc6/RC6_PANINIAN_REGISTER.csv) — one row per native ledger identifier, checkpoint and evidence anchor.
 - [Alankar register (JSON)](docs/rc6/RC6_ALANKAR_REGISTER.json) — 172 specifications, origins, sources, evidence and taxonomy.
 - [Public API (JSON)](docs/rc6/RC6_PUBLIC_API.json) — all 60 interfaces and RC5 identity correspondence.
 - [Complete RC6 documentation](docs/rc6/README.md) and [native runner](rc6-native/README.md).
-- [RC5 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.5) and [historical RC5 DOI](https://doi.org/10.5281/zenodo.25031371) remain independently citable. Cite RC6 by its exact tag and commit; see [CITATION.cff](CITATION.cff).
+- [RC5 release](https://github.com/alankarkhara/Sanskrit-Computational-Language/releases/tag/v1.0.0-rc.5) and [historical RC5 DOI](https://doi.org/10.5281/zenodo.25031371) remain independently citable. Cite RC6 using its version DOI and exact tag and commit; see [CITATION.cff](CITATION.cff).
 
 Project-owned source: [Apache-2.0](LICENSE). Upstream components retain their respective terms; see [third-party notices](THIRD_PARTY_NOTICES.md).

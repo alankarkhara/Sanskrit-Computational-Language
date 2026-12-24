@@ -5,6 +5,8 @@ type: software
 repository-code: "https://github.com/alankarkhara/Sanskrit-Computational-Language"
 license: Apache-2.0
 version: 1.0.0-rc.6
+doi: 10.5281/zenodo.25591039
+date-released: 2026-12-24
 authors:
   - family-names: Khara
     given-names: Alankar Sukhdev Singh
