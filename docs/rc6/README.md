@@ -10,6 +10,7 @@ not an official release. RC5 public specification and API remain unchanged.
 3. [File map](RC6_FILE_MAP.md) — runtime, compatibility code, research and data.
 4. [Verification](RC6_VERIFICATION.md) — reproducible tests and release gates.
    [Release acceptance contract](RC6_RELEASE_GATES.md) — mandatory CERT49 gate criteria and evidence review.
+   [CERT85 native historical inflection](../../research/rc6/cert85/README.md) — opt-in preselected stem profiles and parity.
    [CERT84 development consolidation and gate replay](../../research/rc6/cert84/README.md) — preserves original strict criteria.
    [CERT83 final residual-case accounting](../../research/rc6/cert83/README.md) — separate strict, exploratory and encoding-counterfactual results.
    [CERT82 productive Vedic ending research](../../research/rc6/cert82/README.md) — bounded inflection and exploratory alternatives.

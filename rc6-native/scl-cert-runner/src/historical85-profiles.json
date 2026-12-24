@@ -1,0 +1,528 @@
+{
+  "augmentless_root": {
+    "active:1:1": [
+      [
+        "am",
+        "augmentless_root"
+      ]
+    ],
+    "active:1:2": [
+      [
+        "va",
+        "augmentless_root"
+      ]
+    ],
+    "active:1:3": [
+      [
+        "ma",
+        "augmentless_root"
+      ]
+    ],
+    "active:2:1": [
+      [
+        "s",
+        "augmentless_root"
+      ]
+    ],
+    "active:2:2": [
+      [
+        "tam",
+        "augmentless_root"
+      ]
+    ],
+    "active:2:3": [
+      [
+        "ta",
+        "augmentless_root"
+      ]
+    ],
+    "active:3:1": [
+      [
+        "t",
+        "augmentless_root"
+      ]
+    ],
+    "active:3:2": [
+      [
+        "tAm",
+        "augmentless_root"
+      ]
+    ],
+    "active:3:3": [
+      [
+        "an",
+        "augmentless_root"
+      ]
+    ],
+    "middle:1:3": [
+      [
+        "mahi",
+        "augmentless_root"
+      ]
+    ]
+  },
+  "metrical_imperative": {
+    "active:2:3": [
+      [
+        "ta",
+        null
+      ],
+      [
+        "tA",
+        null
+      ]
+    ]
+  },
+  "metrical_subjunctive": {
+    "active:1:1": [
+      [
+        "Ani",
+        "primary"
+      ],
+      [
+        "A",
+        "shortened_first_singular"
+      ]
+    ],
+    "active:1:2": [
+      [
+        "Ava",
+        "secondary"
+      ]
+    ],
+    "active:1:3": [
+      [
+        "Ama",
+        "secondary"
+      ],
+      [
+        "AmA",
+        "metrical_lengthening_ma"
+      ],
+      [
+        "Amasi",
+        "extended_primary_ending_hypothesis"
+      ]
+    ],
+    "active:2:1": [
+      [
+        "asi",
+        "primary"
+      ],
+      [
+        "as",
+        "secondary"
+      ]
+    ],
+    "active:2:2": [
+      [
+        "aTas",
+        "primary"
+      ]
+    ],
+    "active:2:3": [
+      [
+        "aTa",
+        "primary"
+      ],
+      [
+        "aTA",
+        "metrical_hypothesis"
+      ]
+    ],
+    "active:3:1": [
+      [
+        "ati",
+        "primary"
+      ],
+      [
+        "at",
+        "secondary"
+      ]
+    ],
+    "active:3:2": [
+      [
+        "atas",
+        "primary"
+      ]
+    ],
+    "active:3:3": [
+      [
+        "an",
+        "secondary"
+      ]
+    ],
+    "middle:1:1": [
+      [
+        "E",
+        "strengthened"
+      ]
+    ],
+    "middle:1:2": [
+      [
+        "AvahE",
+        "strengthened"
+      ],
+      [
+        "Avahe",
+        "primary"
+      ]
+    ],
+    "middle:1:3": [
+      [
+        "AmahE",
+        "strengthened"
+      ],
+      [
+        "Amahe",
+        "primary"
+      ]
+    ],
+    "middle:2:1": [
+      [
+        "ase",
+        "primary"
+      ],
+      [
+        "AsE",
+        "strengthened"
+      ]
+    ],
+    "middle:2:2": [
+      [
+        "ETe",
+        "strengthened"
+      ]
+    ],
+    "middle:2:3": [
+      [
+        "aDve",
+        "primary"
+      ],
+      [
+        "ADvE",
+        "strengthened"
+      ]
+    ],
+    "middle:3:1": [
+      [
+        "ate",
+        "primary"
+      ],
+      [
+        "AtE",
+        "strengthened"
+      ]
+    ],
+    "middle:3:2": [
+      [
+        "Ete",
+        "strengthened"
+      ]
+    ],
+    "middle:3:3": [
+      [
+        "ante",
+        "primary"
+      ],
+      [
+        "anta",
+        "secondary"
+      ],
+      [
+        "AntE",
+        "strengthened"
+      ]
+    ]
+  },
+  "perfect_active_dual": {
+    "active:2:2": [
+      [
+        "aTus",
+        null
+      ]
+    ],
+    "active:3:2": [
+      [
+        "atus",
+        null
+      ]
+    ]
+  },
+  "root_optative_middle": {
+    "middle:1:3": [
+      [
+        "Imahi",
+        "pure_optative_middle"
+      ]
+    ]
+  },
+  "root_primary_dual": {
+    "active:2:2": [
+      [
+        "Tas",
+        "root_primary_dual"
+      ]
+    ],
+    "active:3:2": [
+      [
+        "tas",
+        "root_primary_dual"
+      ]
+    ],
+    "middle:2:2": [
+      [
+        "ATe",
+        "root_primary_dual"
+      ],
+      [
+        "eTe",
+        "root_primary_dual"
+      ],
+      [
+        "ETe",
+        "root_primary_dual"
+      ]
+    ],
+    "middle:3:2": [
+      [
+        "Ate",
+        "root_primary_dual"
+      ],
+      [
+        "ete",
+        "root_primary_dual"
+      ],
+      [
+        "Ete",
+        "root_primary_dual"
+      ]
+    ]
+  },
+  "si_imperative": {
+    "active:2:1": [
+      [
+        "zi",
+        "source_scoped_si_imperative"
+      ]
+    ]
+  },
+  "subjunctive": {
+    "active:1:1": [
+      [
+        "Ani",
+        "primary"
+      ],
+      [
+        "A",
+        "shortened_first_singular"
+      ]
+    ],
+    "active:1:2": [
+      [
+        "Ava",
+        "secondary"
+      ]
+    ],
+    "active:1:3": [
+      [
+        "Ama",
+        "secondary"
+      ]
+    ],
+    "active:2:1": [
+      [
+        "asi",
+        "primary"
+      ],
+      [
+        "as",
+        "secondary"
+      ]
+    ],
+    "active:2:2": [
+      [
+        "aTas",
+        "primary"
+      ]
+    ],
+    "active:2:3": [
+      [
+        "aTa",
+        "primary"
+      ]
+    ],
+    "active:3:1": [
+      [
+        "ati",
+        "primary"
+      ],
+      [
+        "at",
+        "secondary"
+      ]
+    ],
+    "active:3:2": [
+      [
+        "atas",
+        "primary"
+      ]
+    ],
+    "active:3:3": [
+      [
+        "an",
+        "secondary"
+      ]
+    ],
+    "middle:1:1": [
+      [
+        "E",
+        "strengthened"
+      ]
+    ],
+    "middle:1:2": [
+      [
+        "AvahE",
+        "strengthened"
+      ],
+      [
+        "Avahe",
+        "primary"
+      ]
+    ],
+    "middle:1:3": [
+      [
+        "AmahE",
+        "strengthened"
+      ],
+      [
+        "Amahe",
+        "primary"
+      ]
+    ],
+    "middle:2:1": [
+      [
+        "ase",
+        "primary"
+      ],
+      [
+        "AsE",
+        "strengthened"
+      ]
+    ],
+    "middle:2:2": [
+      [
+        "ETe",
+        "strengthened"
+      ]
+    ],
+    "middle:2:3": [
+      [
+        "aDve",
+        "primary"
+      ],
+      [
+        "ADvE",
+        "strengthened"
+      ]
+    ],
+    "middle:3:1": [
+      [
+        "ate",
+        "primary"
+      ],
+      [
+        "AtE",
+        "strengthened"
+      ]
+    ],
+    "middle:3:2": [
+      [
+        "Ete",
+        "strengthened"
+      ]
+    ],
+    "middle:3:3": [
+      [
+        "ante",
+        "primary"
+      ],
+      [
+        "anta",
+        "secondary"
+      ],
+      [
+        "AntE",
+        "strengthened"
+      ]
+    ]
+  },
+  "thematic_imperative": {
+    "active:2:2": [
+      [
+        "tam",
+        "thematic_imperative"
+      ]
+    ],
+    "active:2:3": [
+      [
+        "ta",
+        "thematic_imperative"
+      ]
+    ]
+  },
+  "thematic_indicative": {
+    "active:1:3": [
+      [
+        "masi",
+        "thematic_indicative"
+      ],
+      [
+        "mas",
+        "thematic_indicative"
+      ]
+    ],
+    "active:2:2": [
+      [
+        "Tas",
+        "thematic_indicative"
+      ]
+    ],
+    "active:3:2": [
+      [
+        "tas",
+        "thematic_indicative"
+      ]
+    ],
+    "middle:2:2": [
+      [
+        "eTe",
+        "thematic_indicative"
+      ]
+    ],
+    "middle:3:1": [
+      [
+        "te",
+        "thematic_indicative"
+      ]
+    ],
+    "middle:3:2": [
+      [
+        "ete",
+        "thematic_indicative"
+      ]
+    ]
+  },
+  "weak_middle_plural": {
+    "middle:3:3": [
+      [
+        "ate",
+        null
+      ],
+      [
+        "ata",
+        null
+      ]
+    ]
+  }
+}

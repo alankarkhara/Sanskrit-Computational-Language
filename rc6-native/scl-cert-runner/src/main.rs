@@ -4,6 +4,7 @@ mod relations37;
 mod licensing38;
 mod phonology39;
 mod context40;
+mod historical85;
 use serde::Deserialize;
 use serde_json::{json, Value};
 use std::io::{self, Read, BufRead, Write};
@@ -49,6 +50,14 @@ fn variants(ps: Vec<Prakriya>) -> Result<Vec<Value>, String> {
     }).collect())
 }
 fn derive(q: &Request) -> Result<Vec<Value>, String> {
+    if q.mode=="historical_inflection" {
+        if !q.chandasi || q.svaras || q.expression.is_some() || q.words.is_some()
+            || q.dhatu_pada.is_some() || q.scl_context.is_some() {
+            return Err("closed opt-in historical inflection request".into());
+        }
+        return historical85::derive(q.frame.as_ref().ok_or("explicit historical stem frame required")?);
+    }
+
     if matches!(q.mode.as_str(),"typed_relation"|"typed_license"|"typed_phonology"|"typed_context") {
         if q.expression.is_some() || q.words.is_some() || q.dhatu_pada.is_some()
             || q.scl_context.is_some() || q.chandasi || q.svaras {

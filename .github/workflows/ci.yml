@@ -92,6 +92,11 @@ jobs:
       - name: Build native RC6 research engine
         working-directory: rc6-native
         run: cargo build --locked -p scl-cert-runner --bins
+      - name: CERT85 historical native inflection parity
+        run: |
+          set -euo pipefail
+          python -B research/rc6/cert85/build_profiles.py --check
+          python -B research/rc6/cert85/parity.py --binary rc6-native/target/debug/scl-cert-runner | tee "$RUNNER_TEMP/scl-rc6/cert85-historical-parity.json"
       - name: CERT34 native context-specific operations
         working-directory: rc6-native
         run: |

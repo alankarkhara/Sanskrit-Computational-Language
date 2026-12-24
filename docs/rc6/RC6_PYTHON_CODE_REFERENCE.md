@@ -1026,28 +1026,28 @@ does not authorize publication. Missing/stale/malformed evidence fails closed.
 
 Internal dependencies: `rc6.g1_registry`
 
-- `sha(path)` (line 26)
-- `read(path)` (line 27)
-- `require(value, message)` (line 28)
-- `clean_ci(raw)` (line 30)
+- `sha(path)` (line 28)
+- `read(path)` (line 29)
+- `require(value, message)` (line 30)
+- `clean_ci(raw)` (line 32)
   - Normalize a GitHub Actions log; keep complete test identities and summaries.
-- `parse_ci(transcript)` (line 40)
-- `success_step(job, prefix)` (line 68)
-- `verify_run(candidate, run, jobs)` (line 71)
-- `python_ok(observed, baseline)` (line 80)
-- `native_ok(observed, baseline)` (line 83)
-- `forced_ok(observed, exits, baseline)` (line 87)
-- `check_metrics(metrics, criteria)` (line 92)
-- `check_review(packet, gate, candidate, policy_digest, folder)` (line 107)
+- `parse_ci(transcript)` (line 42)
+- `success_step(job, prefix)` (line 78)
+- `verify_run(candidate, run, jobs)` (line 81)
+- `python_ok(observed, baseline)` (line 90)
+- `native_ok(observed, baseline)` (line 93)
+- `forced_ok(observed, exits, baseline)` (line 97)
+- `check_metrics(metrics, criteria)` (line 102)
+- `check_review(packet, gate, candidate, policy_digest, folder)` (line 117)
   - Hash-check named review evidence. Passing metrics never proves authorship
-- `canonical(value)` (line 120)
-- `load_trust(path, anchor)` (line 122)
+- `canonical(value)` (line 130)
+- `load_trust(path, anchor)` (line 132)
   - Anchor supplied independently by the owner, never taken from a packet.
-- `verify_review_signatures(packet, gate, reviewers)` (line 134)
-- `evaluate(candidate, transcript, run, jobs, review_dir=None, policy_path=POLICY, baseline_path=BASELINE, reviewers=None)` (line 148)
-- `audit_initial_ledger(path)` (line 190)
+- `verify_review_signatures(packet, gate, reviewers)` (line 144)
+- `evaluate(candidate, transcript, run, jobs, review_dir=None, policy_path=POLICY, baseline_path=BASELINE, reviewers=None)` (line 158)
+- `audit_initial_ledger(path)` (line 204)
   - Reconcile historical per-ID evidence with the pinned selected edition.
-- `main(argv=None)` (line 215)
+- `main(argv=None)` (line 229)
 
 ## `rc6/review.py`
 
@@ -1770,6 +1770,28 @@ Internal dependencies: `rc5`, `rc6`, `rc6.native_backend`, `rc6.review`, `rc6.sa
   - `Profiles.test_no_authority(self)` (line 72)
   - `Profiles.test_legacy_api_identity(self)` (line 75)
 
+## `rc6/test_cert84.py`
+
+Additive release transcript contracts; not a waiver of historical test gates.
+
+Internal dependencies: `rc6`, `rc6.test_release_gates`
+
+- `add_suite(text, name, fail=False)` (line 7)
+- `job_with(*names)` (line 12)
+- Class `AdditiveGateTests` (line 17)
+  - `AdditiveGateTests.test_legacy(self)` (line 18)
+  - `AdditiveGateTests.test_known_additive(self)` (line 19)
+  - `AdditiveGateTests.test_extra_failed(self)` (line 22)
+  - `AdditiveGateTests.test_extra_pass(self)` (line 25)
+  - `AdditiveGateTests.test_missing_suite(self)` (line 28)
+  - `AdditiveGateTests.test_unreported_suite(self)` (line 30)
+  - `AdditiveGateTests.test_duplicate(self)` (line 32)
+  - `AdditiveGateTests.test_order(self)` (line 34)
+  - `AdditiveGateTests.test_unknown_identity(self)` (line 36)
+  - `AdditiveGateTests.test_historical_ignore_limit(self)` (line 39)
+  - `AdditiveGateTests.test_forced_not_waived(self)` (line 42)
+  - `AdditiveGateTests.test_all_declared_suites(self)` (line 44)
+
 ## `rc6/test_certification.py`
 
 Internal dependencies: `rc6.certification`, `rc6.g2_backend`, `rc6.native_oracle`
@@ -2069,6 +2091,36 @@ Internal dependencies: `rc5.runtime`, `rc6.review`, `rc6.workplace`
   - `WorkplaceIntegration.test_raw_prose_kept_and_ambiguous_reference_protected(self)` (line 9)
   - `WorkplaceIntegration.test_unsupported_prose_keeps_exact_report(self)` (line 18)
   - `WorkplaceIntegration.test_distinguishes_two_versions_with_same_feature(self)` (line 24)
+
+## `rc6/vedic_inflection82.py`
+
+Research-only, productive Vedic personal-ending transducer.
+
+The input is a *preselected* tense stem. This is not a root-to-stem
+deriver or a Sanskrit accent engine. Neither a supplied stem nor a generated
+surface is an authorized corpus reannotation. All alternatives are explicit.
+Whitney Sanskrit Grammar §§543–550, 558–563, 830, 836, 906.
+
+- Class `Request` (line 58)
+- `_validate(q)` (line 68)
+- `_join(q, ending)` (line 90)
+- `generate(q)` (line 105)
+- `segment_native(surface, person, number)` (line 149)
+  - Reverse only the licensed regular suffix table, preserving all parses.
+- `generate_nonfinite(stem, construction)` (line 172)
+  - Two explicitly bounded historical formations; no finite cell inferred.
+
+## `rc6/vedic_inflection83.py`
+
+CERT83 opt-in historical ending and prefix alternatives.
+Not a root-to-stem deriver. CERT82 behavior is intentionally unchanged.
+
+Internal dependencies: `rc6.vedic_inflection82`
+
+- `prefix_stem(prefix, stem)` (line 11)
+- `extra_generate(q)` (line 26)
+  - Three additional narrowly typed paradigms (Whitney §§547,549,550,
+- `generate_prefixed(q, prefix=None)` (line 63)
 
 ## `rc6/vedic_probe.py`
 
