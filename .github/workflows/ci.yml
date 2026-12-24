@@ -226,6 +226,7 @@ jobs:
             if [ "$suite" = vedic ]; then
               export SCL_CERT_VEDIC_ROW_AUDIT="$RUNNER_TEMP/scl-rc6/cert90-vedic-raw.jsonl"
               export SCL_CERT_VEDIC_ALL_OUTPUTS=1
+              export SCL_CERT_VEDIC_ALTERNATE_AUDIT="$RUNNER_TEMP/scl-rc6/cert93-vedic-alt.jsonl"
             fi
             SCL_CERT_AUDIT="$RUNNER_TEMP/scl-rc6/forced-$suite-audit.jsonl" timeout 420 cargo test --locked -p scl-cert-runner --test "$suite" --quiet -- --include-ignored --test-threads=1 2>&1 | tee "$RUNNER_TEMP/scl-rc6/forced-$suite.log"
             echo "CERT36_FORCED_STATUS $suite ${PIPESTATUS[0]}"
@@ -235,6 +236,11 @@ jobs:
         if: always()
         run: |
           python -B research/rc6/cert90/vedic90.py compare "$RUNNER_TEMP/scl-rc6/cert90-vedic-raw.jsonl" "$RUNNER_TEMP/scl-rc6/cert90-vedic-comparison.json"
+      - name: CERT93 release evidence reconciliation and bounded trace audit
+        run: |
+          set -euo pipefail
+          PYTHONPATH=. python -B -m unittest discover -s research/rc6/cert93 -p test_cert93.py -v
+          python -B research/rc6/cert93/reconcile93.py --binary rc6-native/target/debug/scl-cert-runner --enabled "$RUNNER_TEMP/scl-rc6/kashika-enabled-audit.jsonl" --raw "$RUNNER_TEMP/scl-rc6/cert90-vedic-raw.jsonl" --alt "$RUNNER_TEMP/scl-rc6/cert93-vedic-alt.jsonl" --output "$RUNNER_TEMP/scl-rc6/cert93-reconciliation.json"
       - name: Extract exact historical native evidence for remaining IDs
         if: always()
         run: |

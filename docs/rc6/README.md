@@ -47,3 +47,5 @@ remain valid. Do not use test helpers as public application interfaces.
 [CERT91 explicit source constructors, compound assertions, and Vedic root routes](../../research/rc6/cert91/README.md) — closed native requests; separate archived and fresh verification.
 
 [CERT92 final bridge identity inventory and historical lexical alternatives](../../research/rc6/cert92/README.md) — complete source identity accounting, separate executable-plan and strict evidence.
+
+[CERT93 source reconciliation and bounded trace audit](../../research/rc6/cert93/README.md) — separate strict corpus, diagnostic native replay, and release obligations.
