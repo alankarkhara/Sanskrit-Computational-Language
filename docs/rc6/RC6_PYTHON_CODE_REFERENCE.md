@@ -1123,7 +1123,7 @@ RC6 additive facade: all RC5 entry points retain identical objects/contracts.
 The new document coordinator combines bounded review routes, never substitutes
 an incomplete local analysis for a whole-source review, and never executes.
 
-Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.historical_review`, `rc6.sandhi_profiles`, `rc6.source_variants`, `rc6.taxonomy`
+Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.historical_review`, `rc6.sandhi_profiles`, `rc6.source_variants`, `rc6.taxonomy`, `rc6.unified_prose`
 
 
 ## `rc6/sandhi_c4.py`
@@ -1918,6 +1918,23 @@ Internal dependencies: `rc6.bridge_translate87`, `rc6.bridge_translate88`, `rc6.
   - `Cert88.test_fixture_inventory_no_target_conversion(self)` (line 48)
   - `Cert88.test_filter_not_expected_dependent(self)` (line 56)
 
+## `rc6/test_cert94.py`
+
+Unified gateway controls; developer-designed, not independent accuracy tests.
+
+Internal dependencies: `rc5`, `rc5.test_integrated`, `rc6`, `rc6.test_cert48`
+
+- `packet(source, context=None)` (line 10)
+- Class `Cert94` (line 13)
+  - `Cert94.test_inherited_api_identity(self)` (line 14)
+  - `Cert94.test_native_full_no_callback(self)` (line 17)
+  - `Cert94.test_new_bounded_whole_source(self)` (line 24)
+  - `Cert94.test_exact_fallback_transport(self)` (line 32)
+  - `Cert94.test_conflicting_meaning_not_promoted(self)` (line 44)
+  - `Cert94.test_failed_verification_fallback(self)` (line 50)
+  - `Cert94.test_optional_analyzer_failure(self)` (line 55)
+  - `Cert94.test_backend_failure(self)` (line 62)
+
 ## `rc6/test_certification.py`
 
 Internal dependencies: `rc6.certification`, `rc6.g2_backend`, `rc6.native_oracle`
@@ -2217,6 +2234,17 @@ Internal dependencies: `rc5.runtime`, `rc6.review`, `rc6.workplace`
   - `WorkplaceIntegration.test_raw_prose_kept_and_ambiguous_reference_protected(self)` (line 9)
   - `WorkplaceIntegration.test_unsupported_prose_keeps_exact_report(self)` (line 18)
   - `WorkplaceIntegration.test_distinguishes_two_versions_with_same_feature(self)` (line 24)
+
+## `rc6/unified_prose.py`
+
+Additive English routing: verified bounded review or lossless RC5 fallback.
+
+Internal dependencies: `rc5.runtime`, `rc6.alankar48`, `rc6.workplace`
+
+- `analyze_unified_prose(packet, documents=(), people=(), *, session='review', snapshot='current', entities=())` (line 10)
+  - Review all four levels where supported; never infer missing host facts.
+- `interpret_unified_prose(packet, ordinary_backend, documents=(), people=(), *, session='review', snapshot='current', entities=(), public_context=None)` (line 55)
+  - New whole review or original RC5 callback contract, always read-only.
 
 ## `rc6/vedic_inflection82.py`
 

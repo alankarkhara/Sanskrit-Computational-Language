@@ -49,3 +49,12 @@ remain valid. Do not use test helpers as public application interfaces.
 [CERT92 final bridge identity inventory and historical lexical alternatives](../../research/rc6/cert92/README.md) — complete source identity accounting, separate executable-plan and strict evidence.
 
 [CERT93 source reconciliation and bounded trace audit](../../research/rc6/cert93/README.md) — separate strict corpus, diagnostic native replay, and release obligations.
+
+## Additive English intake (CERT94)
+
+Use `rc6.runtime.interpret_unified_prose(packet, ordinary_backend, ...)`
+to attempt the RC6 document coordinator before the original RC5 fallback.
+The legacy API remains unchanged. New whole-document output requires
+replay verification; partial findings remain separately labeled, original
+English fallback and callback inputs remain unchanged, and no review grants
+authority. See [CERT94 contract and replay results](../../research/rc6/cert94/README.md).

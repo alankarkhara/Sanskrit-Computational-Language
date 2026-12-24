@@ -46,3 +46,7 @@ from rc6.historical_review import (analyze_historical_token, verify_historical_t
                                    analyze_historical_document, verify_historical_document)
 __all__ += ['analyze_historical_token','verify_historical_token',
             'analyze_historical_document','verify_historical_document']
+
+# CERT94: additive unrestricted English gateway; no inherited callables changed.
+from rc6.unified_prose import analyze_unified_prose, interpret_unified_prose
+__all__ += ['analyze_unified_prose','interpret_unified_prose']
