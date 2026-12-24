@@ -8,6 +8,7 @@ sys.path.insert(0,str(HERE.parent/'cert91'))
 from replay91 import native,compare,projection,identity
 
 def one(p,r):
+    if r["status"] not in ("derived","no_derivation_returned","unsupported_request"):raise ValueError("native backend error")
     e=compare(p,r)
     # An unsupported expression is never a successful negative assertion.
     f=p.get('source_filter')

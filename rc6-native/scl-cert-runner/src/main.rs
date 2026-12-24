@@ -135,12 +135,13 @@ fn derive_reduplicated_present(q: &Request) -> Result<Vec<Value>, String> {
     }
     let f: ReduplicatedPresentFrame = serde_json::from_value(q.frame.clone().ok_or("frame required")?).map_err(|e|e.to_string())?;
     if !matches!(f.lexical_root.as_str(),"pIpI"|"dIdI"|"dIDI") {return Err("unlicensed historical lexical root".into());}
-    let stem=format!("{}aya",f.lexical_root.strip_suffix('I').ok_or("lexical root shape")?);
-    let mut results=historical85::derive(&json!({"kind":"finite","stem":stem,"stem_kind":"thematic","person":f.person,"number":f.number,
+    let stem=format!("{}ay",f.lexical_root.strip_suffix('I').ok_or("lexical root shape")?);
+    let mut results=historical85::derive(&json!({"kind":"finite","stem":stem,"stem_kind":"athematic","person":f.person,"number":f.number,
         "voice":f.voice,"profile":"subjunctive","terminal_s":"both"}))?;
     for result in &mut results {
         result["lexical_root"]=json!(f.lexical_root);
         result["stem_formation"]=json!("Whitney_676_reduplicated_present_subjunctive");
+        result["subjunctive_theme"]=json!(format!("{stem}a"));
     }
     Ok(results)
 }
