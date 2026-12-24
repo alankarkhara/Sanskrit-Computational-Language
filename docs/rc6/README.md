@@ -68,3 +68,11 @@ direct requests, including version/day qualifiers and explicitly ordered
 sentences. Unknown context and ambiguity still use unchanged fallback.
 This is an opt-in review representation, never a permit. See
 [CERT95 contract and frozen evaluation](../../research/rc6/cert95/README.md).
+
+## Research preview and CERT96
+
+See [RC6 research preview](RC6_RESEARCH_PREVIEW.md) for limited scope,
+reproduction instructions and the disposition of all twelve strict release
+gates. SCL-CW2 adds explicit nested approvals, negative requests, temporal
+conflict review, pinned local-calendar time, and prior-step references.
+It is opt-in and non-authorizing. [CERT96 contract](../../research/rc6/cert96/README.md).

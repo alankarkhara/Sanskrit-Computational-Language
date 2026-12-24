@@ -470,6 +470,21 @@ Internal dependencies: `rc6.review`, `rc6.workflow`
 - `verify_contextual_workflow(wire, packet, documents=(), people=(), *, session, snapshot)` (line 143)
   - Re-run the grammar and exact context binding; never accept edited wire.
 
+## `rc6/contextual_workflow_v2.py`
+
+Opt-in bounded contextual workflow review, including negative and temporal scope.
+
+Internal dependencies: `rc6.contextual_workflow`, `rc6.review`
+
+- `_clock(clock, zone)` (line 27)
+- `context_descriptor_v2(documents, people, *, session, snapshot, clock, zone)` (line 41)
+  - Bind independent host inventory, observation clock and IANA timezone.
+- `_relative_time(anchor, tz, hour_minute, day)` (line 49)
+- `compile_contextual_workflow_v2(packet, documents=(), people=(), *, session, snapshot, clock=None, zone=None)` (line 62)
+  - Whole-source review. No implicit conjunction, clock, identity or permission.
+- `verify_contextual_workflow_v2(wire, packet, documents=(), people=(), *, session, snapshot, clock=None, zone=None)` (line 168)
+  - Replay using separately supplied host clock and inventory.
+
 ## `rc6/fixture_review.py`
 
 CERT58 proposal audit; never substitutes candidate results in RG03.
@@ -1137,7 +1152,7 @@ RC6 additive facade: all RC5 entry points retain identical objects/contracts.
 The new document coordinator combines bounded review routes, never substitutes
 an incomplete local analysis for a whole-source review, and never executes.
 
-Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.contextual_workflow`, `rc6.historical_review`, `rc6.sandhi_profiles`, `rc6.source_variants`, `rc6.taxonomy`, `rc6.unified_prose`
+Internal dependencies: `rc5`, `rc5.runtime`, `rc6.alankar44`, `rc6.alankar46`, `rc6.alankar47`, `rc6.alankar48`, `rc6.contextual_workflow`, `rc6.contextual_workflow_v2`, `rc6.historical_review`, `rc6.sandhi_profiles`, `rc6.source_variants`, `rc6.taxonomy`, `rc6.unified_prose`
 
 
 ## `rc6/sandhi_c4.py`
@@ -1974,6 +1989,28 @@ Internal dependencies: `rc5`, `rc6`, `rc6.alankar48`, `rc6.contextual_workflow`,
   - `Cert95.test_unrestricted_untouched(self)` (line 128)
   - `Cert95.test_api_identity(self)` (line 134)
 
+## `rc6/test_cert96.py`
+
+Frozen controls plus scope, time and context adversarial regression.
+
+Internal dependencies: `rc5`, `rc6`, `rc6.test_cert95`
+
+- `setup()` (line 14)
+- `packet(s, ds, ps, opts)` (line 19)
+- `replay()` (line 22)
+- Class `Cert96` (line 59)
+  - `Cert96.setUp(self)` (line 60)
+  - `Cert96.compile(self, s, **change)` (line 62)
+  - `Cert96.test_frozen(self)` (line 65)
+  - `Cert96.test_nested_guard_scopes(self)` (line 68)
+  - `Cert96.test_relative_clock_and_dst(self)` (line 75)
+  - `Cert96.test_conflict_and_order(self)` (line 83)
+  - `Cert96.test_explicit_reference(self)` (line 89)
+  - `Cert96.test_host_clock_required_and_context_tamper(self)` (line 93)
+  - `Cert96.test_supported_old_context(self)` (line 103)
+  - `Cert96.test_gateway_wire_verification_failure(self)` (line 106)
+  - `Cert96.test_same_rc5_api(self)` (line 112)
+
 ## `rc6/test_certification.py`
 
 Internal dependencies: `rc6.certification`, `rc6.g2_backend`, `rc6.native_oracle`
@@ -2278,11 +2315,11 @@ Internal dependencies: `rc5.runtime`, `rc6.review`, `rc6.workplace`
 
 Additive English routing: verified bounded review or lossless RC5 fallback.
 
-Internal dependencies: `rc5.runtime`, `rc6.alankar48`, `rc6.contextual_workflow`, `rc6.workplace`
+Internal dependencies: `rc5.runtime`, `rc6.alankar48`, `rc6.contextual_workflow`, `rc6.contextual_workflow_v2`, `rc6.workplace`
 
-- `analyze_unified_prose(packet, documents=(), people=(), *, session='review', snapshot='current', entities=())` (line 11)
+- `analyze_unified_prose(packet, documents=(), people=(), *, session='review', snapshot='current', entities=(), clock=None, zone=None)` (line 12)
   - Review all four levels where supported; never infer missing host facts.
-- `interpret_unified_prose(packet, ordinary_backend, documents=(), people=(), *, session='review', snapshot='current', entities=(), public_context=None)` (line 75)
+- `interpret_unified_prose(packet, ordinary_backend, documents=(), people=(), *, session='review', snapshot='current', entities=(), public_context=None, clock=None, zone=None)` (line 81)
   - New whole review or original RC5 callback contract, always read-only.
 
 ## `rc6/vedic_inflection82.py`

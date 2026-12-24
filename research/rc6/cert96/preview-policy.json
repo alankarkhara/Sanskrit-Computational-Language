@@ -1,0 +1,27 @@
+{
+  "schema": "scl.rc6.research-preview-policy/1",
+  "owner": "Alankar Sukhdev Singh Khara",
+  "owner_authorization": "Explicit conversational selection: publish an explicitly scoped RC6 research preview with all unresolved strict gates disclosed, retaining RC5 as the current public release.",
+  "authorization_scope": "One preview publication only, tag v1.0.0-rc.6-research-preview, CERT96 exact commit, development branch only; no final RC6 certification, default-branch edits, RC5 release changes, or future automatic publications.",
+  "strict_contract_sha256": "cdfbbc7a4b9d0dfbef5e478a88981923dcf01291e447c3257ef6b8ed3abc6a72",
+  "strict_contract_changed": false,
+  "tag": "v1.0.0-rc.6-research-preview",
+  "prerelease": true,
+  "latest": false,
+  "criteria": {
+    "verify_and_rc6_development_jobs_success": true,
+    "rc5_regression_minimum": 419,
+    "rc6_regression_minimum": 574,
+    "native_historical_parity": 4243,
+    "strict_vedic_exact": 1430,
+    "strict_vedic_nonmatches": 183,
+    "forced_kashika_failures": 47,
+    "forced_vedic_group_failures": 3,
+    "enabled_kashika_ignored": 81,
+    "baseline_ignored_scope": 78,
+    "frozen_cert96_sha256": "29ed533cac9143a6eb856a444f68db7c402153a1a28842e394bc657574190b20",
+    "all_strict_gate_limitations_disclosed": true
+  },
+  "independent_review": "not completed; no cryptographic reviewer signatures or strict gate waiver",
+  "release_notes": "docs/rc6/RC6_RESEARCH_PREVIEW.md"
+}

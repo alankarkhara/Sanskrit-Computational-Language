@@ -55,3 +55,8 @@ __all__ += ['analyze_unified_prose','interpret_unified_prose']
 from rc6.contextual_workflow import (context_descriptor, compile_contextual_workflow,
                                      verify_contextual_workflow)
 __all__ += ['context_descriptor','compile_contextual_workflow','verify_contextual_workflow']
+
+# CERT96: explicit nested workflow scope and host-local temporal context.
+from rc6.contextual_workflow_v2 import (context_descriptor_v2, compile_contextual_workflow_v2,
+                                        verify_contextual_workflow_v2)
+__all__ += ['context_descriptor_v2','compile_contextual_workflow_v2','verify_contextual_workflow_v2']

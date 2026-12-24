@@ -251,3 +251,41 @@ jobs:
           name: scl-rc6-development-verification
           path: ${{ runner.temp }}/scl-rc6
 
+
+  rc6-research-preview:
+    # One owner-authorized preview, only after both required verification jobs.
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/development/rc6-cert23' && startsWith(github.event.head_commit.message, 'CERT96-PREVIEW:') }}
+    needs: [verify, rc6-development]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: scl-rc6-development-verification
+          path: ${{ runner.temp }}/preview-evidence
+      - name: Verify preview policy and fresh evidence
+        run: |
+          set -euo pipefail
+          python -B research/rc6/cert96/verify_preview.py --evidence "$RUNNER_TEMP/preview-evidence" --commit "$GITHUB_SHA" --run "$GITHUB_RUN_ID" --output "$RUNNER_TEMP/SCL-RC6-research-preview-verification.json"
+          cp docs/rc6/RC6_RESEARCH_PREVIEW.md "$RUNNER_TEMP/preview-notes.md"
+          printf '\n## Exact verification\n\nCommit: `%s`\n\n[GitHub Actions verification](https://github.com/%s/actions/runs/%s). See attached preview verification JSON.\n' "$GITHUB_SHA" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" >> "$RUNNER_TEMP/preview-notes.md"
+      - name: Publish scoped prerelease (never mark latest)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v1.0.0-rc.6-research-preview
+          # Do not edit or replace any pre-existing release or tag.
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Preview already exists; refusing to replace."; exit 1
+          fi
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$tag" >/dev/null 2>&1; then
+            echo "Tag already exists; refusing to replace."; exit 1
+          fi
+          gh release create "$tag" "$RUNNER_TEMP/SCL-RC6-research-preview-verification.json" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "SCL RC6 — bounded research preview (CERT96)" --prerelease --latest=false --notes-file "$RUNNER_TEMP/preview-notes.md"
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json tagName,isPrerelease,isDraft,url
